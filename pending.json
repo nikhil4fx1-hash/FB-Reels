@@ -1,8 +1,8 @@
 {
- "status": "choosing",
- "created": 1795938229.4202263,
- "offset": 141181961,
- "topic": "തിരുപ്പരൻകുണ്ഡം ദീപം തെളിയിച്ചു",
+ "status": "waiting_media",
+ "created": 1795944734.5340645,
+ "offset": 141181962,
+ "topic": "ലോസ് ഏഞ്ചലസിൽ ശക്തമായ ഭൂചലനം; നാൽപ്പതിലധികം തുടർചലനങ്ങൾ",
  "suggested_at": 1795942829.2602036,
  "seen_topics": [
   "പുതുപ്പള്ളിയിൽ ഷാഫി പറമ്പിലിന്റെ ഫ്ലെക്സുകൾ; രാഷ്ട്രീയ ചർച്ചകൾ",
@@ -66,98 +66,50 @@
   "തിരുവനന്തപുരത്തെ വെള്ളക്കെട്ട് തടയാൻ പ്രത്യേക സ്ക്വാഡ് രൂപീകരിച്ചു",
   "ഡിസംബറിലെ മൻ കി ബാത്ത്; പ്രധാനമന്ത്രിയുടെ റേഡിയോ പ്രഭാഷണം"
  ],
- "context": "വമ്പൻ ആഘോഷത്തോടെ പരുത്തിത്തിരി തെളിയിച്ച തിരുപ്പരൻകുണ്ഡം",
+ "context": "അമേരിക്കയിലെ ലോസ് ഏഞ്ചലസിനെ വിറപ്പിച്ച് വൻ ഭൂചലനവും തുടർചലനങ്ങളും ഉണ്ടായി.",
  "scenes": [
   {
-   "narration": "മധുര തിരുപ്പരൻകുണ്ഡം മലമുകളിലെ ദീപത്തൂണിൽ ചരിത്രപ്രസിദ്ധമായ കാർത്തിക ദീപം ഭക്തിനിർഭരമായ അന്തരീക്ഷത്തിൽ തെളിച്ചു.",
-   "keywords": "Thirupparankundram hill Karthigai Deepam Deepathoon",
-   "image_prompt": "An ancient stone pillar atop a sacred hill in Madurai lit with a bright flame during Karthigai Deepam, cinematic lighting, realistic.",
-   "wiki_title": "Thiruparankundram"
+   "narration": "അമേരിക്കയിലെ ലോസ് ഏഞ്ചലസ് നഗരത്തെ വിറപ്പിച്ച് കടലിൽ 5.0 തീവ്രത രേഖപ്പെടുത്തിയ ഭൂചലനവും പിന്നാലെ എൺപതിലധികം തുടർചലനങ്ങളും ഉണ്ടായി.",
+   "keywords": "earthquake aftermath tremors",
+   "image_prompt": "Editorial news style image of coastal Los Angeles with subtle shaking effect, ocean waves in Santa Monica Bay, dramatic morning sky, realistic photojournalism",
+   "wiki_title": "Los Angeles"
   },
   {
-   "narration": "2026 നവംബർ 28-ന് വൈകുന്നേരം 5:02-നാണ് സുപ്രീം കോടതി നിയോഗിച്ച റിസീവർമാരുടെ നേരിട്ടുള്ള മേൽനോട്ടത്തിൽ ഈ ചടങ്ങ് നടന്നത്.",
-   "keywords": "Supreme Court receivers stone pillar lighting lamp",
-   "image_prompt": "Judicial receivers supervising a traditional ritual near a stone pillar on a hill at sunset, realistic photography.",
-   "wiki_title": "Supreme Court of India"
+   "narration": "നവംബർ 28 ശനിയാഴ്ച രാവിലെ 9:30-ന് മൻഹാറ്റൻ ബീച്ചിന് 3.7 മൈൽ അകലെ സമുദ്രനിരപ്പിൽ നിന്ന് 7.6 മൈൽ ആഴത്തിലാണ് പ്രഭവകേന്ദ്രം കണ്ടെത്തിയത്.",
+   "keywords": "ocean epicenter map",
+   "image_prompt": "Seismology map display showing the epicenter of a 5.0 magnitude earthquake off the coast of Manhattan Beach California with shockwave rings",
+   "wiki_title": "Manhattan Beach, California"
   },
   {
-   "narration": "മൂന്ന് മൺകലങ്ങളും മുപ്പത് കിലോ നെയ്യും അമ്പത് മീറ്റർ പരുത്തിത്തിരിയും അഞ്ച് കിലോ കർപ്പൂരവുമാണ് ചടങ്ങിനായി മലമുകളിലേക്ക് എത്തിച്ചത്.",
-   "keywords": "cotton wick earthen pots ghee",
-   "image_prompt": "Traditional copper and earthen pots filled with ghee and cotton wicks prepared for a religious ceremony, close-up.",
-   "wiki_title": ""
+   "narration": "ഭൂമിയുടെ അടിത്തട്ടിലെ ഒരു ശിലാപാളി മറ്റൊന്നിന് മുകളിലേക്ക് തള്ളിക്കയറുന്ന പാലോസ് വെർഡെസ് ത്രസ്റ്റ് ഫോൾട്ടിലെ മർദ്ദമാണ് ഇതിന് കാരണം.",
+   "keywords": "tectonic plates fault",
+   "image_prompt": "Scientific 3D cross-section illustration of an underground thrust fault line where tectonic plates push upward and slide against each other",
+   "wiki_title": "Thrust fault"
   },
   {
-   "narration": "മലമുകളിൽ കർശന സുരക്ഷ ഉറപ്പാക്കാൻ സെൻട്രൽ റിസർവ് പോലീസ് സേനയെ അഥവാ CRPF-നെയാണ് ചുമതലപ്പെടുത്തിയിരുന്നത്.",
-   "keywords": "CRPF security hilltop access police guard",
-   "image_prompt": "CRPF security personnel guarding a sacred hill pathway under strict regulations, realistic photo.",
-   "wiki_title": "Central Reserve Police Force"
+   "narration": "ലോസ് ഏഞ്ചലസ് വിമാനത്താവളത്തിലെ ടെർമിനൽ 7-ൽ ജനൽച്ചില്ലുകൾ തകരുകയും, ഇറങ്ങാൻ ശ്രമിച്ച ഡെൽറ്റ വിമാനം ലാൻഡിങ് റദ്ദാക്കി തിരികെ പറക്കുകയും ചെയ്തു.",
+   "keywords": "airport terminal damage",
+   "image_prompt": "Interior of an airport terminal with shattered overhead glass panels on the floor and caution tape near a security checkpoint",
+   "wiki_title": "Los Angeles International Airport"
   },
   {
-   "narration": "ഭരണപരമായ കാരണങ്ങളും ക്രമസമാധാന പ്രശ്നങ്ങളും പറഞ്ഞ് ദീപത്തൂണിൽ ദീപം തെളിക്കുന്നത് പതിറ്റാടുകളായി തടഞ്ഞിരിക്കുകയായിരുന്നു.",
-   "keywords": "temple dispute Madras High Court legal battle",
-   "image_prompt": "An ancient Hindu temple entrance in Tamil Nadu with traditional architecture, daylight.",
-   "wiki_title": "Madras High Court"
+   "narration": "തീരപ്രദേശത്തെ ജെട്ടികൾ പരിശോധനയ്ക്കായി അടയ്ക്കുകയും എൽ സെഗുണ്ടോ, ടോറൻസ് റിഫൈനറികളിൽ അടിയന്തര സുരക്ഷാ ഫ്ലെയറിങ് നടത്തുകയും ചെയ്തു.",
+   "keywords": "coastal pier refinery",
+   "image_prompt": "Manhattan Beach wooden pier closed with official warning barriers and caution tape, industrial refinery flaring in the far distance",
+   "wiki_title": "El Segundo, California"
   },
   {
-   "narration": "നവംബർ 24-ന് നിശ്ചയിച്ച പ്രകാരം ദീപം തെളിക്കാൻ തയ്യാറാകാത്തതിനെ തുടർന്ന് സുപ്രീം കോടതി ഇതിനെ ശക്തമായി വിമർശിക്കുകയുണ്ടായി.",
-   "keywords": "Supreme Court bench legal contempt news update",
-   "image_prompt": "A courtroom gavel resting on a legal document with an Indian flag in the background, dramatic lighting.",
-   "wiki_title": ""
+   "narration": "നഗരത്തിലെ പ്രധാന പശ്ചാത്തല സൗകര്യങ്ങൾക്ക് ഗുരുതര നാശനഷ്ടങ്ങൾ ഇല്ലെന്നും ജാഗ്രത തുടരണമെന്നും മേയർ കാരെൻ ബാസ് ജനങ്ങളെ അറിയിച്ചു.",
+   "keywords": "mayor press briefing",
+   "image_prompt": "Press conference setting with Los Angeles Mayor Karen Bass speaking into official microphones, calm and authoritative demeanor",
+   "wiki_title": "Karen Bass"
   },
   {
-   "narration": "ചടങ്ങിന് ശേഷം ഭക്തർ ആഹ്ലാദത്തോടെ രംഗത്തെത്തുകയും, പ്രധാനമന്ത്രി നരേന്ദ്ര മോദിയടക്കമുള്ള പ്രമുഖർ സന്തോഷം പങ്കുവെക്കുകയും ചെയ്തു.",
-   "keywords": "devotees cheering Narendra Modi Tamil Nadu",
-   "image_prompt": "Joyful devotees gathered at the foothills of a temple celebrating with lights and flowers, festive atmosphere.",
-   "wiki_title": "Narendra Modi"
-  },
-  {
-   "narration": "ഡിസംബർ 15 വരെ ഭക്തർക്ക് മലമുകളിൽ ദീപം തെളിക്കാൻ അനുമതി നൽകിയിട്ടുണ്ട്. ഈ വിഷയത്തിൽ കോടതിയുടെ അന്തിമ വിധി വരുന്നത് വരെ എന്തൊക്കെ മാറ്റങ്ങളാകും ഉണ്ടാവുക?",
-   "keywords": "devotees climbing temple ritual future hearing",
-   "image_prompt": "Devotees walking up a stone stairway on a sacred hill holding lamps, peaceful morning light.",
-   "wiki_title": ""
+   "narration": "തുടർചലനങ്ങൾ ഇനിയും ദിവസങ്ങളോളം നീണ്ടുനിൽക്കാമെന്നിരിക്കെ, ഇത്തരം അപ്രതീക്ഷിത പ്രകൃതിദുരന്തങ്ങളെ നേരിടാൻ നമ്മുടെ നഗരങ്ങൾ എത്രത്തോളം സുരക്ഷിതമാണ്?",
+   "keywords": "city skyline preparedness",
+   "image_prompt": "Distant view of Los Angeles skyline under sunny daylight, emergency vehicle lights flashing in urban street corner, cinematic news documentary look",
+   "wiki_title": "Caltech Seismological Laboratory"
   }
  ],
- "caption": "🪔 തിരുപ്പരൻകുണ്ഡം ദീപത്തൂണിൽ ചരിത്രപ്രസിദ്ധമായ കാർത്തിക ദീപം തെളിയിച്ചു!\n\n2026 നവംബർ 28 ശനിയാഴ്ച വൈകുന്നേരം 5:02-നാണ് തമിഴ്നാട്ടിലെ മധുരയിലുള്ള തിരുപ്പരൻകുണ്ഡം മലയിലെ ദീപത്തൂണിൽ പരമ്പരാഗത കാർത്തിക ദീപം തെളിച്ചത്. സുപ്രീം കോടതി നിയോഗിച്ച റിസീവർമാരായ റിട്ടയേർഡ് മേഘാലയ ഹൈക്കോടതി ചീഫ് ജസ്റ്റിസ് എസ്. വൈദ്യനാഥൻ, മുൻ മദ്രാസ് ഹൈക്കോടതി ജഡ്ജി വി. പാർത്ഥിപൻ എന്നിവരുടെ നേരിട്ടുള്ള മേൽനോട്ടത്തിലായിരുന്നു ഈ സുപ്രധാന ചടങ്ങ് നടന്നത്. ചടങ്ങിനായി മൂന്ന് മൺകലങ്ങൾ, 30 കിലോ നെയ്യ്, 50 മീറ്റർ പരുത്തിത്തിരി, 5 കിലോ കർപ്പൂർ എന്നിവ പരമ്പരാഗത വാദ്യമേളങ്ങളുടെ അകമ്പടിയോടെ മലമുകളിലേക്ക് എത്തിച്ചു. സുരക്ഷയ്ക്കായി CRPF-നെയാണ് നിയോഗിച്ചിരുന്നത്.\n\nതിരുപ്പരൻകുണ്ഡം മലയിൽ സ്ഥിതി ചെയ്യുന്ന അരുൾமிகு സുബ്രഹ്മണ്യ സ്വാമി ക്ഷേത്രത്തോട് ചേർന്നുള്ള ദീപത്തൂൺ സ്ഥിതി ചെയ്യുന്ന പ്രദേശത്തിന്റെ ഉടമസ്ഥതയെച്ച ചൊല്ലി ദീർഘകാലമായി നിയമപോരാട്ടങ്ങൾ നടന്നു വരികയായിരുന്നു. മലമുകളിൽ ഹിന്ദു ക്ഷേത്രങ്ങളും ദർഗയും സ്ഥിതി ചെയ്യുന്നതിനാൽ ക്രമസമാധാന പ്രശ്നങ്ങൾ ഉണ്ടാകുമെന്ന കാരണം പറഞ്ഞ് ഭരണകൂടം ഇവിടെ ദീപം തെളിക്കുന്നത് തടഞ്ഞിരുന്നു. ബ്രിട്ടീഷ് ഭരണകാലം മുതൽ തുടങ്ങിയ ഈ തർക്കം പിന്നീട് കോടതികളിൽ എത്തുകയും, ഒടുവിൽ ഹൈക്കോടതി ഉത്തരവിനെ തുടർന്ന് സുപ്രീം കോടതി ഇടപെടുകയും ചെയ്തു. നവംബർ 24-ന് നിശ്ചയിച്ച പ്രകാരം ദീപം തെളിക്കാതിരുന്നതിനെ തുടർന്ന് സുപ്രീം കോടതി സർക്കാരിന്റെ നടപടിയെ വിമർശിക്കുകയും സി.ആർ.പി.എഫിന് സുരക്ഷാ ചുമതല കൈമാറുകയും ചെയ്യുകയായിരുന്നു.\n\nദീപം തെളിഞ്ഞതോടെ മലയടിവാരത്തിലും മറ്റും തടിച്ചുകൂടിയ ആയിരക്കണക്കിന് ഭക്തർ കണ്ണീരോടെയും ആഹ്ലാദത്തോടെയും 'മുരുകനുക്ക് അരേഹര' എന്ന് ആർത്തുവിളിച്ചു. പ്രധാനമന്ത്രി നരേന്ദ്ര മോദിയും കേന്ദ്ര ആഭ്യന്തര മന്ത്രി അമിത് ഷായും സംഭവത്തിൽ ആശംസകൾ അറിയിച്ചു. അതേസമയം, സുരക്ഷയുടെ പേരിൽ സർക്കാർ നടത്തിയത് പ്രീണന രാഷ്ട്രീയമാണെന്ന് ആരോപിച്ച് ബി.ജെ.പിയും ഹിന്ദു സംഘടനകളും രംഗത്തെത്തി.\n\nഈ സംഭവത്തിന് ശേഷം നവംബർ 29 മുതൽ ഡിസംബർ 15 വരെ ദിവസവും രാവിലെ 10 മുതൽ വൈകുന്നേരം 4:30 വരെ സാധാരണ ഭക്തർക്കും മലമുകളിൽ ദീപം തെളിക്കാൻ അനുമതി നൽകിയിട്ടുണ്ട്. എങ്കിലും ഡിസംബർ 15-ന് സുപ്രീം കോടതി ഈ കേസിൽ അന്തിമ വാദം കേൾക്കാനിരിക്കുകയാണ്.\n\nആരാധനാലയങ്ങളുമായി ബന്ധപ്പെട്ട ഇത്തരം തർക്കങ്ങളിൽ ഭരണപരമായ സുരക്ഷാ മുൻകരുതലുകളും വിശ്വാസസ്വാതന്ത്ര്യവും തമ്മിലുള്ള സന്തുലിതാവസ്ഥ എങ്ങനെയായിരിക്കണം എന്ന് നിങ്ങൾ കരുതുന്നു?\n\n#Thirupparankundram #KarthigaiDeepam #Madurai #SupremeCourt #LordMurugan #TamilNaduNews #TempleDispute #CurrentAffairs",
- "suggestions": [
-  {
-   "topic": "ഓസ്ട്രേലിയയെ തകർത്തെറിഞ്ഞ് ഇംഗ്ലണ്ട്; ടി20 പരമ്പര സ്വന്തമാക്കി",
-   "context": "ഓസ്ട്രേലിയക്കെതിരായ മൂന്നാം ടി20യിൽ തകർപ്പൻ ജയത്തോടെ ഇംഗ്ലണ്ട് പരമ്പര സ്വന്തമാക്കി.",
-   "where": "Google Trends, Sports News"
-  },
-  {
-   "topic": "മണ്ഡല പുനർനിർണ്ണയ ബിൽ; ഡൽഹിയിൽ രാഷ്ട്രീയ നീക്കങ്ങൾ സജീവം",
-   "context": "മണ്ഡല പുനർനിർണ്ണയ ബില്ലിനെച്ചൊല്ലി ഇൻഡ്യ മുന്നണിയിൽ ചർച്ചകളും പ്രതിപക്ഷ നേതാക്കളുടെ യോഗവും നടക്കുന്നു.",
-   "where": "Top Headlines, National News"
-  },
-  {
-   "topic": "ഇറാൻ്റെ ആക്രമണത്തിന് സ്റ്റാർലിങ്ക് ഉപയോഗിച്ചെന്ന് റിപ്പോർട്ട്; മസ്‌ക് ക്ഷുഭിതനെന്ന് സൂചന",
-   "context": "യുഎസിനെതിരായ ആക്രമണ പദ്ധതികൾക്ക് ഇറാൻ സ്റ്റാർലിങ്ക് ഉപയോഗിച്ചതായി റിപ്പോർട്ട് പുറത്തുവന്നു.",
-   "where": "Mathrubhumi, Tech News"
-  },
-  {
-   "topic": "വണ്ടി കയറിയാലും ഒടിയില്ല; കേരളത്തിന്റെ പുതിയ ഫ്ലെക്സിപോൾ ബാരിക്കേഡുകൾ",
-   "context": "റോഡുകളിൽ തകരാതെ തിരിച്ചുവരുന്ന പുതിയ ഫ്ലെക്സിപോൾ റബ്ബർ ബാരിക്കേഡുകൾക്ക് കേരളത്തിൽ പേറ്റന്റ് ലഭിച്ചു.",
-   "where": "Mathrubhumi, Kerala News"
-  },
-  {
-   "topic": "ലോസ് ഏഞ്ചലസിൽ ശക്തമായ ഭൂചലനം; നാൽപ്പതിലധികം തുടർചലനങ്ങൾ",
-   "context": "അമേരിക്കയിലെ ലോസ് ഏഞ്ചലസിനെ വിറപ്പിച്ച് വൻ ഭൂചലനവും തുടർചലനങ്ങളും ഉണ്ടായി.",
-   "where": "Manorama Online, World News"
-  },
-  {
-   "topic": "ഐഎഫ്എഫ്ഐ വേദിയിൽ വിവാചർച്ച; വിമർശനവുമായി ഇസ്രായേൽ സംവിധായകൻ",
-   "context": "ഐഎഫ്എഫ്ഐ ഹൈജാക്ക് ചെയ്യാൻ ശ്രമം നടന്നുവെന്ന ആരോപണവുമായി 'റഹ്മ' സിനിമയുടെ സംവിധായകനെതിരെ ഇസ്രായേൽ രംഗത്ത്.",
-   "where": "Mathrubhumi, Cinema News"
-  },
-  {
-   "topic": "തിരുവനന്തപുരത്തെ വെള്ളക്കെട്ട് തടയാൻ പ്രത്യേക സ്ക്വാഡ് രൂപീകരിച്ചു",
-   "context": "നഗരത്തിലെ വെള്ളക്കെട്ട് പ്രശ്നം പരിഹരിക്കാൻ കോർപ്പറേഷന്റെ നേതൃത്വത്തിൽ സ്പെഷ്യൽ സ്ക്വാഡ് പ്രവർത്തനം തുടങ്ങി.",
-   "where": "TwentyFour News, Kerala News"
-  },
-  {
-   "topic": "ഡിസംബറിലെ മൻ കി ബാത്ത്; പ്രധാനമന്ത്രിയുടെ റേഡിയോ പ്രഭാഷണം",
-   "context": "രാജ്യത്തെ അഭിസംബോധന ചെയ്തുകൊണ്ടുള്ള പ്രധാനമന്ത്രിയുടെ 'മൻ കി ബാത്ത്' പരിപാടി ഇന്ന് നടന്നു.",
-   "where": "Google Trends, National News"
-  }
- ]
+ "caption": "ലോസ് ഏഞ്ചലസിനെ വിറപ്പിച്ച് കടലിൽ ശക്തമായ ഭൂചലനം; പിന്നാലെ എൺപതിലധികം തുടർചലനങ്ങൾ 🚨\n\nഅമേരിക്കയിലെ തെക്കൻ കാലിഫോർണിയൻ തീരമേഖലയെ നടുക്കി നവംബർ 28 ശനിയാഴ്ച രാവിലെ റിക്ടർ സ്കെയിലിൽ 5.0 തീവ്രത രേഖപ്പെടുത്തിയ ഭൂചലനം ഉണ്ടായി. രാവിലെ 9:30-ന് സാന്താ മോണിക്ക ഉൾക്കടലിൽ, മൻഹാറ്റൻ ബീച്ചിന് 3.7 മൈൽ പടിഞ്ഞാറ്-തെക്കുപടിഞ്ഞാറ് മാറി സമുദ്രനിരപ്പിൽ നിന്ന് 7.6 മൈൽ ആഴത്തിലായിരുന്നു ഭൂകമ്പത്തിന്റെ പ്രഭവകേന്ദ്രം. ഇതിന് പിന്നാലെ ഉച്ചയ്ക്ക് 11:41-ന് 4.5 തീവ്രതയിലും രാത്രി 8:10-ന് 4.0 തീവ്രതയിലും ഉള്ളവയടക്കം 80-ലധികം തുടർചലനങ്ങളാണ് വൈകുന്നേരത്തോടെ പ്രദേശത്തുണ്ടായത്.\n\nഭൂവൽക്കത്തിലെ ശിലാപാളികൾ തമ്മിലുള്ള അമിത മർദ്ദം കാരണം ഒരു ഭാഗം മറ്റൊന്നിന് മുകളിലേക്ക് തള്ളിക്കയറുന്ന 'ത്രസ്റ്റ് ഫോൾട്ട്' പ്രതിഭാസമാണ് ഈ ഭൂചലനത്തിന് വഴിവെച്ചത്. സാൻ ആൻഡ്രിയാസ് ഫോൾട്ടിലെ തിരശ്ചീന ചലനങ്ങളിൽ നിന്നും വ്യത്യസ്തമാണിത്. വിദഗ്ദ്ധരുടെ അഭിപ്രായത്തിൽ ലോസ് ഏഞ്ചലസ്, ഓറഞ്ച് കൗണ്ടി തീരങ്ങളിലൂടെ കടന്നുപോകുന്ന പാലോസ് വെർഡെസ് ഫോൾട്ട് ലൈനിലാണ് ഈ ചലനം രൂപപ്പെട്ടത്. 7.8 തീവ്രത വരെയുള്ള വലിയ ഭൂകമ്പങ്ങൾക്ക് ശേഷിയുള്ള ഫോൾട്ടാണിത്.\n\nപ്രഭവകേന്ദ്രം കടലിനടിയിൽ 7.6 മൈൽ ആഴത്തിലായിരുന്നതിനാൽ പ്രകമ്പന തരംഗങ്ങൾ ജനവാസമേഖലയിൽ എത്തുമ്പോഴേക്കും ശക്തി കുറഞ്ഞു. കൂടാതെ 5.0 തീവ്രതയുള്ള ഭൂകമ്പങ്ങൾക്ക് ആധുനിക കോൺക്രീറ്റ് കെട്ടിടങ്ങളെ തകർക്കാനുള്ള ശക്തിയില്ലാത്തതിനാലും വൻ നാശനഷ്ടങ്ങളും ജീവാപായവും ഒഴിവായി. കടലിലുണ്ടായ ചലനമായിരുന്നിട്ടും സുനാമി ഭീഷണിയില്ലെന്ന് യുഎസ് ജിയോളജിക്കൽ സർവേ സ്ഥിരീകരിച്ചു.\n\nകഴിഞ്ഞ ഒരു പതിറ്റാണ്ടിനിടെ നഗരപ്രദേശത്തുണ്ടായ ഏറ്റവും ശക്തമായ ഭൂചലനമാണിത്. ഭൂകമ്പത്തെ തുടർന്ന് ലോസ് ഏഞ്ചലസ് വിമാനത്താവളത്തിൽ (LAX) ഇറങ്ങാൻ ശ്രമിച്ച ഡെൽറ്റ എയർലൈൻസ് വിമാനം ലാൻഡിങ് ഒഴിവാക്കി തിരികെ പറന്നു. ടെർമിനൽ 7-ൽ ജനൽച്ചില്ലുകൾ തകരുകയും പൈപ്പുകൾ പൊട്ടി വെള്ളം ചോരുകയും ചെയ്തു. സുരക്ഷ മുൻനിർത്തി എൽ സെഗുണ്ടോ, ടോറൻസ് എണ്ണ ശുദ്ധീകരണശാലകളിൽ ഫ്ലെയറിങ് നടത്തി.\n\nനഗരത്തിലെ പ്രധാന റോഡുകൾക്കും പാലങ്ങൾക്കും തകരാറില്ലെന്ന് മേയർ കാരെൻ ബാസ് അറിയിച്ചു. തുടർചലനങ്ങൾ സാധാരണമാണെന്ന് സീസ്മോളജിസ്റ്റ് ലൂസി ജോൺസ് വ്യക്തമാക്കി. തുടർചലനങ്ങൾ ദിവസങ്ങളോളം നീണ്ടേക്കാം. 2045-ന് മുൻപ് 6.7 തീവ്രതയുള്ള വൻ ഭൂകമ്പത്തിന് 60% സാധ്യതയുള്ള ഈ മേഖലയിൽ ഇത്തരം മുന്നറിയിപ്പുകളെ എത്രത്തോളം ഗൗരവത്തോടെ കാണണം?\n\n#LosAngeles #Earthquake #USNews #California #PalosVerdes #MalayalamNews #WorldNews\n\nഉറവിടം: CBS News, LA Times, The Guardian, Hindustan Times"
 }
