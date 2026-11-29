@@ -1,8 +1,8 @@
 {
- "status": "posted",
- "created": 1795926451.050511,
- "offset": 141181932,
- "topic": "ജനുവരി 1 മുതൽ യുപിഐ നിയമങ്ങൾ മാറുന്നു",
+ "status": "waiting_media",
+ "created": 1795927863.3569345,
+ "offset": 141181933,
+ "topic": "'ജനുവരി 1 മുതൽ യുപിഐ നിയമങ്ങൾ മാറുന്നു'",
  "suggested_at": 1795923177.978782,
  "seen_topics": [
   "വിജയ്‌യുടെ ടിവികെ - ഡിഎംകെ രാഷ്ട്രീയ വാക്പോര്",
@@ -66,50 +66,50 @@
   "മൈനസ് ഡിഗ്രി തണുപ്പിൽ ശ്രീനഗർ; മഞ്ഞണിഞ്ഞു കാശ്മീർ",
   "വെർജിൻ അറ്റ്‌ലാന്റിക് വിമാനം സാങ്കേതിക തകരാറിലായി"
  ],
- "context": "യുപിഐ പേയ്‌മെന്റ് നിയമങ്ങളിൽ മാറ്റം വരുന്നു; ഉപഭോക്താക്കൾ ശ്രദ്ധിക്കുക",
+ "context": "",
  "scenes": [
   {
-   "narration": "2027 ജനുവരി 1 മുതൽ യുപിഐ ഉപയോഗിക്കുന്നവർ വലിയ മാറ്റങ്ങൾക്കായി തയ്യാറെടുക്കുക! പ്രധാനമായും രണ്ട് നിയമങ്ങളാണ് മാറുന്നത്.",
-   "keywords": "UPI payment, digital wallet",
-   "image_prompt": "A high-tech close-up of a smartphone screen showing a successful UPI payment animation with glowing digital particles, cinematic lighting, 4k.",
+   "narration": "ജനുവരി 1 മുതൽ യുപിഐ നിയമങ്ങൾ മാറുന്നു എന്ന വാർത്തകൾ നിങ്ങൾ കണ്ടിട്ടുണ്ടാകും, എന്നാൽ ഇതിൽ സത്യമെന്താണ്?",
+   "keywords": "UPI, News, Mobile",
+   "image_prompt": "A close-up of a smartphone screen showing a viral WhatsApp message in Malayalam about UPI rules, with a red '?' mark overlay.",
    "wiki_title": "Unified Payments Interface"
   },
   {
-   "narration": "എച്ച്ഡിഎഫ്സി ബാങ്ക് ഉപഭോക്താക്കൾക്ക് ഇനി 500 രൂപയിൽ താഴെയുള്ള ഇടപാടുകൾക്ക് എസ്എംഎസ് അലേർട്ടുകൾ ലഭിക്കില്ല.",
-   "keywords": "HDFC Bank, mobile notification",
-   "image_prompt": "A person looking confused at a smartphone screen which shows no new SMS notification, HDFC bank logo subtly in the background, realistic style.",
-   "wiki_title": "HDFC Bank"
-  },
-  {
-   "narration": "പകരം എല്ലാ ഇടപാടുകൾക്കും ഇമെയിൽ അലേർട്ടുകൾ ലഭിക്കും. ആർബിഐയുടെ പുതിയ നിർദ്ദേശങ്ങളാണ് ഈ മാറ്റത്തിന് പിന്നിൽ.",
-   "keywords": "Email notification, RBI logo",
-   "image_prompt": "A digital illustration of an email icon flying out of a smartphone, with the Reserve Bank of India building or logo in a professional background.",
-   "wiki_title": "Reserve Bank of India"
-  },
-  {
-   "narration": "വ്യാപാരികൾ ശ്രദ്ധിക്കുക, 2000 രൂപയ്ക്ക് മുകളിലുള്ള യുപിഐ പേയ്‌മെന്റുകൾക്ക് 0.4 ശതമാനം എംഡിആർ ചാർജ് വരാൻ സാധ്യതയുണ്ട്.",
-   "keywords": "Merchant payment, shopkeeper",
-   "image_prompt": "A shopkeeper in an Indian grocery store scanning a QR code on a smartphone, professional lighting, realistic.",
-   "wiki_title": "Merchant"
-  },
-  {
-   "narration": "എന്നാൽ 75,000 രൂപയ്ക്ക് മുകളിലുള്ള വലിയ ഇടപാടുകൾക്ക് പരമാവധി 300 രൂപ മാത്രമാണ് ഈ ചാർജ് ഈടാക്കുക.",
-   "keywords": "High value transaction, money transfer",
-   "image_prompt": "A digital graphic showing a large stack of Indian Rupee notes with a 'Capped at ₹300' label in a clean, infographic style.",
-   "wiki_title": "Indian Rupee"
-  },
-  {
-   "narration": "ഈ എംഡിആർ നിയമം ജനുവരി 1-ലേക്ക് നീണ്ടുപോയേക്കാം എന്ന് റിപ്പോർട്ടുകൾ സൂചിപ്പിക്കുന്നു. ഇത് വ്യാപാരികൾക്ക് ആശ്വാസമാകും.",
-   "keywords": "Calendar, delay news",
-   "image_prompt": "A calendar flipping pages from October to January, with a news headline style overlay saying 'Delay Expected', cinematic.",
-   "wiki_title": "January"
-  },
-  {
-   "narration": "ചെറിയ ഇടപാടുകൾക്ക് എസ്എംഎസ് ഒഴിവാക്കുന്നത് സുരക്ഷാ കാര്യങ്ങളിൽ ബുദ്ധിമുട്ടുണ്ടാക്കുമോ? നിങ്ങളുടെ അഭിപ്രായം താഴെ കമന്റ് ചെയ്യൂ.",
-   "keywords": "Thinking person, discussion",
-   "image_prompt": "A person looking thoughtfully at their phone, with a speech bubble icon above, soft bokeh background, social media style.",
+   "narration": "യുപിഐ ഇടപാടുകൾക്ക് പണം നൽകണമെന്നും കെവൈസി ചെയ്തില്ലെങ്കിൽ അക്കൗണ്ട് ബ്ലോക്കാകുമെന്നുമാണ് സോഷ്യൽ മീഡിയയിലെ വ്യാജ പ്രചരണങ്ങൾ പറയുന്നത്.",
+   "keywords": "Fake news, Warning, Smartphone",
+   "image_prompt": "A digital illustration of a warning sign over a smartphone, with blurred social media icons in the background.",
    "wiki_title": ""
+  },
+  {
+   "narration": "എന്നാൽ NPCI ഔദ്യോഗികമായി ഇങ്ങനെയൊരു മാറ്റവും അറിയിച്ചിട്ടില്ല; സാധാരണക്കാർക്ക് യുപിഐ ഇടപാടുകൾ തുടർന്നും സൗജന്യമായിരിക്കും.",
+   "keywords": "NPCI, Official, Trust",
+   "image_prompt": "The official logo of NPCI on a professional blue background with a green checkmark indicating authenticity.",
+   "wiki_title": "National Payments Corporation of India"
+  },
+  {
+   "narration": "സത്യത്തിൽ യുപിഐ ലൈറ്റ് പോലുള്ള പുതിയ മാറ്റങ്ങളാണ് വന്നത്. 500 രൂപ വരെയുള്ള ഇടപാടുകൾ പിൻ ഇല്ലാതെ വേഗത്തിലാക്കി ബാങ്ക് സെർവറുകളിലെ തിരക്ക് കുറയ്ക്കുകയാണ് ഇതിന്റെ ലക്ഷ്യം.",
+   "keywords": "UPI Lite, Digital payment, Fast",
+   "image_prompt": "An animation of a fast digital payment transaction with a 'No PIN required' label and a small wallet icon.",
+   "wiki_title": "Unified Payments Interface"
+  },
+  {
+   "narration": "കൂടാതെ രൂപേ ക്രെഡിറ്റ് കാർഡുകൾ യുപിഐയുമായി ബന്ധിപ്പിക്കാനും, യുപിഐ സർക്കിൾ വഴി കുടുംബാംഗങ്ങൾക്ക് പേയ്‌മെന്റ് അധികാരം നൽകാനും ഇപ്പോൾ സാധിക്കും.",
+   "keywords": "Credit card, RuPay, Family",
+   "image_prompt": "A visual showing a RuPay credit card merging into a UPI QR code, and a family group icon connected by digital lines.",
+   "wiki_title": "RuPay"
+  },
+  {
+   "narration": "കെവൈസി അപ്‌ഡേറ്റ് ചെയ്യാൻ ആവശ്യപ്പെട്ട് വരുന്ന ലിങ്കുകളിൽ ക്ലിക്ക് ചെയ്താൽ നിങ്ങളുടെ പണം നഷ്ടപ്പെടാൻ സാധ്യതയുണ്ട്, അതിനാൽ ജാഗ്രത പാലിക്കുക.",
+   "keywords": "Cyber security, Phishing, Danger",
+   "image_prompt": "A conceptual image of a digital fishing hook pulling a password or credit card from a phone screen.",
+   "wiki_title": "Phishing"
+  },
+  {
+   "narration": "വിവരങ്ങൾക്കായി എപ്പോഴും NPCI വെബ്സൈറ്റോ നിങ്ങളുടെ ബാങ്ക് ആപ്പോ മാത്രം വിശ്വസിക്കുക. ഇത്തരം വ്യാജ വാർത്തകൾ നിങ്ങളുടെ വാട്സാപ്പിലും വരാറുണ്ടോ?",
+   "keywords": "Official website, Verification, Phone",
+   "image_prompt": "A person confidently checking a verified bank app on their phone with a secure lock icon on the screen.",
+   "wiki_title": "National Payments Corporation of India"
   }
  ],
- "caption": "🚨 ജനുവരി 1 മുതൽ യുപിഐ നിയമങ്ങൾ മാറുന്നു! ശ്രദ്ധിക്കുക! 📱\n\n2027 ജനുവരി 1 മുതൽ യുപിഐ (UPI) ഉപയോഗിക്കുന്നവർ പ്രധാനമായും ശ്രദ്ധിക്കേണ്ട രണ്ട് വലിയ മാറ്റങ്ങളാണ് വരാനിരിക്കുന്നത്. എച്ച്ഡിഎഫ്സി ബാങ്ക് ഉപഭോക്താക്കൾക്കും വ്യാപാരികൾക്കും ഇത് നേരിട്ട് ബാധിക്കും. എച്ച്ഡിഎഫ്സി ബാങ്ക് പുതിയ തീരുമാനമനുസരിച്ച്, 500 രൂപയിൽ താഴെയുള്ള യുപിഐ ഇടപാടുകൾക്ക് ഇനി മുതൽ എസ്എംഎസ് (SMS) അലേർട്ടുകൾ ലഭിക്കില്ല. എന്നാൽ എല്ലാ ഇടപാടുകൾക്കും ഇമെയിൽ അലേർട്ടുകൾ കൃത്യമായി ലഭിക്കും എന്നതാണ് ഇതിന്റെ പ്രത്യേകത.\n\nഎന്തുകൊണ്ടാണ് ഈ മാറ്റം? ആർബിഐ (RBI) 2026 ജൂണിൽ പുറത്തിറക്കിയ 'Commercial Banks – Responsible Business Conduct' എന്ന മൂന്നാം ഭേദഗതി പ്രകാരമാണ് ബാങ്കുകൾക്ക് ഇത്തരം തീരുമാനങ്ങൾ എടുക്കാൻ അനുമതി നൽകിയിരിക്കുന്നത്. ചെറിയ ഇടപാടുകൾക്ക് എസ്എംഎസ് ഒഴിവാക്കുന്നത് ബാങ്കുകളുടെ പ്രവർത്തനച്ചെലവ് കുറയ്ക്കാൻ സഹായിക്കും. എന്നാൽ ഉപഭോക്താക്കൾക്ക് സുരക്ഷ ഉറപ്പാക്കാൻ ഇമെയിൽ അലേർട്ടുകൾ ലഭ്യമായിരിക്കും. അതിനാൽ നിങ്ങളുടെ ബാങ്ക് അക്കൗണ്ടുമായി ബന്ധിപ്പിച്ചിട്ടുള്ള ഇമെയിൽ ഐഡി കൃത്യമാണെന്ന് ഉറപ്പുവരുത്തുക.\n\nമറ്റൊരു പ്രധാന മാറ്റം എംഡിആർ (MDR) നിരക്കുകളാണ്. 2000 രൂപയ്ക്ക് മുകളിലുള്ള വ്യാപാരി ഇടപാടുകൾക്ക് (P2M) 0.4% എംഡിആർ ഈടാക്കാൻ സാധ്യതയുണ്ട്. ഇത് ഒക്ടോബർ 15-ന് നടപ്പിലാക്കേണ്ടതായിരുന്നുവെങ്കിലും, ചില സാങ്കേതിക കാരണങ്ങളാൽ ജനുവരി 1-ലേക്ക് നീണ്ടുപോയേക്കാം എന്ന് റിപ്പോർട്ടുകൾ സൂചിപ്പിക്കുന്നു. എന്നാൽ 75,000 രൂപയ്ക്ക് മുകളിലുള്ള വലിയ ഇടപാടുകൾക്ക് പരമാവധി 300 രൂപ മാത്രമാണ് ഈ ചാർജ് ഈടാക്കുക.\n\nനേരത്തെ 2024 ജനുവരിയിൽ യുപിഐ ഐഡികളുടെ കാലാവധി തീരുന്നതും ഇടപാടുകൾക്ക് പരിധി നിശ്ചയിക്കുന്നതും ഉൾപ്പെടെയുള്ള മാറ്റങ്ങൾ വന്നിരുന്നു. ചുരുക്കത്തിൽ, ചെറിയ ഇടപാടുകൾക്ക് ഇമെയിൽ ശ്രദ്ധിക്കുക, വലിയ ഇടപാടുകൾ നടത്തുന്ന വ്യാപാരികൾ പുതിയ ചാർജുകൾക്കായി തയ്യാറെടുക്കുക.\n\nചെറിയ ഇടപാടുകൾക്ക് എസ്എംഎസ് അലേർട്ടുകൾ ഒഴിവാക്കുന്നത് സുരക്ഷാ കാര്യങ്ങളിൽ നമുക്ക് ബുദ്ധിമുട്ടുണ്ടാക്കുമോ? അതോ ഇമെയിൽ അലേർട്ടുകൾ തന്നെ ധാരാളമാണോ? നിങ്ങളുടെ അഭിപ്രായം താഴെ കമന്റ് ചെയ്യൂ! 👇\n\n#UPI #HDFCBank #RBI #DigitalPayments #BankingNews #MalayalamNews #FinanceTips #UPIUpdate #IndiaDigital\n\nഉറവിടം: HDFC Bank Official, Reserve Bank of India, The Economic Times, Madhyamam"
+ "caption": "🚫 ജനുവരി 1 മുതൽ യുപിഐ നിയമങ്ങൾ മാറുന്നു എന്ന വാർത്ത സത്യമാണോ?\n\nജനുവരി 1 മുതൽ യുപിഐ (UPI) നിയമങ്ങളിൽ വലിയ മാറ്റങ്ങൾ വരുമെന്നും, ഇടപാടുകൾക്ക് പണം നൽകണമെന്നും കെവൈസി അപ്‌ഡേറ്റ് ചെയ്തില്ലെങ്കിൽ അക്കൗണ്ടുകൾ ബ്ലോക്കാകുമെന്നും claiming ചെയ്യുന്ന സന്ദേശങ്ങൾ ഇപ്പോൾ സോഷ്യൽ മീഡിയയിലും വാട്സാപ്പിലും വ്യാപകമായി പ്രചരിക്കുന്നുണ്ട്. എന്നാൽ നാഷണൽ പേയ്‌മെന്റ് കോർപ്പറേഷൻ ഓഫ് ഇന്ത്യ (NPCI) ഇത്തരത്തിലുള്ള പൊതുവായ നിയമമാറ്റങ്ങളൊന്നും ഔദ്യോഗികമായി അറിയിച്ചിട്ടില്ല. സാധാരണ ഉപയോക്താക്കൾക്ക് യുപിഐ ഇടപാടുകൾ തുടർന്നും സൗജന്യമായിരിക്കും.\n\nഎല്ലാ വർഷവും ഡിസംബർ മാസങ്ങളിൽ ഇത്തരം വ്യാജ വാർത്തകൾ പ്രചരിക്കുന്ന ഒരു രീതി നിലവിലുണ്ട്. ആളുകളെ ഭയപ്പെടുത്തി വ്യാജ ലിങ്കുകളിലൂടെ അവരുടെ ബാങ്ക് വിവരങ്ങൾ ചോർത്താൻ ശ്രമിക്കുന്ന ഫിഷിംഗ് (Phishing) തട്ടിപ്പുകളുടെ ഭാഗമായാണ് പലപ്പോഴും ഇത്തരം പ്രചരണങ്ങൾ നടക്കുന്നത്. കെവൈസി അപ്‌ഡേറ്റ് ചെയ്യാനെന്ന വ്യാജേന വരുന്ന ലിങ്കുകളിൽ ക്ലിക്ക് ചെയ്യുന്നത് നിങ്ങളുടെ പണം നഷ്ടപ്പെടാൻ കാരണമായേക്കാം.\n\nയഥാർത്ഥത്തിൽ യുപിഐ സംവിധാനത്തിൽ ചില പുതിയ സൗകര്യങ്ങൾ NPCI കൊണ്ടുവന്നിട്ടുണ്ട്. ബാങ്ക് സെർവറുകളിലെ തിരക്ക് കുറയ്ക്കുന്നതിനായി 'യുപിഐ ലൈറ്റ്' (UPI Lite) സംവിധാനം ഏർപ്പെടുത്തി. ഇതിലൂടെ 500 രൂപ വരെയുള്ള ചെറിയ ഇടപാടുകൾ പിൻ ഇല്ലാതെ വേഗത്തിൽ നടത്താം. യുപിഐ ലൈറ്റ് വാലറ്റിൽ പരമാവധി 5000 രൂപ വരെ ബാലൻസ് സൂക്ഷിക്കാനും സാധിക്കും. കൂടാതെ രൂപേ (RuPay) ക്രെഡിറ്റ് കാർഡുകൾ യുപിഐയുമായി ബന്ധിപ്പിക്കാനും, കുടുംബാംഗങ്ങൾക്ക് പേയ്‌മെന്റ് അധികാരം നൽകുന്ന 'യുപിഐ സർക്കിൾ' (UPI Circle) എന്ന സംവിധാനവും നിലവിലുണ്ട്.\n\nഇത്തരം വ്യാജ വാർത്തകൾ കണ്ട് പരിഭ്രാന്തരാകാതെ, ഔദ്യോഗിക വിവരങ്ങൾക്കായി NPCI വെബ്സൈറ്റോ നിങ്ങളുടെ ബാങ്കിന്റെ ഔദ്യോഗിക ആപ്പുകളോ മാത്രം വിശ്വസിക്കുക. അനാവശ്യമായ ലിങ്കുകളിൽ ക്ലിക്ക് ചെയ്യാതിരിക്കുക.\n\nഡിസംബർ മാസമായാൽ ഇത്തരം വാട്സാപ്പ് ഫോർവേഡുകൾ നിങ്ങളുടെ ഗ്രൂപ്പുകളിലും വരാറുണ്ടോ? ഇത്തരം വാർത്തകൾ കാണുമ്പോൾ നിങ്ങൾ എങ്ങനെയാണ് സത്യമാണോ എന്ന് പരിശോധിക്കാറുള്ളത്?\n\nഉറവിടം: National Payments Corporation of India (NPCI), Reserve Bank of India (RBI), Manorama News Fact Check, The Economic Times"
 }
