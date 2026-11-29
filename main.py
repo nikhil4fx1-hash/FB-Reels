@@ -105,6 +105,13 @@ def get_available_models():
     return out
 
 
+def as_text(v):
+    """Gemini sometimes returns a list instead of a string: always work with plain text."""
+    if isinstance(v, (list, tuple)):
+        return " ".join(str(x) for x in v if x)
+    return str(v or "")
+
+
 def research_dossier(topic, models):
     """Pass 1: a long, detailed fact sheet about the topic (uses Google Search several times)."""
     prompt = f"""
@@ -223,6 +230,9 @@ Exact structure:
                     continue
                 parsed = json.loads(text[a:b + 1], strict=False)
                 scenes = [s for s in parsed.get("scenes", []) if s.get("narration")]
+                for s in scenes:
+                    for key in ("narration", "keywords", "image_prompt", "wiki_title"):
+                        s[key] = as_text(s.get(key)).strip()
                 caption = (parsed.get("caption") or "").strip()
                 sources = [x for x in parsed.get("sources", []) if isinstance(x, str) and x.strip()]
                 if sources:
@@ -452,10 +462,18 @@ def wiki_entity_urls(entity):
     urls = []
     api = "https://en.wikipedia.org/w/api.php"
     try:
-        sr = requests.get(api, headers=COMMONS_UA, timeout=30,
-                          params={"action": "query", "format": "json", "list": "search",
-                                  "srsearch": entity, "srlimit": 1}).json()
-        hits = sr.get("query", {}).get("search", [])
+        hits, query_text = [], entity
+        for _ in range(2):                      # 2nd round = Wikipedia's "did you mean" spelling fix
+            sr = requests.get(api, headers=COMMONS_UA, timeout=30,
+                              params={"action": "query", "format": "json", "list": "search",
+                                      "srsearch": query_text, "srlimit": 1,
+                                      "srinfo": "suggestion", "srenablerewrites": 1}).json()
+            hits = sr.get("query", {}).get("search", [])
+            if hits:
+                break
+            query_text = sr.get("query", {}).get("searchinfo", {}).get("suggestion")
+            if not query_text:
+                break
         if hits:
             title = hits[0]["title"]
             im = requests.get(api, headers=COMMONS_UA, timeout=30,
@@ -583,8 +601,8 @@ def keyword_variants(kw):
 def get_scene_visual(i, scene):
     """Returns (path, 'video' | 'image'). Never ends on a blank gradient unless
     every source failed AND there is no earlier image to reuse."""
-    kw = scene.get("keywords") or "news"
-    prompt = scene.get("image_prompt") or kw
+    kw = as_text(scene.get("keywords")).strip() or "news"
+    prompt = as_text(scene.get("image_prompt")).strip() or kw
     vpath = f"scene_{i}.mp4"
     ipath = f"scene_{i}.jpg"
     variants = keyword_variants(kw)
@@ -600,7 +618,7 @@ def get_scene_visual(i, scene):
         if fetch_news_image("news_img.jpg"):
             shutil.copy("news_img.jpg", ipath)
             return done("News article")
-    entity = (scene.get("wiki_title") or "").strip()
+    entity = as_text(scene.get("wiki_title")).strip()
     if entity:
         print(f"   -> Wikipedia ('{entity}')...")
         if wiki_photo(entity, ipath):
@@ -960,7 +978,7 @@ def cand_flickr(q):
             for _ in range(4)]
 
 
-def fetch_query_images(query, n, tag):
+def _fetch_images_once(query, n, tag):
     """Finds up to n different pictures for one keyword phrase. Returns [(path, 'image')]."""
     sources = [("Pexels", cand_pexels), ("Wikipedia", cand_wikipedia), ("Commons", cand_commons),
                ("Openverse", cand_openverse), ("Flickr", cand_flickr)]
@@ -995,6 +1013,35 @@ def scene_numbers_from_caption(cap):
     """Photo caption '3' / 'scene 3' / '3, 4'  ->  [3] / [3] / [3, 4]; anything else -> []."""
     m = re.fullmatch(r'\s*(?:scene|സീൻ)?\s*(\d{1,2}(?:\s*[,&/]\s*\d{1,2})*)\s*', cap or "", re.I)
     return [int(x) for x in re.findall(r"\d+", m.group(1))] if m else []
+
+
+def query_variants(q):
+    """'vijay tvk vs stalin dmk politics' -> the full phrase, then each side of 'vs', then shorter versions."""
+    out = [q]
+    parts = re.split(r'\s+(?:vs\.?|v/s|versus|and|&|with)\s+', q, flags=re.I)
+    if len(parts) > 1:
+        out += [p.strip() for p in parts if p.strip()]
+    w = [t for t in q.split() if t.lower().strip(".") not in ("vs", "v/s", "versus", "and", "&", "with")]
+    if len(w) > 3:
+        out.append(" ".join(w[:3]))
+    if len(w) > 2:
+        out.append(" ".join(w[:2]))
+    if len(w) > 1:
+        out.append(w[0])
+    return list(dict.fromkeys(out))
+
+
+def fetch_query_images(query, n, tag):
+    """Finds up to n different pictures for a keyword phrase; if the full phrase finds too little,
+    tries shorter versions of it. Returns [(path, 'image')]."""
+    got = []
+    for v_i, v in enumerate(query_variants(query)):
+        if len(got) >= n:
+            break
+        got += _fetch_images_once(v, n - len(got), f"{tag}_{v_i}")
+        if len(got) < n and v_i + 1 < len(query_variants(query)):
+            print(f"      ↪ '{v}' മതിയായ ചിത്രം തന്നില്ല, ചെറിയ കീവേഡ് ശ്രമിക്കുന്നു")
+    return got
 
 
 def build_scene_media(items, n):
@@ -1056,7 +1103,12 @@ def build_scene_media(items, n):
             parts.append(f"📷 {len(s['media'])} ഫയൽ")
         if qs:
             parts.append(f"🔎 {', '.join(qs)}" + ("" if found_kw else " (ചിത്രം കിട്ടിയില്ല)"))
-        summary.append(f"സീൻ {i+1}: " + (" + ".join(parts) if imgs else "🤖 auto (ബോട്ടിന്റെ കീവേഡ്)"))
+        if imgs:
+            summary.append(f"സീൻ {i+1}: " + " + ".join(parts))
+        elif parts:
+            summary.append(f"സീൻ {i+1}: " + " + ".join(parts) + " → 🤖 auto")
+        else:
+            summary.append(f"സീൻ {i+1}: 🤖 auto (ബോട്ടിന്റെ കീവേഡ്)")
     return result, "\n".join(summary)
 
 
@@ -1106,7 +1158,7 @@ NON_KEYWORD = {"reel", "/reel", "post", "/post", "done", "/done", "auto", "/auto
 
 def collect_media(state):
     """Everything you sent since state['offset'], in order.
-    Returns (items, last update id). Item = {'type':'media','file_id','kind','caption'} or {'type':'text','text'}."""
+    Returns (items, last update id, ids of reel/auto commands). Item = {'type':'media','file_id','kind','caption'} or {'type':'text','text'}."""
     if WORKER_URL:
         updates = requests.get(f"{WORKER_URL}/updates", params={"offset": state.get("offset", 0)},
                                headers={"Authorization": f"Bearer {WORKER_API_KEY}"},
@@ -1114,12 +1166,15 @@ def collect_media(state):
     else:
         updates = tg("getUpdates", offset=state.get("offset", 0), timeout=0,
                      allowed_updates=json.dumps(["message"])).get("result", [])
-    items, max_id = [], None
+    items, max_id, command_ids = [], None, []
     for u in updates:
         max_id = u["update_id"]
         m = u.get("message") or {}
         if str(m.get("chat", {}).get("id")) != str(TG_CHAT):
             continue
+        if (m.get("text") or "").strip().lower() in ("reel", "/reel", "post", "/post", "done", "/done",
+                                                      "auto", "/auto"):
+            command_ids.append(max_id)
         cap = (m.get("caption") or "").strip()
         if m.get("photo"):
             items.append({"type": "media", "file_id": m["photo"][-1]["file_id"], "kind": "image", "caption": cap})
@@ -1136,7 +1191,7 @@ def collect_media(state):
             low = text.lower()
             if text and not text.startswith("/") and low not in NON_KEYWORD and not low.rstrip(".)").isdigit():
                 items.append({"type": "text", "text": text})
-    return items, max_id
+    return items, max_id, command_ids
 
 
 def assign_media(i, n, media):
@@ -1203,8 +1258,8 @@ async def publish():
     state["status"] = "posting"      # if this run crashes, the same reel is not retried forever
     save_state(state)
 
-    items, max_id = collect_media(state)
-    state["offset"] = (max_id + 1) if max_id is not None else state.get("offset", 0)
+    orig_offset = state.get("offset", 0)
+    items, max_id, command_ids = collect_media(state)
     scenes = state["scenes"]
     n = len(scenes)
 
@@ -1251,7 +1306,16 @@ async def publish():
         traceback.print_exc()
         tg_send(f"❌ പിശക്: {str(e)[:200]}")
 
-    state["status"] = "posted" if ok else "failed"
+    if ok:
+        state["status"] = "posted"
+        state["offset"] = (max_id + 1) if max_id is not None else orig_offset
+    else:
+        # keep everything you sent; ignore the old 'reel' command; typing 'reel' again retries
+        state["status"] = "waiting_media"
+        state["offset"] = orig_offset
+        state["handled"] = (state.get("handled", []) + command_ids)[-50:]
+        tg_send("ℹ️ നിങ്ങളുടെ കീവേഡുകളും ഫോട്ടോകളും സൂക്ഷിച്ചിട്ടുണ്ട്. പ്രശ്നം ശരിയായ ശേഷം "
+                "വീണ്ടും ശ്രമിക്കാൻ  reel  എന്ന് അയക്കൂ.")
     save_state(state)
     if not ok:
         sys.exit(1)
