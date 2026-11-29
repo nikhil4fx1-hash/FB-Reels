@@ -1,8 +1,8 @@
 {
- "status": "choosing",
- "created": 1795927863.3569345,
- "offset": 141181941,
- "topic": "'ജനുവരി 1 മുതൽ യുപിഐ നിയമങ്ങൾ മാറുന്നു'",
+ "status": "waiting_media",
+ "created": 1795938229.4202263,
+ "offset": 141181942,
+ "topic": "തിരുപ്പരൻകുണ്ഡം ദീപം തെളിയിച്ചു",
  "suggested_at": 1795937741.811163,
  "seen_topics": [
   "സോഷ്യൽ മീഡിയയിൽ തരംഗമായി സായ് പല്ലവിയുടെ പുതിയ ഗാനം",
@@ -66,92 +66,56 @@
   "ആകാശ് ദീപ് ടെസ്റ്റിൽ നിന്ന് പുറത്തേക്ക്?",
   "തിരുപ്പരൻകുണ്ഡം ദീപം തെളിയിച്ചു"
  ],
- "context": "",
+ "context": "വമ്പൻ ആഘോഷത്തോടെ പരുത്തിത്തിരി തെളിയിച്ച തിരുപ്പരൻകുണ്ഡം",
  "scenes": [
   {
-   "narration": "ജനുവരി 1 മുതൽ യുപിഐ നിയമങ്ങൾ മാറുന്നു എന്ന വാർത്തകൾ നിങ്ങൾ കണ്ടിട്ടുണ്ടാകും, എന്നാൽ ഇതിൽ സത്യമെന്താണ്?",
-   "keywords": "UPI, News, Mobile",
-   "image_prompt": "A close-up of a smartphone screen showing a viral WhatsApp message in Malayalam about UPI rules, with a red '?' mark overlay.",
-   "wiki_title": "Unified Payments Interface"
+   "narration": "മധുര തിരുപ്പരൻകുണ്ഡം മലമുകളിലെ ദീപത്തൂണിൽ ചരിത്രപ്രസിദ്ധമായ കാർത്തിക ദീപം ഭക്തിനിർഭരമായ അന്തരീക്ഷത്തിൽ തെളിച്ചു.",
+   "keywords": "Thirupparankundram hill Karthigai Deepam Deepathoon",
+   "image_prompt": "An ancient stone pillar atop a sacred hill in Madurai lit with a bright flame during Karthigai Deepam, cinematic lighting, realistic.",
+   "wiki_title": "Thiruparankundram"
   },
   {
-   "narration": "യുപിഐ ഇടപാടുകൾക്ക് പണം നൽകണമെന്നും കെവൈസി ചെയ്തില്ലെങ്കിൽ അക്കൗണ്ട് ബ്ലോക്കാകുമെന്നുമാണ് സോഷ്യൽ മീഡിയയിലെ വ്യാജ പ്രചരണങ്ങൾ പറയുന്നത്.",
-   "keywords": "Fake news, Warning, Smartphone",
-   "image_prompt": "A digital illustration of a warning sign over a smartphone, with blurred social media icons in the background.",
+   "narration": "2026 നവംബർ 28-ന് വൈകുന്നേരം 5:02-നാണ് സുപ്രീം കോടതി നിയോഗിച്ച റിസീവർമാരുടെ നേരിട്ടുള്ള മേൽനോട്ടത്തിൽ ഈ ചടങ്ങ് നടന്നത്.",
+   "keywords": "Supreme Court receivers stone pillar lighting lamp",
+   "image_prompt": "Judicial receivers supervising a traditional ritual near a stone pillar on a hill at sunset, realistic photography.",
+   "wiki_title": "Supreme Court of India"
+  },
+  {
+   "narration": "മൂന്ന് മൺകലങ്ങളും മുപ്പത് കിലോ നെയ്യും അമ്പത് മീറ്റർ പരുത്തിത്തിരിയും അഞ്ച് കിലോ കർപ്പൂരവുമാണ് ചടങ്ങിനായി മലമുകളിലേക്ക് എത്തിച്ചത്.",
+   "keywords": "cotton wick earthen pots ghee",
+   "image_prompt": "Traditional copper and earthen pots filled with ghee and cotton wicks prepared for a religious ceremony, close-up.",
    "wiki_title": ""
   },
   {
-   "narration": "എന്നാൽ NPCI ഔദ്യോഗികമായി ഇങ്ങനെയൊരു മാറ്റവും അറിയിച്ചിട്ടില്ല; സാധാരണക്കാർക്ക് യുപിഐ ഇടപാടുകൾ തുടർന്നും സൗജന്യമായിരിക്കും.",
-   "keywords": "NPCI, Official, Trust",
-   "image_prompt": "The official logo of NPCI on a professional blue background with a green checkmark indicating authenticity.",
-   "wiki_title": "National Payments Corporation of India"
+   "narration": "മലമുകളിൽ കർശന സുരക്ഷ ഉറപ്പാക്കാൻ സെൻട്രൽ റിസർവ് പോലീസ് സേനയെ അഥവാ CRPF-നെയാണ് ചുമതലപ്പെടുത്തിയിരുന്നത്.",
+   "keywords": "CRPF security hilltop access police guard",
+   "image_prompt": "CRPF security personnel guarding a sacred hill pathway under strict regulations, realistic photo.",
+   "wiki_title": "Central Reserve Police Force"
   },
   {
-   "narration": "സത്യത്തിൽ യുപിഐ ലൈറ്റ് പോലുള്ള പുതിയ മാറ്റങ്ങളാണ് വന്നത്. 500 രൂപ വരെയുള്ള ഇടപാടുകൾ പിൻ ഇല്ലാതെ വേഗത്തിലാക്കി ബാങ്ക് സെർവറുകളിലെ തിരക്ക് കുറയ്ക്കുകയാണ് ഇതിന്റെ ലക്ഷ്യം.",
-   "keywords": "UPI Lite, Digital payment, Fast",
-   "image_prompt": "An animation of a fast digital payment transaction with a 'No PIN required' label and a small wallet icon.",
-   "wiki_title": "Unified Payments Interface"
+   "narration": "ഭരണപരമായ കാരണങ്ങളും ക്രമസമാധാന പ്രശ്നങ്ങളും പറഞ്ഞ് ദീപത്തൂണിൽ ദീപം തെളിക്കുന്നത് പതിറ്റാടുകളായി തടഞ്ഞിരിക്കുകയായിരുന്നു.",
+   "keywords": "temple dispute Madras High Court legal battle",
+   "image_prompt": "An ancient Hindu temple entrance in Tamil Nadu with traditional architecture, daylight.",
+   "wiki_title": "Madras High Court"
   },
   {
-   "narration": "കൂടാതെ രൂപേ ക്രെഡിറ്റ് കാർഡുകൾ യുപിഐയുമായി ബന്ധിപ്പിക്കാനും, യുപിഐ സർക്കിൾ വഴി കുടുംബാംഗങ്ങൾക്ക് പേയ്‌മെന്റ് അധികാരം നൽകാനും ഇപ്പോൾ സാധിക്കും.",
-   "keywords": "Credit card, RuPay, Family",
-   "image_prompt": "A visual showing a RuPay credit card merging into a UPI QR code, and a family group icon connected by digital lines.",
-   "wiki_title": "RuPay"
+   "narration": "നവംബർ 24-ന് നിശ്ചയിച്ച പ്രകാരം ദീപം തെളിക്കാൻ തയ്യാറാകാത്തതിനെ തുടർന്ന് സുപ്രീം കോടതി ഇതിനെ ശക്തമായി വിമർശിക്കുകയുണ്ടായി.",
+   "keywords": "Supreme Court bench legal contempt news update",
+   "image_prompt": "A courtroom gavel resting on a legal document with an Indian flag in the background, dramatic lighting.",
+   "wiki_title": ""
   },
   {
-   "narration": "കെവൈസി അപ്‌ഡേറ്റ് ചെയ്യാൻ ആവശ്യപ്പെട്ട് വരുന്ന ലിങ്കുകളിൽ ക്ലിക്ക് ചെയ്താൽ നിങ്ങളുടെ പണം നഷ്ടപ്പെടാൻ സാധ്യതയുണ്ട്, അതിനാൽ ജാഗ്രത പാലിക്കുക.",
-   "keywords": "Cyber security, Phishing, Danger",
-   "image_prompt": "A conceptual image of a digital fishing hook pulling a password or credit card from a phone screen.",
-   "wiki_title": "Phishing"
+   "narration": "ചടങ്ങിന് ശേഷം ഭക്തർ ആഹ്ലാദത്തോടെ രംഗത്തെത്തുകയും, പ്രധാനമന്ത്രി നരേന്ദ്ര മോദിയടക്കമുള്ള പ്രമുഖർ സന്തോഷം പങ്കുവെക്കുകയും ചെയ്തു.",
+   "keywords": "devotees cheering Narendra Modi Tamil Nadu",
+   "image_prompt": "Joyful devotees gathered at the foothills of a temple celebrating with lights and flowers, festive atmosphere.",
+   "wiki_title": "Narendra Modi"
   },
   {
-   "narration": "വിവരങ്ങൾക്കായി എപ്പോഴും NPCI വെബ്സൈറ്റോ നിങ്ങളുടെ ബാങ്ക് ആപ്പോ മാത്രം വിശ്വസിക്കുക. ഇത്തരം വ്യാജ വാർത്തകൾ നിങ്ങളുടെ വാട്സാപ്പിലും വരാറുണ്ടോ?",
-   "keywords": "Official website, Verification, Phone",
-   "image_prompt": "A person confidently checking a verified bank app on their phone with a secure lock icon on the screen.",
-   "wiki_title": "National Payments Corporation of India"
+   "narration": "ഡിസംബർ 15 വരെ ഭക്തർക്ക് മലമുകളിൽ ദീപം തെളിക്കാൻ അനുമതി നൽകിയിട്ടുണ്ട്. ഈ വിഷയത്തിൽ കോടതിയുടെ അന്തിമ വിധി വരുന്നത് വരെ എന്തൊക്കെ മാറ്റങ്ങളാകും ഉണ്ടാവുക?",
+   "keywords": "devotees climbing temple ritual future hearing",
+   "image_prompt": "Devotees walking up a stone stairway on a sacred hill holding lamps, peaceful morning light.",
+   "wiki_title": ""
   }
  ],
- "caption": "🚫 ജനുവരി 1 മുതൽ യുപിഐ നിയമങ്ങൾ മാറുന്നു എന്ന വാർത്ത സത്യമാണോ?\n\nജനുവരി 1 മുതൽ യുപിഐ (UPI) നിയമങ്ങളിൽ വലിയ മാറ്റങ്ങൾ വരുമെന്നും, ഇടപാടുകൾക്ക് പണം നൽകണമെന്നും കെവൈസി അപ്‌ഡേറ്റ് ചെയ്തില്ലെങ്കിൽ അക്കൗണ്ടുകൾ ബ്ലോക്കാകുമെന്നും claiming ചെയ്യുന്ന സന്ദേശങ്ങൾ ഇപ്പോൾ സോഷ്യൽ മീഡിയയിലും വാട്സാപ്പിലും വ്യാപകമായി പ്രചരിക്കുന്നുണ്ട്. എന്നാൽ നാഷണൽ പേയ്‌മെന്റ് കോർപ്പറേഷൻ ഓഫ് ഇന്ത്യ (NPCI) ഇത്തരത്തിലുള്ള പൊതുവായ നിയമമാറ്റങ്ങളൊന്നും ഔദ്യോഗികമായി അറിയിച്ചിട്ടില്ല. സാധാരണ ഉപയോക്താക്കൾക്ക് യുപിഐ ഇടപാടുകൾ തുടർന്നും സൗജന്യമായിരിക്കും.\n\nഎല്ലാ വർഷവും ഡിസംബർ മാസങ്ങളിൽ ഇത്തരം വ്യാജ വാർത്തകൾ പ്രചരിക്കുന്ന ഒരു രീതി നിലവിലുണ്ട്. ആളുകളെ ഭയപ്പെടുത്തി വ്യാജ ലിങ്കുകളിലൂടെ അവരുടെ ബാങ്ക് വിവരങ്ങൾ ചോർത്താൻ ശ്രമിക്കുന്ന ഫിഷിംഗ് (Phishing) തട്ടിപ്പുകളുടെ ഭാഗമായാണ് പലപ്പോഴും ഇത്തരം പ്രചരണങ്ങൾ നടക്കുന്നത്. കെവൈസി അപ്‌ഡേറ്റ് ചെയ്യാനെന്ന വ്യാജേന വരുന്ന ലിങ്കുകളിൽ ക്ലിക്ക് ചെയ്യുന്നത് നിങ്ങളുടെ പണം നഷ്ടപ്പെടാൻ കാരണമായേക്കാം.\n\nയഥാർത്ഥത്തിൽ യുപിഐ സംവിധാനത്തിൽ ചില പുതിയ സൗകര്യങ്ങൾ NPCI കൊണ്ടുവന്നിട്ടുണ്ട്. ബാങ്ക് സെർവറുകളിലെ തിരക്ക് കുറയ്ക്കുന്നതിനായി 'യുപിഐ ലൈറ്റ്' (UPI Lite) സംവിധാനം ഏർപ്പെടുത്തി. ഇതിലൂടെ 500 രൂപ വരെയുള്ള ചെറിയ ഇടപാടുകൾ പിൻ ഇല്ലാതെ വേഗത്തിൽ നടത്താം. യുപിഐ ലൈറ്റ് വാലറ്റിൽ പരമാവധി 5000 രൂപ വരെ ബാലൻസ് സൂക്ഷിക്കാനും സാധിക്കും. കൂടാതെ രൂപേ (RuPay) ക്രെഡിറ്റ് കാർഡുകൾ യുപിഐയുമായി ബന്ധിപ്പിക്കാനും, കുടുംബാംഗങ്ങൾക്ക് പേയ്‌മെന്റ് അധികാരം നൽകുന്ന 'യുപിഐ സർക്കിൾ' (UPI Circle) എന്ന സംവിധാനവും നിലവിലുണ്ട്.\n\nഇത്തരം വ്യാജ വാർത്തകൾ കണ്ട് പരിഭ്രാന്തരാകാതെ, ഔദ്യോഗിക വിവരങ്ങൾക്കായി NPCI വെബ്സൈറ്റോ നിങ്ങളുടെ ബാങ്കിന്റെ ഔദ്യോഗിക ആപ്പുകളോ മാത്രം വിശ്വസിക്കുക. അനാവശ്യമായ ലിങ്കുകളിൽ ക്ലിക്ക് ചെയ്യാതിരിക്കുക.\n\nഡിസംബർ മാസമായാൽ ഇത്തരം വാട്സാപ്പ് ഫോർവേഡുകൾ നിങ്ങളുടെ ഗ്രൂപ്പുകളിലും വരാറുണ്ടോ? ഇത്തരം വാർത്തകൾ കാണുമ്പോൾ നിങ്ങൾ എങ്ങനെയാണ് സത്യമാണോ എന്ന് പരിശോധിക്കാറുള്ളത്?\n\nഉറവിടം: National Payments Corporation of India (NPCI), Reserve Bank of India (RBI), Manorama News Fact Check, The Economic Times",
- "suggestions": [
-  {
-   "topic": "ഏഷ്യ കപ്പ്: ഇന്ത്യ - ശ്രീലങ്ക പോരാട്ടം",
-   "context": "ഇന്ത്യയും ശ്രീലങ്കയും നേർക്കുനേർ വരുന്ന വമ്പൻ ക്രിക്കറ്റ് മത്സരം",
-   "where": "Google Trends"
-  },
-  {
-   "topic": "സ്റ്റാർലിങ്ക് വിവാദം: ഇറാന്റെ നീക്കം",
-   "context": "യുഎസിനെതിരായ ആക്രമണത്തിന് സ്റ്റാർലിങ്ക് ഉപയോഗിച്ചെന്ന റിപ്പോർട്ടുകൾ",
-   "where": "News"
-  },
-  {
-   "topic": "സിഐഡി നടൻ്റെ ജീവിതം മാറ്റിമറിച്ച തീരുമാനം",
-   "context": "പ്രശസ്ത സിഐഡി നടൻ കരിയർ ഉപേക്ഷിച്ച് ഹിമാലയത്തിലേക്ക്",
-   "where": "Google Trends"
-  },
-  {
-   "topic": "ചക്കക്കൊമ്പൻ ദൗത്യം: മൂന്നാറിൽ ആശങ്ക",
-   "context": "ആനയെ പിടികൂടാനുള്ള ശ്രമങ്ങൾക്കിടെ ഉദ്യോഗസ്ഥർക്ക് ഭീഷണി",
-   "where": "News"
-  },
-  {
-   "topic": "സിഎടി പരീക്ഷാ വിശകലനം 2026",
-   "context": "നാളെ നടക്കാനിരിക്കുന്ന പരീക്ഷയുടെ പാറ്റേൺ അറിയാം",
-   "where": "Google Trends"
-  },
-  {
-   "topic": "ഉഗാണ്ട സൈനിക മേധാവിയുടെ കഥ",
-   "context": "കോടികളുടെ സമ്പത്തും സുന്ദരിയായ പത്നിയും; ലോകം ചർച്ച ചെയ്യുന്നു",
-   "where": "News"
-  },
-  {
-   "topic": "ആകാശ് ദീപ് ടെസ്റ്റിൽ നിന്ന് പുറത്തേക്ക്?",
-   "context": "പരിക്കേറ്റ് രണ്ടാം ടെസ്റ്റിൽ നിന്ന് ആകാശ് ദീപ് പുറത്തായി",
-   "where": "Google Trends"
-  },
-  {
-   "topic": "തിരുപ്പരൻകുണ്ഡം ദീപം തെളിയിച്ചു",
-   "context": "വമ്പൻ ആഘോഷത്തോടെ പരുത്തിത്തിരി തെളിയിച്ച തിരുപ്പരൻകുണ്ഡം",
-   "where": "News"
-  }
- ]
+ "caption": "🪔 തിരുപ്പരൻകുണ്ഡം ദീപത്തൂണിൽ ചരിത്രപ്രസിദ്ധമായ കാർത്തിക ദീപം തെളിയിച്ചു!\n\n2026 നവംബർ 28 ശനിയാഴ്ച വൈകുന്നേരം 5:02-നാണ് തമിഴ്നാട്ടിലെ മധുരയിലുള്ള തിരുപ്പരൻകുണ്ഡം മലയിലെ ദീപത്തൂണിൽ പരമ്പരാഗത കാർത്തിക ദീപം തെളിച്ചത്. സുപ്രീം കോടതി നിയോഗിച്ച റിസീവർമാരായ റിട്ടയേർഡ് മേഘാലയ ഹൈക്കോടതി ചീഫ് ജസ്റ്റിസ് എസ്. വൈദ്യനാഥൻ, മുൻ മദ്രാസ് ഹൈക്കോടതി ജഡ്ജി വി. പാർത്ഥിപൻ എന്നിവരുടെ നേരിട്ടുള്ള മേൽനോട്ടത്തിലായിരുന്നു ഈ സുപ്രധാന ചടങ്ങ് നടന്നത്. ചടങ്ങിനായി മൂന്ന് മൺകലങ്ങൾ, 30 കിലോ നെയ്യ്, 50 മീറ്റർ പരുത്തിത്തിരി, 5 കിലോ കർപ്പൂർ എന്നിവ പരമ്പരാഗത വാദ്യമേളങ്ങളുടെ അകമ്പടിയോടെ മലമുകളിലേക്ക് എത്തിച്ചു. സുരക്ഷയ്ക്കായി CRPF-നെയാണ് നിയോഗിച്ചിരുന്നത്.\n\nതിരുപ്പരൻകുണ്ഡം മലയിൽ സ്ഥിതി ചെയ്യുന്ന അരുൾமிகு സുബ്രഹ്മണ്യ സ്വാമി ക്ഷേത്രത്തോട് ചേർന്നുള്ള ദീപത്തൂൺ സ്ഥിതി ചെയ്യുന്ന പ്രദേശത്തിന്റെ ഉടമസ്ഥതയെച്ച ചൊല്ലി ദീർഘകാലമായി നിയമപോരാട്ടങ്ങൾ നടന്നു വരികയായിരുന്നു. മലമുകളിൽ ഹിന്ദു ക്ഷേത്രങ്ങളും ദർഗയും സ്ഥിതി ചെയ്യുന്നതിനാൽ ക്രമസമാധാന പ്രശ്നങ്ങൾ ഉണ്ടാകുമെന്ന കാരണം പറഞ്ഞ് ഭരണകൂടം ഇവിടെ ദീപം തെളിക്കുന്നത് തടഞ്ഞിരുന്നു. ബ്രിട്ടീഷ് ഭരണകാലം മുതൽ തുടങ്ങിയ ഈ തർക്കം പിന്നീട് കോടതികളിൽ എത്തുകയും, ഒടുവിൽ ഹൈക്കോടതി ഉത്തരവിനെ തുടർന്ന് സുപ്രീം കോടതി ഇടപെടുകയും ചെയ്തു. നവംബർ 24-ന് നിശ്ചയിച്ച പ്രകാരം ദീപം തെളിക്കാതിരുന്നതിനെ തുടർന്ന് സുപ്രീം കോടതി സർക്കാരിന്റെ നടപടിയെ വിമർശിക്കുകയും സി.ആർ.പി.എഫിന് സുരക്ഷാ ചുമതല കൈമാറുകയും ചെയ്യുകയായിരുന്നു.\n\nദീപം തെളിഞ്ഞതോടെ മലയടിവാരത്തിലും മറ്റും തടിച്ചുകൂടിയ ആയിരക്കണക്കിന് ഭക്തർ കണ്ണീരോടെയും ആഹ്ലാദത്തോടെയും 'മുരുകനുക്ക് അരേഹര' എന്ന് ആർത്തുവിളിച്ചു. പ്രധാനമന്ത്രി നരേന്ദ്ര മോദിയും കേന്ദ്ര ആഭ്യന്തര മന്ത്രി അമിത് ഷായും സംഭവത്തിൽ ആശംസകൾ അറിയിച്ചു. അതേസമയം, സുരക്ഷയുടെ പേരിൽ സർക്കാർ നടത്തിയത് പ്രീണന രാഷ്ട്രീയമാണെന്ന് ആരോപിച്ച് ബി.ജെ.പിയും ഹിന്ദു സംഘടനകളും രംഗത്തെത്തി.\n\nഈ സംഭവത്തിന് ശേഷം നവംബർ 29 മുതൽ ഡിസംബർ 15 വരെ ദിവസവും രാവിലെ 10 മുതൽ വൈകുന്നേരം 4:30 വരെ സാധാരണ ഭക്തർക്കും മലമുകളിൽ ദീപം തെളിക്കാൻ അനുമതി നൽകിയിട്ടുണ്ട്. എങ്കിലും ഡിസംബർ 15-ന് സുപ്രീം കോടതി ഈ കേസിൽ അന്തിമ വാദം കേൾക്കാനിരിക്കുകയാണ്.\n\nആരാധനാലയങ്ങളുമായി ബന്ധപ്പെട്ട ഇത്തരം തർക്കങ്ങളിൽ ഭരണപരമായ സുരക്ഷാ മുൻകരുതലുകളും വിശ്വാസസ്വാതന്ത്ര്യവും തമ്മിലുള്ള സന്തുലിതാവസ്ഥ എങ്ങനെയായിരിക്കണം എന്ന് നിങ്ങൾ കരുതുന്നു?\n\n#Thirupparankundram #KarthigaiDeepam #Madurai #SupremeCourt #LordMurugan #TamilNaduNews #TempleDispute #CurrentAffairs"
 }
