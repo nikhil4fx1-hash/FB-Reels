@@ -1,8 +1,8 @@
 {
- "status": "posted",
- "created": 1796305625.684272,
- "offset": 141182063,
- "topic": "കോവിഡ് പുതിയ വകഭേദം: ജാഗ്രത",
+ "status": "waiting_media",
+ "created": 1796313767.5105083,
+ "offset": 141182064,
+ "topic": "mandala ponar nirnaya bill gunangalum dhoshangalum",
  "suggested_at": 1796304742.353108,
  "seen_topics": [
   "എപ്സ്റ്റീൻ ഫയലുകൾ പുറത്തുവിടാൻ പുതിയ ബില്ലുമായി യുഎസ് കോൺഗ്രസ്",
@@ -66,50 +66,56 @@
   "ഹിമാലയൻ ഹിമാനി ഭീഷണിയിൽ",
   "ഷൈത മിശ്രയുടെ വ്യാജ സർട്ടിഫിക്കറ്റ് വിവാദം"
  ],
- "context": "കൂടുതൽ ജനിതക മാറ്റം സംഭവിച്ച പുതിയ കോവിഡ് വകഭേദം വ്യാപിക്കുന്നതായി റിപ്പോർട്ടുകൾ.",
+ "context": "",
  "scenes": [
   {
-   "narration": "കൂടുതൽ ജനിതക മാറ്റം സംഭവിച്ച പുതിയ കോവിഡ് വകഭേദം വ്യാപിക്കുന്നതായി റിപ്പോർട്ടുകൾ പുറത്തുവരുന്നു!",
-   "keywords": "covid variant medical lab",
-   "image_prompt": "A modern medical laboratory setting with scientists analyzing a glowing COVID-19 virus strain mutation on digital screens, cinematic lighting, photorealistic.",
-   "wiki_title": "COVID-19"
+   "narration": "ലോക്സഭയിൽ സീറ്റുകൾ വർദ്ധിക്കുന്നു! പുതിയ മണ്ഡല പുനർനിർണ്ണയ ബില്ലിലൂടെ കേരളത്തിന് ഇനി 30 ലോക്സഭ സീറ്റുകളുണ്ടാകും.",
+   "keywords": "Indian Parliament, Kerala Map",
+   "image_prompt": "A high-quality cinematic shot of the Indian Parliament building with a digital overlay showing the number 543 changing to 824 and a map of Kerala highlighting 30 constituencies.",
+   "wiki_title": "Parliament of India"
   },
   {
-   "narration": "വൈറസിന് സംഭവിച്ചിട്ടുള്ള പുതിയ ജനിതക മാറ്റങ്ങൾ രോഗവ്യാപനത്തിന്റെ വേഗത കൂട്ടിയേക്കാമെന്നാണ് വിദഗ്ധരുടെ വിലയിരുത്തൽ.",
-   "keywords": "virus spread animation",
-   "image_prompt": "A macro close-up visualization of coronavirus cells mutating and multiplying rapidly, scientific illustration, high detail.",
-   "wiki_title": "Mutation"
+   "narration": "ലോക്സഭ സീറ്റുകൾ 543-ൽ നിന്ന് 824 ആയി ഉയർത്തുന്ന ഈ ബില്ല് ഡിസംബർ 3-ന് രാജ്യസഭയും പാസാക്കി. 2011-ലെ സെൻസസ് അടിസ്ഥാനമാക്കിയാണ് മണ്ഡലങ്ങൾ പുനർനിർണ്ണയിക്കുക.",
+   "keywords": "Voting, Census",
+   "image_prompt": "A wide shot of the Rajya Sabha chamber during a voting session, with a graphic icon of a census document and the year 2011.",
+   "wiki_title": "Rajya Sabha"
   },
   {
-   "narration": "ഇതിന്റെ പശ്ചാത്തലത്തിൽ രാജ്യത്തെ ആരോഗ്യ വിഭാഗം ജനങ്ങൾക്ക് കർശനമായ ജാഗ്രതാ നിർദ്ദേശം നൽകിയിട്ടുണ്ട്.",
-   "keywords": "health advisory hospital",
-   "image_prompt": "A healthcare professional in a modern hospital setting reviewing health guidelines and advisories on a tablet, professional lighting.",
-   "wiki_title": "Healthcare"
+   "narration": "ഇതിന്റെ ഏറ്റവും വലിയ ഗുണം 2029-ലെ തിരഞ്ഞെടുപ്പിൽ സ്ത്രീകൾക്ക് 33% സംവരണം ഉടൻ ലഭ്യമാകുമെന്നതാണ്. കൂടാതെ ഒരു എം.പി. പ്രതിനിധീകരിക്കുന്ന ജനസംഖ്യ 18 ലക്ഷമായി കുറയും.",
+   "keywords": "Women empowerment, Representation",
+   "image_prompt": "A diverse group of Indian women leaders standing confidently in front of the Parliament, with a graphic showing '33% Reservation'.",
+   "wiki_title": "Nari Shakti Vandan Adhiniyam"
   },
   {
-   "narration": "പഴയ ലക്ഷണങ്ങൾ തന്നെയാണെങ്കിലും, പ്രായമായവരും മറ്റ് ഗുരുതര രോഗങ്ങളുള്ളവരും അതീവ ജാഗ്രത പാലിക്കണമെന്ന് ഓർമ്മിപ്പിക്കുന്നു.",
-   "keywords": "elderly care precaution",
-   "image_prompt": "An elderly person wearing a face mask safely at home, looking thoughtfully out a window, warm natural lighting.",
-   "wiki_title": "Old age"
+   "narration": "ജനസംഖ്യ കൂടിയ വടക്കൻ സംസ്ഥാനങ്ങൾക്ക് കൂടുതൽ സീറ്റുകൾ ലഭിക്കുമ്പോഴും, 1971-ലെ സെൻസസ് അടിസ്ഥാനമാക്കി സീറ്റ് വിഭജനം ഫ്രീസ് ചെയ്തതിനാൽ ദക്ഷിണേന്ത്യൻ സംസ്ഥാനങ്ങളുടെ രാഷ്ട്രീയ സ്വാധീനം നിലനിർത്താം.",
+   "keywords": "North India, South India map",
+   "image_prompt": "A split screen map of India showing Northern and Southern states with a lock icon over the state boundaries to symbolize the freeze until 2051.",
+   "wiki_title": "Delimitation Commission of India"
   },
   {
-   "narration": "ആശുപത്രികളിലും പരിശോധനാ കേന്ദ്രങ്ങളിലും മുൻകരുതൽ നടപടികൾ ശക്തമാക്കാൻ ബന്ധപ്പെട്ട വകുപ്പുകൾക്ക് നിർദ്ദേശം നൽകിയിട്ടുണ്ട്.",
-   "keywords": "hospital testing covid",
-   "image_prompt": "Medical staff in protective gear managing a testing desk at a well-lit hospital entrance, realistic documentary style.",
-   "wiki_title": "Hospital"
+   "narration": "എന്നാൽ വിമർശകർ ഇതിനെ '2051 കെണി' എന്ന് വിളിക്കുന്നു. 2051-ന് ശേഷം സീറ്റുകൾ ജനസംഖ്യ അനുസരിച്ച് വിഭജിച്ചാൽ ദക്ഷിണേന്ത്യയ്ക്ക് തിരിച്ചടിയാകും.",
+   "keywords": "Warning sign, Clock",
+   "image_prompt": "A conceptual image of a calendar flipping rapidly towards the year 2051 with a warning sign and a scale tipping towards North India.",
+   "wiki_title": ""
   },
   {
-   "narration": "ആളുകൾ കൂട്ടംകൂടുന്ന സ്ഥലങ്ങളിൽ മാസ്ക് ധരിക്കുന്നതും വ്യക്തിഗത ശുചിത്വം പാലിക്കുന്നതും വീണ്ടും ശീലമാക്കേണ്ടതുണ്ട്.",
-   "keywords": "wearing mask crowd",
-   "image_prompt": "People in a busy public transit area wearing face masks for safety, realistic urban street photography.",
-   "wiki_title": "Face mask"
+   "narration": "കൂടാതെ, എം.പിമാരുടെ എണ്ണം വർദ്ധിക്കുന്നത് വലിയ സാമ്പത്തിക ബാധ്യതയുണ്ടാക്കുമെന്നും രാജ്യസഭയുടെ സ്വാധീനം കുറയുമെന്നും ആശങ്കയുണ്ട്.",
+   "keywords": "Money, Rajya Sabha",
+   "image_prompt": "A visual representation of a budget document with a rising arrow and a graphic showing the ratio of Lok Sabha to Rajya Sabha seats shifting to 3.3:1.",
+   "wiki_title": "Rajya Sabha"
   },
   {
-   "narration": "കേന്ദ്ര-സംസ്ഥാന ആരോഗ്യ വകുപ്പുകൾ സാഹചര്യം നിരന്തരം നിരീക്ഷിച്ചു വരികയാണ്. ഈ പുതിയ സാഹചര്യത്തിൽ വീണ്ടും ലോക്ക്ഡൗൺ പോലുള്ള നിയന്ത്രണങ്ങൾ വരാൻ സാധ്യതയുണ്ടെന്ന് നിങ്ങൾ കരുതുന്നുണ്ടോ?",
-   "keywords": "government meeting health",
-   "image_prompt": "A serious meeting of health ministry officials discussing statistics and graphs on a large monitor, professional corporate environment.",
-   "wiki_title": "Ministry of Health and Family Welfare"
+   "narration": "അമിത് ഷാ ഇതിനെ ചരിത്രപരമായ വിജയമെന്ന് വിശേഷിപ്പിച്ചപ്പോൾ, വോട്ടുകൾ വിലയ്ക്കെടുത്തു എന്ന് ആരോപിച്ചുകൊണ്ട് രാഹുൽ ഗാന്ധി ബില്ലിനെ ശക്തമായി എതിർത്തു.",
+   "keywords": "Amit Shah, Rahul Gandhi",
+   "image_prompt": "A split screen showing Amit Shah speaking at a podium and Rahul Gandhi addressing a press conference with serious expressions.",
+   "wiki_title": "Amit Shah"
+  },
+  {
+   "narration": "14 സംസ്ഥാനങ്ങൾ കൂടി അംഗീകരിച്ചാൽ ബില്ല് നിയമമാകും. 2051-ന് ശേഷം ജനസംഖ്യ അടിസ്ഥാനമാക്കി സീറ്റുകൾ വിഭജിക്കുന്നത് ദക്ഷിണേന്ത്യൻ സംസ്ഥാനങ്ങളുടെ രാഷ്ട്രീയ കരുത്തിനെ ബാധിക്കുമോ?",
+   "keywords": "State Assembly, Discussion",
+   "image_prompt": "A montage of various state legislative assembly buildings in India with a question mark overlay.",
+   "wiki_title": ""
   }
  ],
- "caption": "⚠️ കോവിഡ് പുതിയ വകഭേദം: രാജ്യത്ത് ജാഗ്രത ശക്തമാക്കാൻ ആരോഗ്യ വകുപ്പിന്റെ നിർദ്ദേശം!\n\nകൂടുതൽ ജനിതകമാറ്റം (Genetic Mutation) സംഭവിച്ച പുതിയ കോവിഡ് വകഭേദം രാജ്യത്ത് വ്യാപിക്കുന്നതായി റിപ്പോർട്ടുകൾ പുറത്തുവന്നു. ഇതിന്റെ പശ്ചാത്തലത്തിൽ കേന്ദ്ര-സംസ്ഥാന ആരോഗ്യ വകുപ്പുകൾ അതീവ ജാഗ്രത പാലിക്കാൻ നിർദ്ദേശം നൽകിയിട്ടുണ്ട്.\n\nവൈറസിന് സംഭവിച്ചിരിക്കുന്ന പുതിയ ഘടനാപരമായ മാറ്റങ്ങളാണ് പെട്ടെന്ന് വ്യാപിക്കാൻ ഇടയാക്കുന്നത് എന്നാണു വിലയിരുത്തൽ. മുൻപത്തെ വകഭേദങ്ങളെ അപേക്ഷിച്ച് രോഗവ്യാപന തോത് വേഗത്തിലാകാൻ ഇത് കാരണമായേക്കാം.\n\nരോഗലക്ഷണങ്ങളിൽ വലിയ മാറ്റങ്ങൾ ഇല്ലെങ്കിലും, ശരീരത്തിന് പെട്ടെന്ന് ക്ഷീണം, പനി, ശ്വാസതടസ്സം തുടങ്ങിയ ലക്ഷണങ്ങൾ കണ്ടേക്കാം. സാധാരണ കോവിഡ് പരിശോധനകളിലൂടെ തന്നെ പുതിയ വകഭേദത്തെയും കണ്ടെത്താൻ സാധിക്കുമെന്നാണ് ആരോഗ്യ വിദഗ്ധർ വ്യക്തമാക്കുന്നത്.\n\nകഴിഞ്ഞ വർഷങ്ങളിലെ കോവിഡ് വ്യാപന അനുഭവങ്ങളുടെ പശ്ചാത്തലത്തിലാണ് ആരോഗ്യ വിഭാഗം ഇപ്പോൾ മുൻകരുതൽ നടപടികൾ നേരത്തെ തന്നെ ശക്തമാക്കിയിരിക്കുന്നത്. രോഗവ്യാപനം തടയുന്നതിന്റെ ഭാഗമായി വിവിധ സംസ്ഥാനങ്ങൾക്ക് ജാഗ്രതാ നിർദ്ദേശങ്ങൾ അയച്ചിട്ടുണ്ട്.\n\nആളുകൾ കൂട്ടംകൂടുന്ന സ്ഥലങ്ങളിൽ മാസ്ക് ധരിക്കണമെന്നും, കൈകൾ സോപ്പ് ഉപയോഗിച്ച് കഴുകുന്നത് ഉൾപ്പെടെയുള്ള വ്യക്തിഗത ശുചിത്വം പാലിക്കണമെന്നും നിർദ്ദേശമുണ്ട്. പ്രായമായവരും മറ്റ് അനുബന്ധ രോഗങ്ങളുള്ളവരും കൂടുതൽ ശ്രദ്ധിക്കണമെന്നും ആരോഗ്യ രംഗത്തെ വിദഗ്ധർ ഓർമ്മിപ്പിക്കുന്നു.\n\nവരുന്ന ദിവസങ്ങളിൽ രോഗവ്യാപനം കൂടിയാൽ ആശുപത്രികളിൽ കിടക്കകളുടെ ലഭ്യതയും പരിശോധനകളും വർദ്ധിപ്പിക്കാനാണ് തീരുമാനം. ആശങ്കപ്പെടേണ്ട സാഹചര്യമില്ലെങ്കിലും സ്വയം പ്രതിരോധമാണ് ഏറ്റവും പ്രധാനം.\n\nപഴയതുപോലെ വീണ്ടും മാസ്കുകളിലേക്കും മുൻകരുതലുകളിലേക്കും തിരികെ പോകേണ്ടി വരുന്നത് മാനസികമായി എത്രത്തോളം ബുദ്ധിമുട്ടാക്കുമെന്ന് നിങ്ങൾ കരുതുന്നു?\n\n#CovidUpdate #HealthNews #NewVariant #CoronaAlert #HealthMinistry #KeralaNews #PublicSafety\n\nഉറവിടം: Ministry of Health and Family Welfare, PTI Reports, Mathrubhumi News, Manorama Online"
+ "caption": "🇮🇳 മണ്ഡല പുനർനിർണ്ണയം: ലോക്സഭയിൽ സീറ്റുകൾ വർദ്ധിക്കുന്നു, കേരളത്തിന് 30 സീറ്റുകൾ!\n\nഇന്ത്യൻ പാർലമെന്റിൽ വലിയ രാഷ്ട്രീയ മാറ്റങ്ങൾക്ക് വഴിയൊരുക്കി മണ്ഡല പുനർനിർണ്ണയ ബില്ലുകൾ പാസാക്കി. ഡിസംബർ 1-ന് ലോക്സഭയും ഡിസംബർ 3-ന് രാജ്യസഭയും ഭരണഘടനാ (132-ാം ഭേദഗതി) ബില്ല് അംഗീകരിച്ചു. ഇതോടെ ലോക്സഭയിലെ തിരഞ്ഞെടുക്കപ്പെടുന്ന സീറ്റുകളുടെ എണ്ണം 543-ൽ നിന്ന് 824 ആയി ഉയരും. സീറ്റുകളുടെ പരമാവധി പരിധി 550-ൽ നിന്ന് 850 ആയി വർദ്ധിപ്പിച്ചു. കേരളത്തിലെ ലോക്സഭ സീറ്റുകൾ 20-ൽ നിന്ന് 30 ആയി വർദ്ധിക്കുമ്പോൾ, ഉത്തർപ്രദേശിന് 80-ൽ നിന്ന് 120 സീറ്റുകളാകും.\n\nസ്ത്രീ ശാക്തീകരണത്തിന്റെ ഭാഗമായി 2029-ലെ പൊതുതിരഞ്ഞെടുപ്പിൽ സ്ത്രീകൾക്ക് 33% സംവരണം ഉറപ്പാക്കുക എന്നതാണ് ഈ നീക്കത്തിന്റെ പ്രധാന ലക്ഷ്യം. 2011-ലെ സെൻസസ് അടിസ്ഥാനമാക്കി ഓരോ സംസ്ഥാനത്തിനകത്തും മണ്ഡലങ്ങളുടെ അതിരുകൾ പുനർനിർണ്ണയിക്കും. ഇതോടെ ഒരു എം.പി. പ്രതിനിധീകരിക്കുന്ന ജനസംഖ്യ 27 ലക്ഷത്തിൽ നിന്ന് 18 ലക്ഷമായി കുറയുകയും ജനപ്രതിനിധികൾ ജനങ്ങളിലേക്ക് കൂടുതൽ അടുക്കുകയും ചെയ്യും.\n\nദക്ഷിണേന്ത്യൻ സംസ്ഥാനങ്ങളുടെ ആശങ്ക പരിഹരിക്കാൻ സംസ്ഥാനങ്ങൾക്കിടയിലെ സീറ്റ് വിഭജനം 2051 വരെയുള്ള ആദ്യ സെൻസസ് വരെ 1971-ലെ സെൻസസ് അടിസ്ഥാനത്തിൽ ഫ്രീസ് ചെയ്തു. ഇത് തമിഴ്നാട്, കേരളം തുടങ്ങിയ സംസ്ഥാനങ്ങളുടെ രാഷ്ട്രീയ സ്വാധീനം നിലനിർത്താൻ സഹായിക്കും.\n\nഏപ്രിൽ 16-17 തീയതികളിൽ അവതരിപ്പിച്ച ആദ്യ ബില്ല് ആവശ്യമായ ഭൂരിപക്ഷം ലഭിക്കാതെ പരാജയപ്പെട്ടതിന് ശേഷമാണ് നവംബറിൽ പരിഷ്കരിച്ച പാക്കേജ് അവതരിപ്പിച്ചത്. നിയമമന്ത്രി അർജുൻ റാം മേഘ്വാളാണ് ബില്ലുകൾ അവതരിപ്പിച്ചത്.\n\nഅമിത് ഷാ, പ്രധാനമന്ത്രി നരേന്ദ്ര മോദി എന്നിവർ ഇതിനെ സാമൂഹിക നീതിയുടെയും സ്ത്രീ ശാക്തീകരണത്തിന്റെയും വലിയ വിജയമായി വിശേഷിപ്പിച്ചു. എന്നാൽ, വോട്ടുകൾ വിലയ്ക്കെടുത്തു എന്ന് ആരോപിച്ചുകൊണ്ട് രാഹുൽ ഗാന്ധി ബില്ലിനെ എതിർത്തു. മണ്ഡല അതിരുകൾ രാഷ്ട്രീയ ലാഭത്തിനായി മാറ്റിയേക്കാമെന്ന് സമാജ്‌വാദി പാർട്ടി നേതാവ് അഖിലേഷ് യാദവും ആരോപിച്ചു.\n\nഇനി 14 സംസ്ഥാന നിയമസഭകൾ കൂടി ഈ ബില്ല് അംഗീകരിച്ച് രാഷ്ട്രപതിയുടെ ഒപ്പിനായി സമർപ്പിക്കണം. അതിനുശേഷം പുതിയ ഡെലിമിറ്റേഷൻ കമ്മീഷൻ മണ്ഡല അതിരുകൾ നിശ്ചയിക്കും. എം.പിമാരുടെ എണ്ണം വർദ്ധിക്കുന്നത് വലിയ സാമ്പത്തിക ബാധ്യതയുണ്ടാക്കുമെന്നും രാജ്യസഭയുടെ സ്വാധീനം കുറയുമെന്നും വിമർശകർ ചൂണ്ടിക്കാട്ടുന്നു.\n\n2051-ന് ശേഷം സീറ്റ് വിഭജനം ജനസംഖ്യ അടിസ്ഥാനമാക്കി മാറുമ്പോൾ ദക്ഷിണേന്ത്യൻ സംസ്ഥാനങ്ങളുടെ രാഷ്ട്രീയ പ്രാതിനിധ്യം കുറയുമോ? ഈ താൽക്കാലിക പരിഹാരം ഭാവിയിൽ പുതിയ തർക്കങ്ങൾക്ക് കാരണമാകുമോ?"
 }
