@@ -1,6 +1,7 @@
 """Lightweight Telegram listener (needs only `requests`).
 Reads your new Telegram messages and tells the workflow what to do: plan | publish | none."""
 import os
+import re
 import json
 import time
 import requests
@@ -12,6 +13,8 @@ EXPIRE_HOURS = 24
 REEL_WORDS = ("reel", "/reel", "post", "/post", "done", "/done")
 CANCEL_WORDS = ("cancel", "/cancel")
 AUTO_WORDS = ("auto", "/auto")
+PREVIEW_WORDS = ("pick", "/pick", "preview", "/preview")
+PICK_RE = re.compile(r"^\s*\d{1,2}\s*[:=]\s*\d(?:\+\d)*(?:[\s,;]+\d{1,2}\s*[:=]\s*\d(?:\+\d)*)*\s*$")
 SUGGEST_WORDS = ("trends", "/trends", "trending", "/trending", "news", "/news", "suggest", "/suggest")
 IGNORE = {"yes", "y", "no", "n", "hi", "hii", "hello", "hey", "ok", "okay", "thanks", "thank you", "/start", "/help"}
 WORKER_URL = (os.environ.get("WORKER_URL") or "").rstrip("/")
@@ -94,8 +97,8 @@ def main():
             continue
         text = (m.get("text") or "").strip()
         low = text.lower()
-        is_media = bool(m.get("photo") or m.get("video") or
-                        (m.get("document") or {}).get("mime_type", "").startswith(("image/", "video/")))
+        is_media = bool(m.get("photo") or m.get("video") or m.get("voice") or m.get("audio") or
+                        (m.get("document") or {}).get("mime_type", "").startswith(("image/", "video/", "audio/")))
 
         # ---- a number picks one of the suggested trending topics ----
         suggestions = state.get("suggestions") or []
@@ -109,7 +112,7 @@ def main():
         if picked:
             state.update(status="planning", topic=picked["topic"], context=picked.get("context", ""),
                          offset=uid + 1, created=time.time())
-            for k in ("scenes", "caption", "suggestions"):
+            for k in ("scenes", "caption", "suggestions", "candidates", "cover"):
                 state.pop(k, None)
             save(state)
             return out("plan")
@@ -131,13 +134,13 @@ def main():
         if low.startswith("/new "):
             new_topic = text[5:].strip()
         elif (status in IDLE and text and not text.startswith("/") and low not in IGNORE
-              and low not in REEL_WORDS and low not in AUTO_WORDS and low not in CANCEL_WORDS
+              and low not in REEL_WORDS and low not in AUTO_WORDS and low not in PREVIEW_WORDS and low not in CANCEL_WORDS
               and low not in SUGGEST_WORDS
               and not low.rstrip(".)").isdigit()):
             new_topic = text
         if new_topic is not None:
             state.update(status="planning", topic=new_topic, context="", offset=uid + 1, created=time.time())
-            for k in ("scenes", "caption", "suggestions"):
+            for k in ("scenes", "caption", "suggestions", "candidates", "cover"):
                 state.pop(k, None)
             save(state)
             return out("plan")
@@ -154,10 +157,14 @@ def main():
         if status == "waiting_media":
             if is_media:
                 media_count += 1
+            elif low in PREVIEW_WORDS:                   # show candidate pictures first
+                state["handled"] = (state.get("handled", []) + [uid])[-50:]
+                save(state)
+                return out("preview")
             elif low in AUTO_WORDS:                      # use the bot's own keywords
                 return out("publish")
             elif low in REEL_WORDS:
-                if media_count > 0:
+                if media_count > 0 or state.get("candidates"):   # after 'pick', plain 'reel' = option 1 for all
                     return out("publish")
                 state["offset"] = uid + 1
                 save(state)
@@ -168,6 +175,8 @@ def main():
                 save(state)
                 say("🗑️ റദ്ദാക്കി. പുതിയ വിഷയം അയക്കാം.")
                 return out("none")
+            elif PICK_RE.fullmatch(text or ""):          # '1:2 3:1' = choices, not keywords
+                pass
             elif (text and not text.startswith("/") and low not in IGNORE
                   and not low.rstrip(".)").isdigit()):    # a keyword message
                 media_count += 1
