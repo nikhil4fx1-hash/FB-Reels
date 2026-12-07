@@ -37,6 +37,18 @@ ELEVENLABS_MODEL = os.environ.get("ELEVENLABS_MODEL") or "eleven_v3"
 ELEVENLABS_VOICE_ID = os.environ.get("ELEVENLABS_VOICE_ID") or "pNInz6obpgDQGcFmaJgB"
 EDGE_VOICE = os.environ.get("EDGE_VOICE") or "ml-IN-MidhunNeural"  # or ml-IN-SobhanaNeural
 
+PAGE_NAME = os.environ.get("PAGE_NAME") or "കുട്ടേട്ടൻ"
+PAGE_AUDIENCE = os.environ.get("PAGE_AUDIENCE") or (
+    "Malayali Facebook users in Kerala and the Gulf, age 18-45, who follow trending news, politics, cricket and cinema")
+REEL_GOAL = (os.environ.get("REEL_GOAL") or "followers").strip().lower()
+GOAL_TEXT = {
+    "followers": "GAIN NEW FOLLOWERS: viewers must feel that following the page keeps giving them this kind of value",
+    "comments": "GET GENUINE COMMENTS: end with one easy but meaningful question about this story",
+    "saves": "GET SAVES: make the reel worth coming back to",
+    "shares": "GET SHARES: viewers should immediately think of who to send it to",
+    "leads": "LEADS/SALES: a natural next step without sounding desperate",
+}.get(REEL_GOAL, "GAIN NEW FOLLOWERS")
+
 FB_API = "https://graph.facebook.com/v18.0"
 UA = {"User-Agent": "Mozilla/5.0"}
 COMMONS_UA = {"User-Agent": "ReelsBot/1.0 (personal project)"}
@@ -169,7 +181,7 @@ Use only facts you actually found. Mark anything unconfirmed as "unconfirmed". N
 
 
 def get_gemini_scenes(topic):
-    """Returns (scenes, caption, cover). Two passes: (1) deep research dossier with Google Search,
+    """Returns (scenes, caption, cover, extra). Two passes: (1) deep research dossier with Google Search,
     (2) script + long caption written strictly from that dossier."""
     available = get_available_models()
     prefs = ['gemini-3.8-flash', 'gemini-3.1-pro-preview', 'gemma-4-31b-it', 'gemma-4-26b-a4b-it']
@@ -181,7 +193,9 @@ def get_gemini_scenes(topic):
                      "Use Google Search several times first and collect the complete story.\n")
 
     prompt = f"""
-You are an expert Malayalam news-explainer Reels creator for a Facebook page.
+You are an expert Malayalam Reels strategist and news-explainer writer for the Facebook page '{PAGE_NAME}'.
+Target audience: {PAGE_AUDIENCE}
+Goal of this reel: {GOAL_TEXT}
 Topic given by the page owner: '{topic}'
 
 {research_part}
@@ -193,17 +207,48 @@ RULES FOR THE NEWS CONTENT
 - NEVER tease or ask a "why/how" question inside the news without answering it immediately in the same scene or
   paragraph. No cliffhangers, no vague filler such as "വലിയ ചർച്ചയായി" without saying what exactly was discussed.
 
+THE HOOK (the first 3 seconds decide whether anyone watches; most people scroll away at once)
+First write 5 candidate hooks in Malayalam, one of each type, each at most 12 words, NO greeting or intro
+(never "ഹായ് ഗയ്സ്", "ഇന്ന് നമ്മൾ പറയാൻ പോകുന്നത്"):
+  1. mistake: what people get wrong, or a mistake someone made
+  2. number: a specific number or count ("3 കാരണങ്ങൾ", a figure from the facts)
+  3. result: the shocking outcome / result first, the explanation after
+  4. question: one sharp question that this reel then answers
+  5. secret: what most people do not know about this story
+Then choose the ONE strongest hook for this story. It must be TRUE to the facts, specific (a name or number),
+create curiosity that is PAID OFF inside this reel, and be speakable in about 3 seconds.
+The reel uses three hooks together: the verbal hook (first spoken sentence = the chosen hook), the text hook
+(the headline on the cover poster, same promise as the verbal hook) and the visual hook (the most striking real
+photo for the first frame).
+
+STRUCTURE (HOOK -> VALUE -> SOLUTION -> CTA)
+- Scene 1 = the HOOK (the chosen verbal hook, immediately followed by the key fact).
+- Middle scenes = VALUE: what happened, the reasons, the numbers. Every scene brings a NEW fact, no filler.
+  Short spoken sentences of 8 to 16 words. Keep the curiosity from the hook alive and pay it off before the end.
+- Second last scene = SOLUTION / TAKEAWAY: what this means for the viewer or what to understand from it.
+- Last scene = CTA (see the rules below).
+- Length: 5 to 7 scenes, about 35 to 50 seconds of speech in total (shorter reels are watched to the end more often).
+
+CTA RULES: exactly ONE next action in the whole reel, matching the goal, spoken in 1-2 short friendly sentences.
+- goal followers: give a concrete, compelling REASON to follow '{PAGE_NAME}' (for example what the viewer will get
+  regularly, like "ദിവസവും ഇതുപോലെ 60 സെക്കൻഡിൽ വിശദീകരണം കിട്ടാൻ {PAGE_NAME} ഫോളോ ചെയ്യൂ"), not just "follow".
+- goal comments: one easy but meaningful question about this story.
+- goal saves: say why it is worth saving. goal shares: name who should receive it.
+Never beg, no fake urgency, no demands to like, share or tag.
+
 STEP - Respond ONLY with one valid JSON object (no markdown fences, nothing outside the JSON).
 Inside JSON strings write line breaks as \\n.
 
 "key_facts": 8 to 12 short Malayalam strings with the most important concrete facts (who/what/when/where/numbers/reasons).
 
-"scenes": 6 to 8 scenes for a ~60 second Malayalam voiceover. Each scene has:
+"hooks": the 5 candidate hooks: [{{"type": "mistake|number|result|question|secret", "text": "..."}}]
+"chosen_hook": {{"type": "...", "verbal": "the hook as spoken in scene 1", "text": "the same promise as 2 to 5
+  on-screen words for the cover"}}
+
+"scenes": 5 to 7 scenes following the STRUCTURE above (about 35-50 seconds). Each scene has:
   - "narration": 1-2 short spoken-style Malayalam sentences carrying REAL information
-    (a fact, number or reason in every scene).
-    Scene 1: a strong hook that already states the key fact.
-    Last scene: one sentence with the conclusion, then ONE natural question about this story that makes viewers
-    want to give their own opinion (specific to this story, spoken in a flowing, friendly way).
+    (a fact, number or reason in every scene, except the CTA scene). Scene 1 starts with the chosen verbal hook.
+    The LAST scene is the CTA, following the CTA RULES.
   - "keywords": 2-3 simple English words for stock footage matching THAT narration
   - "image_prompt": detailed English prompt for an AI image matching that scene
   - "wiki_title": exact English Wikipedia article title of the MAIN real person, team, place,
@@ -214,7 +259,7 @@ Inside JSON strings write line breaks as \\n.
 
 "caption": the Facebook post text in Malayalam, a complete mini news article, 1700 to 2000 characters in total
   (hashtags included, never more than 2000):
-  - Line 1: headline with one emoji that states the core fact
+  - Line 1: the TEXT HOOK as a headline with one emoji (the core fact / the promise of the reel)
   - Paragraph: what happened (who / what / when / where) with all key numbers
   - Paragraph: WHY it happened, every reason and cause clearly explained
   - Paragraph: how it works / important details people usually miss
@@ -226,9 +271,12 @@ Inside JSON strings write line breaks as \\n.
     own view in the comments. It must be different for every post and specific to the story. Do NOT use a generic
     stock line such as "നിങ്ങളുടെ അഭിപ്രായം കമന്റ് ചെയ്യൂ", do not sound forced or begging, and never ask for
     likes, shares or tags. The ending question must never replace details: the news must already be complete.
+  - If the goal is followers: one short line before the hashtags that gives the concrete reason to follow
+    '{PAGE_NAME}' (the same promise as in the reel's CTA), starting with 📲
   - 5 to 8 relevant hashtags at the very end
 
-"cover": text for a news-channel style thumbnail poster, in Malayalam, very short and punchy:
+"cover": the TEXT HOOK as a news-channel style thumbnail poster, in Malayalam, very short and punchy. Use a number
+  or the shocking fact whenever the facts allow, and keep the same promise as the verbal hook:
   - "top": first line, max 4 words (where / who / what)
   - "big": the biggest word or short phrase, max 2 words (the core event)
   - "highlight": the shocking fact, max 3 words, may include a number (e.g. "2 മരണം!")
@@ -239,6 +287,9 @@ Inside JSON strings write line breaks as \\n.
 
 Exact structure:
 {{"key_facts": ["..."],
+  "hooks": [{{"type": "mistake", "text": "..."}}, {{"type": "number", "text": "..."}}, {{"type": "result", "text": "..."}},
+            {{"type": "question", "text": "..."}}, {{"type": "secret", "text": "..."}}],
+  "chosen_hook": {{"type": "...", "verbal": "...", "text": "..."}},
   "scenes": [{{"narration": "...", "keywords": "...", "image_prompt": "...", "wiki_title": "...",
                "search_queries": ["...", "..."]}}],
   "caption": "...", "cover": {{"top": "...", "big": "...", "highlight": "...", "teaser": "...", "tag": "..."}},
@@ -273,6 +324,11 @@ Exact structure:
                     s["search_queries"] = [as_text(x).strip() for x in sq if as_text(x).strip()][:3]
                 raw_cover = parsed.get("cover") if isinstance(parsed.get("cover"), dict) else {}
                 cover = {k: as_text(raw_cover.get(k)).strip()[:40] for k in ("tag", "top", "big", "highlight", "teaser")}
+                ch = parsed.get("chosen_hook") if isinstance(parsed.get("chosen_hook"), dict) else {}
+                extra = {"chosen_hook": {k: as_text(ch.get(k)).strip() for k in ("type", "verbal", "text")},
+                         "hooks": [{"type": as_text(h.get("type")).strip(), "text": as_text(h.get("text")).strip()}
+                                   for h in (parsed.get("hooks") or []) if isinstance(h, dict)][:5],
+                         "goal": REEL_GOAL}
                 caption = (parsed.get("caption") or "").strip()
                 sources = [x for x in parsed.get("sources", []) if isinstance(x, str) and x.strip()]
                 if sources:
@@ -281,10 +337,10 @@ Exact structure:
                         caption += src_line
                 if len(scenes) >= 3 and caption:
                     print(f"✅ {len(scenes)} സീനുകൾ ലഭിച്ചു! (ക്യാപ്ഷൻ {len(caption)} അക്ഷരം)")
-                    return scenes, caption, cover
+                    return scenes, caption, cover, extra
             except Exception as e:
                 print(f"   ⚠️ {e}")
-    return [], None, None
+    return [], None, None, {}
 
 
 # ======================================================================
@@ -950,6 +1006,91 @@ def make_cover(images, cover, out="cover.jpg"):
         return None
 
 
+# ======================================================================
+# Burned-in subtitles (most people watch with the sound off)
+# ======================================================================
+def split_subtitle(text, max_chars=36):
+    """Narration -> short readable chunks (sentence / comma / length based)."""
+    parts = re.split(r"(?<=[.!?।])\s+|(?<=,)\s+", (text or "").strip())
+    chunks = []
+    for p in parts:
+        p = p.strip()
+        if not p:
+            continue
+        cur = ""
+        for w in p.split():
+            if cur and len(cur) + len(w) + 1 > max_chars:
+                chunks.append(cur)
+                cur = w
+            else:
+                cur = (cur + " " + w).strip()
+        if cur:
+            chunks.append(cur)
+    merged = []
+    for c in chunks:                              # very short chunks flash by: join them to the previous one
+        if merged and len(c) < 12:
+            merged[-1] += " " + c
+        else:
+            merged.append(c)
+    return merged or [(text or "").strip()]
+
+
+def render_subtitle(text, max_w=None):
+    """White bold Malayalam text with a dark outline on a soft dark box. Returns an RGBA numpy array."""
+    max_w = max_w or (W - 140)
+    probe = ImageDraw.Draw(Image.new("RGBA", (10, 10)))
+    for size in (64, 56, 48, 42):
+        f = _cover_font(text, size)
+        lines, cur = [], ""
+        for w in text.split():
+            trial = (cur + " " + w).strip()
+            if cur and probe.textlength(trial, font=f) > max_w:
+                lines.append(cur)
+                cur = w
+            else:
+                cur = trial
+        if cur:
+            lines.append(cur)
+        if len(lines) <= 2 or size == 42:
+            break
+    line_h = int(size * 1.45)
+    pad = 26
+    w_img = int(min(max(probe.textlength(l, font=f) for l in lines) + 2 * pad + 12, W - 40))
+    h_img = line_h * len(lines) + 2 * pad
+    img = Image.new("RGBA", (w_img, h_img), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    d.rounded_rectangle([0, 0, w_img - 1, h_img - 1], 22, fill=(0, 0, 0, 150))
+    for k, line in enumerate(lines):
+        tw = d.textlength(line, font=f)
+        d.text(((w_img - tw) / 2, pad + k * line_h), line, font=f, fill="white", stroke_width=4, stroke_fill=(0, 0, 0))
+    return np.array(img)
+
+
+def add_subtitles(clip, narration, duration):
+    """Overlays the narration as timed subtitle chunks on a scene clip (silently skipped if anything fails)."""
+    if os.environ.get("USE_SUBTITLES", "1") == "0":
+        return clip
+    try:
+        chunks = split_subtitle(narration)
+        total = float(sum(len(c) for c in chunks)) or 1.0
+        t, subs = 0.15, []
+        usable = max(0.5, duration - 0.15)
+        for c in chunks:
+            d = max(0.8, usable * len(c) / total)
+            d = min(d, duration - t) if duration - t > 0.3 else 0
+            if d <= 0:
+                break
+            sc = ImageClip(render_subtitle(c)).set_start(t).set_duration(d).set_position(("center", int(H * 0.70)))
+            subs.append(sc)
+            t += d
+        if not subs:
+            return clip
+        return CompositeVideoClip([clip] + subs, size=(W, H)).set_duration(duration)
+    except Exception as e:
+        print(f"   ⚠️ സബ്ടൈറ്റിൽ ചേർക്കാൻ കഴിഞ്ഞില്ല: {e}")
+        return clip
+
+
 def decode_mono(path, fps=8000):
     """Decodes any audio file to a mono float array with ffmpeg (independent of moviepy's reader)."""
     exe = "ffmpeg"
@@ -1101,6 +1242,7 @@ async def build_reel(scenes, output="final_reel.mp4", scene_media=None, voice_fi
                 print(f"   ⚠️ ക്ലിപ്പ് പിശക്: {e} -> ഗ്രേഡിയന്റ്")
                 make_gradient("fallback.jpg")
                 clip = build_scene_clip("fallback.jpg", "image", duration)
+        clip = add_subtitles(clip, scene["narration"], duration)
         video_parts.append(clip)
         time.sleep(1)
 
@@ -1845,10 +1987,10 @@ async def plan():
             topic = get_trending_topic()
         tg_send(f"🔎 '{topic}' - ഏറ്റവും പുതിയ വിവരങ്ങൾ തിരഞ്ഞ് സ്ക്രിപ്റ്റ് തയ്യാറാക്കുന്നു...")
         context = (state.get("context") or "").strip()
-        scenes, caption, cover = get_gemini_scenes(topic + (f" (പശ്ചാത്തലം: {context})" if context else ""))
+        scenes, caption, cover, extra = get_gemini_scenes(topic + (f" (പശ്ചാത്തലം: {context})" if context else ""))
     except Exception as e:
         print(f"❌ {e}")
-        scenes, caption, cover = [], None, None
+        scenes, caption, cover, extra = [], None, None, {}
 
     if not scenes:
         state.update(status="failed")
@@ -1857,9 +1999,14 @@ async def plan():
         sys.exit(1)
 
     state.update(status="waiting_media", topic=topic, scenes=scenes, caption=caption, cover=cover,
-                 created=time.time())
+                 hook=(extra or {}).get("chosen_hook"), hooks=(extra or {}).get("hooks"), created=time.time())
     state.pop("candidates", None)
-    lines = [f"🎬 വിഷയം: {topic}", "",
+    hook = (extra or {}).get("chosen_hook") or {}
+    hook_lines = []
+    if hook.get("verbal"):
+        hook_lines = [f"🎣 ഹുക്ക് ({hook.get('type', '')}): {hook['verbal']}",
+                      f"📣 ലക്ഷ്യം: {REEL_GOAL}  |  അവസാന സീൻ = ഒരേയൊരു CTA"]
+    lines = [f"🎬 വിഷയം: {topic}"] + hook_lines + [""] + [
              "ഇനി ഓരോ സീനിനും ചിത്രം നൽകൂ. രണ്ട് രീതിയും ഒരുമിച്ച് ഉപയോഗിക്കാം:",
              "🔎 കീവേഡ്: സീൻ നമ്പർ + കീവേഡ് അയക്കൂ (ഒരു വരി ഒരു സീനിന്, ഇംഗ്ലീഷ് നല്ലത്):",
              "     1 Sanju Samson batting",
@@ -1997,7 +2144,7 @@ async def main():
 
     topic = get_trending_topic()
     CONTEXT["topic"] = topic
-    scenes, caption, cover = get_gemini_scenes(topic)
+    scenes, caption, cover, extra = get_gemini_scenes(topic)
     if not scenes:
         print("❌ ജെമിനിയിൽ നിന്ന് ഡാറ്റ ലഭിച്ചില്ല.")
         sys.exit(1)
