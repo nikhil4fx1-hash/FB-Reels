@@ -67,6 +67,10 @@ jobs:
           HF_API_KEY: ${{ secrets.HF_API_KEY }}
           FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          # Reel strategy (GitHub: Settings > Secrets and variables > Actions > Variables). All optional.
+          REEL_GOAL: ${{ vars.REEL_GOAL }}
+          PAGE_NAME: ${{ vars.PAGE_NAME }}
+          PAGE_AUDIENCE: ${{ vars.PAGE_AUDIENCE }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           # Cloned voice: add secrets USE_ELEVENLABS = 1 and ELEVENLABS_VOICE_ID = <your cloned voice id>
