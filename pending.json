@@ -1,8 +1,8 @@
 {
- "status": "choosing",
- "created": 1796658349.6934755,
- "offset": 141182191,
- "topic": "വ്യോമസേനയുടെ ചരിത്രത്തിൽ ആദ്യമായി ഹെലികോപ്റ്റർ യൂണിറ്റ് നയിക്കാൻ വനിതാ ഓഫീസർ",
+ "status": "waiting_media",
+ "created": 1796662979.7653527,
+ "offset": 141182192,
+ "topic": "കളമശേരി കൂട്ടബലാത്സംഗം: ആറുപേർ കസ്റ്റഡിയിൽ",
  "suggested_at": 1796661210.231062,
  "seen_topics": [
   "രൺവീർ സിംഗിന്റെ 'ധുരന്ധർ' ഒന്നാം വാർഷികം",
@@ -66,7 +66,7 @@
   "ഡൽഹിയിൽ 'ഇന്ത്യ ബിയന്നാലെ 2026' കലാമേളയ്ക്ക് തുടക്കം",
   "ഹൈദരാബാദിൽ 'ഇൻവെസ്റ്റ് തെലങ്കാന ഗ്ലോബൽ ഉച്ചകോടി'"
  ],
- "context": "ഇന്ത്യൻ വ്യോമസേനയുടെ ചരിത്രത്തിലാദ്യമായി ഒരു ഫ്രണ്ട്‌ലൈൻ ഹെലികോപ്റ്റർ യൂണിറ്റിനെ നയിക്കാൻ വിങ് കമാൻഡർ ഖുശ്ബു ഗുപ്ത ചുമതലയേറ്റു.",
+ "context": "വിവാഹിതയായ യുവതിയെ കൂട്ടബലാത്സംഗം ചെയ്ത കേസിൽ കളമശേരിയിൽ ആറുപേർ അറസ്റ്റിൽ.",
  "handled": [
   141182112,
   141182112,
@@ -76,141 +76,109 @@
  ],
  "hook": {
   "type": "result",
-  "verbal": "ഇന്ത്യൻ വ്യോമസേനയുടെ ചരിത്രത്തിലാദ്യമായി ഒരു ഫ്രണ്ട്‌ലൈൻ ഹെലികോപ്റ്റർ യൂണിറ്റിനെ ഇനി ഒരു വനിത നയിക്കും.",
-  "text": "വ്യോമസേനയിൽ ചരിത്രം കുറിച്ച വനിത!"
+  "verbal": "കളമശേരിയിൽ യുവതിക്ക് നേരെ അതിക്രമം; ആറുപേരെ കസ്റ്റഡിയിലെടുത്ത് പോലീസ്!",
+  "text": "കളമശേരിയിൽ വീണ്ടും അതിക്രമം!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "വനിതകൾ ട്രാൻസ്പോർട്ട് വിമാനങ്ങളിൽ മാത്രമാണെന്ന് കരുതുന്നവർക്ക് ഇതൊരു മറുപടിയാണ്"
+   "text": "കളമശേരിയിൽ രണ്ട് മാസത്തിനിടെ സംഭവിച്ച ഗുരുതരമായ സുരക്ഷാവീഴ്ച!"
   },
   {
    "type": "number",
-   "text": "വ്യോമസേനയുടെ ചരിത്രത്തിലെ ആദ്യ വനിതാ യൂണിറ്റ് ലീഡർ!"
+   "text": "കളമശേരിയിൽ ആറുപേർ പോലീസ് കസ്റ്റഡിയിൽ; രണ്ട് മാസത്തിനിടെ രണ്ടാമത്തെ സംഭവം."
   },
   {
    "type": "result",
-   "text": "ഇന്ത്യൻ വ്യോമസേനയുടെ ഫ്രണ്ട്‌ലൈൻ ഹെലികോപ്റ്റർ യൂണിറ്റിന് ഇനി ഒരു വനിതാ ഓഫീസറുടെ നേതൃത്വം"
+   "text": "കളമശേരിയിൽ യുവതിക്ക് നേരെ അതിക്രമം; ആറുപേരെ കസ്റ്റഡിയിലെടുത്ത് പോലീസ്!"
   },
   {
    "type": "question",
-   "text": "വ്യോമസേനയിലെ ആദ്യ ഫ്രണ്ട്‌ലൈൻ ഹെലികോപ്റ്റർ യൂണിറ്റിനെ നയിക്കുന്ന വനിത ആരാണെന്ന് അറിയാമോ?"
+   "text": "കളമശേരി റെയിൽവേ ട്രാക്കിന് സമീപം വീണ്ടും സംഭവിച്ചത് എന്ത്?"
   },
   {
    "type": "secret",
-   "text": "വ്യോമസേനയുടെ ചരിത്രത്തിൽ ഇതുവരെ സംഭവിക്കാത്ത ഒരു മാറ്റം ഇവിടെ നടന്നു"
+   "text": "സാമ്പത്തിക തർക്കത്തിൽ തുടങ്ങിയ പ്രശ്നം വലിയൊരു അതിക്രമത്തിൽ കലാശിച്ചതെങ്ങനെ?"
   }
  ],
  "scenes": [
   {
-   "narration": "ഇന്ത്യൻ വ്യോമസേനയുടെ ചരിത്രത്തിലാദ്യമായി ഒരു ഫ്രണ്ട്‌ലൈൻ ഹെലികോപ്റ്റർ യൂണിറ്റിനെ ഇനി ഒരു വനിത നയിക്കും. വിങ് കമാൻഡർ ഖുശ്ബു ഗുപ്തയാണ് ഈ ചരിത്രപരമായ ചുമതലയേറ്റത്.",
-   "keywords": "Indian Air Force woman officer",
-   "image_prompt": "A confident female Indian Air Force officer in full flight suit standing in front of a military helicopter, cinematic lighting, high resolution",
-   "wiki_title": "Indian Air Force",
+   "narration": "കളമശേരിയിൽ യുവതിക്ക് നേരെ അതിക്രമം; ആറുപേരെ കസ്റ്റഡിയിലെടുത്ത് പോലീസ്!",
+   "keywords": "kalamassery police kochi",
+   "image_prompt": "A modern Indian police vehicle parked on the side of a road in Kochi, Kerala, under streetlights at night, highly realistic photo.",
+   "wiki_title": "Kalamassery",
    "search_queries": [
-    "Wing Commander Khushbu Gupta IAF",
-    "Indian Air Force female pilot"
+    "Kochi police vehicle Kerala",
+    "Kalamassery police station building"
    ]
   },
   {
-   "narration": "സാധാരണ യൂണിറ്റുകളിൽ നിന്നും വ്യത്യസ്തമായി, യുദ്ധസജ്ജമായ പ്രവർത്തനങ്ങൾ നടത്തുന്ന ഫ്രണ്ട്‌ലൈൻ യൂണിറ്റുകളുടെ നേതൃത്വം ഒരു വനിത ഏറ്റെടുക്കുന്നത് ആദ്യമായാണ്.",
-   "keywords": "military helicopter frontline",
-   "image_prompt": "A fleet of Indian military helicopters taking off from a dusty airfield, action shot, dramatic sky",
-   "wiki_title": "Indian Air Force",
+   "narration": "ഡിസംബർ 6 ഞായറാഴ്ച രാത്രി പത്തരയോടെയാണ് സൗത്ത് കളമശേരി പാലത്തിന് സമീപം അസം സ്വദേശിനിയായ യുവതിക്ക് നേരെ ഈ അതിക്രമം നടന്നത്.",
+   "keywords": "bridge railway track night",
+   "image_prompt": "An empty concrete railway overpass bridge at night with dimly lit street lamps in Kerala, high resolution.",
+   "wiki_title": "Ernakulam",
    "search_queries": [
-    "IAF frontline helicopter unit",
-    "Indian Air Force combat helicopters"
+    "railway track under bridge Kerala night",
+    "Ernakulam railway bridge night"
    ]
   },
   {
-   "narration": "ഒരു കമാൻഡിങ് ഓഫീസർ എന്ന നിലയിൽ യൂണിറ്റിലെ മുഴുവൻ പ്രവർത്തനങ്ങളുടെയും നിയന്ത്രണം ഇനി ഖുശ്ബു ഗുപ്തയ്ക്കായിരിക്കും.",
-   "keywords": "commanding officer woman",
-   "image_prompt": "A female officer giving commands to a group of airmen on a tarmac, professional military atmosphere",
-   "wiki_title": "Indian Air Force",
-   "search_queries": [
-    "IAF commanding officer",
-    "Indian Air Force officer leading team"
-   ]
-  },
-  {
-   "narration": "വ്യോമസേനയിലെ ലിംഗസമത്വത്തിലേക്കുള്ള വലിയൊരു ചുവടുവെപ്പാണിത്. കോംബാറ്റ് റോളുകളിലും നേതൃസ്ഥാനങ്ങളിലും വനിതകൾക്ക് തുല്യ അവസരം നൽകുന്നതിന്റെ ഭാഗമാണിത്.",
-   "keywords": "gender equality military",
-   "image_prompt": "Split screen showing a male and female IAF officer shaking hands, symbolizing equality and professionalism",
-   "wiki_title": "Indian Air Force",
-   "search_queries": [
-    "Women in Indian Air Force",
-    "IAF gender neutrality"
-   ]
-  },
-  {
-   "narration": "ഇതോടെ ഇന്ത്യൻ പ്രതിരോധ മേഖലയിലെ വനിതകളുടെ കരുത്തും പ്രാധാന്യവും ഒരിക്കൽ കൂടി തെളിയിക്കപ്പെട്ടിരിക്കുകയാണ്.",
-   "keywords": "Indian defense women",
-   "image_prompt": "A proud shot of the Indian national flag waving next to an Air Force jet, sunset background",
-   "wiki_title": "Indian Armed Forces",
-   "search_queries": [
-    "Indian Air Force pride",
-    "Women in Indian Defense"
-   ]
-  },
-  {
-   "narration": "ദിവസവും ഇതുപോലെ വാർത്തകൾ 60 സെക്കൻഡിൽ ലളിതമായി മനസ്സിലാക്കാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.",
-   "keywords": "follow page social media",
-   "image_prompt": "A friendly 3D animated character pointing to a follow button with 'Kuttettan' written on a screen",
+   "narration": "യുവതിയുടെ ഭർത്താവും മറ്റ് തൊഴിലാളികളും തമ്മിലുണ്ടായ സാമ്പത്തിക തർക്കമാണ് അതിക്രമത്തിൽ കലാശിച്ചതും പണവും ആഭരണങ്ങളും കവർന്നതും.",
+   "keywords": "dispute money robbery",
+   "image_prompt": "An abstract depiction of Indian Rupee notes and golden jewelry placed on a rustic wooden table, soft dramatic lighting.",
    "wiki_title": "",
    "search_queries": [
-    "Follow button animation",
-    "Social media growth icon"
+    "Indian currency notes and gold ornaments",
+    "rupee notes on wooden table"
+   ]
+  },
+  {
+   "narration": "രണ്ട് മാസത്തിനിടെ കളമശേരിയിൽ നടക്കുന്ന രണ്ടാമത്തെ സമാന സംഭവമാണിത്; ഒക്ടോബറിലും എടപ്പള്ളിയിലെ ഒരു ലോഡ്ജിൽ സമാനമായ അതിക്രമം നടന്നിരുന്നു.",
+   "keywords": "edappally lodge area kochi",
+   "image_prompt": "An evening street view of Edappally junction area in Kochi, Kerala, with buildings and traffic lights.",
+   "wiki_title": "Edappally",
+   "search_queries": [
+    "Edappally junction Kochi Kerala",
+    "Kochi street buildings evening"
+   ]
+  },
+  {
+   "narration": "അസിസ്റ്റന്റ് പോലീസ് കമ്മീഷണറുടെ നേതൃത്വത്തിൽ കസ്റ്റഡിയിലുള്ള ആറുപേരെ ചോദ്യം ചെയ്ത് വരികയാണ്; ഉടൻ തന്നെ ഇവരുടെ അറസ്റ്റ് രേഖപ്പെടുത്തും.",
+   "keywords": "police interrogation office",
+   "image_prompt": "A clean interior office setup of a senior Indian police officer with files and a wooden desk, professional corporate look.",
+   "wiki_title": "Kerala Police",
+   "search_queries": [
+    "Kerala police office desk with files",
+    "Indian police headquarters interior"
+   ]
+  },
+  {
+   "narration": "രാത്രികാലങ്ങളിൽ ഇത്തരം ഒറ്റപ്പെട്ട സ്ഥലങ്ങളിലെ സുരക്ഷയും പോലീസ് പെട്രോളിംഗും കർശനമാക്കണമെന്നാണ് പ്രദേശവാസികളുടെ പ്രധാന ആവശ്യം.",
+   "keywords": "street patrol safety",
+   "image_prompt": "A well-lit empty city street underpass with proper lighting at night, promoting safety and security.",
+   "wiki_title": "",
+   "search_queries": [
+    "street patrol safety night road Kerala",
+    "modern empty road underpass with lights"
+   ]
+  },
+  {
+   "narration": "ദിവസവും ഇതുപോലെയുള്ള വാർത്തകൾ ചുരുങ്ങിയ സമയത്തിൽ ലളിതമായി മനസ്സിലാക്കാൻ കുട്ടേട്ടൻ ഫേസ്ബുക്ക് പേജ് ഫോളോ ചെയ്യൂ.",
+   "keywords": "follow social media",
+   "image_prompt": "A modern smartphone showing a professional news channel feed or updates, clean aesthetic background.",
+   "wiki_title": "",
+   "search_queries": [
+    "smartphone showcasing social media feed",
+    "modern smartphone screen mockup on table"
    ]
   }
  ],
- "caption": "വ്യോമസേനയിൽ ചരിത്രം കുറിച്ച വനിത! 🇮🇳\n\nഇന്ത്യൻ വ്യോമസേനയുടെ ചരിത്രത്തിലാദ്യമായി ഒരു ഫ്രണ്ട്‌ലൈൻ ഹെലികോപ്റ്റർ യൂണിറ്റിന്റെ കമാൻഡിങ് ഓഫീസറായി വിങ് കമാൻഡർ ഖുശ്ബു ഗുപ്ത ചുമതലയേറ്റു. പ്രതിരോധ മേഖലയിലെ വനിതകളുടെ മുന്നേറ്റത്തിൽ നിർണ്ണായകമായ ഒരു നാഴികക്കല്ലാണ് ഈ നിയമനം.\n\nസാധാരണ യൂണിറ്റുകളിൽ നിന്നും വ്യത്യസ്തമായി, യുദ്ധസജ്ജമായ പ്രവർത്തനങ്ങളിൽ ഏർപ്പെടുന്ന ഫ്രണ്ട്‌ലൈൻ യൂണിറ്റുകളെ നയിക്കാൻ ഒരു വനിതാ ഓഫീസർ എത്തുന്നത് വ്യോമസേനയുടെ ചരിത്രത്തിൽ ആദ്യമായാണ്. യൂണിറ്റിലെ മുഴുവൻ പ്രവർത്തനങ്ങളുടെയും ഉത്തരവാദിത്തവും നിയന്ത്രണവും ഇനി വിങ് കമാൻഡർ ഖുശ്ബു ഗുപ്തയ്ക്കായിരിക്കും.\n\nവ്യോമസേന പിന്തുടരുന്ന ലിംഗസമത്വ നയത്തിന്റെ ഫലമായാണ് ഈ മാറ്റം സംഭവിക്കുന്നത്. നേരത്തെ വനിതാ പൈലറ്റുമാർക്ക് പല നിയന്ത്രണങ്ങളും ഉണ്ടായിരുന്നെങ്കിലും, ഇപ്പോൾ കോംബാറ്റ് റോളുകളിലും ഉയർന്ന നേതൃസ്ഥാനങ്ങളിലും അവർക്ക് തുല്യ അവസരങ്ങൾ നൽകുന്നു. വ്യോമസേനയുടെ ആധുനികവൽക്കരണത്തിന്റെ ഭാഗമായി എല്ലാ തസ്തികകളിലും വനിതകളെ ഉൾപ്പെടുത്താനുള്ള ശ്രമങ്ങൾ നടക്കുകയാണ്.\n\nഇന്ത്യൻ സൈന്യത്തിൽ വനിതകൾക്ക് സ്ഥിരമായ കമ്മീഷൻ നൽകി തുടങ്ങിയതിന് പിന്നാലെ, പ്രവർത്തനതലത്തിലുള്ള ഇത്തരം നേതൃസ്ഥാനങ്ങളിലേക്ക് അവർ എത്തുന്നത് വലിയൊരു മാറ്റത്തിന്റെ സൂചനയാണ്. ഇത് വരുംതലമുറയിലെ പെൺകുട്ടികൾക്ക് പ്രതിരോധ മേഖലയിലേക്ക് വരാൻ വലിയ പ്രചോദനമാകും.\n\nസൈന്യത്തിലെ ഇത്തരം മാറ്റങ്ങൾ നമ്മുടെ രാജ്യത്തിന്റെ സുരക്ഷാ സംവിധാനങ്ങളെ കൂടുതൽ കരുത്തുറ്റതാക്കും എന്ന് വിശ്വസിക്കുന്നു. നേതൃത്വപരമായ കഴിവുകൾക്ക് ലിംഗഭേദമില്ലെന്ന് ഈ നിയമനം ഒരിക്കൽ കൂടി തെളിയിക്കുന്നു.\n\nസൈന്യത്തിലെ കോംബാറ്റ് റോളുകളിൽ വനിതകൾക്ക് കൂടുതൽ മുൻഗണന നൽകുന്നത് നമ്മുടെ പ്രതിരോധ മേഖലയിൽ എങ്ങനെയുള്ള മാറ്റങ്ങൾ കൊണ്ടുവരുമെന്നാണ് നിങ്ങൾ കരുതുന്നത്?\n\n📲 ദിവസവും ഇതുപോലെ വാർത്തകൾ 60 സെക്കൻഡിൽ ലളിതമായി മനസ്സിലാക്കാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.\n\n#IndianAirForce #WomenEmpowerment #WingCommanderKhushbuGupta #IAF #IndianArmy #GenderEquality #DefenseNews #Kuttettan\n\nഉറവിടം: Press Information Bureau (PIB), The Hindu, Indian Air Force Official Handle",
+ "caption": "കളമശേരിയിൽ വീണ്ടും അതിക്രമം; ആറുപേർ കസ്റ്റഡിയിൽ 🚨\n\nകേരളത്തെ വീണ്ടും നടുക്കി കളമശേരിയിൽ അതിക്രമ സംഭവം റിപ്പോർട്ട് ചെയ്തിരിക്കുന്നു. ഡിസംബർ 7-ന് പുറത്തുവന്ന വിവരങ്ങൾ പ്രകാരം, ഭർത്താവിനൊപ്പം എറണാകുളത്ത് താമസിക്കുന്ന അസം സ്വദേശിനിയായ യുവതിയാണ് അതിക്രമത്തിനും കവർച്ചയ്ക്കും ഇരയായത്. ഡിസംബർ 6 ഞായറാഴ്ച രാത്രി വൈകിയാണ് സംഭവം നടന്നത്. കളമശേരി പോലീസ് ഉടൻ തന്നെ രംഗത്തിറങ്ങി അന്വേഷണം ആരംഭിക്കുകയും നിലവിൽ ആറ് പേരെ കസ്റ്റഡിയിലെടുക്കുകയും ചെയ്തിട്ടുണ്ട്.\n\nറിപ്പോർട്ടുകൾ പ്രകാരം, ഞായറാഴ്ച രാത്രി പത്തരയോടെ സൗത്ത് കളമശേരി പാലത്തിനും സമീപത്തെ റെയിൽവേ ട്രാക്കിനും ഇടയിലാണ് സംഭവങ്ങളുടെ തുടക്കം. യുവതിയുടെ ഭർത്താവും ഒരു കൂട്ടം തൊഴിലാളികളും തമ്മിൽ സാമ്പത്തിക കാര്യങ്ങളെച്ചൊല്ലി ഒരു തർക്കമുണ്ടായിരുന്നു. തർക്കം രൂക്ഷമായതോടെ സംഘത്തിലുണ്ടായിരുന്ന നാലുപേർ യുവതിയെ ആക്രമിക്കുകയും അവരുടെ പണവും സ്വർണാഭരണങ്ങളും കവരുകയുമായിരുന്നു. പരിക്കേറ്റ യുവതി നിലവിൽ കളമശേരി മെഡിക്കൽ കോളേജ് ആശുപത്രിയിൽ ചികിത്സയിലാണ്. ഇവരുടെ ശാരീരിക നില തൃപ്തികരമാണെന്ന് ആശുപത്രി അധികൃതർ അറിയിച്ചു.\n\nകേസിലെ അന്വേഷണം അതിവേഗത്തിലാണ് മുന്നോട്ട് പോകുന്നത്. കസ്റ്റഡിയിലുള്ള ആറ് പേരിൽ നാല് പേർക്കാണ് കുറ്റകൃത്യത്തിൽ നേരിട്ട് പങ്കാളിത്തമുള്ളത് എന്ന് പ്രാഥമിക പോലീസ് അന്വേഷണത്തിൽ കണ്ടെത്തിയിട്ടുണ്ട്. ബാക്കി രണ്ട് പേരുടെ പങ്കിനെക്കുറിച്ച് കൂടുതൽ അന്വേഷണം നടക്കുകയാണ്. അന്വേഷണത്തിന് ശേഷം ഇവരുടെ അറസ്റ്റ് ഔദ്യോഗികമായി രേഖപ്പെടുത്തി കോടതിയിൽ ഹാജരാക്കും.\n\nകളമശേരി മേഖലയിൽ ഇത് ആദ്യത്തെ സംഭവമല്ല. കൃത്യം രണ്ട് മാസം മുമ്പ്, അതായത് ഒക്ടോബർ 2-ന് എടപ്പള്ളിയിലെ ഒരു ലോഡ്ജിൽ മുൻ അധ്യാപികയായ യുവതി അതിക്രമത്തിനിരയായിരുന്നു. അന്ന് ശ്രീരാജ്, ജിത്ത് മാർട്ടിൻ, ശരണ്യ ശശി, സഞ്ജയ് എന്നിവരുൾപ്പെട്ട നാലംഗ സംഘത്തെ പോലീസ് അറസ്റ്റ് ചെയ്തിരുന്നു. ഇത്തരം സംഭവങ്ങൾ ആവർത്തിക്കുന്നത് പ്രദേശത്ത് വലിയ ആശങ്കയ്ക്ക് കാരണമായിട്ടുണ്ട്.\n\nസംഭവത്തിന് പിന്നാലെ സ്ത്രീ സുരക്ഷയുമായി ബന്ധപ്പെട്ട ആവശ്യങ്ങൾ പ്രദേശവാസികൾ വീണ്ടും ശക്തമാക്കിയിട്ടുണ്ട്. രാത്രി സമയങ്ങളിൽ റെയിൽവേ ട്രാക്കുകൾക്കും പാലങ്ങൾക്കും സമീപം പോലീസ് പെട്രോളിംഗ് ശക്തമാക്കുക, സ്ട്രീറ്റ് ലൈറ്റുകൾ ഉറപ്പുവരുത്തുക എന്നിവയാണ് ഉയരുന്ന പ്രധാന ആവശ്യങ്ങൾ.\n\nഇത്തരം ഒറ്റപ്പെട്ട പ്രദേശങ്ങളിൽ രാത്രികാലങ്ങളിലെ സുരക്ഷ കൂടുതൽ ശക്തമാക്കാൻ എന്തൊക്കെ മുൻകരുതലുകളാണ് അധികൃതർ സ്വീകരിക്കേണ്ടത്? നിങ്ങളുടെ കാഴ്ചപ്പാടുകൾ പങ്കുവെക്കൂ.\n\n📲 ദിവസവും ഇതുപോലെയുള്ള വാർത്തകൾ ചുരുങ്ങിയ സമയത്തിൽ ലളിതമായി മനസ്സിലാക്കാൻ കുട്ടേട്ടൻ ഫേസ്ബുക്ക് പേജ് ഫോളോ ചെയ്യൂ.\n\n#Kalamassery #KochiNews #KeralaPolice #KeralaUpdates #SafetyFirst #Kuttettan #MalayalamNews",
  "cover": {
   "tag": "ബ്രേക്കിംഗ്",
-  "top": "ഇന്ത്യൻ വ്യോമസേന",
-  "big": "ചരിത്ര വിജയം",
-  "highlight": "ആദ്യ വനിത!",
-  "teaser": "വിങ് കമാൻഡർ ഖുശ്ബു ഗുപ്തയുടെ നേട്ടം..."
- },
- "suggestions": [
-  {
-   "topic": "കളമശേരി കൂട്ടബലാത്സംഗം: ആറുപേർ കസ്റ്റഡിയിൽ",
-   "context": "വിവാഹിതയായ യുവതിയെ കൂട്ടബലാത്സംഗം ചെയ്ത കേസിൽ കളമശേരിയിൽ ആറുപേർ അറസ്റ്റിൽ.",
-   "where": "Manorama Online"
-  },
-  {
-   "topic": "സൂജിത് ഭക്തനെതിരെ വഞ്ചനാകേസ്; ജിം ഉടമ തട്ടിച്ചത് 50,000 രൂപ",
-   "context": "പ്രമുഖ യൂട്യൂബ് വ്ലോഗർ സുജിത് ഭക്തൻ നൽകിയ പരാതിയിൽ ജിം ഉടമയ്‌ക്കെതിരെ പൊലീസ് കേസെടുത്തു.",
-   "where": "Manorama News"
-  },
-  {
-   "topic": "ബോളിവുഡ് നടി അഞ്ജലി വര്‍മ്മ അറസ്റ്റില്‍",
-   "context": "നടി അഞ്ജലി വര്‍മ്മയില്‍ നിന്ന് നാലു വിദേശ പിസ്റ്റളുകളും വ്യാജ ആധാര്‍ കാര്‍ഡും പിടികൂടി.",
-   "where": "Thejas News"
-  },
-  {
-   "topic": "ഇന്ത്യയുടെ അഞ്ചാം തലമുറ യുദ്ധവിമാനം നിർമ്മിക്കാൻ ഭാരത് ഫോർജ്",
-   "context": "15,000 കോടി രൂപയുടെ പദ്ധതിക്കായി ഭാരത് ഫോർജ് നേതൃത്വത്തിലുള്ള കൺസോർഷ്യം കരാർ നേടി.",
-   "where": "The Times of India"
-  },
-  {
-   "topic": "പ്ലാസ്റ്റിക് രൂപായ് നോട്ടുകൾ എപ്പോൾ?; റിസർവ് ബാങ്ക്",
-   "context": "പ്ലാസ്റ്റിക് കറൻസി നോട്ടുകൾ പുറത്തിറക്കുന്നത് സംബന്ധിച്ച് പുതിയ അപ്‌ഡേറ്റ് നൽകി ആർബിഐ ഗവർണർ.",
-   "where": "Google Trends India"
-  },
-  {
-   "topic": "സാര തെയ്ലുങ്കറിന്റെ ചിത്രങ്ങൾ സോഷ്യൽ മീഡിയയിൽ വൈറൽ",
-   "context": "ഗോൾഡൻ സാരിയിൽ സുഹൃത്തിന്റെ വിവാഹത്തിൽ പങ്കെടുത്ത സാര ടെണ്ടുൽക്കറുടെ ഫോട്ടോകൾ ട്രെൻഡിംഗിൽ.",
-   "where": "Google Trends India"
-  },
-  {
-   "topic": "ഡൽഹിയിൽ 'ഇന്ത്യ ബിയന്നാലെ 2026' കലാമേളയ്ക്ക് തുടക്കം",
-   "context": "സമകാലിക കലകളും ആർക്കിടെക്ചറും പ്രദർശിപ്പിക്കുന്ന ഇന്ത്യ ബിയന്നാലെ 2026 പ്രധാനമന്ത്രി നരേന്ദ്ര മോദി ഉദ്ഘാടനം ചെയ്തു.",
-   "where": "News On AIR"
-  },
-  {
-   "topic": "ഹൈദരാബാദിൽ 'ഇൻവെസ്റ്റ് തെലങ്കാന ഗ്ലോബൽ ഉച്ചകോടി'",
-   "context": "ഉദ്ഘാടന സമ്മേളനത്തിൽ 1.35 ലക്ഷം കോടി രൂപയുടെ നിക്ഷേപ നിർദ്ദേശങ്ങൾ ലഭിച്ചു.",
-   "where": "The Hindu"
-  }
- ]
+  "top": "കൊച്ചിയിൽ വീണ്ടും",
+  "big": "അതിക്രമം!",
+  "highlight": "6 പേർ",
+  "teaser": "കളമശേരിയിൽ അതിക്രമവും കവർച്ചയും..."
+ }
 }
