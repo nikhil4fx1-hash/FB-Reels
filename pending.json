@@ -1,8 +1,8 @@
 {
- "status": "choosing",
- "created": 1796739386.3365247,
- "offset": 141182228,
- "topic": "AICTE സ്കോളർഷിപ്പ്; അപേക്ഷിക്കാൻ അവസാന അവസരം",
+ "status": "waiting_media",
+ "created": 1796741611.9861972,
+ "offset": 141182229,
+ "topic": "തെരുവ് നായ ശല്യം: സുപ്രീം കോടതിയുടെ നിർണ്ണായക ഇടപെടൽ",
  "suggested_at": 1796740324.6426427,
  "seen_topics": [
   "തെക്കൻ ഇന്ത്യയിൽ നിപ വൈറസ് ജാഗ്രത; പുതിയ അലേർട്ടുകൾ",
@@ -66,7 +66,7 @@
   "തെരുവ് നായ ശല്യം: സുപ്രീം കോടതിയുടെ നിർണ്ണായക ഇടപെടൽ",
   "2027 ഏകദിന ലോകകപ്പ്: യോഗ്യതാ മത്സരങ്ങൾ തുടങ്ങുന്നു"
  ],
- "context": "വിദ്യാർത്ഥികൾക്ക് 50,000 രൂപ വരെ ലഭിക്കുന്ന സ്കോളർഷിപ്പിന് ഉടൻ അപേക്ഷിക്കുക.",
+ "context": "മുൻ ഹൈക്കോടതി ജഡ്ജിക്ക് തെരുവ് നായയുടെ ആക്രമണത്തിൽ പരിക്കേറ്റതിന് പിന്നാലെ കോടതി കർശന നടപടികളിലേക്ക്.",
  "handled": [
   141182112,
   141182112,
@@ -76,191 +76,148 @@
   141182227
  ],
  "hook": {
-  "type": "number",
-  "verbal": "അമ്പതിനായിരം രൂപ ലഭിക്കാൻ വിദ്യാർത്ഥികൾക്ക് ലഭിക്കുന്ന അവസാന അവസരം! എഐസിടിഇ സ്കോളർഷിപ്പിന് അപേക്ഷിക്കാൻ ഇനി കുറച്ചു ദിവസങ്ങൾ മാത്രം.",
-  "text": "50,000 രൂപ സ്കോളർഷിപ്പ്!"
+  "type": "result",
+  "verbal": "മുൻ ഹൈക്കോടതി ജഡ്ജിക്ക് പോലും തെരുവ് നായയുടെ ആക്രമണമേറ്റു, ഇപ്പോൾ സുപ്രീം കോടതി കർശന നടപടികളിലേക്ക് നീങ്ങുന്നു",
+  "text": "ജഡ്ജിക്ക് ആക്രമണം: സുപ്രീം കോടതി ഇടപെടുന്നു!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "സ്കോളർഷിപ്പ് കിട്ടാതെ പോകുന്നുണ്ടോ?"
+   "text": "നായകളെ കൊല്ലുന്നത് പരിഹാരമാണെന്ന് നമ്മൾ കരുതുന്നു, പക്ഷേ നിയമം മറ്റൊന്നാണ്"
   },
   {
    "type": "number",
-   "text": "അമ്പതിനായിരം രൂപ ലഭിക്കാൻ അവസാന അവസരം!"
+   "text": "രണ്ടായിരത്തി ഇരുപത്തിമൂന്നിലെ എ ബി സി നിയമങ്ങൾ തെരുവ് നായ പ്രശ്നത്തെ എങ്ങനെ ബാധിക്കുന്നു?"
   },
   {
    "type": "result",
-   "text": "വിദ്യാർത്ഥികൾക്ക് അമ്പതിനായിരം രൂപ!"
+   "text": "മുൻ ഹൈക്കോടതി ജഡ്ജിക്ക് പോലും ആക്രമണമേറ്റു, ഇപ്പോൾ സുപ്രീം കോടതി ഇടപെടുന്നു"
   },
   {
    "type": "question",
-   "text": "എഐസിടിഇ സ്കോളർഷിപ്പ് എങ്ങനെ ലഭിക്കും?"
+   "text": "തെരുവ് നായ ശല്യത്തിന് ശാശ്വത പരിഹാരമില്ലാത്തത് എന്തുകൊണ്ടാണ്?"
   },
   {
    "type": "secret",
-   "text": "സ്കോളർഷിപ്പ് ലഭിക്കാൻ ഈ തീയതി മറക്കരുത്!"
+   "text": "നായകളെ വന്ധ്യംകരിച്ച് അതേ സ്ഥലത്ത് തന്നെ വിടണമെന്നാണ് നിയമം പറയുന്നത്"
   }
  ],
  "style": "slides",
  "scenes": [
   {
-   "narration": "അമ്പതിനായിരം രൂപ ലഭിക്കാൻ വിദ്യാർത്ഥികൾക്ക് ലഭിക്കുന്ന അവസാന അവസരം! എഐസിടിഇ സ്കോളർഷിപ്പിന് അപേക്ഷിക്കാൻ ഇനി കുറച്ചു ദിവസങ്ങൾ മാത്രം.",
-   "keywords": "scholarship money",
-   "image_prompt": "A cinematic close-up of a student's hand holding a scholarship award certificate with a blurred university campus in the background, soft sunlight.",
-   "wiki_title": "Scholarship",
+   "narration": "മുൻ ഹൈക്കോടതി ജഡ്ജിക്ക് പോലും തെരുവ് നായയുടെ ആക്രമണമേറ്റു, ഇപ്പോൾ സുപ്രീം കോടതി കർശന നടപടികളിലേക്ക് നീങ്ങുന്നു.",
+   "keywords": "Supreme Court India",
+   "image_prompt": "A cinematic wide shot of the Supreme Court of India building with a dramatic sky, high contrast, professional photography",
+   "wiki_title": "Supreme Court of India",
    "search_queries": [
-    "student receiving scholarship",
-    "university campus background"
+    "Supreme Court of India building",
+    "India judiciary symbol"
    ],
-   "title": "അവസാന അവസരം!",
+   "title": "പശ്ചാത്തലം",
    "points": [
-    "50,000 രൂപ ലഭിക്കും",
-    "അവസാന തീയതി അടുക്കുന്നു"
+    "മുൻ ജഡ്ജിക്ക് ആക്രമണം",
+    "സുപ്രീം കോടതി ഇടപെടൽ"
    ]
   },
   {
-   "narration": "പ്രഗതി, സക്ഷം, സ്വാന്ത് എന്നിങ്ങനെ മൂന്ന് വിഭാഗങ്ങളിലായാണ് ഈ സഹായം ലഭിക്കുന്നത്. ഓരോ വർഷവും അമ്പതിനായിരം രൂപ വീതം വിദ്യാർത്ഥികൾക്ക് ലഭിക്കും.",
-   "keywords": "three categories",
-   "image_prompt": "Three glowing icons representing different student groups: a girl student, a student with a wheelchair, and a student in a graduation gown, 3D render style.",
+   "narration": "രണ്ടായിരത്തി ഇരുപത്തിമൂന്നിലെ എ ബി സി നിയമങ്ങൾ പ്രകാരമാണ് ഇന്ത്യയിൽ തെരുവ് നായകളെ നിയന്ത്രിക്കുന്നത്.",
+   "keywords": "Law book India",
+   "image_prompt": "A close-up of a legal document with a gavel on a wooden table, soft lighting, professional legal atmosphere",
+   "wiki_title": "Prevention of Cruelty to Animals Act, 1960",
+   "search_queries": [
+    "Indian law gavel",
+    "Legal documents India"
+   ],
+   "title": "നിയമം",
+   "points": [
+    "എ ബി സി നിയമങ്ങൾ",
+    "രണ്ടായിരത്തി ഇരുപത്തിമൂന്ന്"
+   ]
+  },
+  {
+   "narration": "നായകളെ പിടികൂടി വന്ധ്യംകരിച്ച് വാക്സിൻ നൽകി അതേ സ്ഥലത്ത് തന്നെ തിരികെ വിടണമെന്നാണ് ഈ നിയമം പറയുന്നത്.",
+   "keywords": "Veterinary clinic",
+   "image_prompt": "A clean, modern veterinary clinic environment with medical equipment, no animals shown, bright lighting",
    "wiki_title": "",
    "search_queries": [
-    "educational icons 3d",
-    "student diversity illustration"
+    "veterinary clinic interior",
+    "animal vaccination equipment"
    ],
-   "title": "മൂന്ന് വിഭാഗങ്ങൾ",
+   "title": "രീതി",
    "points": [
-    "പ്രഗതി, സക്ഷം, സ്വാന്ത്",
-    "വർഷം 50,000 രൂപ"
+    "വന്ധ്യംകരണം",
+    "വാക്സിനേഷൻ",
+    "അതേ സ്ഥലത്ത് വിടണം"
    ]
   },
   {
-   "narration": "കുടുംബത്തിന്റെ വാർഷിക വരുമാനം എട്ട് ലക്ഷം രൂപയിൽ താഴെയായിരിക്കണം. സാങ്കേതിക കോഴ്സുകൾ ചെയ്യുന്ന വിദ്യാർത്ഥികൾക്കാണ് ഇത് മുൻഗണന.",
-   "keywords": "income limit",
-   "image_prompt": "A professional infographic showing a currency symbol and a downward arrow, indicating an income limit, clean modern design.",
+   "narration": "ഫണ്ടിന്റെ കുറവും മാലിന്യ സംസ്കരണത്തിലെ വീഴ്ചയുമാണ് ഈ നിയമം പലയിടത്തും പരാജയപ്പെടാൻ പ്രധാന കാരണങ്ങൾ.",
+   "keywords": "City garbage",
+   "image_prompt": "A shot of urban waste and garbage piles on a city street corner, realistic, documentary style",
    "wiki_title": "",
    "search_queries": [
-    "income certificate document",
-    "financial growth infographic"
+    "urban waste India",
+    "city garbage piles"
    ],
-   "title": "യോഗ്യതകൾ",
+   "title": "കാരണങ്ങൾ",
    "points": [
-    "വരുമാനം 8 ലക്ഷത്തിന് താഴെ",
-    "സാങ്കേതിക കോഴ്സുകൾക്ക് മുൻഗണന"
+    "ഫണ്ടിന്റെ കുറവ്",
+    "മാലിന്യ പ്രശ്നങ്ങൾ"
    ]
   },
   {
-   "narration": "പെൺകുട്ടികൾക്കായി പ്രഗതിയും, ഭിന്നശേഷിക്കാർക്കായി സക്ഷവും, അനാഥർക്കായി സ്വാന്ത് സ്കോളർഷിപ്പും ലഭ്യമാണ്.",
-   "keywords": "student categories",
-   "image_prompt": "A collage of diverse students: a girl studying engineering, a student using a wheelchair in a classroom, and a student looking hopeful, warm lighting.",
+   "narration": "മനുഷ്യന്റെ ജീവിക്കാനുള്ള അവകാശവും മൃഗങ്ങളുടെ അവകാശവും തമ്മിലുള്ള വലിയൊരു നിയമപോരാട്ടമാണിപ്പോൾ കോടതിയിൽ നടക്കുന്നത്.",
+   "keywords": "Justice scales",
+   "image_prompt": "A symbolic image of the scales of justice balancing a human silhouette and a dog silhouette, conceptual art",
+   "wiki_title": "Right to Life",
+   "search_queries": [
+    "scales of justice symbol",
+    "human rights vs animal rights concept"
+   ],
+   "title": "പോരാട്ടം",
+   "points": [
+    "ജീവിക്കാനുള്ള അവകാശം",
+    "മൃഗങ്ങളുടെ അവകാശം"
+   ]
+  },
+  {
+   "narration": "ആക്രമണകാരികളായ നായകളെ പ്രത്യേകം തിരിച്ചറിഞ്ഞ് മാറ്റുന്നതിനുള്ള മാർഗ്ഗനിർദ്ദേശങ്ങൾ സുപ്രീം കോടതി ഉടൻ പുറപ്പെടുവിക്കും.",
+   "keywords": "Court order",
+   "image_prompt": "A judge's gavel hitting the sound block with a focused shot, cinematic lighting, high detail",
    "wiki_title": "",
    "search_queries": [
-    "female engineering student",
-    "student with disability studying"
+    "judge gavel strike",
+    "courtroom decision"
    ],
-   "title": "ആർക്കൊക്കെ ലഭിക്കും?",
+   "title": "ഇനി എന്ത്?",
    "points": [
-    "പെൺകുട്ടികൾക്ക് പ്രഗതി",
-    "ഭിന്നശേഷിക്കാർക്ക് സക്ഷം",
-    "അനാഥർക്ക് സ്വാന്ത്"
+    "പുതിയ മാർഗ്ഗനിർദ്ദേശങ്ങൾ",
+    "ആക്രമണകാരികളെ മാറ്റും"
    ]
   },
   {
-   "narration": "നാഷണൽ സ്കോളർഷിപ്പ് പോർട്ടൽ വഴി അപേക്ഷിക്കാം. ഡിസംബർ മുപ്പത്തിയൊന്ന് ആണ് അവസാന തീയതി.",
-   "keywords": "deadline date",
-   "image_prompt": "A digital calendar showing the month of December with the 31st circled in red, high-tech interface style.",
-   "wiki_title": "National Scholarship Portal",
-   "search_queries": [
-    "digital calendar december",
-    "online application portal"
-   ],
-   "title": "അപേക്ഷിക്കേണ്ട വിധം",
-   "points": [
-    "NSP പോർട്ടൽ വഴി",
-    "അവസാനം: ഡിസംബർ 31"
-   ]
-  },
-  {
-   "narration": "അപേക്ഷിക്കുന്നതിന് മുൻപ് ഓടിആർ നമ്പർ നിർബന്ധമാണ്. അർഹതയുള്ളവർ ഈ അവസരം പാഴാക്കരുത്.",
-   "keywords": "important step",
-   "image_prompt": "A close-up of a finger tapping a 'Submit' button on a smartphone screen, glowing blue light.",
+   "narration": "ദിവസവും ഇതുപോലെ സങ്കീർണ്ണമായ വാർത്തകൾ അറുപത് സെക്കൻഡിൽ ലളിതമായി മനസ്സിലാക്കാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.",
+   "keywords": "Follow button",
+   "image_prompt": "A friendly 3D illustration of a social media follow button with a notification bell, bright colors",
    "wiki_title": "",
    "search_queries": [
-    "smartphone online application",
-    "digital identity concept"
+    "social media follow icon",
+    "notification bell 3d"
    ],
-   "title": "ശ്രദ്ധിക്കുക!",
-   "points": [
-    "OTR നമ്പർ നിർബന്ധം",
-    "അവസരം പാഴാക്കരുത്"
-   ]
-  },
-  {
-   "narration": "ദിവസവും ഇതുപോലെ ഇൻഫർമേറ്റീവ് വീഡിയോകൾ കാണാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.",
-   "keywords": "follow us",
-   "image_prompt": "A friendly and modern social media profile icon animation, clean background.",
-   "wiki_title": "",
-   "search_queries": [
-    "follow button animation",
-    "social media growth"
-   ],
-   "title": "ഫോളോ ചെയ്യൂ",
+   "title": "കുട്ടേട്ടൻ",
    "points": [
     "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
-    "ദിവസവും 60 സെക്കൻഡ് വിവരങ്ങൾ"
+    "ദിവസവും 60 സെക്കൻഡ് വിശദീകരണം"
    ]
   }
  ],
- "caption": "50,000 രൂപ സ്കോളർഷിപ്പ്! അപേക്ഷിക്കാൻ അവസാന അവസരം 🎓\n\nവിദ്യാർത്ഥികൾക്കായി എഐസിടിഇ (AICTE) നൽകുന്ന സ്കോളർഷിപ്പുകൾക്ക് അപേക്ഷിക്കാൻ ഇനി ഏതാനും ദിവസങ്ങൾ കൂടി മാത്രം. പ്രഗതി, സക്ഷം, സ്വാന്ത് എന്നീ മൂന്ന് പ്രധാന സ്കീമുകളിലൂടെയാണ് ഈ സഹായം ലഭ്യമാകുന്നത്. ഓരോ വർഷവും അമ്പതിനായിരം രൂപ വീതം വിദ്യാർത്ഥികൾക്ക് ലഭിക്കും.\n\nപെൺകുട്ടികളുടെ സാങ്കേതിക വിദ്യാഭ്യാസത്തെ പ്രോത്സാഹിപ്പിക്കാനാണ് പ്രഗതി സ്കോളർഷിപ്പ്. ഭിന്നശേഷിയുള്ള വിദ്യാർത്ഥികൾക്കായി സക്ഷം സ്കോളർഷിപ്പും, അനാഥർക്കും മറ്റ് ദുരിതബാധിതർക്കും സ്വാന്ത് സ്കോളർഷിപ്പും നൽകുന്നു. കുടുംബത്തിന്റെ വാർഷിക വരുമാനം എട്ട് ലക്ഷം രൂപയിൽ താഴെയായിരിക്കണം എന്നതാണ് പ്രധാന നിബന്ധന.\n\nനാഷണൽ സ്കോളർഷിപ്പ് പോർട്ടൽ (NSP) വഴി മാത്രമേ അപേക്ഷകൾ സ്വീകരിക്കുകയുള്ളൂ. അപേക്ഷിക്കുന്നതിന് മുൻപ് വിദ്യാർത്ഥികൾ നിർബന്ധമായും 14 അക്ക ഓടിആർ (OTR) നമ്പർ സ്വന്തമാക്കേണ്ടതുണ്ട്. അപേക്ഷകൾ ഓൺലൈനായി സമർപ്പിക്കേണ്ട അവസാന തീയതി ഡിസംബർ മുപ്പത്തിയൊന്ന് ആണ്.\n\nമുൻപ് ഇത്തരം സ്കോളർഷിപ്പുകൾക്കായി അപേക്ഷിച്ചവർ തങ്ങളുടെ അപേക്ഷയുടെ സ്റ്റാറ്റസ് പോർട്ടൽ വഴി പരിശോധിക്കേണ്ടതാണ്. അർഹതയുള്ള വിദ്യാർത്ഥികൾ ഈ അവസരം ഉപയോഗപ്പെടുത്തി സാമ്പത്തിക ബുദ്ധിമുട്ടുകൾ ഇല്ലാതെ പഠനം തുടരാൻ ശ്രമിക്കണം.\n\nഈ സ്കോളർഷിപ്പിനെക്കുറിച്ച് കൂടുതൽ അറിയണമെന്നുണ്ടോ? അല്ലെങ്കിൽ ഇതിനെക്കുറിച്ച് എന്തെങ്കിലും സംശയങ്ങൾ ഉണ്ടോ? താഴെ കമന്റ് ചെയ്യൂ.\n\n📲 ദിവസവും ഇതുപോലെ 60 സെക്കൻഡിൽ വിവരങ്ങൾ അറിയാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.\n\n#AICTE #Scholarship #StudentNews #PragatiScholarship #SakshamScholarship #SwanathScholarship #KeralaStudents #EducationNews #Kutettan\n\nഉറവിടം: AICTE Official Website, National Scholarship Portal (NSP), Buddy4Study",
+ "caption": "മുൻ ഹൈക്കോടതി ജഡ്ജിക്ക് ആക്രമണം: തെരുവ് നായ ശല്യത്തിൽ സുപ്രീം കോടതി ഇടപെടുന്നു! 🐕\n\nമുൻ ഹൈക്കോടതി ജഡ്ജിക്ക് തെരുവ് നായയുടെ ആക്രമണത്തിൽ പരിക്കേറ്റ സംഭവത്തിന് പിന്നാലെ, തെരുവ് നായ ശല്യത്തെക്കുറിച്ച് സുപ്രീം കോടതി കർശനമായ ഇടപെടലുകൾ നടത്തിവരികയാണ്. സാധാരണക്കാർ മുതൽ ഉന്നത വ്യക്തികൾ വരെ ആക്രമിക്കപ്പെടുന്ന സാഹചര്യം നിലവിലുള്ള നിയമങ്ങളുടെ ഫലപ്രാപ്തിയെ ചോദ്യം ചെയ്യുന്നു.\n\nരണ്ടായിരത്തി ഇരുപത്തിമൂന്നിലെ എ ബി സി നിയമങ്ങൾ പ്രകാരമാണ് ഇന്ത്യയിൽ തെരുവ് നായകളെ നിയന്ത്രിക്കുന്നത്. നായകളെ പിടികൂടി വന്ധ്യംകരിക്കുകയും വാക്സിൻ നൽകുകയും ചെയ്ത ശേഷം അവയെ അതേ സ്ഥലത്ത് തന്നെ തിരികെ വിടണമെന്നാണ് നിയമം. എന്നാൽ തദ്ദേശ സ്വയംഭരണ സ്ഥാപനങ്ങളുടെ ഫണ്ടിന്റെ കുറവും അടിസ്ഥാന സൗകര്യങ്ങളുടെ അഭാവവും ഈ നിയമം പലയിടത്തും പരാജയപ്പെടാൻ കാരണമാകുന്നു. കൂടാതെ, തെരുവുകളിലെ മാലിന്യ സംസ്കരണത്തിലെ വീഴ്ച നായകൾക്ക് ഭക്ഷണലഭ്യത വർദ്ധിപ്പിക്കുകയും ജനവാസ മേഖലകളിൽ ഇവയുടെ എണ്ണം കൂടാൻ ഇടയാക്കുകയും ചെയ്യുന്നു.\n\nമനുഷ്യന്റെ ജീവിക്കാനുള്ള അവകാശവും മൃഗങ്ങളുടെ അവകാശവും തമ്മിലുള്ള വലിയൊരു നിയമപോരാട്ടമാണ് ഇപ്പോൾ കോടതിയിൽ നടക്കുന്നത്. നായകളെ കൊല്ലുന്നത് പരിഹാരമല്ലെന്നും വന്ധ്യംകരണമാണ് ഏക മാർഗ്ഗമെന്നും മൃഗസ്നേഹികൾ വാദിക്കുമ്പോൾ, സുരക്ഷാ പ്രശ്നങ്ങൾ മുൻനിർത്തി കർശന നടപടികൾ വേണമെന്ന് പൊതുജനം ആവശ്യപ്പെടുന്നു.\n\nആക്രമണകാരികളായ നായകളെ പ്രത്യേകം തിരിച്ചറിഞ്ഞ് മാറ്റുന്നതിനുള്ള വ്യക്തമായ മാർഗ്ഗനിർദ്ദേശങ്ങൾ സുപ്രീം കോടതി ഉടൻ പുറപ്പെടുവിക്കും. തദ്ദേശ സ്ഥാപനങ്ങളുടെ ഉത്തരവാദിത്തം കോടതി കർശനമായി പരിശോധിക്കുന്നതോടെ തെരുവ് നായ ശല്യത്തിന് ശാശ്വത പരിഹാരം ഉണ്ടാകുമെന്നാണ് പ്രതീക്ഷിക്കുന്നത്.\n\nമൃഗങ്ങളുടെ അവകാശമാണോ അതോ മനുഷ്യന്റെ സുരക്ഷയാണോ മുൻഗണന നൽകേണ്ടത്? നിങ്ങളുടെ അഭിപ്രായം എന്താണ്?\n\n📲 ദിവസവും സങ്കീർണ്ണമായ വാർത്തകൾ അറുപത് സെക്കൻഡിൽ ലളിതമായി മനസ്സിലാക്കാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.\n\n#StreetDogMenace #SupremeCourt #KeralaNews #ABC Rules #AnimalRights #PublicSafety #Kuttettan #LegalNews\n\nഉറവിടം: Supreme Court of India Case Records, Animal Birth Control (ABC) Rules 2023, Regional News Reports",
  "cover": {
   "tag": "ബ്രേക്കിംഗ്",
-  "top": "AICTE സ്കോളർഷിപ്പ്",
-  "big": "50,000 രൂപ!",
-  "highlight": "അവസാന അവസരം",
-  "teaser": "ഉടൻ അപേക്ഷിക്കൂ...",
-  "art_prompt": "A dramatic, cinematic background of a library with golden dust particles floating in the air, sunlight streaming through tall windows, no people, no text."
- },
- "image_mode": "ai",
- "suggestions": [
-  {
-   "topic": "അഖിലേഷ് യാദവിന്റെ അയോധ്യ സന്ദർശനം; പ്രതിഷേധം ശക്തം",
-   "context": "യുപി നിയമസഭാ തിരഞ്ഞെടുപ്പിന് മുന്നോടിയായി അഖിലേഷ് യാദവ് അയോധ്യയിലെത്തിയതിൽ ബിജെപി പ്രവർത്തകർ പ്രതിഷേധിക്കുന്നു.",
-   "where": "News, X"
-  },
-  {
-   "topic": "സ്കോച്ച് വിസ്കിയെ ചൊല്ലി ഇന്ത്യയും ബ്രിട്ടനും തർക്കത്തിൽ",
-   "context": "സ്വതന്ത്ര വ്യാപാര കരാറിനിടെ സ്കോച്ച് വിസ്കിയുടെ നികുതിയും ഗുണനിലവാരവും സംബന്ധിച്ച തർക്കം മുറുകുന്നു.",
-   "where": "Google Trends, News"
-  },
-  {
-   "topic": "സയ്യിദ് മുഷ്താഖ് അലി ട്രോഫി: ബറോഡയ്ക്ക് മൂന്നാം കിരീടം",
-   "context": "ഫൈനലിൽ മികച്ച പ്രകടനം കാഴ്ചവെച്ച് ബറോഡ സയ്യിദ് മുഷ്താഖ് അലി ട്രോഫിയിൽ റെക്കോർഡ് വിജയം സ്വന്തമാക്കി.",
-   "where": "Google Trends, X"
-  },
-  {
-   "topic": "ലോൺ എടുക്കുന്നവർക്ക് ആശ്വാസം; പുതിയ നിബന്ധനയുമായി ആർ.ബി.ഐ",
-   "context": "ബാങ്കുകളുടെയും ധനകാര്യ സ്ഥാപനങ്ങളുടെയും പലിശ നിരക്കുകളിൽ സുതാര്യത ഉറപ്പാക്കാൻ ആർ.ബി.ഐ പുതിയ നിർദ്ദേശം നൽകി.",
-   "where": "Google Trends, News"
-  },
-  {
-   "topic": "ലോകത്തെ മികച്ച ആശുപത്രികൾ; ആദ്യ നൂറിൽ ഇന്ത്യൻ ആശുപത്രികളില്ല",
-   "context": "ആഗോള തലത്തിലെ മികച്ച നൂറ് ആശുപത്രികളുടെ പട്ടിക പുറത്തിറങ്ങിയപ്പോൾ ഇന്ത്യയിലെ ഒരു ആശുപത്രി പോലും ഇടംപിടിച്ചില്ല.",
-   "where": "Mathrubhumi, News"
-  },
-  {
-   "topic": "അമ്മയുടെ അക്കൗണ്ടിൽ നിന്ന് 80 ലക്ഷം തട്ടിയ മകൾ പിടിയിൽ",
-   "context": "അമ്മയുടെ പണം തട്ടി കാമുകനൊപ്പം മുങ്ങിയ 20-കാരിയെയും സംഘത്തെയും പോലീസ് പിടികൂടി.",
-   "where": "News, Social Media"
-  },
-  {
-   "topic": "തെരുവ് നായ ശല്യം: സുപ്രീം കോടതിയുടെ നിർണ്ണായക ഇടപെടൽ",
-   "context": "മുൻ ഹൈക്കോടതി ജഡ്ജിക്ക് തെരുവ് നായയുടെ ആക്രമണത്തിൽ പരിക്കേറ്റതിന് പിന്നാലെ കോടതി കർശന നടപടികളിലേക്ക്.",
-   "where": "Live Law, News"
-  },
-  {
-   "topic": "2027 ഏകദിന ലോകകപ്പ്: യോഗ്യതാ മത്സരങ്ങൾ തുടങ്ങുന്നു",
-   "context": "2027 ലോകകപ്പിനുള്ള എട്ട് ടീമുകളെ കണ്ടെത്താനുള്ള യോഗ്യതാ റൗണ്ട് മത്സരങ്ങളുടെ ഫോർമാറ്റ് ഐ.സി.സി പ്രഖ്യാപിച്ചു.",
-   "where": "Google Trends, News"
-  }
- ]
+  "top": "തെരുവ് നായ ശല്യം",
+  "big": "സുപ്രീം കോടതി",
+  "highlight": "നിർണ്ണായക ഇടപെടൽ",
+  "teaser": "ജഡ്ജിക്ക് ആക്രമണമേറ്റു...",
+  "art_prompt": "A dramatic cinematic illustration of a judge's gavel resting on a legal book, with a blurred silhouette of a street dog in the background, moody lighting, high contrast, no text"
+ }
 }
