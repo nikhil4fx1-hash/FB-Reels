@@ -59,6 +59,7 @@ SARVAM_SPEAKER = os.environ.get("SARVAM_SPEAKER") or "anushka"
 SARVAM_MODEL = os.environ.get("SARVAM_MODEL") or "bulbul:v2"
 GEMINI_TTS_MODEL = os.environ.get("GEMINI_TTS_MODEL") or "gemini-2.5-flash-preview-tts"
 GEMINI_TTS_VOICE = os.environ.get("GEMINI_TTS_VOICE") or "Kore"
+GEMINI_TTS_STYLE = (os.environ.get("GEMINI_TTS_STYLE") or "").strip()
 FB_API = "https://graph.facebook.com/v18.0"
 UA = {"User-Agent": "Mozilla/5.0"}
 COMMONS_UA = {"User-Agent": "ReelsBot/1.0 (personal project)"}
@@ -833,7 +834,7 @@ def get_scene_visual(i, scene):
 
 
 # ======================================================================
-# Voice (ElevenLabs first, edge-tts fallback; one voice for the whole reel)
+# Voice (Sarvam / Gemini / ElevenLabs / edge-tts; one voice for the whole reel)
 # ======================================================================
 def eleven_tts(text, filename):
     payload = {"text": text, "model_id": ELEVENLABS_MODEL}
@@ -886,7 +887,22 @@ def gemini_tts(text, filename):
         return False
     url = (f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_TTS_MODEL}:generateContent"
            f"?key={GEMINI_API_KEY}")
-    payload = {"contents": [{"parts": [{"text": "Say in a warm, energetic news-presenter voice: " + text}]}],
+    if "3.8" in GEMINI_TTS_MODEL:
+        req_part = {"text": text}
+        if GEMINI_TTS_STYLE:
+            req_part["speech_metadata"] = {"speaker": GEMINI_TTS_VOICE, "style": GEMINI_TTS_STYLE}
+    else:
+        style_prompts = {
+            "promote": "Say in an enthusiastic, persuasive promotional voice: ",
+        }
+        prefix = style_prompts.get(
+            GEMINI_TTS_STYLE.lower(),
+            f"Say in a {GEMINI_TTS_STYLE} style: " if GEMINI_TTS_STYLE
+            else "Say in a warm, energetic news-presenter voice: ",
+        )
+        req_part = {"text": prefix + text}
+
+    payload = {"contents": [{"parts": [req_part]}],
                "generationConfig": {"responseModalities": ["AUDIO"],
                                     "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": GEMINI_TTS_VOICE}}}}}
     try:
@@ -1320,6 +1336,8 @@ def build_slide_clip(scene, idx, duration, t_start, total_dur, lead=0.0, bg_path
             m = int(c["total"] * min(1.0, max(0.0, (tk - 0.15) / type_time[k])))
             d = ImageDraw.Draw(img)
             shown = m
+            last_line_end = x0 + 60
+            last_li = 0
             for li, (cl, line) in enumerate(zip(c["clusters"], c["lines"])):
                 part = "".join(cl[:shown]) if shown > 0 else ""
                 shown = max(0, shown - len(cl))
@@ -1650,9 +1668,10 @@ def upload_to_facebook(video_path, caption):
         print("🎉 റീൽസ് വിജയകരമായി പോസ്റ്റ് ചെയ്തു!")
         if LAST_COVER["path"]:
             try:        # best effort: Facebook may ignore this for Reels
-                r = requests.post(f"{FB_API}/{video_id}/thumbnails",
-                                  data={"is_preferred": "true", "access_token": FB_PAGE_ACCESS_TOKEN},
-                                  files={"source": open(LAST_COVER["path"], "rb")}, timeout=90)
+                with open(LAST_COVER["path"], "rb") as thumb_f:
+                    r = requests.post(f"{FB_API}/{video_id}/thumbnails",
+                                      data={"is_preferred": "true", "access_token": FB_PAGE_ACCESS_TOKEN},
+                                      files={"source": thumb_f}, timeout=90)
                 print(f"   thumbnail: {r.status_code} {r.text[:120]}")
             except Exception as e:
                 print(f"   thumbnail: {e}")
@@ -1661,7 +1680,6 @@ def upload_to_facebook(video_path, caption):
     return False
 
 
-# ======================================================================
 # ======================================================================
 # Keyword mode: you send search keywords, the bot finds the pictures
 # ======================================================================
@@ -2252,6 +2270,9 @@ def tg_post_files(method, data, files):
         return False
 
 
+PREVIEW_IDS = {"ids": []}
+
+
 async def preview():
     """Triggered by 'pick': finds AI-checked candidate pictures for every scene and sends them to you."""
     state = load_state()
@@ -2307,9 +2328,6 @@ async def preview():
                      " — നിങ്ങളുടെ ഫോട്ടോ അയക്കൂ (caption-ൽ സീൻ നമ്പർ).")
     lines.append("കീവേഡ് മാറ്റിയാൽ  pick  വീണ്ടും അയക്കൂ.")
     tg_send("\n".join(lines))
-
-
-PREVIEW_IDS = {"ids": []}
 
 
 async def plan():
