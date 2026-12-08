@@ -542,20 +542,25 @@ def try_huggingface(prompt, filename):
 
 def try_gemini_image(prompt, filename):
     if not GEMINI_API_KEY:
+        print("      Gemini image: GEMINI_API_KEY missing")
         return False
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{os.environ.get('GEMINI_IMAGE_MODEL') or 'gemini-2.5-flash-image'}:generateContent?key={GEMINI_API_KEY}"
+    model = os.environ.get('GEMINI_IMAGE_MODEL') or 'gemini-2.5-flash-image'
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={GEMINI_API_KEY}"
     payload = {"contents": [{"parts": [{"text": f"{prompt}. Vertical 9:16 composition."}]}],
                "generationConfig": {"responseModalities": ["IMAGE"]}}
     try:
-        data = requests.post(url, json=payload, timeout=90).json()
+        r = requests.post(url, json=payload, timeout=90)
+        data = r.json()
         for c in data.get("candidates", []):
             for p in c.get("content", {}).get("parts", []):
                 inline = p.get("inlineData") or p.get("inline_data")
                 if inline and inline.get("data"):
                     save_fitted(base64.b64decode(inline["data"]), filename)
                     return True
-    except Exception:
-        pass
+        err = data.get("error", {}).get("message", str(data)[:200]) if isinstance(data, dict) else str(data)[:200]
+        print(f"      Gemini image {r.status_code} ({model}): {str(err)[:160]}")
+    except Exception as e:
+        print(f"      Gemini image error: {str(e)[:160]}")
     return False
 
 
@@ -816,9 +821,8 @@ def get_scene_visual(i, scene):
             return done("LoremFlickr")
 
     # ---- AI images ----
-    for name, fn in (("Pollinations", try_pollinations),
-                     ("HuggingFace", try_huggingface),
-                     ("Gemini", try_gemini_image)):
+    for name, fn in (("Gemini", try_gemini_image),
+                     ("Pollinations", try_pollinations)):
         print(f"   -> {name}...")
         if fn(prompt, ipath):
             return done(name)
