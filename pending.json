@@ -1,7 +1,7 @@
 {
- "status": "waiting_media",
+ "status": "posted",
  "created": 1796748213.4534345,
- "offset": 141182231,
+ "offset": 141182232,
  "topic": "ബലാത്സംഗത്തിലൂടെ ജനിച്ച കുട്ടികൾക്കും നഷ്ടപരിഹാരം നൽകണമെന്ന് സുപ്രീം കോടതി",
  "suggested_at": 1796747570.1483328,
  "seen_topics": [
@@ -74,7 +74,8 @@
   141182134,
   141182147,
   141182227,
-  141182229
+  141182229,
+  141182231
  ],
  "hook": {
   "type": "result",
@@ -204,5 +205,6 @@
   "highlight": "കുട്ടികൾക്കും പണം!",
   "teaser": "ഇരകളായി അംഗീകരിച്ചു...",
   "art_prompt": "A cinematic, text-free background showing a golden scale of justice balanced perfectly on a polished mahogany table, dramatic lighting with deep shadows and a soft glow"
- }
+ },
+ "image_mode": "ai"
 }
