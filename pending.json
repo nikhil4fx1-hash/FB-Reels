@@ -1,8 +1,8 @@
 {
- "status": "choosing",
- "created": 1796741611.9861972,
- "offset": 141182230,
- "topic": "തെരുവ് നായ ശല്യം: സുപ്രീം കോടതിയുടെ നിർണ്ണായക ഇടപെടൽ",
+ "status": "waiting_media",
+ "created": 1796748213.4534345,
+ "offset": 141182231,
+ "topic": "ബലാത്സംഗത്തിലൂടെ ജനിച്ച കുട്ടികൾക്കും നഷ്ടപരിഹാരം നൽകണമെന്ന് സുപ്രീം കോടതി",
  "suggested_at": 1796747570.1483328,
  "seen_topics": [
   "ചന്ദ്രനിൽ ഖനനം തുടങ്ങാൻ യുഎസ്; ലക്ഷ്യം 30,000 കോടി ഡോളർ",
@@ -66,7 +66,7 @@
   "എയി‌എഫ്‌സി ചാമ്പ്യൻസ് ലീഗ് ടൂ: ഈസ്റ്റ് ബംഗാളിന്റെ നിർണ്ണായക പോരാട്ടം",
   "ട്രംപ്-നെതന്യാഹു ചർച്ചകൾ; മിഡിൽ ഈസ്റ്റിൽ യുദ്ധം വീണ്ടും തുടങ്ങുമോ?"
  ],
- "context": "മുൻ ഹൈക്കോടതി ജഡ്ജിക്ക് തെരുവ് നായയുടെ ആക്രമണത്തിൽ പരിക്കേറ്റതിന് പിന്നാലെ കോടതി കർശന നടപടികളിലേക്ക്.",
+ "context": "ബലാത്സംഗത്തിലൂടെ ജനിക്കുന്ന കുട്ടികളും ഇരകളാണെന്നും അവർക്ക് നഷ്ടപരിഹാരം ഉറപ്പാക്കണമെന്നും സുപ്രീം കോടതി ഉത്തരവ്",
  "handled": [
   141182112,
   141182112,
@@ -78,190 +78,131 @@
  ],
  "hook": {
   "type": "result",
-  "verbal": "മുൻ ഹൈക്കോടതി ജഡ്ജിക്ക് പോലും തെരുവ് നായയുടെ ആക്രമണമേറ്റു, ഇപ്പോൾ സുപ്രീം കോടതി കർശന നടപടികളിലേക്ക് നീങ്ങുന്നു",
-  "text": "ജഡ്ജിക്ക് ആക്രമണം: സുപ്രീം കോടതി ഇടപെടുന്നു!"
+  "verbal": "ബലാത്സംഗത്തിലൂടെ ജനിച്ച കുട്ടികളും ഇരകളാണെന്നും അവർക്ക് നഷ്ടപരിഹാരം നൽകണമെന്നും സുപ്രീം കോടതി ഉത്തരവിട്ടു.",
+  "text": "കുട്ടികൾക്കും നഷ്ടപരിഹാരം!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "നായകളെ കൊല്ലുന്നത് പരിഹാരമാണെന്ന് നമ്മൾ കരുതുന്നു, പക്ഷേ നിയമം മറ്റൊന്നാണ്"
+   "text": "ബലാത്സംഗക്കേസുകളിൽ അമ്മമാർക്ക് മാത്രമാണ് നഷ്ടപരിഹാരമെന്ന് നിങ്ങൾ കരുതുന്നുണ്ടോ?"
   },
   {
    "type": "number",
-   "text": "രണ്ടായിരത്തി ഇരുപത്തിമൂന്നിലെ എ ബി സി നിയമങ്ങൾ തെരുവ് നായ പ്രശ്നത്തെ എങ്ങനെ ബാധിക്കുന്നു?"
+   "text": "അനുച്ഛേദം ഇരുപത്തിയൊന്ന്; കുട്ടികളുടെ അവകാശങ്ങൾ ഉറപ്പാക്കി സുപ്രീം കോടതി"
   },
   {
    "type": "result",
-   "text": "മുൻ ഹൈക്കോടതി ജഡ്ജിക്ക് പോലും ആക്രമണമേറ്റു, ഇപ്പോൾ സുപ്രീം കോടതി ഇടപെടുന്നു"
+   "text": "ബലാത്സംഗത്തിലൂടെ ജനിച്ച കുട്ടികളും ഇരകളാണ്; അവർക്കും നഷ്ടപരിഹാരം നൽകണമെന്ന് സുപ്രീം കോടതി"
   },
   {
    "type": "question",
-   "text": "തെരുവ് നായ ശല്യത്തിന് ശാശ്വത പരിഹാരമില്ലാത്തത് എന്തുകൊണ്ടാണ്?"
+   "text": "കുറ്റകൃത്യത്തിലൂടെ ജനിച്ച കുട്ടികൾക്ക് നഷ്ടപരിഹാരത്തിന് അവകാശമുണ്ടോ?"
   },
   {
    "type": "secret",
-   "text": "നായകളെ വന്ധ്യംകരിച്ച് അതേ സ്ഥലത്ത് തന്നെ വിടണമെന്നാണ് നിയമം പറയുന്നത്"
+   "text": "കുട്ടികളുടെ അവകാശങ്ങളിൽ സുപ്രീം കോടതി വരുത്തിയ നിർണ്ണായക മാറ്റം ഇതാണ്"
   }
  ],
  "style": "slides",
  "scenes": [
   {
-   "narration": "മുൻ ഹൈക്കോടതി ജഡ്ജിക്ക് പോലും തെരുവ് നായയുടെ ആക്രമണമേറ്റു, ഇപ്പോൾ സുപ്രീം കോടതി കർശന നടപടികളിലേക്ക് നീങ്ങുന്നു.",
+   "narration": "ബലാത്സംഗത്തിലൂടെ ജനിച്ച കുട്ടികളും ഇരകളാണെന്നും അവർക്ക് നഷ്ടപരിഹാരം നൽകണമെന്നും സുപ്രീം കോടതി ഉത്തരവിട്ടു.",
    "keywords": "Supreme Court India",
-   "image_prompt": "A cinematic wide shot of the Supreme Court of India building with a dramatic sky, high contrast, professional photography",
+   "image_prompt": "A wide cinematic shot of the Supreme Court of India building with a clear blue sky, dignified and authoritative atmosphere",
    "wiki_title": "Supreme Court of India",
    "search_queries": [
     "Supreme Court of India building",
-    "India judiciary symbol"
+    "Indian Judiciary symbol"
+   ],
+   "title": "വലിയ തീരുമാനം",
+   "points": [
+    "കുട്ടികളും ഇരകളാണ്",
+    "നഷ്ടപരിഹാരം ഉറപ്പാക്കണം"
+   ]
+  },
+  {
+   "narration": "ഭരണഘടനയിലെ ഇരുപത്തിയൊന്നാം അനുച്ഛേദപ്രകാരം അന്തസ്സോടെ ജീവിക്കാനുള്ള അവകാശം ഈ കുട്ടികൾക്കും ഉണ്ടെന്ന് കോടതി നിരീക്ഷിച്ചു.",
+   "keywords": "Constitution of India",
+   "image_prompt": "A close up of the Preamble of the Constitution of India, gold embossed letters on parchment paper",
+   "wiki_title": "Constitution of India",
+   "search_queries": [
+    "Constitution of India book",
+    "Article 21 India"
+   ],
+   "title": "അടിസ്ഥാനം",
+   "points": [
+    "അനുച്ഛേദം ഇരുപത്തിയൊന്ന്",
+    "അന്തസ്സോടെ ജീവിക്കാൻ അവകാശം"
+   ]
+  },
+  {
+   "narration": "വിക്ടിം കോമ്പൻസേഷൻ സ്കീം വഴി ഡിസ്ട്രിക്റ്റ് ലീഗൽ സർവീസസ് അതോറിറ്റിയാണ് ഈ തുക ലഭ്യമാക്കേണ്ടത്.",
+   "keywords": "Legal Services Authority",
+   "image_prompt": "A professional office setting with a legal scale of justice on a wooden desk, soft lighting",
+   "wiki_title": "National Legal Services Authority",
+   "search_queries": [
+    "District Legal Services Authority office",
+    "Legal aid India"
+   ],
+   "title": "എങ്ങനെ ലഭിക്കും?",
+   "points": [
+    "വിക്ടിം കോമ്പൻസേഷൻ സ്കീം",
+    "ഡി.എൽ.എസ്.എ വഴി വിതരണം"
+   ]
+  },
+  {
+   "narration": "മുൻപ് അമ്മമാർക്ക് മാത്രമായിരുന്നു മുൻഗണന. എന്നാൽ കുട്ടികൾ നേരിടുന്ന സാമൂഹികമായ മാറ്റിനിർത്തലും ദാരിദ്ര്യവും പരിഗണിച്ചാണ് ഈ മാറ്റം.",
+   "keywords": "Social Stigma",
+   "image_prompt": "A symbolic image of a small child's hand holding an adult's hand, soft focus, emotional and hopeful lighting",
+   "wiki_title": "",
+   "search_queries": [
+    "Child and mother silhouette",
+    "Social support concept"
    ],
    "title": "പശ്ചാത്തലം",
    "points": [
-    "മുൻ ജഡ്ജിക്ക് ആക്രമണം",
-    "സുപ്രീം കോടതി ഇടപെടൽ"
+    "മുൻപ് അമ്മമാർക്ക് മാത്രം",
+    "സാമൂഹിക മാറ്റിനിർത്തൽ പരിഗണിച്ചു"
    ]
   },
   {
-   "narration": "രണ്ടായിരത്തി ഇരുപത്തിമൂന്നിലെ എ ബി സി നിയമങ്ങൾ പ്രകാരമാണ് ഇന്ത്യയിൽ തെരുവ് നായകളെ നിയന്ത്രിക്കുന്നത്.",
-   "keywords": "Law book India",
-   "image_prompt": "A close-up of a legal document with a gavel on a wooden table, soft lighting, professional legal atmosphere",
-   "wiki_title": "Prevention of Cruelty to Animals Act, 1960",
+   "narration": "ഇനി സംസ്ഥാന സർക്കാരുകൾ തങ്ങളുടെ നിയമങ്ങളിൽ മാറ്റം വരുത്തി ഈ ആനുകൂല്യങ്ങൾ വേഗത്തിൽ നടപ്പിലാക്കേണ്ടതുണ്ട്.",
+   "keywords": "Government Implementation",
+   "image_prompt": "A government seal or official document being signed with a fountain pen, professional atmosphere",
+   "wiki_title": "Government of India",
    "search_queries": [
-    "Indian law gavel",
-    "Legal documents India"
-   ],
-   "title": "നിയമം",
-   "points": [
-    "എ ബി സി നിയമങ്ങൾ",
-    "രണ്ടായിരത്തി ഇരുപത്തിമൂന്ന്"
-   ]
-  },
-  {
-   "narration": "നായകളെ പിടികൂടി വന്ധ്യംകരിച്ച് വാക്സിൻ നൽകി അതേ സ്ഥലത്ത് തന്നെ തിരികെ വിടണമെന്നാണ് ഈ നിയമം പറയുന്നത്.",
-   "keywords": "Veterinary clinic",
-   "image_prompt": "A clean, modern veterinary clinic environment with medical equipment, no animals shown, bright lighting",
-   "wiki_title": "",
-   "search_queries": [
-    "veterinary clinic interior",
-    "animal vaccination equipment"
-   ],
-   "title": "രീതി",
-   "points": [
-    "വന്ധ്യംകരണം",
-    "വാക്സിനേഷൻ",
-    "അതേ സ്ഥലത്ത് വിടണം"
-   ]
-  },
-  {
-   "narration": "ഫണ്ടിന്റെ കുറവും മാലിന്യ സംസ്കരണത്തിലെ വീഴ്ചയുമാണ് ഈ നിയമം പലയിടത്തും പരാജയപ്പെടാൻ പ്രധാന കാരണങ്ങൾ.",
-   "keywords": "City garbage",
-   "image_prompt": "A shot of urban waste and garbage piles on a city street corner, realistic, documentary style",
-   "wiki_title": "",
-   "search_queries": [
-    "urban waste India",
-    "city garbage piles"
-   ],
-   "title": "കാരണങ്ങൾ",
-   "points": [
-    "ഫണ്ടിന്റെ കുറവ്",
-    "മാലിന്യ പ്രശ്നങ്ങൾ"
-   ]
-  },
-  {
-   "narration": "മനുഷ്യന്റെ ജീവിക്കാനുള്ള അവകാശവും മൃഗങ്ങളുടെ അവകാശവും തമ്മിലുള്ള വലിയൊരു നിയമപോരാട്ടമാണിപ്പോൾ കോടതിയിൽ നടക്കുന്നത്.",
-   "keywords": "Justice scales",
-   "image_prompt": "A symbolic image of the scales of justice balancing a human silhouette and a dog silhouette, conceptual art",
-   "wiki_title": "Right to Life",
-   "search_queries": [
-    "scales of justice symbol",
-    "human rights vs animal rights concept"
-   ],
-   "title": "പോരാട്ടം",
-   "points": [
-    "ജീവിക്കാനുള്ള അവകാശം",
-    "മൃഗങ്ങളുടെ അവകാശം"
-   ]
-  },
-  {
-   "narration": "ആക്രമണകാരികളായ നായകളെ പ്രത്യേകം തിരിച്ചറിഞ്ഞ് മാറ്റുന്നതിനുള്ള മാർഗ്ഗനിർദ്ദേശങ്ങൾ സുപ്രീം കോടതി ഉടൻ പുറപ്പെടുവിക്കും.",
-   "keywords": "Court order",
-   "image_prompt": "A judge's gavel hitting the sound block with a focused shot, cinematic lighting, high detail",
-   "wiki_title": "",
-   "search_queries": [
-    "judge gavel strike",
-    "courtroom decision"
+    "Indian government official document",
+    "State government office India"
    ],
    "title": "ഇനി എന്ത്?",
    "points": [
-    "പുതിയ മാർഗ്ഗനിർദ്ദേശങ്ങൾ",
-    "ആക്രമണകാരികളെ മാറ്റും"
+    "നിയമങ്ങളിൽ മാറ്റം വേണം",
+    "സംസ്ഥാനങ്ങളുടെ ഉത്തരവാദിത്തം"
    ]
   },
   {
-   "narration": "ദിവസവും ഇതുപോലെ സങ്കീർണ്ണമായ വാർത്തകൾ അറുപത് സെക്കൻഡിൽ ലളിതമായി മനസ്സിലാക്കാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.",
-   "keywords": "Follow button",
-   "image_prompt": "A friendly 3D illustration of a social media follow button with a notification bell, bright colors",
+   "narration": "ദിവസവും ഇതുപോലെ വാർത്തകൾ ষട്ടുകിഴക്കിൽ വിശദമായി അറിയാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.",
+   "keywords": "Follow Page",
+   "image_prompt": "A modern smartphone screen showing a Facebook page profile with a follow button being clicked",
    "wiki_title": "",
    "search_queries": [
-    "social media follow icon",
-    "notification bell 3d"
+    "Facebook follow button",
+    "Social media engagement"
    ],
-   "title": "കുട്ടേട്ടൻ",
+   "title": "കൂടുതൽ അറിയാൻ",
    "points": [
     "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
     "ദിവസവും 60 സെക്കൻഡ് വിശദീകരണം"
    ]
   }
  ],
- "caption": "മുൻ ഹൈക്കോടതി ജഡ്ജിക്ക് ആക്രമണം: തെരുവ് നായ ശല്യത്തിൽ സുപ്രീം കോടതി ഇടപെടുന്നു! 🐕\n\nമുൻ ഹൈക്കോടതി ജഡ്ജിക്ക് തെരുവ് നായയുടെ ആക്രമണത്തിൽ പരിക്കേറ്റ സംഭവത്തിന് പിന്നാലെ, തെരുവ് നായ ശല്യത്തെക്കുറിച്ച് സുപ്രീം കോടതി കർശനമായ ഇടപെടലുകൾ നടത്തിവരികയാണ്. സാധാരണക്കാർ മുതൽ ഉന്നത വ്യക്തികൾ വരെ ആക്രമിക്കപ്പെടുന്ന സാഹചര്യം നിലവിലുള്ള നിയമങ്ങളുടെ ഫലപ്രാപ്തിയെ ചോദ്യം ചെയ്യുന്നു.\n\nരണ്ടായിരത്തി ഇരുപത്തിമൂന്നിലെ എ ബി സി നിയമങ്ങൾ പ്രകാരമാണ് ഇന്ത്യയിൽ തെരുവ് നായകളെ നിയന്ത്രിക്കുന്നത്. നായകളെ പിടികൂടി വന്ധ്യംകരിക്കുകയും വാക്സിൻ നൽകുകയും ചെയ്ത ശേഷം അവയെ അതേ സ്ഥലത്ത് തന്നെ തിരികെ വിടണമെന്നാണ് നിയമം. എന്നാൽ തദ്ദേശ സ്വയംഭരണ സ്ഥാപനങ്ങളുടെ ഫണ്ടിന്റെ കുറവും അടിസ്ഥാന സൗകര്യങ്ങളുടെ അഭാവവും ഈ നിയമം പലയിടത്തും പരാജയപ്പെടാൻ കാരണമാകുന്നു. കൂടാതെ, തെരുവുകളിലെ മാലിന്യ സംസ്കരണത്തിലെ വീഴ്ച നായകൾക്ക് ഭക്ഷണലഭ്യത വർദ്ധിപ്പിക്കുകയും ജനവാസ മേഖലകളിൽ ഇവയുടെ എണ്ണം കൂടാൻ ഇടയാക്കുകയും ചെയ്യുന്നു.\n\nമനുഷ്യന്റെ ജീവിക്കാനുള്ള അവകാശവും മൃഗങ്ങളുടെ അവകാശവും തമ്മിലുള്ള വലിയൊരു നിയമപോരാട്ടമാണ് ഇപ്പോൾ കോടതിയിൽ നടക്കുന്നത്. നായകളെ കൊല്ലുന്നത് പരിഹാരമല്ലെന്നും വന്ധ്യംകരണമാണ് ഏക മാർഗ്ഗമെന്നും മൃഗസ്നേഹികൾ വാദിക്കുമ്പോൾ, സുരക്ഷാ പ്രശ്നങ്ങൾ മുൻനിർത്തി കർശന നടപടികൾ വേണമെന്ന് പൊതുജനം ആവശ്യപ്പെടുന്നു.\n\nആക്രമണകാരികളായ നായകളെ പ്രത്യേകം തിരിച്ചറിഞ്ഞ് മാറ്റുന്നതിനുള്ള വ്യക്തമായ മാർഗ്ഗനിർദ്ദേശങ്ങൾ സുപ്രീം കോടതി ഉടൻ പുറപ്പെടുവിക്കും. തദ്ദേശ സ്ഥാപനങ്ങളുടെ ഉത്തരവാദിത്തം കോടതി കർശനമായി പരിശോധിക്കുന്നതോടെ തെരുവ് നായ ശല്യത്തിന് ശാശ്വത പരിഹാരം ഉണ്ടാകുമെന്നാണ് പ്രതീക്ഷിക്കുന്നത്.\n\nമൃഗങ്ങളുടെ അവകാശമാണോ അതോ മനുഷ്യന്റെ സുരക്ഷയാണോ മുൻഗണന നൽകേണ്ടത്? നിങ്ങളുടെ അഭിപ്രായം എന്താണ്?\n\n📲 ദിവസവും സങ്കീർണ്ണമായ വാർത്തകൾ അറുപത് സെക്കൻഡിൽ ലളിതമായി മനസ്സിലാക്കാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.\n\n#StreetDogMenace #SupremeCourt #KeralaNews #ABC Rules #AnimalRights #PublicSafety #Kuttettan #LegalNews\n\nഉറവിടം: Supreme Court of India Case Records, Animal Birth Control (ABC) Rules 2023, Regional News Reports",
+ "caption": "കുട്ടികൾക്കും നഷ്ടപരിഹാരം! ⚖️\n\nബലാത്സംഗത്തിലൂടെ ജനിക്കുന്ന കുട്ടികളും ഈ ക്രൂരകൃത്യത്തിന്റെ ഇരകളാണെന്നും അവർക്ക് പ്രത്യേക നഷ്ടപരിഹാരം ഉറപ്പാക്കണമെന്നും സുപ്രീം കോടതി ഉത്തരവിട്ടു. കുട്ടികളുടെ ജീവിതസാഹചര്യങ്ങളും അവർ നേരിടുന്ന വെല്ലുവിളികളും പരിഗണിച്ചാണ് കോടതി ഈ നിർണ്ണായക തീരുമാനം എടുത്തത്.\n\nഭരണഘടനയിലെ ഇരുപത്തിയൊന്നാം അനുച്ഛേദപ്രകാരം ഓരോ വ്യക്തിക്കും അന്തസ്സോടെ ജീവിക്കാനുള്ള അവകാശമുണ്ട്. ബലാത്സംഗത്തിലൂടെ ജനിച്ച കുട്ടികൾക്ക് ഈ അവകാശം ഉറപ്പാക്കണമെന്നും, അവർ നേരിടുന്ന സാമൂഹികമായ മാറ്റിനിർത്തലും സാമ്പത്തിക ബുദ്ധിമുട്ടുകളും പരിഹരിക്കണമെന്നും കോടതി നിരീക്ഷിച്ചു.\n\nവിക്ടിം കോമ്പൻസേഷൻ സ്കീം വഴിയാണ് ഈ തുക ലഭ്യമാക്കുക. ഡിസ്ട്രിക്റ്റ് ലീഗൽ സർവീസസ് അതോറിറ്റിയുടെ (DLSA) മേൽനോട്ടത്തിൽ ഈ പ്രക്രിയ നടപ്പിലാക്കും. മുൻപ് ഇത്തരം കേസുകളിൽ അമ്മമാർക്ക് മാത്രമാണ് പ്രധാനമായും നഷ്ടപരിഹാരം ലഭിച്ചിരുന്നത്. എന്നാൽ ഇപ്പോൾ കുട്ടികൾക്കും നിയമപരമായ അവകാശമുണ്ടായിരിക്കുകയാണ്.\n\nനിയമവിദഗ്ധർ ഈ തീരുമാനത്തെ സ്വാഗതം ചെയ്തപ്പോൾ, ഇത്തരം കുട്ടികളെ തിരിച്ചറിയുന്നതിലെ പ്രായോഗിക ബുദ്ധിമുട്ടുകളെക്കുറിച്ച് സാമൂഹിക പ്രവർത്തകർ ആശങ്ക പ്രകടിപ്പിച്ചു. എങ്കിലും, കുട്ടികളുടെ ഭാവി സുരക്ഷിതമാക്കാൻ ഇത് വലിയൊരു ചുവടുവെപ്പാണ്.\n\nഇനി സംസ്ഥാന സർക്കാരുകൾ തങ്ങളുടെ നഷ്ടപരിഹാര നിയമങ്ങളിൽ ആവശ്യമായ മാറ്റങ്ങൾ വരുത്തേണ്ടി വരും. ഇത് സാധാരണക്കാരായ പല കുടുംബങ്ങൾക്കും വലിയൊരു ആശ്വാസമാകും.\n\nനിയമപരമായി അവർ ഇരകളാണെന്ന് അംഗീകരിച്ചെങ്കിലും, നമ്മുടെ സമൂഹം ഇത്തരത്തിലുള്ള കുട്ടികളെ പൂർണ്ണമായി സ്വീകരിക്കാൻ തയ്യാറാണോ? നിയമം നൽകുന്ന പണത്തേക്കാൾ അവർക്ക് വേണ്ടത് സമൂഹത്തിന്റെ കരുതലാണോ?\n\n📲 ദിവസവും ഇതുപോലെ വാർത്തകൾ 60 സെക്കൻഡിൽ വിശദമായി അറിയാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.\n\n#SupremeCourt #India #HumanRights #Justice #LegalNews #ChildRights #KeralaNews #Kuttettan\n\nഉറവിടം: Supreme Court of India Judicial Observations, Indian Penal Code and CrPC Commentaries, National Legal Services Authority (NALSA)",
  "cover": {
   "tag": "ബ്രേക്കിംഗ്",
-  "top": "തെരുവ് നായ ശല്യം",
-  "big": "സുപ്രീം കോടതി",
-  "highlight": "നിർണ്ണായക ഇടപെടൽ",
-  "teaser": "ജഡ്ജിക്ക് ആക്രമണമേറ്റു...",
-  "art_prompt": "A dramatic cinematic illustration of a judge's gavel resting on a legal book, with a blurred silhouette of a street dog in the background, moody lighting, high contrast, no text"
- },
- "image_mode": "ai",
- "suggestions": [
-  {
-   "topic": "ഗുകേഷിന് നേരെയുള്ള വംശീയാധിഷ്ഠിത പരാമർശങ്ങൾ; ലോകചെസ്സ് ലോകത്ത് പ്രതിഷേധം",
-   "context": "ഗ്രാൻഡ് മാസ്റ്റർ ഗുകേഷിന് സ്പാനിഷ് കമന്റേറ്റർമാർ നടത്തിയ വംശീയാധിഷ്ഠിത പരാമർശങ്ങൾ വിവാദമാകുന്നു",
-   "where": "Google Trends"
-  },
-  {
-   "topic": "'കനേഡിയൻ കോവിഡ്' എന്ന പെരിജോവ് വകയാനം; ആശങ്ക വർധിക്കുന്നു",
-   "context": "പുതിയ കോവിഡ് വകയാനമായ പെരിജോവിനെ കുറിച്ചുള്ള വാർത്തകളും ആരോഗ്യ വിദഗ്ധരുടെ മുന്നറിയിപ്പും",
-   "where": "Google Trends"
-  },
-  {
-   "topic": "ശബരിമല വെർച്വൽ ക്യൂ; 1.88 ലക്ഷം പേർ എത്തിയില്ല, കാരണമെന്ത്?",
-   "context": "വെർച്വൽ ക്യൂ ബുക്ക് ചെയ്തിട്ടും വലിയൊരു വിഭാഗം തീർത്ഥാടകർ ശബരിമലയിൽ എത്തിയില്ല",
-   "where": "news"
-  },
-  {
-   "topic": "യൂട്യൂബർ ഷാൽബിൻ പിടിയിൽ; ഗോവയിൽ നിന്നും പൊലീസ് അറസ്റ്റ്",
-   "context": "ഭാര്യയുടെ പരാതിക്ക് പിന്നാലെ 'ഷാജി പാപ്പൻ' എന്നറിയപ്പെടുന്ന ഷാൽബിനെ പൊലീസ് ഗോവയിൽ വെച്ച് പിടികൂടി",
-   "where": "news"
-  },
-  {
-   "topic": "അമേരിക്കൻ വിദേശകാര്യ വകുപ്പിൽ സൈബർ ആക്രമണം; പേയ്മെന്റ് സംവിധാനം തകർന്നു",
-   "context": "യുഎസ് സ്റ്റേറ്റ് ഡിപ്പാർട്ട്‌മെന്റിന്റെ പേയ്‌മെന്റ് സംവിധാനത്തെ ലക്ഷ്യമിട്ട് വൻ സൈബർ ആക്രമണം",
-   "where": "news"
-  },
-  {
-   "topic": "ബലാത്സംഗത്തിലൂടെ ജനിച്ച കുട്ടികൾക്കും നഷ്ടപരിഹാരം നൽകണമെന്ന് സുപ്രീം കോടതി",
-   "context": "ബലാത്സംഗത്തിലൂടെ ജനിക്കുന്ന കുട്ടികളും ഇരകളാണെന്നും അവർക്ക് നഷ്ടപരിഹാരം ഉറപ്പാക്കണമെന്നും സുപ്രീം കോടതി ഉത്തരവ്",
-   "where": "news"
-  },
-  {
-   "topic": "എയി‌എഫ്‌സി ചാമ്പ്യൻസ് ലീഗ് ടൂ: ഈസ്റ്റ് ബംഗാളിന്റെ നിർണ്ണായക പോരാട്ടം",
-   "context": "AFC Champions League Two-വിൽ ഈസ്റ്റ് ബംഗാലും അൽ-ഷോർട്ടയും തമ്മിലുള്ള മത്സരം ശ്രദ്ധിക്കപ്പെടുന്നു",
-   "where": "Google Trends"
-  },
-  {
-   "topic": "ട്രംപ്-നെതന്യാഹു ചർച്ചകൾ; മിഡിൽ ഈസ്റ്റിൽ യുദ്ധം വീണ്ടും തുടങ്ങുമോ?",
-   "context": "നെതന്യാഹുവിൻ്റെ ഫോൺ കോളും ട്രംപിന്റെ പ്രതികരണവും മിഡിൽ ഈസ്റ്റ് രാഷ്ട്രീയത്തിൽ പുതിയ ചർച്ചകൾക്ക് വഴിതെളിക്കുന്നു",
-   "where": "news"
-  }
- ]
+  "top": "സുപ്രീം കോടതി",
+  "big": "ചരിത്ര തീരുമാനം",
+  "highlight": "കുട്ടികൾക്കും പണം!",
+  "teaser": "ഇരകളായി അംഗീകരിച്ചു...",
+  "art_prompt": "A cinematic, text-free background showing a golden scale of justice balanced perfectly on a polished mahogany table, dramatic lighting with deep shadows and a soft glow"
+ }
 }
