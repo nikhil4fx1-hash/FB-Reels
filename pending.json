@@ -1,7 +1,7 @@
 {
- "status": "choosing",
+ "status": "cancelled",
  "created": 1796748213.4534345,
- "offset": 141182233,
+ "offset": 141182234,
  "topic": "ബലാത്സംഗത്തിലൂടെ ജനിച്ച കുട്ടികൾക്കും നഷ്ടപരിഹാരം നൽകണമെന്ന് സുപ്രീം കോടതി",
  "suggested_at": 1796751130.9960058,
  "seen_topics": [
@@ -105,39 +105,5 @@
   }
  ],
  "style": "slides",
- "image_mode": "ai",
- "suggestions": [
-  {
-   "topic": "എന്തുകൊണ്ട് നമ്മൾക്ക് ഒരിക്കലും നമ്മളുടെ സ്വന്തം കൂർക്കംവലി കേട്ട് ഉണരാൻ കഴിയുന്നില്ല?",
-   "context": "FACT REEL. Answer: നമ്മൾ ഉറങ്ങുമ്പോൾ തലച്ചോറ് നമ്മുടെ സ്വന്തം കൂർക്കംവലി പോലുള്ള പരിചിതമായ ശബ്ദങ്ങളെ ബോധപൂർവ്വം ഒഴിവാക്കാൻ ശബ്ദഫിൽട്ടറുകൾ ഉപയോഗിക്കുന്നതുകൊണ്ടാണ്.. Scene 1 must open with a curiosity question such as 'ഇത് എന്തുകൊണ്ടാണെന്ന് അറിയാമോ?' and tease the answer. Reveal the answer in the middle scenes."
-  },
-  {
-   "topic": "എന്തുകൊണ്ട് വിമാനത്തിലെ ജനലുകൾ വട്ടത്തിലോ അല്പം വളഞ്ഞോ ഇരിക്കുന്നു?",
-   "context": "FACT REEL. Answer: ചതുരാകൃതിയിലുള്ള ജനലുകളുടെ മൂർച്ചയുള്ള കോണുകളിൽ വായുവിന്റെ മർദ്ദം കേന്ദ്രീകരിക്കുകയും അത് വിമാനത്തിന് അപകടം വരുത്തുകയും ചെയ്യുമെന്നതിനാലാണ് അവ വട്ടത്തിലാക്കിയത്.. Scene 1 must open with a curiosity question such as 'ഇത് എന്തുകൊണ്ടാണെന്ന് അറിയാമോ?' and tease the answer. Reveal the answer in the middle scenes."
-  },
-  {
-   "topic": "എന്തുകൊണ്ട് നമ്മുടെ കൈപ്പത്തിയിലെ വരകൾ നമ്മൾ ജനിക്കുന്നതിന് മുൻപേ തന്നെ രൂപപ്പെടുന്നു?",
-   "context": "FACT REEL. Answer: ഗർഭപാത്രത്തിൽ വച്ച് കുഞ്ഞുങ്ങൾ കൈകൾ മടക്കിപ്പിടിക്കുമ്പോഴുണ്ടാകുന്ന ചലനങ്ങൾ കാരണമാണ് ആ അടയാളങ്ങൾ രൂപപ്പെടുന്നത്.. Scene 1 must open with a curiosity question such as 'ഇത് എന്തുകൊണ്ടാണെന്ന് അറിയാമോ?' and tease the answer. Reveal the answer in the middle scenes."
-  },
-  {
-   "topic": "എന്തുകൊണ്ട് ഫ്രിഡ്ജിൽ വെച്ചാൽ ഉള്ളി മുറിക്കുമ്പോൾ കണ്ണീര് വരുന്നില്ല?",
-   "context": "FACT REEL. Answer: തണുപ്പ് ഉള്ളിയിലെ കണ്ണ് നീറ്റുന്ന രാസവസ്തുക്കളുടെ പ്രവർത്തന വേഗത കുറയ്ക്കുന്നതുകൊണ്ട് ഫ്രിഡ്ജിൽ വെച്ച ഉള്ളി മുറിക്കുമ്പോൾ കണ്ണീര് വരുന്നില്ല.. Scene 1 must open with a curiosity question such as 'ഇത് എന്തുകൊണ്ടാണെന്ന് അറിയാമോ?' and tease the answer. Reveal the answer in the middle scenes."
-  },
-  {
-   "topic": "എന്തുകൊണ്ട് നവജാത ശിശുക്കൾക്ക് കരയുമ്പോൾ കണ്ണുനീർ വരുന്നില്ല?",
-   "context": "FACT REEL. Answer: കുഞ്ഞുങ്ങളുടെ ജനനസമയത്ത് കണ്ണുനീർ ഉത്പാദിപ്പിക്കുന്ന ഗ്രന്ഥികൾ പൂർണ്ണമായി വളർന്നിട്ടില്ലാത്തതിനാലാണ് ആദ്യ ആഴ്ചകളിൽ അവർ കണ്ണീരില്ലാതെ കരയുന്നത്.. Scene 1 must open with a curiosity question such as 'ഇത് എന്തുകൊണ്ടാണെന്ന് അറിയാമോ?' and tease the answer. Reveal the answer in the middle scenes."
-  },
-  {
-   "topic": "എന്തുകൊണ്ട് കടൽവെള്ളം ഉപ്പുള്ളതായിരിക്കുന്നു?",
-   "context": "FACT REEL. Answer: മഴവെള്ളം ഭൂമിയിലൂടെ ഒഴുകുമ്പോൾ പാറകളിലെ ലവണങ്ങളെ അലിയിപ്പിച്ച് കടലിലെത്തിക്കുന്നതാണ് കടൽവെള്ളത്തിന് ഉപ്പുരസം നൽകുന്നത്.. Scene 1 must open with a curiosity question such as 'ഇത് എന്തുകൊണ്ടാണെന്ന് അറിയാമോ?' and tease the answer. Reveal the answer in the middle scenes."
-  },
-  {
-   "topic": "എന്തുകൊണ്ട് നമ്മൾ പേപ്പർ തൊടുമ്പോൾ വിരലിലെ ഈർപ്പം പെട്ടെന്ന് വറ്റിപ്പോകുന്നു?",
-   "context": "FACT REEL. Answer: പേപ്പറിന്റെ സെല്ലുലോസ് നാരുകൾ ഒരു സ്പോഞ്ച് പോലെ വിരലിലെ വിയർപ്പും എണ്ണയും പെട്ടെന്ന് വലിച്ചെടുക്കുന്നതുകൊണ്ടാണ് അങ്ങനെ സംഭവിക്കുന്നത്.. Scene 1 must open with a curiosity question such as 'ഇത് എന്തുകൊണ്ടാണെന്ന് അറിയാമോ?' and tease the answer. Reveal the answer in the middle scenes."
-  },
-  {
-   "topic": "എന്തുകൊണ്ട് നമ്മൾ നടക്കുമ്പോൾ കൈകൾ സ്വാഭാവികമായി വീശുന്നു?",
-   "context": "FACT REEL. Answer: ശരീരത്തിന്റെ ബാലൻസ് നിലനിർത്താനും നടക്കുന്നതിനുള്ള ഊർജ്ജച്ചെലവ് കുറയ്ക്കാനും കൈകളുടെ ഈ ചലനം നമ്മെ സഹായിക്കുന്നു.. Scene 1 must open with a curiosity question such as 'ഇത് എന്തുകൊണ്ടാണെന്ന് അറിയാമോ?' and tease the answer. Reveal the answer in the middle scenes."
-  }
- ]
+ "image_mode": "ai"
 }
