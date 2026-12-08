@@ -836,6 +836,36 @@ def get_scene_visual(i, scene):
 # ======================================================================
 # Voice (Sarvam / Gemini / ElevenLabs / edge-tts; one voice for the whole reel)
 # ======================================================================
+def clean_malayalam_tts(text):
+    """Fixes hyphenated numbers before Malayalam suffixes for TTS (e.g. 5-ൽ -> 5 ൽ, 2000-ൽ -> 2000 ത്തിൽ)
+    without touching number ranges like 20-30."""
+    def _repl(m):
+        num_str = m.group(1)
+        suffix = m.group(2)
+        digits = num_str.replace(",", "")
+        zeros = len(digits) - len(digits.rstrip("0"))
+        if suffix.startswith("ാ"):              # -ാമത്, -ാം, -ാമത്തെ -> ആമത്, ആം
+            return f"{num_str} ആ{suffix[1:]}"
+        if zeros >= 7:                          # 1,00,00,000+ (കോടി)
+            if suffix == "ൽ":
+                return f"{num_str} യിൽ"
+            if suffix.startswith("ല"):
+                return f"{num_str} യി{suffix}"
+            return f"{num_str} {suffix}"
+        if zeros >= 3:                          # 1000, 2000, 3000, 10000 (ആയിരം) / ലക്ഷം
+            if suffix == "ൽ":
+                return f"{num_str} ത്തിൽ"
+            if suffix.startswith("ല"):          # ലെ, ലേക്ക്, ലൂടെ, ലാണ്, ലുള്ള
+                return f"{num_str} ത്തി{suffix}"
+            if suffix.startswith("ന"):          # ന്, ന്റെ, നോട്
+                return f"{num_str} ത്തി{suffix}"
+            if suffix.startswith("ഓ"):          # ഓളം -> ത്തോളം
+                return f"{num_str} ത്ത{suffix}"
+        return f"{num_str} {suffix}"
+
+    return re.sub(r"(\d[\d,]*)\s*[-–—]\s*([\u0D00-\u0D7F]+)", _repl, text or "")
+
+
 def eleven_tts(text, filename):
     payload = {"text": text, "model_id": ELEVENLABS_MODEL}
     if ELEVENLABS_MODEL != "eleven_v3":
@@ -935,7 +965,7 @@ async def make_all_audio(scenes):
         files = []
         for i, s in enumerate(scenes):
             fn = f"voice_{i}{ext}"
-            if not fn_tts(s["narration"], fn):
+            if not fn_tts(clean_malayalam_tts(s["narration"]), fn):
                 files = None
                 break
             files.append(fn)
@@ -949,7 +979,7 @@ async def make_all_audio(scenes):
     for i, s in enumerate(scenes):
         fn = f"voice_{i}.mp3"
         try:
-            await edge_tts_save(s["narration"], fn)
+            await edge_tts_save(clean_malayalam_tts(s["narration"]), fn)
             files.append(fn)
         except Exception as e:
             print(f"   ❌ TTS error: {e}")
@@ -978,12 +1008,70 @@ def build_scene_clip(path, kind, duration):
 
 
 def download_bgm(filename="bgm.mp3"):
-    links = [f"https://www.soundhelix.com/examples/mp3/SoundHelix-Song-{n}.mp3" for n in (1, 2, 3)]
+    """Picks a random curiosity / news / suspense / investigative background track."""
+    queries = [
+        "Kevin MacLeod Investigations",
+        "Kevin MacLeod NewsSting",
+        "Kevin MacLeod Sneaky Snitch",
+        "Kevin MacLeod Crypto",
+        "Kevin MacLeod Rising",
+        "Kevin MacLeod Impact",
+        "news background music",
+        "suspense background music",
+        "mystery background music",
+        "documentary background music",
+        "dramatic tension music",
+    ]
+    random.shuffle(queries)
+    for q in queries[:3]:
+        try:
+            res = requests.get(
+                "https://commons.wikimedia.org/w/api.php",
+                headers=COMMONS_UA,
+                timeout=30,
+                params={
+                    "action": "query",
+                    "format": "json",
+                    "generator": "search",
+                    "gsrsearch": f"{q} filetype:audio",
+                    "gsrnamespace": 6,
+                    "gsrlimit": 15,
+                    "prop": "imageinfo",
+                    "iiprop": "url|mime|size",
+                },
+            ).json()
+            pages = list(res.get("query", {}).get("pages", {}).values())
+            random.shuffle(pages)
+            for p in pages:
+                info = (p.get("imageinfo") or [{}])[0]
+                mime = info.get("mime", "")
+                size = info.get("size", 0)
+                url = info.get("url")
+                if not url or mime not in ("audio/mpeg", "audio/ogg", "application/ogg"):
+                    continue
+                if size < 150_000 or size > 15_000_000:
+                    continue
+                r = requests.get(url, headers=COMMONS_UA, timeout=60)
+                if r.status_code == 200 and len(r.content) > 100_000:
+                    ext = ".ogg" if "ogg" in mime else ".mp3"
+                    out = os.path.splitext(filename)[0] + ext
+                    with open(out, "wb") as f:
+                        f.write(r.content)
+                    print(f"   🎵 പശ്ചാത്തല സംഗീതം ({q}): {p.get('title', '').replace('File:', '')[:45]}")
+                    return out
+        except Exception as e:
+            print(f"   ⚠️ Commons BGM ({q}): {e}")
+
+    # Fallback: rhythmic / energetic tracks if Wikimedia Commons is unreachable
+    fallback_songs = (4, 6, 8, 9, 10, 12, 13, 15, 16)
     try:
-        r = requests.get(random.choice(links), headers=UA, timeout=30)
+        song_no = random.choice(fallback_songs)
+        r = requests.get(f"https://www.soundhelix.com/examples/mp3/SoundHelix-Song-{song_no}.mp3",
+                         headers=UA, timeout=30)
         if r.status_code == 200:
             with open(filename, "wb") as f:
                 f.write(r.content)
+            print(f"   🎵 പശ്ചാത്തല സംഗീതം: SoundHelix #{song_no}")
             return filename
     except Exception:
         pass
@@ -1617,11 +1705,18 @@ async def build_reel(scenes, output="final_reel.mp4", scene_media=None, voice_fi
     bgm = download_bgm()
     if bgm:
         try:
-            b = AudioFileClip(bgm).volumex(0.08)
-            b = b.subclip(0, min(b.duration, voice.duration))
+            b = AudioFileClip(bgm).volumex(0.09)
+            if b.duration < voice.duration:
+                repeats = int(voice.duration // b.duration) + 1
+                b = concatenate_audioclips([b] * repeats)
+            b = b.subclip(0, voice.duration)
+            try:
+                b = b.audio_fadeout(min(1.5, voice.duration * 0.15))
+            except Exception:
+                pass
             final_audio = CompositeAudioClip([voice, b])
-        except Exception:
-            pass
+        except Exception as e:
+            print(f"   ⚠️ BGM ചേർക്കാൻ കഴിഞ്ഞില്ല: {e}")
 
     final_video = final_video.set_audio(final_audio).set_duration(voice.duration)
     print(f"ആകെ ദൈർഘ്യം: {voice.duration:.1f}s")
