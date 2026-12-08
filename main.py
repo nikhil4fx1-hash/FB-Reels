@@ -12,6 +12,9 @@ import base64
 import re
 import shutil
 import subprocess
+import math
+import unicodedata
+import wave
 import numpy as np
 from PIL import Image, ImageOps, ImageFilter, ImageDraw, ImageFont
 
@@ -22,7 +25,7 @@ if not hasattr(PIL.Image, 'ANTIALIAS'):
 # ============================
 
 import edge_tts
-from moviepy.editor import (ImageClip, VideoFileClip, AudioFileClip, CompositeAudioClip,
+from moviepy.editor import (VideoClip, ImageClip, VideoFileClip, AudioFileClip, CompositeAudioClip,
                             CompositeVideoClip, concatenate_videoclips, concatenate_audioclips)
 from moviepy.video.fx.all import crop, loop
 
@@ -49,6 +52,13 @@ GOAL_TEXT = {
     "leads": "LEADS/SALES: a natural next step without sounding desperate",
 }.get(REEL_GOAL, "GAIN NEW FOLLOWERS")
 
+VOICE_PROVIDER = (os.environ.get("VOICE_PROVIDER") or
+                  ("elevenlabs" if os.environ.get("USE_ELEVENLABS") == "1" else "edge")).strip().lower()
+SARVAM_API_KEY = os.environ.get("SARVAM_API_KEY")
+SARVAM_SPEAKER = os.environ.get("SARVAM_SPEAKER") or "anushka"
+SARVAM_MODEL = os.environ.get("SARVAM_MODEL") or "bulbul:v2"
+GEMINI_TTS_MODEL = os.environ.get("GEMINI_TTS_MODEL") or "gemini-2.5-flash-preview-tts"
+GEMINI_TTS_VOICE = os.environ.get("GEMINI_TTS_VOICE") or "Kore"
 FB_API = "https://graph.facebook.com/v18.0"
 UA = {"User-Agent": "Mozilla/5.0"}
 COMMONS_UA = {"User-Agent": "ReelsBot/1.0 (personal project)"}
@@ -256,6 +266,10 @@ Inside JSON strings write line breaks as \\n.
   - "search_queries": 2 to 3 PRECISE English photo-search phrases for THAT scene, each naming the real person,
     place, organisation or object plus context (e.g. "Guruvayur temple Kerala", "apartment building Thrissur",
     "Kapil Dev former Indian captain"). Never a single vague word. Avoid graphic or violent images.
+  - "title": a 1 to 3 word label shown above the points (e.g. "കാരണം 1", "പശ്ചാത്തലം", "ഇനി എന്ത്?")
+  - "points": 2 to 3 ON-SCREEN lines that viewers READ while they listen, each at most 6 words, crisp and punchy,
+    the strongest fact or number first. They are headline facts, NOT a copy of the narration. In the CTA scene the
+    points are the follow reason, for example ["{PAGE_NAME} ഫോളോ ചെയ്യൂ", "ദിവസവും 60 സെക്കൻഡ് വിശദീകരണം"].
 
 "caption": the Facebook post text in Malayalam, a complete mini news article, 1700 to 2000 characters in total
   (hashtags included, never more than 2000):
@@ -282,6 +296,8 @@ Inside JSON strings write line breaks as \\n.
   - "highlight": the shocking fact, max 3 words, may include a number (e.g. "2 മരണം!")
   - "teaser": a short hook, max 6 words, ending with "..."
   - "tag": one word label such as "ബ്രേക്കിംഗ്"
+  - "art_prompt": an English prompt (max 40 words) for a dramatic, cinematic, TEXT-FREE poster background
+    illustration that represents this story: no people or faces, no text, no logos, no gore
 
 "sources": names of 2 to 4 publications or sites you used.
 
@@ -291,8 +307,8 @@ Exact structure:
             {{"type": "question", "text": "..."}}, {{"type": "secret", "text": "..."}}],
   "chosen_hook": {{"type": "...", "verbal": "...", "text": "..."}},
   "scenes": [{{"narration": "...", "keywords": "...", "image_prompt": "...", "wiki_title": "...",
-               "search_queries": ["...", "..."]}}],
-  "caption": "...", "cover": {{"top": "...", "big": "...", "highlight": "...", "teaser": "...", "tag": "..."}},
+               "search_queries": ["...", "..."], "title": "...", "points": ["...", "..."]}}],
+  "caption": "...", "cover": {{"top": "...", "big": "...", "highlight": "...", "teaser": "...", "tag": "...", "art_prompt": "..."}},
   "sources": ["..."]}}
 """
     print("[2/2] സ്ക്രിപ്റ്റും ക്യാപ്ഷനും എഴുതുന്നു...")
@@ -322,8 +338,13 @@ Exact structure:
                     sq = s.get("search_queries")
                     sq = [sq] if isinstance(sq, str) else (sq or [])
                     s["search_queries"] = [as_text(x).strip() for x in sq if as_text(x).strip()][:3]
+                    s["title"] = as_text(s.get("title")).strip()[:30]
+                    pts = s.get("points")
+                    pts = [pts] if isinstance(pts, str) else (pts or [])
+                    s["points"] = [as_text(x).strip()[:60] for x in pts if as_text(x).strip()][:3]
                 raw_cover = parsed.get("cover") if isinstance(parsed.get("cover"), dict) else {}
                 cover = {k: as_text(raw_cover.get(k)).strip()[:40] for k in ("tag", "top", "big", "highlight", "teaser")}
+                cover["art_prompt"] = as_text(raw_cover.get("art_prompt")).strip()[:400]
                 ch = parsed.get("chosen_hook") if isinstance(parsed.get("chosen_hook"), dict) else {}
                 extra = {"chosen_hook": {k: as_text(ch.get(k)).strip() for k in ("type", "verbal", "text")},
                          "hooks": [{"type": as_text(h.get("type")).strip(), "text": as_text(h.get("text")).strip()}
@@ -518,7 +539,7 @@ def try_huggingface(prompt, filename):
 def try_gemini_image(prompt, filename):
     if not GEMINI_API_KEY:
         return False
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-image:generateContent?key={GEMINI_API_KEY}"
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{os.environ.get('GEMINI_IMAGE_MODEL') or 'gemini-2.5-flash-image'}:generateContent?key={GEMINI_API_KEY}"
     payload = {"contents": [{"parts": [{"text": f"{prompt}. Vertical 9:16 composition."}]}],
                "generationConfig": {"responseModalities": ["IMAGE"]}}
     try:
@@ -838,21 +859,74 @@ async def edge_tts_save(text, filename):
     await comm.save(filename)
 
 
+def sarvam_tts(text, filename):
+    """Sarvam AI Bulbul: natural Indian-language voices (Malayalam supported)."""
+    if not SARVAM_API_KEY:
+        return False
+    try:
+        r = requests.post("https://api.sarvam.ai/text-to-speech",
+                          headers={"api-subscription-key": SARVAM_API_KEY, "Content-Type": "application/json"},
+                          json={"text": text, "target_language_code": "ml-IN", "speaker": SARVAM_SPEAKER,
+                                "model": SARVAM_MODEL}, timeout=90)
+        if r.status_code == 200:
+            audios = r.json().get("audios") or []
+            if audios:
+                with open(filename, "wb") as f:
+                    f.write(base64.b64decode(audios[0]))
+                return True
+        print(f"   ⚠️ Sarvam {r.status_code}: {r.text[:160]}")
+    except Exception as e:
+        print(f"   ⚠️ Sarvam: {e}")
+    return False
+
+
+def gemini_tts(text, filename):
+    """Google AI Studio (Gemini) text-to-speech with your existing GEMINI_API_KEY."""
+    if not GEMINI_API_KEY:
+        return False
+    url = (f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_TTS_MODEL}:generateContent"
+           f"?key={GEMINI_API_KEY}")
+    payload = {"contents": [{"parts": [{"text": "Say in a warm, energetic news-presenter voice: " + text}]}],
+               "generationConfig": {"responseModalities": ["AUDIO"],
+                                    "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": GEMINI_TTS_VOICE}}}}}
+    try:
+        data = requests.post(url, json=payload, timeout=120).json()
+        part = data["candidates"][0]["content"]["parts"][0]
+        inline = part.get("inlineData") or part.get("inline_data")
+        pcm = base64.b64decode(inline["data"])
+        m = re.search(r"rate=(\d+)", inline.get("mimeType") or inline.get("mime_type") or "")
+        rate = int(m.group(1)) if m else 24000
+        with wave.open(filename, "wb") as w:
+            w.setnchannels(1)
+            w.setsampwidth(2)
+            w.setframerate(rate)
+            w.writeframes(pcm)
+        return True
+    except Exception as e:
+        print(f"   ⚠️ Gemini TTS: {str(e)[:120]} {str(locals().get('data', ''))[:150]}")
+    return False
+
+
 async def make_all_audio(scenes):
-    """Returns list of audio file paths (same order as scenes) or None."""
-    if ELEVENLABS_API_KEY:
-        print("\n   ശബ്ദം: ElevenLabs ശ്രമിക്കുന്നു...")
+    """Returns list of audio file paths (same order as scenes) or None.
+    VOICE_PROVIDER = sarvam | gemini | elevenlabs | edge. One voice for the whole reel: if the chosen
+    provider fails on any scene, the whole reel falls back to edge-tts."""
+    providers = {"sarvam": (sarvam_tts, ".wav"), "gemini": (gemini_tts, ".wav"),
+                 "elevenlabs": (eleven_tts, ".mp3")}
+    if VOICE_PROVIDER in providers and not (VOICE_PROVIDER == "elevenlabs" and not ELEVENLABS_API_KEY):
+        fn_tts, ext = providers[VOICE_PROVIDER]
+        print(f"\n   ശബ്ദം: {VOICE_PROVIDER} ശ്രമിക്കുന്നു...")
         files = []
         for i, s in enumerate(scenes):
-            fn = f"voice_{i}.mp3"
-            if not eleven_tts(s["narration"], fn):
+            fn = f"voice_{i}{ext}"
+            if not fn_tts(s["narration"], fn):
                 files = None
                 break
             files.append(fn)
         if files:
-            print("   ✅ ElevenLabs ശബ്ദം ഉപയോഗിച്ചു")
+            print(f"   ✅ {VOICE_PROVIDER} ശബ്ദം ഉപയോഗിച്ചു")
             return files
-        print("   ⚠️ ElevenLabs പരാജയപ്പെട്ടു -> edge-tts ഉപയോഗിക്കുന്നു")
+        print(f"   ⚠️ {VOICE_PROVIDER} പരാജയപ്പെട്ടു -> edge-tts ഉപയോഗിക്കുന്നു")
 
     print(f"   ശബ്ദം: edge-tts ({EDGE_VOICE})")
     files = []
@@ -1091,6 +1165,238 @@ def add_subtitles(clip, narration, duration):
         return clip
 
 
+# ======================================================================
+# Text-first reel: animated slides (typed key points) + AI poster
+# ======================================================================
+REEL_STYLE = (os.environ.get("REEL_STYLE") or "slides").strip().lower()   # slides | photos
+
+PALETTES = [
+    {"bg1": (60, 0, 14), "bg2": (14, 12, 26), "acc": [(255, 214, 0), (255, 255, 255), (255, 120, 60)]},      # dramatic red
+    {"bg1": (18, 22, 70), "bg2": (92, 28, 140), "acc": [(255, 214, 0), (0, 224, 200), (255, 99, 132)]},      # navy / purple
+    {"bg1": (0, 62, 84), "bg2": (10, 18, 60), "acc": [(255, 190, 0), (120, 255, 200), (255, 120, 120)]},     # teal / blue
+    {"bg1": (0, 74, 54), "bg2": (8, 24, 30), "acc": [(255, 235, 59), (0, 229, 255), (255, 138, 101)]},       # emerald
+    {"bg1": (34, 20, 96), "bg2": (150, 20, 92), "acc": [(255, 214, 0), (80, 255, 220), (255, 255, 255)]},    # indigo / magenta
+    {"bg1": (30, 30, 38), "bg2": (124, 52, 10), "acc": [(255, 170, 0), (255, 255, 255), (0, 200, 255)]},     # charcoal / orange
+]
+
+
+def text_clusters(s):
+    """Splits Malayalam text into letter units (base + vowel signs, conjuncts) so typing never breaks a glyph."""
+    out = []
+    for ch in s:
+        cat = unicodedata.category(ch)
+        if out and (cat in ("Mn", "Mc", "Me") or ch in ("\u200d", "\u200c") or out[-1].endswith("\u0d4d")):
+            out[-1] += ch
+        else:
+            out.append(ch)
+    return out
+
+
+def _ease_out(x):
+    x = max(0.0, min(1.0, x))
+    return 1 - (1 - x) ** 3
+
+
+def fallback_points(scene):
+    """If the script has no on-screen points (old script), take the first words of the narration chunks."""
+    pts = []
+    for c in split_subtitle(as_text(scene.get("narration")), 30)[:3]:
+        pts.append(" ".join(c.split()[:6]))
+    return pts
+
+
+def make_slide_bg(pal, bg_path=None):
+    ys = np.linspace(0, 1, H, dtype=np.float32)[:, None, None]
+    c1 = np.array(pal["bg1"], dtype=np.float32)[None, None, :]
+    c2 = np.array(pal["bg2"], dtype=np.float32)[None, None, :]
+    grad = (c1 * (1 - ys) + c2 * ys) * np.ones((1, W, 1), dtype=np.float32)
+    bg = Image.fromarray(grad.astype(np.uint8), "RGB")
+    if bg_path and os.path.exists(bg_path):            # your own photo behind the text
+        photo = ImageOps.fit(Image.open(bg_path).convert("RGB"), (W, H), Image.Resampling.LANCZOS)
+        bg = Image.blend(photo, Image.new("RGB", (W, H), pal["bg1"]), 0.62)
+    return bg
+
+
+def _glow_sprite(size, color, alpha=70):
+    spr = Image.new("RGBA", (size, size), (0, 0, 0, 0))
+    ImageDraw.Draw(spr).ellipse([size * 0.1, size * 0.1, size * 0.9, size * 0.9], fill=color + (alpha,))
+    return spr.filter(ImageFilter.GaussianBlur(size * 0.12))
+
+
+def _wrap_lines(text, max_w, sizes=(80, 70, 60, 52)):
+    probe = ImageDraw.Draw(Image.new("RGB", (10, 10)))
+    for size in sizes:
+        f = _cover_font(text, size)
+        lines, cur = [], ""
+        for w in text.split():
+            trial = (cur + " " + w).strip()
+            if cur and probe.textlength(trial, font=f) > max_w:
+                lines.append(cur)
+                cur = w
+            else:
+                cur = trial
+        if cur:
+            lines.append(cur)
+        if len(lines) <= 2 or size == sizes[-1]:
+            return f, size, lines
+    return f, size, lines
+
+
+def build_slide_clip(scene, idx, duration, t_start, total_dur, lead=0.0, bg_path=None):
+    """One animated slide: coloured background, a label, and the scene's key points typed out one by one."""
+    pal = PALETTES[idx % len(PALETTES)]
+    bg = make_slide_bg(pal, bg_path)
+    try:
+        wm = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        ImageDraw.Draw(wm).text((W - 760, H - 1010), f"{idx + 1:02d}", font=_cover_font("01", 620), fill=(255, 255, 255, 26))
+        bg = Image.alpha_composite(bg.convert("RGBA"), wm).convert("RGB")
+    except Exception:
+        pass
+    glow = [(_glow_sprite(900, pal["acc"][0], 55), 0.0), (_glow_sprite(700, pal["acc"][1], 45), 2.1)]
+    points = [p for p in (scene.get("points") or []) if as_text(p).strip()][:3] or fallback_points(scene)
+    title = as_text(scene.get("title")).strip()
+    card_w, x0 = 960, 60
+    probe = ImageDraw.Draw(Image.new("RGB", (10, 10)))
+
+    cards = []
+    for k, text in enumerate(points):
+        text = as_text(text).strip()
+        f, size, lines = _wrap_lines(text, card_w - 150)
+        line_h = int(size * 1.4)
+        h = line_h * len(lines) + 56
+        acc = pal["acc"][k % len(pal["acc"])]
+        card = Image.new("RGBA", (card_w, h), (0, 0, 0, 0))
+        cd_ = ImageDraw.Draw(card)
+        cd_.rounded_rectangle([0, 0, card_w - 1, h - 1], 30, fill=(8, 10, 24, 190))
+        cd_.rounded_rectangle([0, 0, 26, h - 1], 12, fill=acc + (255,))
+        clusters = [text_clusters(l) for l in lines]
+        cards.append({"img": card, "h": h, "font": f, "line_h": line_h, "lines": lines, "clusters": clusters,
+                      "total": sum(len(c) for c in clusters), "acc": acc})
+    gap = 34
+    block_h = sum(c["h"] for c in cards) + gap * (len(cards) - 1)
+    y_top = int(max(440, (H - block_h) / 2 - 40))
+    ys, y = [], y_top
+    for c in cards:
+        ys.append(y)
+        y += c["h"] + gap
+
+    title_img = None
+    if title:
+        tf = _cover_font(title, 54)
+        tw = int(probe.textlength(title, font=tf)) + 90
+        title_img = Image.new("RGBA", (tw, 100), (0, 0, 0, 0))
+        td = ImageDraw.Draw(title_img)
+        td.rounded_rectangle([0, 0, tw - 1, 99], 50, fill=pal["acc"][0] + (255,))
+        td.text((45, 14), title, font=tf, fill=(20, 10, 10))
+
+    usable = max(1.0, duration - lead)
+    n = len(cards)
+    starts = [lead + 0.5 + k * ((usable * 0.78 - 0.5) / max(1, n)) for k in range(n)]
+    type_time = [min(1.7, max(0.6, ((usable * 0.78 - 0.5) / max(1, n)) * 0.85)) for _ in range(n)]
+
+    def make_frame(t):
+        img = bg.copy()
+        for spr, ph in glow:
+            gx = int(W * 0.5 + 260 * math.sin(t * 0.35 + ph) - spr.width / 2)
+            gy = int(H * 0.42 + 300 * math.cos(t * 0.27 + ph) - spr.height / 2)
+            img.paste(spr, (gx, gy), spr)
+        d = ImageDraw.Draw(img)
+        # progress bar at the top
+        frac = min(1.0, (t_start + t) / max(0.1, total_dur))
+        d.rounded_rectangle([60, 78, W - 60, 90], 6, fill=(78, 78, 110))
+        d.rounded_rectangle([60, 78, 60 + int((W - 120) * frac), 90], 6, fill=pal["acc"][0])
+        if title_img is not None:
+            e = _ease_out((t - lead - 0.1) / 0.4)
+            if e > 0:
+                img.paste(title_img, (x0, int(300 - 70 * (1 - e))), title_img)
+        for k, c in enumerate(cards):
+            tk = t - starts[k]
+            if tk < 0:
+                continue
+            e = _ease_out(tk / 0.3)
+            card = c["img"]
+            mask = card.split()[3].point(lambda v, a=e: int(v * a))
+            img.paste(card, (int(x0 + 140 * (1 - e)), ys[k]), mask)
+            m = int(c["total"] * min(1.0, max(0.0, (tk - 0.15) / type_time[k])))
+            d = ImageDraw.Draw(img)
+            shown = m
+            for li, (cl, line) in enumerate(zip(c["clusters"], c["lines"])):
+                part = "".join(cl[:shown]) if shown > 0 else ""
+                shown = max(0, shown - len(cl))
+                if part:
+                    d.text((x0 + 60, ys[k] + 28 + li * c["line_h"]), part, font=c["font"], fill="white",
+                           stroke_width=2, stroke_fill=(0, 0, 0))
+                    last_line_end = x0 + 60 + d.textlength(part, font=c["font"])
+                    last_li = li
+            typing = m < c["total"] or (tk - 0.15) < type_time[k] + 0.7
+            if typing and m > 0 and int(t * 2.2) % 2 == 0:
+                cx = last_line_end + 8
+                cy = ys[k] + 30 + last_li * c["line_h"]
+                d.rectangle([cx, cy, cx + 8, cy + int(c["line_h"] * 0.78)], fill=c["acc"])
+        return np.array(img)
+
+    return VideoClip(make_frame, duration=duration)
+
+
+def make_poster(cover, art_path=None, out="cover.jpg"):
+    """News-channel style poster: AI artwork (or a coloured background) + the big headline texts."""
+    cover = cover or {}
+    top, big, highlight = cover.get("top", ""), cover.get("big", ""), cover.get("highlight", "")
+    if not (top or big or highlight):
+        return None
+    try:
+        _cover_font("ക", 40)
+        if art_path and os.path.exists(art_path):
+            base = ImageOps.fit(Image.open(art_path).convert("RGB"), (W, H), Image.Resampling.LANCZOS)
+            canvas = Image.blend(base, Image.new("RGB", (W, H), (10, 10, 20)), 0.38)
+        else:
+            canvas = make_slide_bg(PALETTES[0])
+        canvas = canvas.convert("RGBA")
+        d = ImageDraw.Draw(canvas)
+        tag = cover.get("tag") or "ബ്രേക്കിംഗ്"
+        tag_f = _cover_font(tag, 50)
+        d.rounded_rectangle([40, 330, 420, 420], 16, fill=(214, 20, 20))
+        d.text((40 + (380 - d.textlength(tag, font=tag_f)) / 2, 340), tag, font=tag_f, fill="white")
+        maxw = W - 100
+        if top:
+            _banner(canvas, (40, 560, W - 40, 730), (255, 222, 0, 255), -3, top,
+                    _fit_font(d, top, maxw - 60, 104), (150, 10, 10))
+        if big:
+            f = _fit_font(d, big, maxw, 240, 90)
+            bb = f.getbbox(big)
+            d.text(((W - d.textlength(big, font=f)) / 2, 780 - bb[1]), big, font=f, fill="white",
+                   stroke_width=10, stroke_fill=(0, 0, 0))
+        if highlight:
+            _banner(canvas, (60, 1120, W - 60, 1340), (200, 0, 0, 255), -2, highlight,
+                    _fit_font(d, highlight, maxw - 80, 200, 80), (255, 240, 0), stroke=6)
+        teaser = cover.get("teaser", "")
+        if teaser:
+            _banner(canvas, (40, 1410, 700, 1520), (250, 250, 250, 255), 2, teaser,
+                    _fit_font(d, teaser, 600, 66, 36), (200, 0, 0))
+        canvas.convert("RGB").save(out, quality=92)
+        return out
+    except Exception as e:
+        print(f"   ⚠️ പോസ്റ്റർ ഉണ്ടാക്കാൻ കഴിഞ്ഞില്ല: {e}")
+        return None
+
+
+def generate_poster_art(art_prompt, out="poster_art.jpg"):
+    """AI artwork for the poster background (no text in it: the Malayalam text is drawn by us, so it is always correct)."""
+    if not art_prompt:
+        return None
+    prompt = (f"{art_prompt}. Cinematic, dramatic lighting, vertical 9:16 poster background, no text, no letters, "
+              "no logos, no real people or faces, no blood or gore.")
+    for name, fn in (("Gemini", try_gemini_image), ("Pollinations", try_pollinations), ("HuggingFace", try_huggingface)):
+        try:
+            if fn(prompt, out):
+                print(f"   🎨 AI പോസ്റ്റർ ആർട്ട്: {name}")
+                return out
+        except Exception as e:
+            print(f"   ⚠️ {name}: {e}")
+    print("   ⚠️ AI ആർട്ട് കിട്ടിയില്ല, കളർ ബാക്ക്ഗ്രൗണ്ട് ഉപയോഗിക്കുന്നു")
+    return None
+
+
 def decode_mono(path, fps=8000):
     """Decodes any audio file to a mono float array with ffmpeg (independent of moviepy's reader)."""
     exe = "ffmpeg"
@@ -1216,11 +1522,28 @@ async def build_reel(scenes, output="final_reel.mp4", scene_media=None, voice_fi
             t += d
         voice = CompositeAudioClip([a.set_start(st) for a, st in zip(audio_clips, starts)]).set_duration(t)
 
-    print("\n[4] ഓരോ സീനിനും ദൃശ്യം കണ്ടെത്തുന്നു...")
+    slides = REEL_STYLE == "slides"
+    cover_path, cd = None, 0.0
+    LAST_COVER["path"] = None
+    if slides and cover and os.environ.get("USE_COVER", "1") != "0":
+        art = generate_poster_art(as_text(cover.get("art_prompt"))) if os.environ.get("AI_POSTER", "1") != "0" else None
+        cover_path = make_poster(cover, art)
+        if cover_path:
+            cd = min(float(os.environ.get("COVER_SECONDS") or 2.5), durations[0] * 0.6)
+    t_starts = [sum(durations[:j]) for j in range(len(durations))]
+    total_dur = sum(durations)
+
+    print("\n[4] ഓരോ സീനിനും ദൃശ്യം തയ്യാറാക്കുന്നു...")
     video_parts = []
     for i, scene in enumerate(keep):
         print(f"\nസീൻ {i+1}: {scene['narration'][:50]}...")
         duration = durations[i]
+        if slides:                         # animated text slide: no image search at all
+            own = scene_media[i] if (scene_media and i < len(scene_media) and scene_media[i]) else []
+            bg_path = next((p for p, k in own if k == "image"), None)
+            video_parts.append(build_slide_clip(scene, i, duration, t_starts[i], total_dur,
+                                                lead=cd if i == 0 else 0.0, bg_path=bg_path))
+            continue
         chosen = scene_media[i] if (scene_media and i < len(scene_media)) else None
         if chosen:
             sub = duration / len(chosen)
@@ -1253,7 +1576,14 @@ async def build_reel(scenes, output="final_reel.mp4", scene_media=None, voice_fi
     used_images += [f"scene_{i}.jpg" for i in range(len(video_parts)) if os.path.exists(f"scene_{i}.jpg")]
     used_images += [f for f in sorted(os.listdir(".")) if re.match(r"(kw|pick)_.*\.jpg$", f)]
     used_images = list(dict.fromkeys(p for p in used_images if os.path.exists(p)))
-    if cover and os.environ.get("USE_COVER", "1") != "0":
+    if slides:
+        if cover_path:
+            first = video_parts[0]
+            video_parts[0] = concatenate_videoclips([ImageClip(cover_path).set_duration(cd), first.subclip(cd)],
+                                                    method="compose").set_duration(durations[0])
+            LAST_COVER["path"] = cover_path
+            print(f"   🖼️ പോസ്റ്റർ ആദ്യ {cd:.1f} സെക്കൻഡിൽ ചേർത്തു")
+    elif cover and os.environ.get("USE_COVER", "1") != "0":
         cover_path = make_cover(used_images, cover)
         if cover_path:
             cd = min(float(os.environ.get("COVER_SECONDS") or 2.0), durations[0] * 0.6)
@@ -1928,6 +2258,10 @@ async def preview():
     if not state or state.get("status") != "waiting_media":
         print("പ്രിവ്യൂ ചെയ്യാൻ ഒന്നുമില്ല.")
         return
+    if REEL_STYLE == "slides":
+        tg_send("ℹ️ സ്ലൈഡ് ശൈലിയിൽ ചിത്രങ്ങൾ തിരയേണ്ടതില്ല. നേരെ  reel  എന്ന് അയക്കൂ. "
+                "(ഫോട്ടോ ശൈലി വേണമെങ്കിൽ GitHub variable REEL_STYLE = photos ആക്കൂ.)")
+        return
     items, max_id, command_ids = collect_media(state)
     state["handled"] = (state.get("handled", []) + command_ids + PREVIEW_IDS.get("ids", []))[-50:]
     scenes, topic = state["scenes"], state.get("topic", "")
@@ -2006,7 +2340,7 @@ async def plan():
     if hook.get("verbal"):
         hook_lines = [f"🎣 ഹുക്ക് ({hook.get('type', '')}): {hook['verbal']}",
                       f"📣 ലക്ഷ്യം: {REEL_GOAL}  |  അവസാന സീൻ = ഒരേയൊരു CTA"]
-    lines = [f"🎬 വിഷയം: {topic}"] + hook_lines + [""] + [
+    instr_photos = [
              "ഇനി ഓരോ സീനിനും ചിത്രം നൽകൂ. രണ്ട് രീതിയും ഒരുമിച്ച് ഉപയോഗിക്കാം:",
              "🔎 കീവേഡ്: സീൻ നമ്പർ + കീവേഡ് അയക്കൂ (ഒരു വരി ഒരു സീനിന്, ഇംഗ്ലീഷ് നല്ലത്):",
              "     1 Sanju Samson batting",
@@ -2021,10 +2355,19 @@ async def plan():
              "👀 ചിത്രങ്ങൾ ആദ്യം കണ്ട് തിരഞ്ഞെടുക്കാൻ:  pick  എന്ന് അയക്കൂ (ഓരോ സീനിനും നമ്പറിട്ട ഓപ്ഷനുകൾ വരും).",
              "എല്ലാം അയച്ച ശേഷം  reel  എന്ന് ടൈപ്പ് ചെയ്യൂ. എല്ലാം ബോട്ടിന് വിടാൻ  auto  എന്ന് അയക്കൂ.",
              "വേറെ വിഷയം: /new വിഷയം   |   ഒഴിവാക്കാൻ: cancel", ""]
+    instr_slides = [
+        "🖼️ ഈ റീൽ ടെക്സ്റ്റ്-സ്ലൈഡ് ശൈലിയിലാണ്: AI പോസ്റ്റർ + ഓരോ സീനിലും ടൈപ്പ് ചെയ്തുവരുന്ന പ്രധാന പോയിന്റുകൾ (താഴെ 🧾 കാണാം).",
+        "ഇങ്ങനെ മതിയെങ്കിൽ  reel  എന്ന് അയക്കൂ.",
+        "ഓപ്ഷണൽ: ഏതെങ്കിലും സ്ലൈഡിന്റെ ബാക്ക്ഗ്രൗണ്ടായി നിങ്ങളുടെ ഫോട്ടോ വേണമെങ്കിൽ അയക്കൂ (caption-ൽ സീൻ നമ്പർ).",
+        "🎙️ സ്വന്തം ശബ്ദത്തിൽ വേണമെങ്കിൽ: ഈ സ്ക്രിപ്റ്റ് വായിച്ച് voice message അയക്കൂ (സീനുകൾക്കിടയിൽ ഒരു ചെറിയ ഇടവേള വിടൂ).",
+        "വേറെ വിഷയം: /new വിഷയം   |   ഒഴിവാക്കാൻ: cancel", ""]
+    lines = [f"🎬 വിഷയം: {topic}"] + hook_lines + [""] + (instr_slides if REEL_STYLE == "slides" else instr_photos)
     for i, s in enumerate(scenes, 1):
-        hint = s.get("wiki_title") or s.get("keywords") or ""
         lines.append(f"സീൻ {i}: {s['narration']}")
-        lines.append(f"   🔎 തിരയാൻ: {hint}")
+        if REEL_STYLE == "slides":
+            lines.append("   🧾 " + "  •  ".join(s.get("points") or fallback_points(s)))
+        else:
+            lines.append(f"   🔎 തിരയാൻ: {s.get('wiki_title') or s.get('keywords') or ''}")
     if not tg_send("\n".join(lines)):
         print("❌ ടെലിഗ്രാമിൽ അയക്കാൻ കഴിഞ്ഞില്ല. സ്റ്റേറ്റ് സേവ് ചെയ്തില്ല.")
         sys.exit(1)

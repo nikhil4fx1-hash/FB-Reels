@@ -14,6 +14,7 @@ REEL_WORDS = ("reel", "/reel", "post", "/post", "done", "/done")
 CANCEL_WORDS = ("cancel", "/cancel")
 AUTO_WORDS = ("auto", "/auto")
 PREVIEW_WORDS = ("pick", "/pick", "preview", "/preview")
+SLIDES = (os.environ.get("REEL_STYLE") or "slides").strip().lower() == "slides"
 PICK_RE = re.compile(r"^\s*\d{1,2}\s*[:=]\s*\d(?:\+\d)*(?:[\s,;]+\d{1,2}\s*[:=]\s*\d(?:\+\d)*)*\s*$")
 SUGGEST_WORDS = ("trends", "/trends", "trending", "/trending", "news", "/news", "suggest", "/suggest")
 IGNORE = {"yes", "y", "no", "n", "hi", "hii", "hello", "hey", "ok", "okay", "thanks", "thank you", "/start", "/help"}
@@ -164,7 +165,7 @@ def main():
             elif low in AUTO_WORDS:                      # use the bot's own keywords
                 return out("publish")
             elif low in REEL_WORDS:
-                if media_count > 0 or state.get("candidates"):   # after 'pick', plain 'reel' = option 1 for all
+                if media_count > 0 or state.get("candidates") or SLIDES:   # slides style needs no pictures
                     return out("publish")
                 state["offset"] = uid + 1
                 save(state)
