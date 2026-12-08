@@ -1,7 +1,7 @@
 {
  "status": "choosing",
  "created": 1796748213.4534345,
- "offset": 141182232,
+ "offset": 141182233,
  "topic": "ബലാത്സംഗത്തിലൂടെ ജനിച്ച കുട്ടികൾക്കും നഷ്ടപരിഹാരം നൽകണമെന്ന് സുപ്രീം കോടതി",
  "suggested_at": 1796751130.9960058,
  "seen_topics": [
@@ -105,148 +105,39 @@
   }
  ],
  "style": "slides",
- "scenes": [
-  {
-   "narration": "ബലാത്സംഗത്തിലൂടെ ജനിച്ച കുട്ടികളും ഇരകളാണെന്നും അവർക്ക് നഷ്ടപരിഹാരം നൽകണമെന്നും സുപ്രീം കോടതി ഉത്തരവിട്ടു.",
-   "keywords": "Supreme Court India",
-   "image_prompt": "A wide cinematic shot of the Supreme Court of India building with a clear blue sky, dignified and authoritative atmosphere",
-   "wiki_title": "Supreme Court of India",
-   "search_queries": [
-    "Supreme Court of India building",
-    "Indian Judiciary symbol"
-   ],
-   "title": "വലിയ തീരുമാനം",
-   "points": [
-    "കുട്ടികളും ഇരകളാണ്",
-    "നഷ്ടപരിഹാരം ഉറപ്പാക്കണം"
-   ]
-  },
-  {
-   "narration": "ഭരണഘടനയിലെ ഇരുപത്തിയൊന്നാം അനുച്ഛേദപ്രകാരം അന്തസ്സോടെ ജീവിക്കാനുള്ള അവകാശം ഈ കുട്ടികൾക്കും ഉണ്ടെന്ന് കോടതി നിരീക്ഷിച്ചു.",
-   "keywords": "Constitution of India",
-   "image_prompt": "A close up of the Preamble of the Constitution of India, gold embossed letters on parchment paper",
-   "wiki_title": "Constitution of India",
-   "search_queries": [
-    "Constitution of India book",
-    "Article 21 India"
-   ],
-   "title": "അടിസ്ഥാനം",
-   "points": [
-    "അനുച്ഛേദം ഇരുപത്തിയൊന്ന്",
-    "അന്തസ്സോടെ ജീവിക്കാൻ അവകാശം"
-   ]
-  },
-  {
-   "narration": "വിക്ടിം കോമ്പൻസേഷൻ സ്കീം വഴി ഡിസ്ട്രിക്റ്റ് ലീഗൽ സർവീസസ് അതോറിറ്റിയാണ് ഈ തുക ലഭ്യമാക്കേണ്ടത്.",
-   "keywords": "Legal Services Authority",
-   "image_prompt": "A professional office setting with a legal scale of justice on a wooden desk, soft lighting",
-   "wiki_title": "National Legal Services Authority",
-   "search_queries": [
-    "District Legal Services Authority office",
-    "Legal aid India"
-   ],
-   "title": "എങ്ങനെ ലഭിക്കും?",
-   "points": [
-    "വിക്ടിം കോമ്പൻസേഷൻ സ്കീം",
-    "ഡി.എൽ.എസ്.എ വഴി വിതരണം"
-   ]
-  },
-  {
-   "narration": "മുൻപ് അമ്മമാർക്ക് മാത്രമായിരുന്നു മുൻഗണന. എന്നാൽ കുട്ടികൾ നേരിടുന്ന സാമൂഹികമായ മാറ്റിനിർത്തലും ദാരിദ്ര്യവും പരിഗണിച്ചാണ് ഈ മാറ്റം.",
-   "keywords": "Social Stigma",
-   "image_prompt": "A symbolic image of a small child's hand holding an adult's hand, soft focus, emotional and hopeful lighting",
-   "wiki_title": "",
-   "search_queries": [
-    "Child and mother silhouette",
-    "Social support concept"
-   ],
-   "title": "പശ്ചാത്തലം",
-   "points": [
-    "മുൻപ് അമ്മമാർക്ക് മാത്രം",
-    "സാമൂഹിക മാറ്റിനിർത്തൽ പരിഗണിച്ചു"
-   ]
-  },
-  {
-   "narration": "ഇനി സംസ്ഥാന സർക്കാരുകൾ തങ്ങളുടെ നിയമങ്ങളിൽ മാറ്റം വരുത്തി ഈ ആനുകൂല്യങ്ങൾ വേഗത്തിൽ നടപ്പിലാക്കേണ്ടതുണ്ട്.",
-   "keywords": "Government Implementation",
-   "image_prompt": "A government seal or official document being signed with a fountain pen, professional atmosphere",
-   "wiki_title": "Government of India",
-   "search_queries": [
-    "Indian government official document",
-    "State government office India"
-   ],
-   "title": "ഇനി എന്ത്?",
-   "points": [
-    "നിയമങ്ങളിൽ മാറ്റം വേണം",
-    "സംസ്ഥാനങ്ങളുടെ ഉത്തരവാദിത്തം"
-   ]
-  },
-  {
-   "narration": "ദിവസവും ഇതുപോലെ വാർത്തകൾ ষട്ടുകിഴക്കിൽ വിശദമായി അറിയാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.",
-   "keywords": "Follow Page",
-   "image_prompt": "A modern smartphone screen showing a Facebook page profile with a follow button being clicked",
-   "wiki_title": "",
-   "search_queries": [
-    "Facebook follow button",
-    "Social media engagement"
-   ],
-   "title": "കൂടുതൽ അറിയാൻ",
-   "points": [
-    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
-    "ദിവസവും 60 സെക്കൻഡ് വിശദീകരണം"
-   ]
-  }
- ],
- "caption": "കുട്ടികൾക്കും നഷ്ടപരിഹാരം! ⚖️\n\nബലാത്സംഗത്തിലൂടെ ജനിക്കുന്ന കുട്ടികളും ഈ ക്രൂരകൃത്യത്തിന്റെ ഇരകളാണെന്നും അവർക്ക് പ്രത്യേക നഷ്ടപരിഹാരം ഉറപ്പാക്കണമെന്നും സുപ്രീം കോടതി ഉത്തരവിട്ടു. കുട്ടികളുടെ ജീവിതസാഹചര്യങ്ങളും അവർ നേരിടുന്ന വെല്ലുവിളികളും പരിഗണിച്ചാണ് കോടതി ഈ നിർണ്ണായക തീരുമാനം എടുത്തത്.\n\nഭരണഘടനയിലെ ഇരുപത്തിയൊന്നാം അനുച്ഛേദപ്രകാരം ഓരോ വ്യക്തിക്കും അന്തസ്സോടെ ജീവിക്കാനുള്ള അവകാശമുണ്ട്. ബലാത്സംഗത്തിലൂടെ ജനിച്ച കുട്ടികൾക്ക് ഈ അവകാശം ഉറപ്പാക്കണമെന്നും, അവർ നേരിടുന്ന സാമൂഹികമായ മാറ്റിനിർത്തലും സാമ്പത്തിക ബുദ്ധിമുട്ടുകളും പരിഹരിക്കണമെന്നും കോടതി നിരീക്ഷിച്ചു.\n\nവിക്ടിം കോമ്പൻസേഷൻ സ്കീം വഴിയാണ് ഈ തുക ലഭ്യമാക്കുക. ഡിസ്ട്രിക്റ്റ് ലീഗൽ സർവീസസ് അതോറിറ്റിയുടെ (DLSA) മേൽനോട്ടത്തിൽ ഈ പ്രക്രിയ നടപ്പിലാക്കും. മുൻപ് ഇത്തരം കേസുകളിൽ അമ്മമാർക്ക് മാത്രമാണ് പ്രധാനമായും നഷ്ടപരിഹാരം ലഭിച്ചിരുന്നത്. എന്നാൽ ഇപ്പോൾ കുട്ടികൾക്കും നിയമപരമായ അവകാശമുണ്ടായിരിക്കുകയാണ്.\n\nനിയമവിദഗ്ധർ ഈ തീരുമാനത്തെ സ്വാഗതം ചെയ്തപ്പോൾ, ഇത്തരം കുട്ടികളെ തിരിച്ചറിയുന്നതിലെ പ്രായോഗിക ബുദ്ധിമുട്ടുകളെക്കുറിച്ച് സാമൂഹിക പ്രവർത്തകർ ആശങ്ക പ്രകടിപ്പിച്ചു. എങ്കിലും, കുട്ടികളുടെ ഭാവി സുരക്ഷിതമാക്കാൻ ഇത് വലിയൊരു ചുവടുവെപ്പാണ്.\n\nഇനി സംസ്ഥാന സർക്കാരുകൾ തങ്ങളുടെ നഷ്ടപരിഹാര നിയമങ്ങളിൽ ആവശ്യമായ മാറ്റങ്ങൾ വരുത്തേണ്ടി വരും. ഇത് സാധാരണക്കാരായ പല കുടുംബങ്ങൾക്കും വലിയൊരു ആശ്വാസമാകും.\n\nനിയമപരമായി അവർ ഇരകളാണെന്ന് അംഗീകരിച്ചെങ്കിലും, നമ്മുടെ സമൂഹം ഇത്തരത്തിലുള്ള കുട്ടികളെ പൂർണ്ണമായി സ്വീകരിക്കാൻ തയ്യാറാണോ? നിയമം നൽകുന്ന പണത്തേക്കാൾ അവർക്ക് വേണ്ടത് സമൂഹത്തിന്റെ കരുതലാണോ?\n\n📲 ദിവസവും ഇതുപോലെ വാർത്തകൾ 60 സെക്കൻഡിൽ വിശദമായി അറിയാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.\n\n#SupremeCourt #India #HumanRights #Justice #LegalNews #ChildRights #KeralaNews #Kuttettan\n\nഉറവിടം: Supreme Court of India Judicial Observations, Indian Penal Code and CrPC Commentaries, National Legal Services Authority (NALSA)",
- "cover": {
-  "tag": "ബ്രേക്കിംഗ്",
-  "top": "സുപ്രീം കോടതി",
-  "big": "ചരിത്ര തീരുമാനം",
-  "highlight": "കുട്ടികൾക്കും പണം!",
-  "teaser": "ഇരകളായി അംഗീകരിച്ചു...",
-  "art_prompt": "A cinematic, text-free background showing a golden scale of justice balanced perfectly on a polished mahogany table, dramatic lighting with deep shadows and a soft glow"
- },
  "image_mode": "ai",
  "suggestions": [
   {
-   "topic": "ഇന്ത്യ എ vs ഇംഗ്ലണ്ട് എ: വനിതാ ക്രിക്കറ്റിൽ പുതിയ പോരാട്ടം",
-   "context": "ഇന്ത്യ എ വനിതാ ടീമും ഇംഗ്ലണ്ട് എ ടീമും തമ്മിലുള്ള മത്സരങ്ങളുടെ ഷെഡ്യൂൾ പുറത്തുവിട്ടു",
-   "where": "Google Trends"
+   "topic": "എന്തുകൊണ്ട് നമ്മൾക്ക് ഒരിക്കലും നമ്മളുടെ സ്വന്തം കൂർക്കംവലി കേട്ട് ഉണരാൻ കഴിയുന്നില്ല?",
+   "context": "FACT REEL. Answer: നമ്മൾ ഉറങ്ങുമ്പോൾ തലച്ചോറ് നമ്മുടെ സ്വന്തം കൂർക്കംവലി പോലുള്ള പരിചിതമായ ശബ്ദങ്ങളെ ബോധപൂർവ്വം ഒഴിവാക്കാൻ ശബ്ദഫിൽട്ടറുകൾ ഉപയോഗിക്കുന്നതുകൊണ്ടാണ്.. Scene 1 must open with a curiosity question such as 'ഇത് എന്തുകൊണ്ടാണെന്ന് അറിയാമോ?' and tease the answer. Reveal the answer in the middle scenes."
   },
   {
-   "topic": "അൽ നാസറും അൽ ഘറാഫയും: റൊണാൾഡോയുടെ ടീമിൽ ആവേശം",
-   "context": "റൊണാൾഡോയുടെ അൽ നാസർ ടീമും അൽ ഘറാഫയും തമ്മിലുള്ള മത്സരത്തിന്റെ സ്റ്റാറ്റസ് ട്രെൻഡിംഗ്",
-   "where": "Google Trends"
+   "topic": "എന്തുകൊണ്ട് വിമാനത്തിലെ ജനലുകൾ വട്ടത്തിലോ അല്പം വളഞ്ഞോ ഇരിക്കുന്നു?",
+   "context": "FACT REEL. Answer: ചതുരാകൃതിയിലുള്ള ജനലുകളുടെ മൂർച്ചയുള്ള കോണുകളിൽ വായുവിന്റെ മർദ്ദം കേന്ദ്രീകരിക്കുകയും അത് വിമാനത്തിന് അപകടം വരുത്തുകയും ചെയ്യുമെന്നതിനാലാണ് അവ വട്ടത്തിലാക്കിയത്.. Scene 1 must open with a curiosity question such as 'ഇത് എന്തുകൊണ്ടാണെന്ന് അറിയാമോ?' and tease the answer. Reveal the answer in the middle scenes."
   },
   {
-   "topic": "അവഞ്ചേഴ്സ് ഡൂംസ്‌ഡേയിൽ തോർ തിരിച്ചെത്തുന്നു; ആരാധകർ ആവേശത്തിൽ",
-   "context": "ക്രിസ് ഹെംസ്വർത്ത് തന്റെ പഴയ തോർ വേഷത്തിൽ തിരിച്ചെത്തുമെന്ന് റിപ്പോർട്ട്",
-   "where": "Google Trends, News"
+   "topic": "എന്തുകൊണ്ട് നമ്മുടെ കൈപ്പത്തിയിലെ വരകൾ നമ്മൾ ജനിക്കുന്നതിന് മുൻപേ തന്നെ രൂപപ്പെടുന്നു?",
+   "context": "FACT REEL. Answer: ഗർഭപാത്രത്തിൽ വച്ച് കുഞ്ഞുങ്ങൾ കൈകൾ മടക്കിപ്പിടിക്കുമ്പോഴുണ്ടാകുന്ന ചലനങ്ങൾ കാരണമാണ് ആ അടയാളങ്ങൾ രൂപപ്പെടുന്നത്.. Scene 1 must open with a curiosity question such as 'ഇത് എന്തുകൊണ്ടാണെന്ന് അറിയാമോ?' and tease the answer. Reveal the answer in the middle scenes."
   },
   {
-   "topic": "പ്രവാസികൾക്ക് ഡ്രൈവിങ് ലൈസൻസ് നിരോധനം? പുതിയ നിയമങ്ങൾ ശ്രദ്ധിക്കുക",
-   "context": "ഗൾഫ് രാജ്യങ്ങളിൽ പ്രവാസികൾക്ക് ലൈസൻസ് നൽകുന്നത് നിർത്തിവെച്ചതായി വാർത്ത",
-   "where": "News"
+   "topic": "എന്തുകൊണ്ട് ഫ്രിഡ്ജിൽ വെച്ചാൽ ഉള്ളി മുറിക്കുമ്പോൾ കണ്ണീര് വരുന്നില്ല?",
+   "context": "FACT REEL. Answer: തണുപ്പ് ഉള്ളിയിലെ കണ്ണ് നീറ്റുന്ന രാസവസ്തുക്കളുടെ പ്രവർത്തന വേഗത കുറയ്ക്കുന്നതുകൊണ്ട് ഫ്രിഡ്ജിൽ വെച്ച ഉള്ളി മുറിക്കുമ്പോൾ കണ്ണീര് വരുന്നില്ല.. Scene 1 must open with a curiosity question such as 'ഇത് എന്തുകൊണ്ടാണെന്ന് അറിയാമോ?' and tease the answer. Reveal the answer in the middle scenes."
   },
   {
-   "topic": "16 ലക്ഷത്തിന്റെ കാറിനായി 'തൊട്ടുനിൽപ്പ്'; വൈറലായി വിചിത്ര മത്സരം",
-   "context": "കാർ winning മത്സരത്തിനായി ദിവസങ്ങളായി ആളുകൾ കാറിന് തൊട്ടുനിൽക്കുന്ന കാഴ്ച വൈറൽ",
-   "where": "News, Facebook"
+   "topic": "എന്തുകൊണ്ട് നവജാത ശിശുക്കൾക്ക് കരയുമ്പോൾ കണ്ണുനീർ വരുന്നില്ല?",
+   "context": "FACT REEL. Answer: കുഞ്ഞുങ്ങളുടെ ജനനസമയത്ത് കണ്ണുനീർ ഉത്പാദിപ്പിക്കുന്ന ഗ്രന്ഥികൾ പൂർണ്ണമായി വളർന്നിട്ടില്ലാത്തതിനാലാണ് ആദ്യ ആഴ്ചകളിൽ അവർ കണ്ണീരില്ലാതെ കരയുന്നത്.. Scene 1 must open with a curiosity question such as 'ഇത് എന്തുകൊണ്ടാണെന്ന് അറിയാമോ?' and tease the answer. Reveal the answer in the middle scenes."
   },
   {
-   "topic": "യോഗിരാജ് പവർടെക് ഐപിഒ: അലോട്ട്‌മെന്റ് സ്റ്റാറ്റസ് പരിശോധിക്കാം",
-   "context": "യോഗിരാജ് പവർടെക് ഐപിഒ അലോട്ട്‌മെന്റ് വിവരങ്ങൾക്കായി നിക്ഷേപകർ തിരയുന്നു",
-   "where": "Google Trends"
+   "topic": "എന്തുകൊണ്ട് കടൽവെള്ളം ഉപ്പുള്ളതായിരിക്കുന്നു?",
+   "context": "FACT REEL. Answer: മഴവെള്ളം ഭൂമിയിലൂടെ ഒഴുകുമ്പോൾ പാറകളിലെ ലവണങ്ങളെ അലിയിപ്പിച്ച് കടലിലെത്തിക്കുന്നതാണ് കടൽവെള്ളത്തിന് ഉപ്പുരസം നൽകുന്നത്.. Scene 1 must open with a curiosity question such as 'ഇത് എന്തുകൊണ്ടാണെന്ന് അറിയാമോ?' and tease the answer. Reveal the answer in the middle scenes."
   },
   {
-   "topic": "ചാംപിയൻസ് ലീഗ് ആവേശം: വില്ലിയറിയൽ ഉൾപ്പെടെയുള്ള ടീമുകളുടെ പോരാട്ടം",
-   "context": "യൂണീഫാ ചാംപിയൻസ് ലീഗിലെ വില്ലിയറിയൽ ഉൾപ്പെടെയുള്ള ടീമുകളുടെ മത്സരങ്ങൾ ട്രെൻഡിംഗ്",
-   "where": "Google Trends"
+   "topic": "എന്തുകൊണ്ട് നമ്മൾ പേപ്പർ തൊടുമ്പോൾ വിരലിലെ ഈർപ്പം പെട്ടെന്ന് വറ്റിപ്പോകുന്നു?",
+   "context": "FACT REEL. Answer: പേപ്പറിന്റെ സെല്ലുലോസ് നാരുകൾ ഒരു സ്പോഞ്ച് പോലെ വിരലിലെ വിയർപ്പും എണ്ണയും പെട്ടെന്ന് വലിച്ചെടുക്കുന്നതുകൊണ്ടാണ് അങ്ങനെ സംഭവിക്കുന്നത്.. Scene 1 must open with a curiosity question such as 'ഇത് എന്തുകൊണ്ടാണെന്ന് അറിയാമോ?' and tease the answer. Reveal the answer in the middle scenes."
   },
   {
-   "topic": "സൈബർപങ്ക് 2077-ന് പുതിയ അപ്‌ഡേറ്റ്; ഗെയിമിംഗ് ലോകത്ത് ചർച്ച",
-   "context": "സിഡി പ്രോജക്ട് റെഡ് സൈബർപങ്ക് 2077-ന് പുതിയ 2.51 അപ്‌ഡേറ്റ് പുറത്തിറക്കി",
-   "where": "Google Trends"
+   "topic": "എന്തുകൊണ്ട് നമ്മൾ നടക്കുമ്പോൾ കൈകൾ സ്വാഭാവികമായി വീശുന്നു?",
+   "context": "FACT REEL. Answer: ശരീരത്തിന്റെ ബാലൻസ് നിലനിർത്താനും നടക്കുന്നതിനുള്ള ഊർജ്ജച്ചെലവ് കുറയ്ക്കാനും കൈകളുടെ ഈ ചലനം നമ്മെ സഹായിക്കുന്നു.. Scene 1 must open with a curiosity question such as 'ഇത് എന്തുകൊണ്ടാണെന്ന് അറിയാമോ?' and tease the answer. Reveal the answer in the middle scenes."
   }
  ]
 }
