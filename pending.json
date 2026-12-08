@@ -1,8 +1,8 @@
 {
- "status": "choosing",
- "created": 1796732171.5883284,
- "offset": 141182226,
- "topic": "ശബരിമലയിൽ നന്ദഗോവിന്ദം ടീമിന്റെ ഭജൻ; നിയന്ത്രണങ്ങൾ ഏർപ്പെടുത്തി",
+ "status": "waiting_media",
+ "created": 1796739386.3365247,
+ "offset": 141182227,
+ "topic": "AICTE സ്കോളർഷിപ്പ്; അപേക്ഷിക്കാൻ അവസാന അവസരം",
  "suggested_at": 1796736770.2050412,
  "seen_topics": [
   "പൊങ്കൽ റിലീസ്; ജിവി പ്രകാശിന്റെ സംഗീതത്തിൽ മൂന്ന് ചിത്രങ്ങൾ",
@@ -66,7 +66,7 @@
   "ശബരിമലയിൽ തിരക്ക് നിയന്ത്രിക്കാൻ ഹൈക്കോടതിയുടെ നിർദ്ദേശം",
   "എമിറേറ്റ്‌സ് പുതിയ ഫാമിലി ചെക്ക്-ഇൻ ഏരിയ; യാത്രക്കാർക്ക് ആശ്വാസം"
  ],
- "context": "ശബരിമലയിലെ ഭജന പരിപാടികൾ കോടതി അനുമതിയോടെ മാത്രമേ നടത്താവൂ എന്ന് ദേവസ്വം ബോർഡ്",
+ "context": "വിദ്യാർത്ഥികൾക്ക് 50,000 രൂപ വരെ ലഭിക്കുന്ന സ്കോളർഷിപ്പിന് ഉടൻ അപേക്ഷിക്കുക.",
  "handled": [
   141182112,
   141182112,
@@ -75,174 +75,148 @@
   141182147
  ],
  "hook": {
-  "type": "result",
-  "verbal": "ശബരിമലയിൽ ഭജൻ പാടിയ നന്ദഗോവിന്ദം ടീമിന് നിയന്ത്രണം ഏർപ്പെടുത്തി.",
-  "text": "നന്ദഗോവിന്ദം ടീമിന് നിയന്ത്രണം!"
+  "type": "number",
+  "verbal": "അമ്പതിനായിരം രൂപ ലഭിക്കാൻ വിദ്യാർത്ഥികൾക്ക് ലഭിക്കുന്ന അവസാന അവസരം! എഐസിടിഇ സ്കോളർഷിപ്പിന് അപേക്ഷിക്കാൻ ഇനി കുറച്ചു ദിവസങ്ങൾ മാത്രം.",
+  "text": "50,000 രൂപ സ്കോളർഷിപ്പ്!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "ശബരിമലയിൽ ഭജൻ പാടാൻ പാടില്ല എന്ന് കരുതുന്നതാണോ തെറ്റ്?"
+   "text": "സ്കോളർഷിപ്പ് കിട്ടാതെ പോകുന്നുണ്ടോ?"
   },
   {
    "type": "number",
-   "text": "ശബരിമലയിലെ ഭജനകളിൽ ഇനി മൂന്ന് പ്രധാന നിയന്ത്രണങ്ങൾ."
+   "text": "അമ്പതിനായിരം രൂപ ലഭിക്കാൻ അവസാന അവസരം!"
   },
   {
    "type": "result",
-   "text": "ശബരിമലയിൽ ഭജൻ പാടിയ നന്ദഗോവിന്ദം ടീമിന് നിയന്ത്രണം."
+   "text": "വിദ്യാർത്ഥികൾക്ക് അമ്പതിനായിരം രൂപ!"
   },
   {
    "type": "question",
-   "text": "ശബരിമലയിൽ ഇനി ഭജൻ പാടണമെങ്കിൽ എന്ത് ചെയ്യണം?"
+   "text": "എഐസിടിഇ സ്കോളർഷിപ്പ് എങ്ങനെ ലഭിക്കും?"
   },
   {
    "type": "secret",
-   "text": "ശബരിമലയിലെ ഭജനകളെക്കുറിച്ച് ദേവസ്വം ബോർഡ് നൽകിയ നിർദ്ദേശം."
+   "text": "സ്കോളർഷിപ്പ് ലഭിക്കാൻ ഈ തീയതി മറക്കരുത്!"
   }
  ],
  "style": "slides",
  "scenes": [
   {
-   "narration": "ശബരിമലയിൽ ഭജൻ പാടിയ നന്ദഗോവിന്ദം ടീമിന് നിയന്ത്രണം ഏർപ്പെടുത്തി.",
-   "keywords": "Sabarimala temple, bhajan group",
-   "image_prompt": "Cinematic wide shot of the Sabarimala temple at dawn with misty mountains in the background, golden light hitting the temple structure, no people.",
-   "wiki_title": "Sabarimala",
+   "narration": "അമ്പതിനായിരം രൂപ ലഭിക്കാൻ വിദ്യാർത്ഥികൾക്ക് ലഭിക്കുന്ന അവസാന അവസരം! എഐസിടിഇ സ്കോളർഷിപ്പിന് അപേക്ഷിക്കാൻ ഇനി കുറച്ചു ദിവസങ്ങൾ മാത്രം.",
+   "keywords": "scholarship money",
+   "image_prompt": "A cinematic close-up of a student's hand holding a scholarship award certificate with a blurred university campus in the background, soft sunlight.",
+   "wiki_title": "Scholarship",
    "search_queries": [
-    "Sabarimala temple Kerala",
-    "devotional bhajan singing group"
+    "student receiving scholarship",
+    "university campus background"
    ],
-   "title": "ബ്രേക്കിംഗ് ന്യൂസ്",
+   "title": "അവസാന അവസരം!",
    "points": [
-    "നന്ദഗോവിന്ദം ടീമിന് നിയന്ത്രണം",
-    "ഭജൻ പരിപാടികൾക്ക് നിയന്ത്രണം?"
+    "50,000 രൂപ ലഭിക്കും",
+    "അവസാന തീയതി അടുക്കുന്നു"
    ]
   },
   {
-   "narration": "ഭജൻ പരിപാടികൾ നടത്തണമെങ്കിൽ കോടതിയുടെയും ദേവസ്വം ബോർഡിന്റെയും മുൻകൂർ അനുമതി വേണമെന്ന് പുതിയ നിർദ്ദേശം.",
-   "keywords": "Devaswom Board, legal document",
-   "image_prompt": "A close up of an official government document with a seal on a wooden table, cinematic lighting.",
-   "wiki_title": "Travancore Devaswom Board",
-   "search_queries": [
-    "official government document seal",
-    "legal paper on table"
-   ],
-   "title": "പുതിയ നിയമം",
-   "points": [
-    "മുൻകൂർ അനുമതി വേണം",
-    "കോടതി നിർദ്ദേശം പാലിക്കണം"
-   ]
-  },
-  {
-   "narration": "ഭക്തരുടെ തിരക്ക് നിയന്ത്രിക്കാനും സുരക്ഷ ഉറപ്പാക്കാനുമാണ് ഈ നടപടി പ്രധാനമായും ചെയ്യുന്നത്.",
-   "keywords": "Crowd control, pilgrims",
-   "image_prompt": "A blurred motion shot of many pilgrims walking on a mountain path in Kerala, representing a crowd, cinematic style.",
-   "wiki_title": "Pilgrimage",
-   "search_queries": [
-    "pilgrims walking in Kerala mountains",
-    "crowd management concept"
-   ],
-   "title": "കാരണം ഒന്ന്",
-   "points": [
-    "തിരക്ക് നിയന്ത്രിക്കാൻ",
-    "സുരക്ഷ ഉറപ്പാക്കാൻ"
-   ]
-  },
-  {
-   "narration": "ക്ഷേത്രത്തിലെ ചടങ്ങുകൾ തടസ്സപ്പെടാതിരിക്കാനും നിയമപരമായ കാര്യങ്ങൾ പാലിക്കാനും ഇത് സഹായിക്കും.",
-   "keywords": "Temple ritual, sanctity",
-   "image_prompt": "A close up of a traditional oil lamp (Nilavilakku) lit in a temple, warm atmosphere, cinematic.",
-   "wiki_title": "Hinduism",
-   "search_queries": [
-    "traditional Indian oil lamp lit",
-    "Hindu temple ritual atmosphere"
-   ],
-   "title": "മറ്റ് കാരണങ്ങൾ",
-   "points": [
-    "ചടങ്ങുകൾ തടസ്സപ്പെടാതിരിക്കാൻ",
-    "നിയമം പാലിക്കാൻ"
-   ]
-  },
-  {
-   "narration": "അതുകൊണ്ട് ഇനി ഇത്തരം പരിപാടികൾ സംഘടിപ്പിക്കാൻ മുൻകൂട്ടി അനുമതി തേടേണ്ടി വരും.",
-   "keywords": "Permission, official process",
-   "image_prompt": "An official person in formal attire looking at a file, professional setting, cinematic.",
+   "narration": "പ്രഗതി, സക്ഷം, സ്വാന്ത് എന്നിങ്ങനെ മൂന്ന് വിഭാഗങ്ങളിലായാണ് ഈ സഹായം ലഭിക്കുന്നത്. ഓരോ വർഷവും അമ്പതിനായിരം രൂപ വീതം വിദ്യാർത്ഥികൾക്ക് ലഭിക്കും.",
+   "keywords": "three categories",
+   "image_prompt": "Three glowing icons representing different student groups: a girl student, a student with a wheelchair, and a student in a graduation gown, 3D render style.",
    "wiki_title": "",
    "search_queries": [
-    "official person reviewing files",
-    "government office setting"
+    "educational icons 3d",
+    "student diversity illustration"
    ],
-   "title": "ഇനി എന്ത്?",
+   "title": "മൂന്ന് വിഭാഗങ്ങൾ",
    "points": [
-    "മുൻകൂട്ടി അനുമതി തേടണം",
-    "നിയമം പാലിക്കണം"
+    "പ്രഗതി, സക്ഷം, സ്വാന്ത്",
+    "വർഷം 50,000 രൂപ"
    ]
   },
   {
-   "narration": "ദിവസവും ഇതുപോലെ അറുപത് സെക്കൻഡിൽ വാർത്തകൾ അറിയാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.",
-   "keywords": "Follow button, news update",
-   "image_prompt": "A smartphone screen showing a news app with a follow button being clicked, modern aesthetic.",
+   "narration": "കുടുംബത്തിന്റെ വാർഷിക വരുമാനം എട്ട് ലക്ഷം രൂപയിൽ താഴെയായിരിക്കണം. സാങ്കേതിക കോഴ്സുകൾ ചെയ്യുന്ന വിദ്യാർത്ഥികൾക്കാണ് ഇത് മുൻഗണന.",
+   "keywords": "income limit",
+   "image_prompt": "A professional infographic showing a currency symbol and a downward arrow, indicating an income limit, clean modern design.",
    "wiki_title": "",
    "search_queries": [
-    "smartphone news app",
-    "social media follow button"
+    "income certificate document",
+    "financial growth infographic"
+   ],
+   "title": "യോഗ്യതകൾ",
+   "points": [
+    "വരുമാനം 8 ലക്ഷത്തിന് താഴെ",
+    "സാങ്കേതിക കോഴ്സുകൾക്ക് മുൻഗണന"
+   ]
+  },
+  {
+   "narration": "പെൺകുട്ടികൾക്കായി പ്രഗതിയും, ഭിന്നശേഷിക്കാർക്കായി സക്ഷവും, അനാഥർക്കായി സ്വാന്ത് സ്കോളർഷിപ്പും ലഭ്യമാണ്.",
+   "keywords": "student categories",
+   "image_prompt": "A collage of diverse students: a girl studying engineering, a student using a wheelchair in a classroom, and a student looking hopeful, warm lighting.",
+   "wiki_title": "",
+   "search_queries": [
+    "female engineering student",
+    "student with disability studying"
+   ],
+   "title": "ആർക്കൊക്കെ ലഭിക്കും?",
+   "points": [
+    "പെൺകുട്ടികൾക്ക് പ്രഗതി",
+    "ഭിന്നശേഷിക്കാർക്ക് സക്ഷം",
+    "അനാഥർക്ക് സ്വാന്ത്"
+   ]
+  },
+  {
+   "narration": "നാഷണൽ സ്കോളർഷിപ്പ് പോർട്ടൽ വഴി അപേക്ഷിക്കാം. ഡിസംബർ മുപ്പത്തിയൊന്ന് ആണ് അവസാന തീയതി.",
+   "keywords": "deadline date",
+   "image_prompt": "A digital calendar showing the month of December with the 31st circled in red, high-tech interface style.",
+   "wiki_title": "National Scholarship Portal",
+   "search_queries": [
+    "digital calendar december",
+    "online application portal"
+   ],
+   "title": "അപേക്ഷിക്കേണ്ട വിധം",
+   "points": [
+    "NSP പോർട്ടൽ വഴി",
+    "അവസാനം: ഡിസംബർ 31"
+   ]
+  },
+  {
+   "narration": "അപേക്ഷിക്കുന്നതിന് മുൻപ് ഓടിആർ നമ്പർ നിർബന്ധമാണ്. അർഹതയുള്ളവർ ഈ അവസരം പാഴാക്കരുത്.",
+   "keywords": "important step",
+   "image_prompt": "A close-up of a finger tapping a 'Submit' button on a smartphone screen, glowing blue light.",
+   "wiki_title": "",
+   "search_queries": [
+    "smartphone online application",
+    "digital identity concept"
+   ],
+   "title": "ശ്രദ്ധിക്കുക!",
+   "points": [
+    "OTR നമ്പർ നിർബന്ധം",
+    "അവസരം പാഴാക്കരുത്"
+   ]
+  },
+  {
+   "narration": "ദിവസവും ഇതുപോലെ ഇൻഫർമേറ്റീവ് വീഡിയോകൾ കാണാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.",
+   "keywords": "follow us",
+   "image_prompt": "A friendly and modern social media profile icon animation, clean background.",
+   "wiki_title": "",
+   "search_queries": [
+    "follow button animation",
+    "social media growth"
    ],
    "title": "ഫോളോ ചെയ്യൂ",
    "points": [
     "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
-    "വാർത്തകൾ വേഗത്തിൽ"
+    "ദിവസവും 60 സെക്കൻഡ് വിവരങ്ങൾ"
    ]
   }
  ],
- "caption": "ശബരിമലയിൽ ഭജൻ പാടിയ നന്ദഗോവിന്ദം ടീമിന് നിയന്ത്രണം! 🚨\n\nശബരിമലയിൽ നന്ദഗോവിന്ദം ടീം നടത്തിയ ഭജൻ പരിപാടികൾക്ക് പിന്നാലെ ദേവസ്വം ബോർഡ് കർശന നിർദ്ദേശം പുറപ്പെടുവിച്ചു. ഭജൻ പരിപാടികൾ നടത്തണമെങ്കിൽ കോടതിയുടെയും ദേവസ്വം ബോർഡിന്റെയും മുൻകൂർ അനുമതി നിർബന്ധമാണെന്ന് ബോർഡ് വ്യക്തമാക്കി.\n\nഭക്തരുടെ തിരക്ക് നിയന്ത്രിക്കാനും, ശബരിമലയിലെ പ്രധാന ചടങ്ങുകൾക്ക് തടസ്സം വരാതിരിക്കാനും, സുരക്ഷ ഉറപ്പാക്കാനുമാണ് ഈ നിയന്ത്രണം ഏർപ്പെടുത്തിയിരിക്കുന്നത്. സംഘടിതമായി നടക്കുന്ന ഇത്തരം പരിപാടികൾ വഴി ഭക്തർ ഒരിടത്ത് കൂട്ടം കൂടുന്നത് ഒഴിവാക്കാനും ഇത് സഹായിക്കും.\n\nനിലവിൽ ശബരിമലയിൽ നടക്കുന്ന എല്ലാ പരിപാടികളും കോടതി നിർദ്ദേശങ്ങൾക്കും ദേവസ്വം ബോർഡിന്റെ നിയമങ്ങൾക്കും വിധേയമായിരിക്കണം. മുൻകൂർ അനുമതിയില്ലാതെ ഇത്തരം പരിപാടികൾ നടത്തുന്നത് നിയമവിരുദ്ധമായി കണക്കാക്കും.\n\nമുൻകാലങ്ങളിൽ ശബരിമലയിൽ ഭക്തരുടെ വലിയ തിരക്ക് അനുഭവപ്പെടുന്ന സമയങ്ങളിൽ ഇത്തരം പരിപാടികൾ വഴി നിയന്ത്രണം നഷ്ടപ്പെടാറുള്ള സാഹചര്യമാണ് നിലവിലുള്ളത്. ഇത് ഒഴിവാക്കാനാണ് ദേവസ്വം ബോർഡ് ഇപ്പോൾ കർശന നിലപാട് സ്വീകരിച്ചിരിക്കുന്നത്.\n\nഭക്തിയുടെ ഭാഗമായ ഇത്തരം പരിപാടികൾ നിയന്ത്രിക്കുന്നത് ശരിയാണോ എന്ന ചർച്ചകളും സോഷ്യൽ മീഡിയയിൽ ഉയരുന്നുണ്ട്. ഭക്തരുടെ സുരക്ഷയ്ക്കായി ഇത്തരം നിയന്ത്രണങ്ങൾ ആവശ്യമാണെന്ന് ഒരു വിഭാഗം വാദിക്കുമ്പോൾ, ഭക്തിയുടെ സ്വാഭാവികത ഇല്ലാതാകുമെന്ന് മറ്റൊരു വിഭാഗം ആശങ്കപ്പെടുന്നു.\n\nഇനി ഇത്തരം ടീമുകൾക്ക് ശബരിമലയിൽ പരിപാടികൾ നടത്തണമെങ്കിൽ കൃത്യമായ നടപടിക്രമങ്ങൾ പാലിക്കേണ്ടി വരും.\n\nശബരിമലയിലെ ഭജനകൾ നിയന്ത്രിക്കുന്നത് ഭക്തരുടെ സുരക്ഷയ്ക്ക് ആവശ്യമാണോ അതോ ഭക്തിയെ തടയുന്നതാണോ? നിങ്ങളുടെ അഭിപ്രായങ്ങൾ താഴെ പറയൂ.\n\n📲 ദിവസവും ഇതുപോലെ 60 സെക്കൻഡിൽ വാർത്തകൾ അറിയാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.\n\n#Sabarimala #DevaswomBoard #Nandagovindam #KeralaNews #SabarimalaBhajan #Kuttettan #TrendingNews #KeralaPolitics\n\nഉറവിടം: Manorama Online, Mathrubhumi News, Devaswom Board Official Reports",
+ "caption": "50,000 രൂപ സ്കോളർഷിപ്പ്! അപേക്ഷിക്കാൻ അവസാന അവസരം 🎓\n\nവിദ്യാർത്ഥികൾക്കായി എഐസിടിഇ (AICTE) നൽകുന്ന സ്കോളർഷിപ്പുകൾക്ക് അപേക്ഷിക്കാൻ ഇനി ഏതാനും ദിവസങ്ങൾ കൂടി മാത്രം. പ്രഗതി, സക്ഷം, സ്വാന്ത് എന്നീ മൂന്ന് പ്രധാന സ്കീമുകളിലൂടെയാണ് ഈ സഹായം ലഭ്യമാകുന്നത്. ഓരോ വർഷവും അമ്പതിനായിരം രൂപ വീതം വിദ്യാർത്ഥികൾക്ക് ലഭിക്കും.\n\nപെൺകുട്ടികളുടെ സാങ്കേതിക വിദ്യാഭ്യാസത്തെ പ്രോത്സാഹിപ്പിക്കാനാണ് പ്രഗതി സ്കോളർഷിപ്പ്. ഭിന്നശേഷിയുള്ള വിദ്യാർത്ഥികൾക്കായി സക്ഷം സ്കോളർഷിപ്പും, അനാഥർക്കും മറ്റ് ദുരിതബാധിതർക്കും സ്വാന്ത് സ്കോളർഷിപ്പും നൽകുന്നു. കുടുംബത്തിന്റെ വാർഷിക വരുമാനം എട്ട് ലക്ഷം രൂപയിൽ താഴെയായിരിക്കണം എന്നതാണ് പ്രധാന നിബന്ധന.\n\nനാഷണൽ സ്കോളർഷിപ്പ് പോർട്ടൽ (NSP) വഴി മാത്രമേ അപേക്ഷകൾ സ്വീകരിക്കുകയുള്ളൂ. അപേക്ഷിക്കുന്നതിന് മുൻപ് വിദ്യാർത്ഥികൾ നിർബന്ധമായും 14 അക്ക ഓടിആർ (OTR) നമ്പർ സ്വന്തമാക്കേണ്ടതുണ്ട്. അപേക്ഷകൾ ഓൺലൈനായി സമർപ്പിക്കേണ്ട അവസാന തീയതി ഡിസംബർ മുപ്പത്തിയൊന്ന് ആണ്.\n\nമുൻപ് ഇത്തരം സ്കോളർഷിപ്പുകൾക്കായി അപേക്ഷിച്ചവർ തങ്ങളുടെ അപേക്ഷയുടെ സ്റ്റാറ്റസ് പോർട്ടൽ വഴി പരിശോധിക്കേണ്ടതാണ്. അർഹതയുള്ള വിദ്യാർത്ഥികൾ ഈ അവസരം ഉപയോഗപ്പെടുത്തി സാമ്പത്തിക ബുദ്ധിമുട്ടുകൾ ഇല്ലാതെ പഠനം തുടരാൻ ശ്രമിക്കണം.\n\nഈ സ്കോളർഷിപ്പിനെക്കുറിച്ച് കൂടുതൽ അറിയണമെന്നുണ്ടോ? അല്ലെങ്കിൽ ഇതിനെക്കുറിച്ച് എന്തെങ്കിലും സംശയങ്ങൾ ഉണ്ടോ? താഴെ കമന്റ് ചെയ്യൂ.\n\n📲 ദിവസവും ഇതുപോലെ 60 സെക്കൻഡിൽ വിവരങ്ങൾ അറിയാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.\n\n#AICTE #Scholarship #StudentNews #PragatiScholarship #SakshamScholarship #SwanathScholarship #KeralaStudents #EducationNews #Kutettan\n\nഉറവിടം: AICTE Official Website, National Scholarship Portal (NSP), Buddy4Study",
  "cover": {
   "tag": "ബ്രേക്കിംഗ്",
-  "top": "ശബരിമലയിൽ",
-  "big": "നിയന്ത്രണം!",
-  "highlight": "ഭജൻ ടീമിന്",
-  "teaser": "ഇനി എങ്ങനെ പാടണം?...",
-  "art_prompt": "A dramatic, cinematic wide shot of a misty mountain temple at dawn, golden sunlight piercing through clouds, no people, no text, highly detailed, 8k."
- },
- "suggestions": [
-  {
-   "topic": "നെയ്യ് നിറച്ച ദോശ ആരോഗ്യത്തിന് ഹാനികരം; ഡോക്ടറുടെ മുന്നറിയിപ്പ്",
-   "context": "ബെന്നെ ദോശയിലെ അമിതമായ നെയ്യ് ആരോഗ്യപ്രശ്നങ്ങൾ ഉണ്ടാക്കുമെന്ന് ഡോക്ടർമാർ ചൂണ്ടിക്കാട്ടുന്നു.",
-   "where": "News/Mathrubhumi"
-  },
-  {
-   "topic": "മൊബൈൽ ഫോൺ വിഴുങ്ങി പതിനഞ്ചുകാരൻ; ഞെട്ടിക്കുന്ന സംഭവം",
-   "context": "ഉത്തർപ്രദേശിൽ ഒരു പെൺകുട്ടി മൊബൈൽ ഫോൺ വിഴുങ്ങിയ സംഭവം വാർത്താപ്രാധാന്യം നേടി.",
-   "where": "News/Manorama"
-  },
-  {
-   "topic": "സിജെപിയിലേക്ക് പുതിയ അംഗം? സോഷ്യൽ മീഡിയയിൽ ചർച്ചകൾ",
-   "context": "സിജെപിയിലേക്കുള്ള പുതിയ ആളുടെ വരവിനെക്കുറിച്ചുള്ള സംസാരം സോഷ്യൽ മീഡിയയിൽ സജീവമാകുന്നു.",
-   "where": "Social Media/Express Kerala"
-  },
-  {
-   "topic": "വിജയ ഹസാരെ ട്രോഫി: ക്രിക്കറ്റ് ലോകത്ത് പുതിയ മാറ്റങ്ങൾ",
-   "context": "ക്രിക്കറ്റ് ടീമുകളിലെ പുതിയ മാറ്റങ്ങളും താരങ്ങളുടെ തിരഞ്ഞെടുപ്പും ചർച്ചയാകുന്നു.",
-   "where": "Google Trends"
-  },
-  {
-   "topic": "ഡൽഹിയിൽ പുതിയ മദ്യനയം; വില വർധിക്കാൻ സാധ്യത",
-   "context": "2027 ഏപ്രിലിൽ ഡൽഹിയിൽ പുതിയ എക്സൈസ് പോളിസി നടപ്പിലാക്കാൻ സാധ്യതയുണ്ട്.",
-   "where": "News/Times of India"
-  },
-  {
-   "topic": "AICTE സ്കോളർഷിപ്പ്; അപേക്ഷിക്കാൻ അവസാന അവസരം",
-   "context": "വിദ്യാർത്ഥികൾക്ക് 50,000 രൂപ വരെ ലഭിക്കുന്ന സ്കോളർഷിപ്പിന് ഉടൻ അപേക്ഷിക്കുക.",
-   "where": "Google Trends"
-  },
-  {
-   "topic": "ശബരിമലയിൽ തിരക്ക് നിയന്ത്രിക്കാൻ ഹൈക്കോടതിയുടെ നിർദ്ദേശം",
-   "context": "ശബരിമലയിൽ ഭക്തരുടെ തിരക്ക് നിയന്ത്രിക്കാൻ 90,000 കപ്പാസിറ്റി നിശ്ചയിച്ച് കോടതി.",
-   "where": "News/Mangalam"
-  },
-  {
-   "topic": "എമിറേറ്റ്‌സ് പുതിയ ഫാമിലി ചെക്ക്-ഇൻ ഏരിയ; യാത്രക്കാർക്ക് ആശ്വാസം",
-   "context": "ആഘോഷക്കാലത്ത് കുടുംബങ്ങൾക്കായി എമിറേറ്റ്‌സ് പ്രത്യേക ചെക്ക്-ഇൻ സൗകര്യം ഒരുക്കുന്നു.",
-   "where": "Google Trends"
-  }
- ]
+  "top": "AICTE സ്കോളർഷിപ്പ്",
+  "big": "50,000 രൂപ!",
+  "highlight": "അവസാന അവസരം",
+  "teaser": "ഉടൻ അപേക്ഷിക്കൂ...",
+  "art_prompt": "A dramatic, cinematic background of a library with golden dust particles floating in the air, sunlight streaming through tall windows, no people, no text."
+ }
 }
