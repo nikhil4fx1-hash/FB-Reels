@@ -1,8 +1,8 @@
 {
- "status": "choosing",
- "created": 1796662979.7653527,
- "offset": 141182193,
- "topic": "കളമശേരി കൂട്ടബലാത്സംഗം: ആറുപേർ കസ്റ്റഡിയിൽ",
+ "status": "waiting_media",
+ "created": 1796693389.9562414,
+ "offset": 141182194,
+ "topic": "പി.എൻ.ജി സുരക്ഷിതമോ? ഗുരുവായൂരിൽ നിന്ന് മുന്നറിയിപ്പ്",
  "suggested_at": 1796687696.5965543,
  "seen_topics": [
   "കേരള ലോട്ടറി സമൃദ്ധി SM-84 ഫലം പ്രഖ്യാപിച്ചു",
@@ -66,7 +66,7 @@
   "ബിൽക്കിസ് ബാനോ കേസ്: സുപ്രീം കോടതിയുടെ നിർണായക ഇടപെടൽ",
   "ധുരന്ധർ ദ റിവഞ്ച്: റീറിലീസിന് തയ്യാറെടുത്ത് സിനിമ"
  ],
- "context": "വിവാഹിതയായ യുവതിയെ കൂട്ടബലാത്സംഗം ചെയ്ത കേസിൽ കളമശേരിയിൽ ആറുപേർ അറസ്റ്റിൽ.",
+ "context": "പി.എൻ.ജി പൈപ്പ് ലൈനുകളുടെ സുരക്ഷിതത്വത്തെക്കുറിച്ച് ഗുരുവായൂർ നൽകിയ മുന്നറിയിപ്പ് ശ്രദ്ധേയമാകുന്നു",
  "handled": [
   141182112,
   141182112,
@@ -76,151 +76,109 @@
  ],
  "hook": {
   "type": "result",
-  "verbal": "കളമശേരിയിൽ യുവതിക്ക് നേരെ അതിക്രമം; ആറുപേരെ കസ്റ്റഡിയിലെടുത്ത് പോലീസ്!",
-  "text": "കളമശേരിയിൽ വീണ്ടും അതിക്രമം!"
+  "verbal": "ഒരു ഇലക്ട്രിക് സ്വിച്ച് ഇട്ട നിമിഷം ഫ്ലാറ്റ് തകർത്തു തകർത്തു സ്ഫോടനം!",
+  "text": "സ്വിച്ച് ഇട്ടപ്പോൾ സ്ഫോടനം!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "കളമശേരിയിൽ രണ്ട് മാസത്തിനിടെ സംഭവിച്ച ഗുരുതരമായ സുരക്ഷാവീഴ്ച!"
+   "text": "PNG കണക്ഷൻ നൽകിയപ്പോൾ വന്ന ഒരു ചെറിയ പിഴവ് മൂന്ന് ജീവനുകൾ എടുത്തു."
   },
   {
    "type": "number",
-   "text": "കളമശേരിയിൽ ആറുപേർ പോലീസ് കസ്റ്റഡിയിൽ; രണ്ട് മാസത്തിനിടെ രണ്ടാമത്തെ സംഭവം."
+   "text": "ഗുരുവായൂരിലെ ഒരു ഫ്ലാറ്റിൽ നടന്ന PNG സ്ഫോടനത്തിൽ 3 പേർ മരിച്ചു."
   },
   {
    "type": "result",
-   "text": "കളമശേരിയിൽ യുവതിക്ക് നേരെ അതിക്രമം; ആറുപേരെ കസ്റ്റഡിയിലെടുത്ത് പോലീസ്!"
+   "text": "ഒരു ഇലക്ട്രിക് സ്വിച്ച് ഇട്ട നിമിഷം ഫ്ലാറ്റ് തകർത്തു തകർത്തു സ്ഫോടനം!"
   },
   {
    "type": "question",
-   "text": "കളമശേരി റെയിൽവേ ട്രാക്കിന് സമീപം വീണ്ടും സംഭവിച്ചത് എന്ത്?"
+   "text": "നിങ്ങളുടെ വീട്ടിലെ PNG കണക്ഷൻ സുരക്ഷിതമാണോ? ഗുരുവായൂരിലെ സംഭവം ഓർമിപ്പിക്കുന്നു."
   },
   {
    "type": "secret",
-   "text": "സാമ്പത്തിക തർക്കത്തിൽ തുടങ്ങിയ പ്രശ്നം വലിയൊരു അതിക്രമത്തിൽ കലാശിച്ചതെങ്ങനെ?"
+   "text": "PNG പൈപ്പുകളിൽ ഗ്യാസ് ലീക്ക് ആയാൽ തിരിച്ചറിയാൻ പ്രയാസമാണ്, ഗുരുവായൂരിൽ സംഭവിച്ചത് ഇതാണ്."
   }
  ],
  "scenes": [
   {
-   "narration": "കളമശേരിയിൽ യുവതിക്ക് നേരെ അതിക്രമം; ആറുപേരെ കസ്റ്റഡിയിലെടുത്ത് പോലീസ്!",
-   "keywords": "kalamassery police kochi",
-   "image_prompt": "A modern Indian police vehicle parked on the side of a road in Kochi, Kerala, under streetlights at night, highly realistic photo.",
-   "wiki_title": "Kalamassery",
+   "narration": "ഒരു ഇലക്ട്രിക് സ്വിച്ച് ഇട്ട നിമിഷം ഫ്ലാറ്റ് തകർത്തു തകർത്തു സ്ഫോടനം! ഗുരുവായൂരിലെ സൂര്യ മാധവം അപ്പാർട്ട്‌മെന്റിൽ മൂന്ന് പേർ കൊല്ലപ്പെട്ട ഞെട്ടിക്കുന്ന അപകടമാണിത്.",
+   "keywords": "apartment explosion",
+   "image_prompt": "A cinematic wide shot of a damaged modern apartment building facade with broken windows and debris on the ground, Guruvayur Kerala style architecture, daylight.",
+   "wiki_title": "Guruvayur",
    "search_queries": [
-    "Kochi police vehicle Kerala",
-    "Kalamassery police station building"
+    "Guruvayur apartment building",
+    "damaged apartment flat"
    ]
   },
   {
-   "narration": "ഡിസംബർ 6 ഞായറാഴ്ച രാത്രി പത്തരയോടെയാണ് സൗത്ത് കളമശേരി പാലത്തിന് സമീപം അസം സ്വദേശിനിയായ യുവതിക്ക് നേരെ ഈ അതിക്രമം നടന്നത്.",
-   "keywords": "bridge railway track night",
-   "image_prompt": "An empty concrete railway overpass bridge at night with dimly lit street lamps in Kerala, high resolution.",
-   "wiki_title": "Ernakulam",
+   "narration": "ഇന്ത്യൻ ഓയിൽ-അദാനി ഗ്യാസ് നൽകിയ പുതിയ PNG കണക്ഷനിലെ ലീക്കാണ് ദുരന്തത്തിന് കാരണമായതെന്ന് പ്രാഥമിക റിപ്പോർട്ടുകൾ പറയുന്നു.",
+   "keywords": "gas pipeline",
+   "image_prompt": "A close-up of a yellow industrial gas pipeline running along a concrete wall with a metal valve, professional lighting.",
+   "wiki_title": "Indian Oil Corporation",
    "search_queries": [
-    "railway track under bridge Kerala night",
-    "Ernakulam railway bridge night"
+    "PNG gas pipeline installation",
+    "Indian Oil Adani Gas pipeline"
    ]
   },
   {
-   "narration": "യുവതിയുടെ ഭർത്താവും മറ്റ് തൊഴിലാളികളും തമ്മിലുണ്ടായ സാമ്പത്തിക തർക്കമാണ് അതിക്രമത്തിൽ കലാശിച്ചതും പണവും ആഭരണങ്ങളും കവർന്നതും.",
-   "keywords": "dispute money robbery",
-   "image_prompt": "An abstract depiction of Indian Rupee notes and golden jewelry placed on a rustic wooden table, soft dramatic lighting.",
+   "narration": "അടച്ചിട്ട ഫ്ലാറ്റിൽ മണിക്കൂറുകളോളം ഗ്യാസ് നിറഞ്ഞു. വീട്ടുകാർ അകത്തു കയറി സ്വിച്ച് ഇട്ടപ്പോൾ ഉണ്ടായ സ്പാർക്കിലൂടെയാണ് സ്ഫോടനം നടന്നത്.",
+   "keywords": "electric switch spark",
+   "image_prompt": "A conceptual image of an electrical switch on a wall with a small blue electric spark jumping from it, dark indoor background.",
    "wiki_title": "",
    "search_queries": [
-    "Indian currency notes and gold ornaments",
-    "rupee notes on wooden table"
+    "electric switch spark",
+    "gas leak explosion concept"
    ]
   },
   {
-   "narration": "രണ്ട് മാസത്തിനിടെ കളമശേരിയിൽ നടക്കുന്ന രണ്ടാമത്തെ സമാന സംഭവമാണിത്; ഒക്ടോബറിലും എടപ്പള്ളിയിലെ ഒരു ലോഡ്ജിൽ സമാനമായ അതിക്രമം നടന്നിരുന്നു.",
-   "keywords": "edappally lodge area kochi",
-   "image_prompt": "An evening street view of Edappally junction area in Kochi, Kerala, with buildings and traffic lights.",
-   "wiki_title": "Edappally",
+   "narration": "സുരക്ഷാ ക്രമീകരണങ്ങളുടെ ഗുരുതരമായ കുറവുകൾ ഉണ്ടെന്ന് ആഭ്യന്തര മന്ത്രി രമേശ് ചെന്നിത്തല കണ്ടെത്തി. പൈപ്പുകൾ സ്ഥാപിച്ച രീതി അപകടകരമായിരുന്നു.",
+   "keywords": "minister inspection",
+   "image_prompt": "A serious Indian politician in white traditional attire inspecting a damaged building site with officials, realistic photo.",
+   "wiki_title": "Ramesh Chennithala",
    "search_queries": [
-    "Edappally junction Kochi Kerala",
-    "Kochi street buildings evening"
+    "Ramesh Chennithala politician",
+    "government official inspection site"
    ]
   },
   {
-   "narration": "അസിസ്റ്റന്റ് പോലീസ് കമ്മീഷണറുടെ നേതൃത്വത്തിൽ കസ്റ്റഡിയിലുള്ള ആറുപേരെ ചോദ്യം ചെയ്ത് വരികയാണ്; ഉടൻ തന്നെ ഇവരുടെ അറസ്റ്റ് രേഖപ്പെടുത്തും.",
-   "keywords": "police interrogation office",
-   "image_prompt": "A clean interior office setup of a senior Indian police officer with files and a wooden desk, professional corporate look.",
-   "wiki_title": "Kerala Police",
-   "search_queries": [
-    "Kerala police office desk with files",
-    "Indian police headquarters interior"
-   ]
-  },
-  {
-   "narration": "രാത്രികാലങ്ങളിൽ ഇത്തരം ഒറ്റപ്പെട്ട സ്ഥലങ്ങളിലെ സുരക്ഷയും പോലീസ് പെട്രോളിംഗും കർശനമാക്കണമെന്നാണ് പ്രദേശവാസികളുടെ പ്രധാന ആവശ്യം.",
-   "keywords": "street patrol safety",
-   "image_prompt": "A well-lit empty city street underpass with proper lighting at night, promoting safety and security.",
+   "narration": "എന്നാൽ തങ്ങൾ എല്ലാ സുരക്ഷാ മാനദണ്ഡങ്ങളും പാലിച്ചുവെന്നാണ് കമ്പനിയുടെ വാദം. അന്വേഷണത്തിനായി 21 അംഗ SIT രൂപീകരിച്ചിട്ടുണ്ട്.",
+   "keywords": "investigation team",
+   "image_prompt": "A group of police officers and forensic experts in white suits collecting evidence from a room with yellow police tape.",
    "wiki_title": "",
    "search_queries": [
-    "street patrol safety night road Kerala",
-    "modern empty road underpass with lights"
+    "forensic investigation team",
+    "police crime scene investigation"
    ]
   },
   {
-   "narration": "ദിവസവും ഇതുപോലെയുള്ള വാർത്തകൾ ചുരുങ്ങിയ സമയത്തിൽ ലളിതമായി മനസ്സിലാക്കാൻ കുട്ടേട്ടൻ ഫേസ്ബുക്ക് പേജ് ഫോളോ ചെയ്യൂ.",
-   "keywords": "follow social media",
-   "image_prompt": "A modern smartphone showing a professional news channel feed or updates, clean aesthetic background.",
+   "narration": "സംസ്ഥാനത്തെ എല്ലാ PNG കണക്ഷനുകളുടെയും സുരക്ഷാ ഓഡിറ്റ് നടത്താൻ സർക്കാർ ഉത്തരവിട്ടു. നിങ്ങളുടെ വീട്ടിലെ കണക്ഷനുകൾ പരിശോധിക്കേണ്ടത് അത്യാവശ്യമാണ്.",
+   "keywords": "safety audit",
+   "image_prompt": "A technician in a safety vest using a handheld gas leak detector device on a pipeline in a residential kitchen.",
    "wiki_title": "",
    "search_queries": [
-    "smartphone showcasing social media feed",
-    "modern smartphone screen mockup on table"
+    "gas leak detector technician",
+    "PNG safety check"
+   ]
+  },
+  {
+   "narration": "ദിവസവും ഇതുപോലെ സങ്കീർണ്ണമായ വാർത്തകൾ 60 സെക്കൻഡിൽ ലളിതമായി മനസ്സിലാക്കാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.",
+   "keywords": "follow page",
+   "image_prompt": "A friendly 3D animated character pointing towards a 'Follow' button on a social media interface, vibrant colors.",
+   "wiki_title": "",
+   "search_queries": [
+    "follow button animation",
+    "social media growth"
    ]
   }
  ],
- "caption": "കളമശേരിയിൽ വീണ്ടും അതിക്രമം; ആറുപേർ കസ്റ്റഡിയിൽ 🚨\n\nകേരളത്തെ വീണ്ടും നടുക്കി കളമശേരിയിൽ അതിക്രമ സംഭവം റിപ്പോർട്ട് ചെയ്തിരിക്കുന്നു. ഡിസംബർ 7-ന് പുറത്തുവന്ന വിവരങ്ങൾ പ്രകാരം, ഭർത്താവിനൊപ്പം എറണാകുളത്ത് താമസിക്കുന്ന അസം സ്വദേശിനിയായ യുവതിയാണ് അതിക്രമത്തിനും കവർച്ചയ്ക്കും ഇരയായത്. ഡിസംബർ 6 ഞായറാഴ്ച രാത്രി വൈകിയാണ് സംഭവം നടന്നത്. കളമശേരി പോലീസ് ഉടൻ തന്നെ രംഗത്തിറങ്ങി അന്വേഷണം ആരംഭിക്കുകയും നിലവിൽ ആറ് പേരെ കസ്റ്റഡിയിലെടുക്കുകയും ചെയ്തിട്ടുണ്ട്.\n\nറിപ്പോർട്ടുകൾ പ്രകാരം, ഞായറാഴ്ച രാത്രി പത്തരയോടെ സൗത്ത് കളമശേരി പാലത്തിനും സമീപത്തെ റെയിൽവേ ട്രാക്കിനും ഇടയിലാണ് സംഭവങ്ങളുടെ തുടക്കം. യുവതിയുടെ ഭർത്താവും ഒരു കൂട്ടം തൊഴിലാളികളും തമ്മിൽ സാമ്പത്തിക കാര്യങ്ങളെച്ചൊല്ലി ഒരു തർക്കമുണ്ടായിരുന്നു. തർക്കം രൂക്ഷമായതോടെ സംഘത്തിലുണ്ടായിരുന്ന നാലുപേർ യുവതിയെ ആക്രമിക്കുകയും അവരുടെ പണവും സ്വർണാഭരണങ്ങളും കവരുകയുമായിരുന്നു. പരിക്കേറ്റ യുവതി നിലവിൽ കളമശേരി മെഡിക്കൽ കോളേജ് ആശുപത്രിയിൽ ചികിത്സയിലാണ്. ഇവരുടെ ശാരീരിക നില തൃപ്തികരമാണെന്ന് ആശുപത്രി അധികൃതർ അറിയിച്ചു.\n\nകേസിലെ അന്വേഷണം അതിവേഗത്തിലാണ് മുന്നോട്ട് പോകുന്നത്. കസ്റ്റഡിയിലുള്ള ആറ് പേരിൽ നാല് പേർക്കാണ് കുറ്റകൃത്യത്തിൽ നേരിട്ട് പങ്കാളിത്തമുള്ളത് എന്ന് പ്രാഥമിക പോലീസ് അന്വേഷണത്തിൽ കണ്ടെത്തിയിട്ടുണ്ട്. ബാക്കി രണ്ട് പേരുടെ പങ്കിനെക്കുറിച്ച് കൂടുതൽ അന്വേഷണം നടക്കുകയാണ്. അന്വേഷണത്തിന് ശേഷം ഇവരുടെ അറസ്റ്റ് ഔദ്യോഗികമായി രേഖപ്പെടുത്തി കോടതിയിൽ ഹാജരാക്കും.\n\nകളമശേരി മേഖലയിൽ ഇത് ആദ്യത്തെ സംഭവമല്ല. കൃത്യം രണ്ട് മാസം മുമ്പ്, അതായത് ഒക്ടോബർ 2-ന് എടപ്പള്ളിയിലെ ഒരു ലോഡ്ജിൽ മുൻ അധ്യാപികയായ യുവതി അതിക്രമത്തിനിരയായിരുന്നു. അന്ന് ശ്രീരാജ്, ജിത്ത് മാർട്ടിൻ, ശരണ്യ ശശി, സഞ്ജയ് എന്നിവരുൾപ്പെട്ട നാലംഗ സംഘത്തെ പോലീസ് അറസ്റ്റ് ചെയ്തിരുന്നു. ഇത്തരം സംഭവങ്ങൾ ആവർത്തിക്കുന്നത് പ്രദേശത്ത് വലിയ ആശങ്കയ്ക്ക് കാരണമായിട്ടുണ്ട്.\n\nസംഭവത്തിന് പിന്നാലെ സ്ത്രീ സുരക്ഷയുമായി ബന്ധപ്പെട്ട ആവശ്യങ്ങൾ പ്രദേശവാസികൾ വീണ്ടും ശക്തമാക്കിയിട്ടുണ്ട്. രാത്രി സമയങ്ങളിൽ റെയിൽവേ ട്രാക്കുകൾക്കും പാലങ്ങൾക്കും സമീപം പോലീസ് പെട്രോളിംഗ് ശക്തമാക്കുക, സ്ട്രീറ്റ് ലൈറ്റുകൾ ഉറപ്പുവരുത്തുക എന്നിവയാണ് ഉയരുന്ന പ്രധാന ആവശ്യങ്ങൾ.\n\nഇത്തരം ഒറ്റപ്പെട്ട പ്രദേശങ്ങളിൽ രാത്രികാലങ്ങളിലെ സുരക്ഷ കൂടുതൽ ശക്തമാക്കാൻ എന്തൊക്കെ മുൻകരുതലുകളാണ് അധികൃതർ സ്വീകരിക്കേണ്ടത്? നിങ്ങളുടെ കാഴ്ചപ്പാടുകൾ പങ്കുവെക്കൂ.\n\n📲 ദിവസവും ഇതുപോലെയുള്ള വാർത്തകൾ ചുരുങ്ങിയ സമയത്തിൽ ലളിതമായി മനസ്സിലാക്കാൻ കുട്ടേട്ടൻ ഫേസ്ബുക്ക് പേജ് ഫോളോ ചെയ്യൂ.\n\n#Kalamassery #KochiNews #KeralaPolice #KeralaUpdates #SafetyFirst #Kuttettan #MalayalamNews",
+ "caption": "സ്വിച്ച് ഇട്ടപ്പോൾ സ്ഫോടനം! ഗുരുവായൂരിലെ PNG ദുരന്തം 💥\n\nഗുരുവായൂരിലെ സൂര്യ മാധവം അപ്പാർട്ട്‌മെന്റിൽ ഡിസംബർ 4-ന് ഉണ്ടായ ശക്തമായ സ്ഫോടനത്തിൽ മൂന്ന് പേർക്ക് ജീവൻ നഷ്ടമായി. ബ്ലോക്ക് 4-ലെ മൂന്നാം നിലയിലെ C4 ഫ്ലാറ്റിലായിരുന്നു അപകടം. ഫ്ലാറ്റ് ഉടമയായ ഉഷ നായർ (66), സഹോദരങ്ങളായ സേതുമാധവൻ (72), രാഗോപാലൻ (74) എന്നിവരാണ് മരിച്ചത്. രണ്ട് അയൽവാസികൾക്ക് പരിക്കേറ്റു.\n\nഇന്ത്യൻ ഓയിൽ-അദാനി ഗ്യാസ് പ്രൈവറ്റ് ലിമിറ്റഡ് (IOAGPL) സ്ഥാപിച്ച പൈപ്പ്ഡ് നാച്ചുറൽ ഗ്യാസ് (PNG) കണക്ഷനിലെ ലീക്കാണ് സ്ഫോടനത്തിന് കാരണമായതെന്ന് പ്രാഥമിക അന്വേഷണത്തിൽ കണ്ടെത്തി. അടച്ചിട്ട ഫ്ലാറ്റിൽ മണിക്കൂറുകളോളം ഗ്യാസ് ലീക്ക് ആയി നിറയുകയും, വീട്ടുകാർ അകത്തു കയറി ഇലക്ട്രിക് സ്വിച്ച് ഇട്ടപ്പോൾ ഉണ്ടായ ചെറിയൊരു സ്പാർക്കിലൂടെ ഗ്യാസ് അഗ്നിക്കിരപ്പെടുകയും ചെയ്തു.\n\nപൈപ്പുകൾ സ്ഥാപിച്ച രീതിയിലും സുരക്ഷാ ക്രമീകരണങ്ങളിലും ഗുരുതരമായ വീഴ്ചകൾ ഉണ്ടെന്ന് ആഭ്യന്തര മന്ത്രി രമേശ് ചെന്നിത്തല കണ്ടെത്തി. അടിസ്ഥാനപരമായ സുരക്ഷാ സംവിധാനങ്ങൾ പോലും പാലിക്കാതെയാണ് പൈപ്പുകൾ സ്ഥാപിച്ചതെന്ന് അദ്ദേഹം ചൂണ്ടിക്കാട്ടി. എന്നാൽ, ടെസ്റ്റ് ചാർജിംഗ് നടത്തിയെന്നും ലീക്കുകൾ ഇല്ലായിരുന്നുവെന്നും കമ്പനി അധികൃതർ അവകാശപ്പെടുന്നു.\n\nസംഭവം അന്വേഷിക്കാൻ തൃശ്ശൂർ സിറ്റി പോലീസ് കമ്മീഷണറുടെ നേതൃത്വത്തിൽ 21 അംഗ പ്രത്യേക അന്വേഷണ സംഘത്തെ (SIT) നിയമിച്ചു. NSG, NIA എന്നിവരുടെ സഹായത്തോടെ ശാസ്ത്രീയമായ തെളിവുകൾ ശേഖരിക്കുന്നു. സംസ്ഥാനത്തെ എല്ലാ PNG കണക്ഷനുകളുടെയും സുരക്ഷാ ഓഡിറ്റ് നടത്താൻ സർക്കാർ ഉത്തരവിട്ടു.\n\nസിിലിണ്ടറുകളിൽ നിന്ന് PNG-യിലേക്ക് മാറുന്നവർക്ക് ഈ സംഭവം വലിയൊരു മുന്നറിയിപ്പാണ്. സുരക്ഷാ മാനദണ്ഡങ്ങൾ പാലിക്കാതെ നടപ്പിലാക്കുന്ന പദ്ധതികൾ എത്രത്തോളം അപകടകരമാണെന്ന് ഇത് കാണിക്കുന്നു.\n\nവീടുകളിൽ ഗ്യാസ് കണക്ഷനുകൾ സ്ഥാപിക്കുമ്പോൾ കമ്പനികൾ നൽകുന്ന ഉറപ്പുകൾ മാത്രം വിശ്വസിക്കണോ, അതോ സ്വതന്ത്രമായ സുരക്ഷാ പരിശോധനകൾ വേണോ? നിങ്ങളുടെ അഭിപ്രായം എന്താണ്?\n\n📲 ദിവസവും ഇതുപോലെ സങ്കീർണ്ണമായ വാർത്തകൾ 60 സെക്കൻഡിൽ ലളിതമായി മനസ്സിലാക്കാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.\n\n#Guruvayur #PNGExplosion #KeralaNews #SafetyWarning #IndianOilAdani #GasLeak #Kuttettan #KeralaSafety\n\nഉറവിടം: The Hindu, The News Minute, Times of India",
  "cover": {
   "tag": "ബ്രേക്കിംഗ്",
-  "top": "കൊച്ചിയിൽ വീണ്ടും",
-  "big": "അതിക്രമം!",
-  "highlight": "6 പേർ",
-  "teaser": "കളമശേരിയിൽ അതിക്രമവും കവർച്ചയും..."
- },
- "suggestions": [
-  {
-   "topic": "ഇന്ത്യാസഖ്യത്തിൽ പുതിയ പ്രതിസന്ധി: എം.എ.ബേബിയുടെ പരാമർശം",
-   "context": "ഇന്ത്യാസഖ്യത്തിലെ നേതൃത്വ തർക്കത്തെക്കുറിച്ച് എം.എ.ബേബി നടത്തിയ പരാമർശം ചർച്ചയാകുന്നു",
-   "where": "news"
-  },
-  {
-   "topic": "പി.എൻ.ജി സുരക്ഷിതമോ? ഗുരുവായൂരിൽ നിന്ന് മുന്നറിയിപ്പ്",
-   "context": "പി.എൻ.ജി പൈപ്പ് ലൈനുകളുടെ സുരക്ഷിതത്വത്തെക്കുറിച്ച് ഗുരുവായൂർ നൽകിയ മുന്നറിയിപ്പ് ശ്രദ്ധേയമാകുന്നു",
-   "where": "news"
-  },
-  {
-   "topic": "നെയ്മർ വന്താര ടൂർ 2026: ആരാധകർക്ക് കാത്തിരിപ്പ്",
-   "context": "നെയ്മറിന്റെ വന്താര ടൂർ തീയതികളും സമയക്രമവും സോഷ്യൽ മീഡിയയിൽ ട്രെൻഡിംഗ്",
-   "where": "Google Trends, Instagram"
-  },
-  {
-   "topic": "ഡ്രോണും ആടുകളും ഉപയോഗിച്ച് പുലിയെ തിരഞ്ഞ് അധികൃതർ",
-   "context": "ഇന്ത്യയിൽ മൃഗശാലയിൽ നിന്ന് രക്ഷപ്പെട്ട പുലിയെ കണ്ടെത്താൻ ഡ്രോണുകളും ആടുകളും ഉപയോഗിക്കുന്ന വിചിത്രമായ രീതി",
-   "where": "news, X"
-  },
-  {
-   "topic": "തെക്കൻ ഇന്ത്യയിൽ നിപ വൈറസ് ജാഗ്രത: പുതിയ അലേർട്ട്",
-   "context": "പുതിയ കേസുകൾ റിപ്പോർട്ട് ചെയ്തതിനെത്തുടർന്ന് തെക്കൻ ഇന്ത്യയിൽ നിപ വൈറസ് ജാഗ്രതാ നിർദ്ദേശം",
-   "where": "news"
-  },
-  {
-   "topic": "സെവില്ലയും മലാഗയും നേർക്കുനേർ: ലാലിഗയിലെ ആവേശപ്പോരാട്ടം",
-   "context": "സെവില്ല - മലാഗ മത്സരത്തിന്റെ തത്സമയ വിവരങ്ങളും സ്റ്റാന്റിംഗ്‌സും ഫുട്ബോൾ ആരാധകർ തിരയുന്നു",
-   "where": "Google Trends"
-  },
-  {
-   "topic": "ബിൽക്കിസ് ബാനോ കേസ്: സുപ്രീം കോടതിയുടെ നിർണായക ഇടപെടൽ",
-   "context": "കുറ്റവാളികളുടെ അപ്പീലിൽ ബിൽക്കിസ് ബാനോയെ ഇംപ്ലീമെന്റ് ചെയ്യാൻ സുപ്രീം കോടതി അനുമതി നൽകി",
-   "where": "news"
-  },
-  {
-   "topic": "ധുരന്ധർ ദ റിവഞ്ച്: റീറിലീസിന് തയ്യാറെടുത്ത് സിനിമ",
-   "context": "ധുരന്ധർ സിനിമകൾ മാർച്ച് മാസത്തിൽ വീണ്ടും റിലീസ് ചെയ്യseting എന്ന വാർത്ത സിനിമാ പ്രേമികൾക്കിടയിൽ ചർച്ച",
-   "where": "Google Trends"
-  }
- ]
+  "top": "ഗുരുവായൂർ PNG",
+  "big": "മഹാദുരന്തം",
+  "highlight": "3 മരണം!",
+  "teaser": "സ്വിച്ച് ഇട്ടപ്പോൾ സംഭവിച്ചത്..."
+ }
 }
