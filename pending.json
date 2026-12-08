@@ -1,7 +1,7 @@
 {
- "status": "waiting_media",
+ "status": "posted",
  "created": 1796741611.9861972,
- "offset": 141182229,
+ "offset": 141182230,
  "topic": "തെരുവ് നായ ശല്യം: സുപ്രീം കോടതിയുടെ നിർണ്ണായക ഇടപെടൽ",
  "suggested_at": 1796740324.6426427,
  "seen_topics": [
@@ -73,7 +73,8 @@
   141182113,
   141182134,
   141182147,
-  141182227
+  141182227,
+  141182229
  ],
  "hook": {
   "type": "result",
@@ -219,5 +220,6 @@
   "highlight": "നിർണ്ണായക ഇടപെടൽ",
   "teaser": "ജഡ്ജിക്ക് ആക്രമണമേറ്റു...",
   "art_prompt": "A dramatic cinematic illustration of a judge's gavel resting on a legal book, with a blurred silhouette of a street dog in the background, moody lighting, high contrast, no text"
- }
+ },
+ "image_mode": "ai"
 }
