@@ -32,6 +32,7 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           WORKER_URL: ${{ secrets.WORKER_URL }}
           WORKER_API_KEY: ${{ secrets.WORKER_API_KEY }}
+          REEL_STYLE: ${{ vars.REEL_STYLE }}
         run: |
           pip install requests
           python check_telegram.py
@@ -69,6 +70,15 @@ jobs:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           # Reel strategy (GitHub: Settings > Secrets and variables > Actions > Variables). All optional.
           REEL_GOAL: ${{ vars.REEL_GOAL }}
+          REEL_STYLE: ${{ vars.REEL_STYLE }}            # slides (default) | photos
+          VOICE_PROVIDER: ${{ vars.VOICE_PROVIDER }}    # edge (default) | sarvam | gemini | elevenlabs
+          SARVAM_API_KEY: ${{ secrets.SARVAM_API_KEY }}
+          SARVAM_SPEAKER: ${{ vars.SARVAM_SPEAKER }}
+          SARVAM_MODEL: ${{ vars.SARVAM_MODEL }}
+          GEMINI_TTS_MODEL: ${{ vars.GEMINI_TTS_MODEL }}
+          GEMINI_TTS_VOICE: ${{ vars.GEMINI_TTS_VOICE }}
+          GEMINI_IMAGE_MODEL: ${{ vars.GEMINI_IMAGE_MODEL }}
+          AI_POSTER: ${{ vars.AI_POSTER }}
           PAGE_NAME: ${{ vars.PAGE_NAME }}
           PAGE_AUDIENCE: ${{ vars.PAGE_AUDIENCE }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
