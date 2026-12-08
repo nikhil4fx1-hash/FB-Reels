@@ -1,7 +1,7 @@
 {
- "status": "waiting_media",
+ "status": "posted",
  "created": 1796739386.3365247,
- "offset": 141182227,
+ "offset": 141182228,
  "topic": "AICTE സ്കോളർഷിപ്പ്; അപേക്ഷിക്കാൻ അവസാന അവസരം",
  "suggested_at": 1796736770.2050412,
  "seen_topics": [
@@ -72,7 +72,8 @@
   141182112,
   141182113,
   141182134,
-  141182147
+  141182147,
+  141182227
  ],
  "hook": {
   "type": "number",
@@ -218,5 +219,6 @@
   "highlight": "അവസാന അവസരം",
   "teaser": "ഉടൻ അപേക്ഷിക്കൂ...",
   "art_prompt": "A dramatic, cinematic background of a library with golden dust particles floating in the air, sunlight streaming through tall windows, no people, no text."
- }
+ },
+ "image_mode": "ai"
 }
