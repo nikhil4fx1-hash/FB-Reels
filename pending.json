@@ -1,8 +1,8 @@
 {
- "status": "choosing",
- "created": 1796693389.9562414,
- "offset": 141182196,
- "topic": "പി.എൻ.ജി സുരക്ഷിതമോ? ഗുരുവായൂരിൽ നിന്ന് മുന്നറിയിപ്പ്",
+ "status": "waiting_media",
+ "created": 1796698471.4965725,
+ "offset": 141182197,
+ "topic": "ഡിജിറ്റൽ തട്ടിപ്പുകൾ: പണം കവരുന്ന പുതിയ കെണികൾ",
  "suggested_at": 1796697146.3988478,
  "seen_topics": [
   "വിമാന ദുരന്തത്തിന് ശേഷം എംഎച്ച് 370 തെരച്ചിൽ പുനരാരംഭിക്കുന്നു",
@@ -66,7 +66,7 @@
   "മനുഷ്യർ റോബോട്ടാകരുത്: പ്രധാനമന്ത്രി മോദി",
   "ഓഹരി വിപണിയിൽ വൻ കുതിപ്പ്"
  ],
- "context": "പി.എൻ.ജി പൈപ്പ് ലൈനുകളുടെ സുരക്ഷിതത്വത്തെക്കുറിച്ച് ഗുരുവായൂർ നൽകിയ മുന്നറിയിപ്പ് ശ്രദ്ധേയമാകുന്നു",
+ "context": "ഓൺലൈൻ ഇടപാടുകളിലെ പുതിയ തട്ടിപ്പ് രീതികളെക്കുറിച്ചുള്ള മുന്നറിയിപ്പുകൾ",
  "handled": [
   141182112,
   141182112,
@@ -76,151 +76,99 @@
  ],
  "hook": {
   "type": "result",
-  "verbal": "ഒരു ഇലക്ട്രിക് സ്വിച്ച് ഇട്ട നിമിഷം ഫ്ലാറ്റ് തകർത്തു തകർത്തു സ്ഫോടനം!",
-  "text": "സ്വിച്ച് ഇട്ടപ്പോൾ സ്ഫോടനം!"
+  "verbal": "ഒരു വീഡിയോ കോളിലൂടെ 1.19 കോടി രൂപ നഷ്ടപ്പെട്ട കാസർഗോഡ് ഡോക്ടർ.",
+  "text": "വീഡിയോ കോളിലൂടെ കോടികൾ പോയി!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "PNG കണക്ഷൻ നൽകിയപ്പോൾ വന്ന ഒരു ചെറിയ പിഴവ് മൂന്ന് ജീവനുകൾ എടുത്തു."
+   "text": "പോലീസാണ് എന്ന് വിശ്വസിച്ച് കോടികൾ നൽകിയവരുടെ വലിയ തെറ്റ്."
   },
   {
    "type": "number",
-   "text": "ഗുരുവായൂരിലെ ഒരു ഫ്ലാറ്റിൽ നടന്ന PNG സ്ഫോടനത്തിൽ 3 പേർ മരിച്ചു."
+   "text": "കേരളത്തിൽ മാത്രം 2,290 കോടി രൂപ! ഡിജിറ്റൽ തട്ടിപ്പുകളുടെ ഭീകര കണക്കുകൾ."
   },
   {
    "type": "result",
-   "text": "ഒരു ഇലക്ട്രിക് സ്വിച്ച് ഇട്ട നിമിഷം ഫ്ലാറ്റ് തകർത്തു തകർത്തു സ്ഫോടനം!"
+   "text": "ഒരു വീഡിയോ കോളിലൂടെ 1.19 കോടി രൂപ നഷ്ടപ്പെട്ട കാസർഗോഡ് ഡോക്ടർ."
   },
   {
    "type": "question",
-   "text": "നിങ്ങളുടെ വീട്ടിലെ PNG കണക്ഷൻ സുരക്ഷിതമാണോ? ഗുരുവായൂരിലെ സംഭവം ഓർമിപ്പിക്കുന്നു."
+   "text": "നിങ്ങളെ ഡിജിറ്റൽ അറസ്റ്റ് ചെയ്യാം എന്ന് ആരെങ്കിലും പറഞ്ഞാൽ എന്ത് ചെയ്യണം?"
   },
   {
    "type": "secret",
-   "text": "PNG പൈപ്പുകളിൽ ഗ്യാസ് ലീക്ക് ആയാൽ തിരിച്ചറിയാൻ പ്രയാസമാണ്, ഗുരുവായൂരിൽ സംഭവിച്ചത് ഇതാണ്."
+   "text": "യൂട്യൂബ് വീഡിയോ ലൈക്ക് ചെയ്താൽ പണം കിട്ടുമെന്ന് കരുതുന്നവർ അറിയാത്ത രഹസ്യം."
   }
  ],
  "scenes": [
   {
-   "narration": "ഒരു ഇലക്ട്രിക് സ്വിച്ച് ഇട്ട നിമിഷം ഫ്ലാറ്റ് തകർത്തു തകർത്തു സ്ഫോടനം! ഗുരുവായൂരിലെ സൂര്യ മാധവം അപ്പാർട്ട്‌മെന്റിൽ മൂന്ന് പേർ കൊല്ലപ്പെട്ട ഞെട്ടിക്കുന്ന അപകടമാണിത്.",
-   "keywords": "apartment explosion",
-   "image_prompt": "A cinematic wide shot of a damaged modern apartment building facade with broken windows and debris on the ground, Guruvayur Kerala style architecture, daylight.",
-   "wiki_title": "Guruvayur",
+   "narration": "ഒരു വീഡിയോ കോളിലൂടെ 1.19 കോടി രൂപ നഷ്ടപ്പെട്ട കാസർഗോഡ് ഡോക്ടർ. ഡിജിറ്റൽ അറസ്റ്റ് എന്ന പുതിയ തട്ടിപ്പിന് ഇരയായതാണ് ഇദ്ദേഹം.",
+   "keywords": "cyber fraud doctor",
+   "image_prompt": "A shocked elderly doctor looking at a smartphone screen showing a fake police officer in uniform on a video call, dramatic lighting, cinematic style.",
+   "wiki_title": "Kasaragod",
    "search_queries": [
-    "Guruvayur apartment building",
-    "damaged apartment flat"
+    "Kasaragod Kerala district",
+    "stressed elderly doctor smartphone"
    ]
   },
   {
-   "narration": "ഇന്ത്യൻ ഓയിൽ-അദാനി ഗ്യാസ് നൽകിയ പുതിയ PNG കണക്ഷനിലെ ലീക്കാണ് ദുരന്തത്തിന് കാരണമായതെന്ന് പ്രാഥമിക റിപ്പോർട്ടുകൾ പറയുന്നു.",
-   "keywords": "gas pipeline",
-   "image_prompt": "A close-up of a yellow industrial gas pipeline running along a concrete wall with a metal valve, professional lighting.",
-   "wiki_title": "Indian Oil Corporation",
+   "narration": "പോലീസോ CBI-യോ ആണെന്ന് വ്യാജമായി പറഞ്ഞ് വീഡിയോ കോളിലൂടെ നിങ്ങളെ ഭയപ്പെടുത്തി പണം തട്ടുന്ന രീതിയാണിത്. നിങ്ങൾ കുറ്റവാളിയാണെന്ന് വരുത്തിത്തീർത്ത് പണം ആവശ്യപ്പെടും.",
+   "keywords": "fake police call",
+   "image_prompt": "A split screen showing a scammer in a fake police uniform in a messy room and a frightened person on the other side of the call.",
+   "wiki_title": "Central Bureau of Investigation",
    "search_queries": [
-    "PNG gas pipeline installation",
-    "Indian Oil Adani Gas pipeline"
+    "fake police officer video call",
+    "scammer call center setup"
    ]
   },
   {
-   "narration": "അടച്ചിട്ട ഫ്ലാറ്റിൽ മണിക്കൂറുകളോളം ഗ്യാസ് നിറഞ്ഞു. വീട്ടുകാർ അകത്തു കയറി സ്വിച്ച് ഇട്ടപ്പോൾ ഉണ്ടായ സ്പാർക്കിലൂടെയാണ് സ്ഫോടനം നടന്നത്.",
-   "keywords": "electric switch spark",
-   "image_prompt": "A conceptual image of an electrical switch on a wall with a small blue electric spark jumping from it, dark indoor background.",
+   "narration": "ഇനി ടാസ്ക് തട്ടിപ്പുകളാണ്. യൂട്യൂബ് വീഡിയോ ലൈക്ക് ചെയ്താൽ പണം തരാമെന്ന് പറഞ്ഞ് ആദ്യം ചെറിയ തുക നൽകി വിശ്വാസം നേടിയ ശേഷം വലിയ നിക്ഷേപങ്ങൾ തട്ടുന്നു.",
+   "keywords": "online task scam",
+   "image_prompt": "A smartphone screen showing a Telegram chat with promises of 'Earn 5000 per day' and YouTube like buttons, digital art style.",
+   "wiki_title": "Telegram",
+   "search_queries": [
+    "Telegram chat interface",
+    "online money making scam ad"
+   ]
+  },
+  {
+   "narration": "കേരളത്തിൽ മാത്രം കഴിഞ്ഞ 5 വർഷത്തിനിടെ 2,290 കോടി രൂപയാണ് ഇങ്ങനെ നഷ്ടപ്പെട്ടത്. 2022-ൽ 48 കോടിയായിരുന്ന തുക 2025-ൽ 818 കോടിയായി ഉയർന്നു.",
+   "keywords": "financial loss graph",
+   "image_prompt": "A 3D bar chart showing a steep increase in money loss from 2022 to 2025, with Indian Rupee symbols, red color theme.",
+   "wiki_title": "Kerala",
+   "search_queries": [
+    "financial growth chart red",
+    "Indian Rupee symbol piles"
+   ]
+  },
+  {
+   "narration": "തട്ടിപ്പ് നടന്ന ആദ്യ രണ്ട് മണിക്കൂറാണ് ഗോൾഡൻ അവർ. ഉടൻ 1930 ഹെൽപ്പ്‌ലൈനിൽ അറിയിച്ചാൽ പണം തിരികെ കിട്ടാൻ സാധ്യതയുണ്ട്.",
+   "keywords": "helpline 1930",
+   "image_prompt": "A close-up of a finger dialing 1930 on a smartphone, with a glowing 'Emergency' sign in the background.",
+   "wiki_title": "Kerala Police",
+   "search_queries": [
+    "dialing phone number close up",
+    "Kerala Police logo"
+   ]
+  },
+  {
+   "narration": "പോലീസിന്റെ സൈബർവാൾ AI അസിസ്റ്റന്റും വാട്സാപ്പ് ചാറ്റ്ബോട്ടും ഉപയോഗിച്ച് ലിങ്കുകൾ പരിശോധിക്കാം. ദിവസവും ഇതുപോലെ സങ്കീർണ്ണമായ വാർത്തകൾ 60 സെക്കൻഡിൽ ലളിതമായി മനസ്സിലാക്കാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.",
+   "keywords": "cyber safety AI",
+   "image_prompt": "A friendly AI robot holding a shield protecting a smartphone from red malicious links, bright and modern tech style.",
    "wiki_title": "",
    "search_queries": [
-    "electric switch spark",
-    "gas leak explosion concept"
-   ]
-  },
-  {
-   "narration": "സുരക്ഷാ ക്രമീകരണങ്ങളുടെ ഗുരുതരമായ കുറവുകൾ ഉണ്ടെന്ന് ആഭ്യന്തര മന്ത്രി രമേശ് ചെന്നിത്തല കണ്ടെത്തി. പൈപ്പുകൾ സ്ഥാപിച്ച രീതി അപകടകരമായിരുന്നു.",
-   "keywords": "minister inspection",
-   "image_prompt": "A serious Indian politician in white traditional attire inspecting a damaged building site with officials, realistic photo.",
-   "wiki_title": "Ramesh Chennithala",
-   "search_queries": [
-    "Ramesh Chennithala politician",
-    "government official inspection site"
-   ]
-  },
-  {
-   "narration": "എന്നാൽ തങ്ങൾ എല്ലാ സുരക്ഷാ മാനദണ്ഡങ്ങളും പാലിച്ചുവെന്നാണ് കമ്പനിയുടെ വാദം. അന്വേഷണത്തിനായി 21 അംഗ SIT രൂപീകരിച്ചിട്ടുണ്ട്.",
-   "keywords": "investigation team",
-   "image_prompt": "A group of police officers and forensic experts in white suits collecting evidence from a room with yellow police tape.",
-   "wiki_title": "",
-   "search_queries": [
-    "forensic investigation team",
-    "police crime scene investigation"
-   ]
-  },
-  {
-   "narration": "സംസ്ഥാനത്തെ എല്ലാ PNG കണക്ഷനുകളുടെയും സുരക്ഷാ ഓഡിറ്റ് നടത്താൻ സർക്കാർ ഉത്തരവിട്ടു. നിങ്ങളുടെ വീട്ടിലെ കണക്ഷനുകൾ പരിശോധിക്കേണ്ടത് അത്യാവശ്യമാണ്.",
-   "keywords": "safety audit",
-   "image_prompt": "A technician in a safety vest using a handheld gas leak detector device on a pipeline in a residential kitchen.",
-   "wiki_title": "",
-   "search_queries": [
-    "gas leak detector technician",
-    "PNG safety check"
-   ]
-  },
-  {
-   "narration": "ദിവസവും ഇതുപോലെ സങ്കീർണ്ണമായ വാർത്തകൾ 60 സെക്കൻഡിൽ ലളിതമായി മനസ്സിലാക്കാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.",
-   "keywords": "follow page",
-   "image_prompt": "A friendly 3D animated character pointing towards a 'Follow' button on a social media interface, vibrant colors.",
-   "wiki_title": "",
-   "search_queries": [
-    "follow button animation",
-    "social media growth"
+    "AI cyber security shield",
+    "digital safety concept"
    ]
   }
  ],
- "caption": "സ്വിച്ച് ഇട്ടപ്പോൾ സ്ഫോടനം! ഗുരുവായൂരിലെ PNG ദുരന്തം 💥\n\nഗുരുവായൂരിലെ സൂര്യ മാധവം അപ്പാർട്ട്‌മെന്റിൽ ഡിസംബർ 4-ന് ഉണ്ടായ ശക്തമായ സ്ഫോടനത്തിൽ മൂന്ന് പേർക്ക് ജീവൻ നഷ്ടമായി. ബ്ലോക്ക് 4-ലെ മൂന്നാം നിലയിലെ C4 ഫ്ലാറ്റിലായിരുന്നു അപകടം. ഫ്ലാറ്റ് ഉടമയായ ഉഷ നായർ (66), സഹോദരങ്ങളായ സേതുമാധവൻ (72), രാഗോപാലൻ (74) എന്നിവരാണ് മരിച്ചത്. രണ്ട് അയൽവാസികൾക്ക് പരിക്കേറ്റു.\n\nഇന്ത്യൻ ഓയിൽ-അദാനി ഗ്യാസ് പ്രൈവറ്റ് ലിമിറ്റഡ് (IOAGPL) സ്ഥാപിച്ച പൈപ്പ്ഡ് നാച്ചുറൽ ഗ്യാസ് (PNG) കണക്ഷനിലെ ലീക്കാണ് സ്ഫോടനത്തിന് കാരണമായതെന്ന് പ്രാഥമിക അന്വേഷണത്തിൽ കണ്ടെത്തി. അടച്ചിട്ട ഫ്ലാറ്റിൽ മണിക്കൂറുകളോളം ഗ്യാസ് ലീക്ക് ആയി നിറയുകയും, വീട്ടുകാർ അകത്തു കയറി ഇലക്ട്രിക് സ്വിച്ച് ഇട്ടപ്പോൾ ഉണ്ടായ ചെറിയൊരു സ്പാർക്കിലൂടെ ഗ്യാസ് അഗ്നിക്കിരപ്പെടുകയും ചെയ്തു.\n\nപൈപ്പുകൾ സ്ഥാപിച്ച രീതിയിലും സുരക്ഷാ ക്രമീകരണങ്ങളിലും ഗുരുതരമായ വീഴ്ചകൾ ഉണ്ടെന്ന് ആഭ്യന്തര മന്ത്രി രമേശ് ചെന്നിത്തല കണ്ടെത്തി. അടിസ്ഥാനപരമായ സുരക്ഷാ സംവിധാനങ്ങൾ പോലും പാലിക്കാതെയാണ് പൈപ്പുകൾ സ്ഥാപിച്ചതെന്ന് അദ്ദേഹം ചൂണ്ടിക്കാട്ടി. എന്നാൽ, ടെസ്റ്റ് ചാർജിംഗ് നടത്തിയെന്നും ലീക്കുകൾ ഇല്ലായിരുന്നുവെന്നും കമ്പനി അധികൃതർ അവകാശപ്പെടുന്നു.\n\nസംഭവം അന്വേഷിക്കാൻ തൃശ്ശൂർ സിറ്റി പോലീസ് കമ്മീഷണറുടെ നേതൃത്വത്തിൽ 21 അംഗ പ്രത്യേക അന്വേഷണ സംഘത്തെ (SIT) നിയമിച്ചു. NSG, NIA എന്നിവരുടെ സഹായത്തോടെ ശാസ്ത്രീയമായ തെളിവുകൾ ശേഖരിക്കുന്നു. സംസ്ഥാനത്തെ എല്ലാ PNG കണക്ഷനുകളുടെയും സുരക്ഷാ ഓഡിറ്റ് നടത്താൻ സർക്കാർ ഉത്തരവിട്ടു.\n\nസിിലിണ്ടറുകളിൽ നിന്ന് PNG-യിലേക്ക് മാറുന്നവർക്ക് ഈ സംഭവം വലിയൊരു മുന്നറിയിപ്പാണ്. സുരക്ഷാ മാനദണ്ഡങ്ങൾ പാലിക്കാതെ നടപ്പിലാക്കുന്ന പദ്ധതികൾ എത്രത്തോളം അപകടകരമാണെന്ന് ഇത് കാണിക്കുന്നു.\n\nവീടുകളിൽ ഗ്യാസ് കണക്ഷനുകൾ സ്ഥാപിക്കുമ്പോൾ കമ്പനികൾ നൽകുന്ന ഉറപ്പുകൾ മാത്രം വിശ്വസിക്കണോ, അതോ സ്വതന്ത്രമായ സുരക്ഷാ പരിശോധനകൾ വേണോ? നിങ്ങളുടെ അഭിപ്രായം എന്താണ്?\n\n📲 ദിവസവും ഇതുപോലെ സങ്കീർണ്ണമായ വാർത്തകൾ 60 സെക്കൻഡിൽ ലളിതമായി മനസ്സിലാക്കാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.\n\n#Guruvayur #PNGExplosion #KeralaNews #SafetyWarning #IndianOilAdani #GasLeak #Kuttettan #KeralaSafety\n\nഉറവിടം: The Hindu, The News Minute, Times of India",
+ "caption": "വീഡിയോ കോളിലൂടെ കോടികൾ പോയി! 🚨\n\nകേരളത്തിൽ ഡിജിറ്റൽ തട്ടിപ്പുകൾ ഭീകരമായ രീതിയിൽ വർദ്ധിക്കുകയാണ്. ഏറ്റവും പുതിയ രീതിയായ 'ഡിജിറ്റൽ അറസ്റ്റ്' വഴി കാസർഗോഡ് സ്വദേശിയായ ഒരു ഡോക്ടർക്ക് 1.19 കോടി രൂപ നഷ്ടമായി. പോലീസ് അല്ലെങ്കിൽ CBI ഉദ്യോഗസ്ഥരാണെന്ന് വ്യാജമായി പരിചയപ്പെടുത്തി, വീഡിയോ കോളിലൂടെ ഇദ്ദേഹത്തെ ഭയപ്പെടുത്തിയാണ് പണം തട്ടിയത്. സമാനമായ രീതിയിൽ രാജസ്ഥാനിലെ റിട്ടയേർഡ് ജഡ്ജിക്ക് 2.5 കോടി രൂപ നഷ്ടപ്പെട്ട കേസിൽ പ്രതി കേരളത്തിൽ പിടിയിലായിട്ടുണ്ട്.\n\nഭയപ്പെടുത്തുന്ന രീതികൾക്ക് പുറമെ, അത്യാഗ്രഹത്തെ ചൂഷണം ചെയ്യുന്ന 'ടാസ്ക് തട്ടിപ്പുകളും' വ്യാപകമാണ്. യൂട്യൂബ് വീഡിയോകൾ ലൈക്ക് ചെയ്യുന്നതിനും ഹോട്ടലുകൾക്ക് റിവ്യൂ നൽകുന്നതിനും പ്രതിദിനം വലിയ തുക വാഗ്ദാനം ചെയ്ത് ആളുകളെ ആകർഷിക്കുന്നു. തുടക്കത്തിൽ ചെറിയ തുകകൾ നൽകി വിശ്വാസം നേടിയ ശേഷം, ഉയർന്ന വരുമാനത്തിനായി വലിയ തുക നിക്ഷേപിക്കാൻ പ്രേരിപ്പിക്കുകയും പിന്നീട് പണം തട്ടുകയും ചെയ്യുന്ന രീതിയാണിത്.\n\nകണക്കുകൾ പരിശോധിച്ചാൽ കേരളത്തിലെ situation എത്ര ഗുരുതരമാണെന്ന് മനസ്സിലാക്കാം. 2022-ൽ 48.31 കോടി രൂപയായിരുന്നു നഷ്ടമെങ്കിൽ 2025-ൽ ഇത് 818 കോടി രൂപയായി ഉയർന്നു. കഴിഞ്ഞ 5 വർഷത്തിനിടെ ഏകദേശം 2,290 കോടി രൂപയാണ് മലയാളികൾക്ക് നഷ്ടമായത്.\n\nഇതിനെതിരെ കേരള പോലീസ് 'സൈബർവാൾ' AI അസിസ്റ്റന്റും ലിങ്കുകൾ പരിശോധിക്കാനുള്ള വാട്സാപ്പ് ചാറ്റ്ബോട്ടും പുറത്തിറക്കിയിട്ടുണ്ട്. തട്ടിപ്പ് നടന്നാൽ ആദ്യ രണ്ട് മണിക്കൂറിനുള്ളിൽ (Golden Hour) 1930 എന്ന ഹെൽപ്പ്‌ലൈൻ നമ്പറിൽ അറിയിച്ചാൽ പണം മരവിപ്പിക്കാനും തിരികെ ലഭിക്കാനും സാധ്യതയുണ്ട്. കൂടാതെ, ഫ്രീസ് ചെയ്ത അക്കൗണ്ടുകളിലെ പണം 48 മണിക്കൂറിനുള്ളിൽ തിരികെ നൽകാൻ സുപ്രീം കോടതി നിർദ്ദേശിച്ചിട്ടുണ്ട്.\n\nഓൺലൈൻ ഇടപാടുകളിൽ അമിതമായ വാഗ്ദാനങ്ങളും ഭീഷണികളും കണ്ടാൽ ഒരിക്കലും പണം അയക്കരുത്. അപരിചിതർ അയക്കുന്ന ലിങ്കുകളിൽ ക്ലിക്ക് ചെയ്യുന്നത് ഒഴിവാക്കുക.\n\nനിങ്ങളുടെ ഫോണിലേക്കും ഇതുപോലെ 'വീഡിയോ ലൈക്ക് ചെയ്താൽ പണം തരാം' എന്ന മെസ്സേജുകൾ വരാറുണ്ടോ? ഇത്തരം കെണികളെക്കുറിച്ച് നിങ്ങൾക്ക് എന്താണ് തോന്നുന്നത്?\n\n📲 ദിവസവും ഇതുപോലെ സങ്കീർണ്ണമായ വാർത്തകൾ 60 സെക്കൻഡിൽ ലളിതമായി മനസ്സിലാക്കാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.\n\n#DigitalFraud #CyberCrimeKerala #DigitalArrest #OnlineScams #KeralaPolice #CyberSafety #CyberWall #Kuttettan\n\nഉറവിടം: The Hindu, Manorama Online, Kerala Police Cyberdome",
  "cover": {
-  "tag": "ബ്രേക്കിംഗ്",
-  "top": "ഗുരുവായൂർ PNG",
-  "big": "മഹാദുരന്തം",
-  "highlight": "3 മരണം!",
-  "teaser": "സ്വിച്ച് ഇട്ടപ്പോൾ സംഭവിച്ചത്..."
- },
- "suggestions": [
-  {
-   "topic": "ബീന ആന്റണിയുടെ കൊച്ചു വീട് സോഷ്യൽ മീഡിയയിൽ വൈറൽ",
-   "context": "മൂന്നര സെന്റിൽ നിർമ്മിച്ച വീടും അതിന്റെ പ്രത്യേകതകളും ഇപ്പോൾ ചർച്ചയാകുന്നു",
-   "where": "Google Trends"
-  },
-  {
-   "topic": "ഡിജിറ്റൽ തട്ടിപ്പുകൾ: പണം കവരുന്ന പുതിയ കെണികൾ",
-   "context": "ഓൺലൈൻ ഇടപാടുകളിലെ പുതിയ തട്ടിപ്പ് രീതികളെക്കുറിച്ചുള്ള മുന്നറിയിപ്പുകൾ",
-   "where": "Google Trends"
-  },
-  {
-   "topic": "KKR IPL 2027: ലേലത്തിനായി കാത്തിരിക്കുന്ന താരങ്ങൾ",
-   "context": "വരാനിരിക്കുന്ന ഐപിഎൽ ലേലത്തിൽ കെകെആർ ലക്ഷ്യമിടുന്ന താരങ്ങളുടെ പട്ടിക",
-   "where": "Google Trends/Social Media"
-  },
-  {
-   "topic": "ചെന്നൈ വന്ദലൂർ മൃഗശാലയിൽ നിന്ന് കടുവ രക്ഷപ്പെട്ടു",
-   "context": "12 വയസ്സുള്ള കടുവ രക്ഷപ്പെട്ടതിനെത്തുടർന്ന് ചെന്നൈയിൽ വൻ തിരച്ചിൽ",
-   "where": "Google Trends/News"
-  },
-  {
-   "topic": "കുട്ടികളിലെ ലിപ്സ്റ്റിക് ഉപയോഗം; സെലിബ്രിറ്റി സ്വാധീനം",
-   "context": "കെജി വിദ്യാർത്ഥികൾക്കിടയിലെ ഫാഷൻ ട്രെൻഡുകൾ എംഎൽഎമാരുടെ ആശങ്കയാകുന്നു",
-   "where": "News/Social Media"
-  },
-  {
-   "topic": "ഇന്ത്യ-ബംഗ്ലാദേശ് ബന്ധത്തിൽ പുതിയ തർക്കം",
-   "context": "വ്യോമപരിധി ലംഘിച്ചുവെന്ന ബംഗ്ലാദേശ് ആരോപണം ഇരുരാജ്യങ്ങളും തമ്മിലുള്ള ബന്ധം വഷളാക്കി",
-   "where": "News"
-  },
-  {
-   "topic": "മനുഷ്യർ റോബോട്ടാകരുത്: പ്രധാനമന്ത്രി മോദി",
-   "context": "സാങ്കേതികവിദ്യയുടെ ലോകത്ത് മനുഷ്യത്വം നിലനിർത്താൻ കലാകാരന്മാരോട് അഭ്യർത്ഥന",
-   "where": "News/Social Media"
-  },
-  {
-   "topic": "ഓഹരി വിപണിയിൽ വൻ കുതിപ്പ്",
-   "context": "സെൻസെക്സും നിഫ്റ്റിയും കുതിച്ചുയർന്നു; നിക്ഷേപകർക്ക് വലിയ നേട്ടം",
-   "where": "Google Trends/News"
-  }
- ]
+  "tag": "ജാഗ്രത",
+  "top": "കേരളം ഞെട്ടിയ",
+  "big": "ഡിജിറ്റൽ തട്ടിപ്പ്",
+  "highlight": "2290 കോടി നഷ്ടം!",
+  "teaser": "വീഡിയോ കോളിലൂടെ പണം പോയി..."
+ }
 }
