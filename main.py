@@ -275,6 +275,8 @@ Inside JSON strings write line breaks as \\n.
     the strongest fact or number first. They are headline facts, NOT a copy of the narration. In the CTA scene the
     points are the follow reason, for example ["{PAGE_NAME} ഫോളോ ചെയ്യൂ", "ദിവസവും 60 സെക്കൻഡ് വിശദീകരണം"].
 
+ENGAGEMENT RULES: the first sentence of scene 1 must contain a specific number, a stake or a surprising claim (never a greeting or "welcome"). Each scene must add a new visible fact or number, so the points change every scene.
+
 "caption": the Facebook post text in Malayalam, a complete mini news article, 1700 to 2000 characters in total
   (hashtags included, never more than 2000):
   - Line 1: the TEXT HOOK as a headline with one emoji (the core fact / the promise of the reel)
@@ -755,7 +757,7 @@ def scene_search_queries(scene):
     return list(dict.fromkeys(q for q in qs if q))[:4]
 
 
-def get_scene_visual(i, scene):
+def get_scene_visual(i, scene, mode=None):
     """Returns (path, 'video' | 'image'). Never ends on a blank gradient unless
     every source failed AND there is no earlier image to reuse."""
     kw = as_text(scene.get("keywords")).strip() or "news"
@@ -769,6 +771,12 @@ def get_scene_visual(i, scene):
         LAST_GOOD_IMAGE["path"] = ipath
         return ipath, "image"
 
+    if mode == "ai":                               # AI images first; scraping below is the fallback
+        for name, fn in (("Gemini", try_gemini_image), ("Pollinations", try_pollinations)):
+            print(f"   -> AI ചിത്രം: {name}...")
+            if fn(prompt, ipath):
+                return done(name)
+            time.sleep(2)
     # ---- topic-specific pictures first ----
     if i == 0:
         print("   -> വാർത്തയുടെ ചിത്രം...")
@@ -821,8 +829,7 @@ def get_scene_visual(i, scene):
             return done("LoremFlickr")
 
     # ---- AI images ----
-    for name, fn in (("Gemini", try_gemini_image),
-                     ("Pollinations", try_pollinations)):
+    for name, fn in (() if mode else (("Gemini", try_gemini_image), ("Pollinations", try_pollinations))):
         print(f"   -> {name}...")
         if fn(prompt, ipath):
             return done(name)
@@ -1581,7 +1588,34 @@ def plan_custom_voice(voice_files, scenes):
     return list(scenes), durs, track.set_duration(total)
 
 
-async def build_reel(scenes, output="final_reel.mp4", scene_media=None, voice_files=None, cover=None, style=None):
+def points_overlay_clips(scene, duration):
+    """Animated key-point cards for picture scenes: each point pops in one after another over the picture."""
+    points = [as_text(p).strip() for p in (scene.get("points") or []) if as_text(p).strip()][:3] \
+        or [as_text(p).strip() for p in fallback_points(scene) if as_text(p).strip()]
+    if not points:
+        return []
+    pal = PALETTES[0]
+    clips, y = [], int(H * 0.30)
+    for k, text in enumerate(points):
+        f, size, lines = _wrap_lines(text, 960 - 150)
+        line_h = int(size * 1.4)
+        h = line_h * len(lines) + 56
+        card = Image.new("RGBA", (960, h), (0, 0, 0, 0))
+        cd = ImageDraw.Draw(card)
+        cd.rounded_rectangle([0, 0, 959, h - 1], 30, fill=(8, 10, 24, 190))
+        cd.rounded_rectangle([0, 0, 26, h - 1], 12, fill=pal["acc"][k % len(pal["acc"])] + (255,))
+        for j, line in enumerate(lines):
+            cd.text((70, 28 + j * line_h), line, font=f, fill=(255, 255, 255, 255))
+        start = 0.4 + k * 1.0
+        if start < duration - 0.5:
+            clips.append(ImageClip(np.array(card)).set_start(start).set_position((60, y))
+                         .set_duration(duration - start))
+        y += h + 34
+    return clips
+
+
+async def build_reel(scenes, output="final_reel.mp4", scene_media=None, voice_files=None, cover=None, style=None,
+                     image_mode=None):
     if voice_files:
         print("\n[3] നിങ്ങളുടെ ശബ്ദം ഉപയോഗിക്കുന്നു...")
         keep, durations, voice = plan_custom_voice(voice_files, scenes)
@@ -1628,6 +1662,10 @@ async def build_reel(scenes, output="final_reel.mp4", scene_media=None, voice_fi
         if slides:                         # animated text slide: no image search at all
             own = scene_media[i] if (scene_media and i < len(scene_media) and scene_media[i]) else []
             bg_path = next((p for p, k in own if k == "image"), None)
+            if not bg_path and image_mode:          # auto (scrape) / ai: picture behind the flashing points
+                bg_path, kind_ = get_scene_visual(i, scene, image_mode)
+                if kind_ != "image":
+                    bg_path = None
             video_parts.append(build_slide_clip(scene, i, duration, t_starts[i], total_dur,
                                                 lead=cd if i == 0 else 0.0, bg_path=bg_path))
             continue
@@ -1652,6 +1690,9 @@ async def build_reel(scenes, output="final_reel.mp4", scene_media=None, voice_fi
                 print(f"   ⚠️ ക്ലിപ്പ് പിശക്: {e} -> ഗ്രേഡിയന്റ്")
                 make_gradient("fallback.jpg")
                 clip = build_scene_clip("fallback.jpg", "image", duration)
+        overlay = points_overlay_clips(scene, duration)
+        if overlay:
+            clip = CompositeVideoClip([clip] + overlay, size=(W, H)).set_duration(duration)
         clip = add_subtitles(clip, scene["narration"], duration)
         video_parts.append(clip)
         time.sleep(1)
@@ -1709,6 +1750,27 @@ async def build_reel(scenes, output="final_reel.mp4", scene_media=None, voice_fi
 # ======================================================================
 # Facebook upload
 # ======================================================================
+def first_comment_text(topic):
+    """One low-friction either/or question about this reel, written by Gemini. Returns None if unavailable."""
+    data = gemini_json("Write ONE short either/or question in Malayalam about this news topic, so people pick an option in the comments. Two options only, no spam words like 'comment YES', max 20 words. Topic: " + topic + '. Return JSON: {"comment": "..."}')
+    text = as_text((data or {}).get("comment")).strip()
+    return text or None
+
+
+def post_first_comment(video_id, text):
+    """Posts the first comment on the Reel. Facebook does not let the API pin it: pin it once in the app."""
+    if not text:
+        return False
+    try:
+        r = requests.post(f"{FB_API}/{video_id}/comments",
+                          data={"message": text, "access_token": FB_PAGE_ACCESS_TOKEN}, timeout=60).json()
+        print(f"   first comment: {str(r)[:120]}")
+        return bool(r.get("id"))
+    except Exception as e:
+        print(f"   first comment error: {e}")
+        return False
+
+
 def upload_to_facebook(video_path, caption):
     print("\n[6] ഫേസ്ബുക്കിലേക്ക് അപ്‌ലോഡ് ചെയ്യുന്നു...")
     reels_url = f"{FB_API}/me/video_reels"
@@ -1743,7 +1805,7 @@ def upload_to_facebook(video_path, caption):
                 print(f"   thumbnail: {r.status_code} {r.text[:120]}")
             except Exception as e:
                 print(f"   thumbnail: {e}")
-        return True
+        return video_id
     print(f"❌ Publish Failed: {res3}")
     return False
 
@@ -2199,7 +2261,7 @@ def save_state(state):
         json.dump(state, f, ensure_ascii=False, indent=1)
 
 
-NON_KEYWORD = {"photos", "/photos", "slides", "/slides", "pick", "/pick", "preview", "/preview", "reel", "/reel", "post", "/post", "done", "/done", "auto", "/auto", "cancel", "/cancel",
+NON_KEYWORD = {"photos", "/photos", "slides", "/slides", "pick", "/pick", "preview", "/preview", "reel", "/reel", "post", "/post", "done", "/done", "auto", "/auto", "ai", "/ai", "cancel", "/cancel",
                "trends", "/trends", "trending", "/trending", "news", "/news", "suggest", "/suggest",
                "yes", "y", "no", "n", "hi", "hii", "hello", "hey", "ok", "okay", "thanks", "thank you"}
 
@@ -2221,7 +2283,7 @@ def collect_media(state):
         if str(m.get("chat", {}).get("id")) != str(TG_CHAT):
             continue
         if (m.get("text") or "").strip().lower() in ("reel", "/reel", "post", "/post", "done", "/done",
-                                                      "auto", "/auto"):
+                                                      "auto", "/auto", "ai", "/ai"):
             command_ids.append(max_id)
         cap = (m.get("caption") or "").strip()
         if m.get("photo"):
@@ -2422,6 +2484,7 @@ async def plan():
     state.update(status="waiting_media", topic=topic, scenes=scenes, caption=caption, cover=cover, style=REEL_STYLE,
                  hook=(extra or {}).get("chosen_hook"), hooks=(extra or {}).get("hooks"), created=time.time())
     state.pop("candidates", None)
+    state.pop("image_mode", None)
     hook = (extra or {}).get("chosen_hook") or {}
     hook_lines = []
     if hook.get("verbal"):
@@ -2545,9 +2608,14 @@ async def publish():
                 if not any(scene_media):
                     scene_media = None
             tg_send("⚙️ റീൽ ഉണ്ടാക്കുന്നു, കുറച്ച് മിനിറ്റ് എടുക്കും...")
+            CONTEXT["topic"] = state.get("topic", "")
             video_path = await build_reel(scenes, scene_media=scene_media, voice_files=voice_files,
-                                          cover=state.get("cover"), style=style)
-            ok = bool(video_path) and upload_to_facebook(video_path, state["caption"][:2200])
+                                          cover=state.get("cover"), style=style,
+                                          image_mode=state.get("image_mode"))
+            vid = upload_to_facebook(video_path, state["caption"][:2200]) if video_path else None
+            ok = bool(vid)
+            if ok:
+                post_first_comment(vid, first_comment_text(state.get("topic", "")))
             tg_send("🎉 റീൽ പോസ്റ്റ് ചെയ്തു!" if ok else
                     "❌ റീൽ പോസ്റ്റ് ചെയ്യാൻ കഴിഞ്ഞില്ല. GitHub ലോഗ് നോക്കൂ.")
     except Exception as e:
