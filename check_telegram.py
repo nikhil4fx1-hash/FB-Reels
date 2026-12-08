@@ -25,6 +25,8 @@ SUGGEST_WORDS = ("trends", "/trends", "trending", "/trending", "news", "/news", 
 IGNORE = {"yes", "y", "no", "n", "hi", "hii", "hello", "hey", "ok", "okay", "thanks", "thank you", "/start", "/help"}
 WORKER_URL = (os.environ.get("WORKER_URL") or "").rstrip("/")
 WORKER_API_KEY = os.environ.get("WORKER_API_KEY") or ""
+FACT_WORDS = ("fact", "facts", "/fact", "/facts")
+NOTEXT_WORDS = ("notext", "/notext")
 IDLE = {"choosing", "idle", "posted", "failed", "expired", "cancelled", "posting", "waiting", None}
 
 
@@ -123,6 +125,17 @@ def main():
             save(state)
             return out("plan")
 
+        # ---- command: fact ideas (curiosity-driven "why" topics) ----
+        if low in FACT_WORDS:
+            if status == "waiting_media":
+                say("⏳ ഒരു റീൽ ഒരുങ്ങുന്നു. അത് പോസ്റ്റ് ചെയ്ത ശേഷം 'fact' അയക്കൂ, അല്ലെങ്കിൽ 'cancel' അയക്കൂ.")
+                state["handled"] = (state.get("handled", []) + [uid])[-50:]
+                save(state)
+                continue
+            state["offset"] = uid + 1
+            save(state)
+            return out("factsuggest")
+
         # ---- command: show the latest trending topics right now ----
         if low in SUGGEST_WORDS:
             if status == "waiting_media":       # photos are being collected: don't overwrite anything
@@ -141,7 +154,7 @@ def main():
             new_topic = text[5:].strip()
         elif (status in IDLE and text and not text.startswith("/") and low not in IGNORE
               and low not in REEL_WORDS and low not in AUTO_WORDS and low not in PREVIEW_WORDS and low not in STYLE_WORDS and low not in CANCEL_WORDS
-              and low not in SUGGEST_WORDS
+              and low not in SUGGEST_WORDS and low not in FACT_WORDS and low not in NOTEXT_WORDS
               and not low.rstrip(".)").isdigit()):
             new_topic = text
         if new_topic is not None:
@@ -172,6 +185,11 @@ def main():
                         "(caption-ൽ സീൻ നമ്പർ), അല്ലെങ്കിൽ  pick . പിന്നെ  reel  അയക്കൂ.")
                 else:
                     say("🎞️ ശൈലി: SLIDES. AI പോസ്റ്ററും ടൈപ്പ് ചെയ്തുവരുന്ന പോയിന്റുകളും മാത്രം. നേരെ  reel  എന്ന് അയക്കൂ.")
+            elif low in NOTEXT_WORDS:                    # reel without slide text (pictures/videos only)
+                state["text_mode"] = "none"
+                state["handled"] = (state.get("handled", []) + [uid])[-50:]
+                save(state)
+                say("🔇 ടെക്സ്റ്റ് സ്ലൈഡ് ഇല്ലാതെ റീൽ ഉണ്ടാക്കും. ഇനി 'auto' അല്ലെങ്കിൽ 'ai' അയക്കൂ.")
             elif low in PREVIEW_WORDS:                   # show candidate pictures first
                 state["handled"] = (state.get("handled", []) + [uid])[-50:]
                 save(state)
