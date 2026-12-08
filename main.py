@@ -60,6 +60,11 @@ SARVAM_MODEL = os.environ.get("SARVAM_MODEL") or "bulbul:v2"
 GEMINI_TTS_API_KEY = os.environ.get("GEMINI_TTS_API_KEY")          # optional 2nd Google AI Studio key just for the narrator
 GEMINI_TTS_MODEL = os.environ.get("GEMINI_TTS_MODEL") or ""             # empty = auto-detect a TTS model
 GEMINI_TTS_VOICE = os.environ.get("GEMINI_TTS_VOICE") or "Kore"
+GEMINI_TTS_STYLE = (os.environ.get("GEMINI_TTS_STYLE") or "promote").strip().lower()   # promote | friendly
+TTS_STYLES = {
+    "promote": "Say in an energetic, persuasive, promotional voice that sounds excited and confident: ",
+    "friendly": "Say in a friendly, warm, conversational voice: ",
+}
 FB_API = "https://graph.facebook.com/v18.0"
 UA = {"User-Agent": "Mozilla/5.0"}
 COMMONS_UA = {"User-Agent": "ReelsBot/1.0 (personal project)"}
@@ -917,12 +922,21 @@ def pick_tts_model(key):
 
 
 def gemini_tts(text, filename):
+    """Promotional voice first; if that fails, the friendly voice."""
+    first = TTS_STYLES.get(GEMINI_TTS_STYLE, TTS_STYLES["promote"])
+    for prefix in dict.fromkeys((first, TTS_STYLES["friendly"])):
+        if _gemini_tts_once(text, filename, prefix):
+            return True
+    return False
+
+
+def _gemini_tts_once(text, filename, prefix):
     """Google AI Studio (Gemini) text-to-speech. Uses GEMINI_TTS_API_KEY first, then GEMINI_API_KEY, and waits
     and retries when the free-tier per-minute limit is hit."""
     keys = list(dict.fromkeys(k for k in (GEMINI_TTS_API_KEY, GEMINI_API_KEY) if k))
     if not keys:
         return False
-    payload = {"contents": [{"parts": [{"text": "Say in a warm, energetic news-presenter voice: " + text}]}],
+    payload = {"contents": [{"parts": [{"text": prefix + text}]}],
                "generationConfig": {"responseModalities": ["AUDIO"],
                                     "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": GEMINI_TTS_VOICE}}}}}
     for attempt in range(3):
@@ -1615,7 +1629,7 @@ def points_overlay_clips(scene, duration):
 
 
 async def build_reel(scenes, output="final_reel.mp4", scene_media=None, voice_files=None, cover=None, style=None,
-                     image_mode=None):
+                     image_mode=None, text_free=False):
     if voice_files:
         print("\n[3] നിങ്ങളുടെ ശബ്ദം ഉപയോഗിക്കുന്നു...")
         keep, durations, voice = plan_custom_voice(voice_files, scenes)
@@ -1690,7 +1704,7 @@ async def build_reel(scenes, output="final_reel.mp4", scene_media=None, voice_fi
                 print(f"   ⚠️ ക്ലിപ്പ് പിശക്: {e} -> ഗ്രേഡിയന്റ്")
                 make_gradient("fallback.jpg")
                 clip = build_scene_clip("fallback.jpg", "image", duration)
-        overlay = points_overlay_clips(scene, duration)
+        overlay = [] if text_free else points_overlay_clips(scene, duration)
         if overlay:
             clip = CompositeVideoClip([clip] + overlay, size=(W, H)).set_duration(duration)
         clip = add_subtitles(clip, scene["narration"], duration)
@@ -2261,7 +2275,7 @@ def save_state(state):
         json.dump(state, f, ensure_ascii=False, indent=1)
 
 
-NON_KEYWORD = {"photos", "/photos", "slides", "/slides", "pick", "/pick", "preview", "/preview", "reel", "/reel", "post", "/post", "done", "/done", "auto", "/auto", "ai", "/ai", "cancel", "/cancel",
+NON_KEYWORD = {"photos", "/photos", "slides", "/slides", "pick", "/pick", "preview", "/preview", "reel", "/reel", "post", "/post", "done", "/done", "auto", "/auto", "ai", "/ai", "notext", "/notext", "fact", "/fact", "cancel", "/cancel",
                "trends", "/trends", "trending", "/trending", "news", "/news", "suggest", "/suggest",
                "yes", "y", "no", "n", "hi", "hii", "hello", "hey", "ok", "okay", "thanks", "thank you"}
 
@@ -2283,7 +2297,7 @@ def collect_media(state):
         if str(m.get("chat", {}).get("id")) != str(TG_CHAT):
             continue
         if (m.get("text") or "").strip().lower() in ("reel", "/reel", "post", "/post", "done", "/done",
-                                                      "auto", "/auto", "ai", "/ai"):
+                                                      "auto", "/auto", "ai", "/ai", "notext", "/notext"):
             command_ids.append(max_id)
         cap = (m.get("caption") or "").strip()
         if m.get("photo"):
@@ -2485,6 +2499,7 @@ async def plan():
                  hook=(extra or {}).get("chosen_hook"), hooks=(extra or {}).get("hooks"), created=time.time())
     state.pop("candidates", None)
     state.pop("image_mode", None)
+    state.pop("text_mode", None)
     hook = (extra or {}).get("chosen_hook") or {}
     hook_lines = []
     if hook.get("verbal"):
@@ -2530,6 +2545,35 @@ async def plan():
     print("✅ സ്ക്രിപ്റ്റ് അയച്ചു. ഇനി ഫോട്ടോകൾക്കായി കാത്തിരിക്കുന്നു.")
 
 
+def factsuggest():
+    """'fact' command: Gemini suggests curiosity-driven facts. Reply with a number to make a fact reel."""
+    state = load_state() or {}
+    data = gemini_json(
+        "Suggest 8 surprising everyday facts that most people never think about, each with a curiosity title "
+        "in Malayalam that starts with a question like 'എന്തുകൊണ്ട്...?'. For each, give a one-sentence answer. "
+        'Return JSON only: {"facts": [{"topic": "...", "answer": "..."}]}')
+    items = []
+    for f in (data or {}).get("facts") or []:
+        if not isinstance(f, dict):
+            continue
+        topic, answer = as_text(f.get("topic")).strip(), as_text(f.get("answer")).strip()
+        if topic:
+            items.append({"topic": topic,
+                          "context": "FACT REEL. Answer: " + answer + ". Scene 1 must open with a curiosity "
+                                     "question such as 'ഇത് എന്തുകൊണ്ടാണെന്ന് അറിയാമോ?' and tease the answer. "
+                                     "Reveal the answer in the middle scenes."})
+    items = items[:8]
+    if not items:
+        tg_send("❌ ഫാക്ട് ആശയങ്ങൾ കിട്ടിയില്ല. വീണ്ടും 'fact' അയക്കൂ.")
+        return
+    state.update(status="choosing", suggestions=items)
+    for k in ("scenes", "caption", "candidates", "cover"):
+        state.pop(k, None)
+    save_state(state)
+    lines = ["🧠 ഫാക്ട് റീൽ ആശയങ്ങൾ (നമ്പർ അയക്കൂ):"] + [f"{i}. {it['topic']}" for i, it in enumerate(items, 1)]
+    tg_send("\n".join(lines))
+
+
 async def publish():
     """Triggered by check_telegram.py when you type 'reel' (or 'auto')."""
     state = load_state()
@@ -2544,6 +2588,10 @@ async def publish():
     scenes = state["scenes"]
     n = len(scenes)
     style = current_style(state)
+    text_free = state.get("text_mode") == "none"
+    if text_free:                      # no slide text: pictures and videos only
+        style = "photos"
+        print("ടെക്സ്റ്റ് സ്ലൈഡ് ഇല്ലാതെ ഉണ്ടാക്കുന്നു")
     print(f"ശൈലി: {style}")
     if style == "slides":      # AI-background style: only your own photos/videos/voice matter, no keyword search
         items = [it for it in items if it["type"] in ("media", "voice")]
@@ -2610,8 +2658,9 @@ async def publish():
             tg_send("⚙️ റീൽ ഉണ്ടാക്കുന്നു, കുറച്ച് മിനിറ്റ് എടുക്കും...")
             CONTEXT["topic"] = state.get("topic", "")
             video_path = await build_reel(scenes, scene_media=scene_media, voice_files=voice_files,
-                                          cover=state.get("cover"), style=style,
-                                          image_mode=state.get("image_mode"))
+                                          cover=None if text_free else state.get("cover"), style=style,
+                                          image_mode=state.get("image_mode") or ("scrape" if text_free else None),
+                                          text_free=text_free)
             vid = upload_to_facebook(video_path, state["caption"][:2200]) if video_path else None
             ok = bool(vid)
             if ok:
@@ -2667,6 +2716,8 @@ if __name__ == "__main__":
         asyncio.run(plan())
     elif mode == "preview":
         asyncio.run(preview())
+    elif mode == "factsuggest":
+        factsuggest()
     elif mode == "publish":
         asyncio.run(publish())
     else:
