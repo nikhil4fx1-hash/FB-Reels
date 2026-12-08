@@ -72,12 +72,12 @@ jobs:
           REEL_GOAL: ${{ vars.REEL_GOAL }}
           REEL_STYLE: ${{ vars.REEL_STYLE }}            # slides (default) | photos
           VOICE_PROVIDER: ${{ vars.VOICE_PROVIDER }}    # edge (default) | sarvam | gemini | elevenlabs
+          GEMINI_TTS_API_KEY: ${{ secrets.GEMINI_TTS_API_KEY }}   # optional 2nd Google AI Studio key for the narrator
           SARVAM_API_KEY: ${{ secrets.SARVAM_API_KEY }}
           SARVAM_SPEAKER: ${{ vars.SARVAM_SPEAKER }}
           SARVAM_MODEL: ${{ vars.SARVAM_MODEL }}
           GEMINI_TTS_MODEL: ${{ vars.GEMINI_TTS_MODEL }}
           GEMINI_TTS_VOICE: ${{ vars.GEMINI_TTS_VOICE }}
-          GEMINI_TTS_STYLE: ${{ vars.GEMINI_TTS_STYLE }}
           GEMINI_IMAGE_MODEL: ${{ vars.GEMINI_IMAGE_MODEL }}
           AI_POSTER: ${{ vars.AI_POSTER }}
           PAGE_NAME: ${{ vars.PAGE_NAME }}
