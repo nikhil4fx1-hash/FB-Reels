@@ -1,8 +1,8 @@
 {
- "status": "cancelled",
- "created": 1796722978.3245432,
- "offset": 141182206,
- "topic": "ഇന്ത്യ-കാനഡ വ്യാപാര കരാർ: മോദി സന്ദർശനത്തിന് മുന്നേ നിർണ്ണായക നീക്കം",
+ "status": "waiting_media",
+ "created": 1796724871.6904535,
+ "offset": 141182207,
+ "topic": "ആധാർ കാർഡിൽ ഇമെയിൽ അപ്ഡേറ്റ് സൗജന്യം; അവസാന തീയതി ഡിസംബർ 31\n   ↳ ആധാർ കാർഡിൽ ഇമെയിൽ അപ്ഡേറ്റ് ചെയ്യാൻ സൗജന്യ അവസരം ലഭിക്കുന്നു",
  "suggested_at": 1796722360.2671523,
  "seen_topics": [
   "കുട്ടികളിലെ ലിപ്സ്റ്റിക് ഉപയോഗം; സെലിബ്രിറ്റി സ്വാധീനം",
@@ -66,7 +66,7 @@
   "കാലടി സർവകലാശാലയിൽ പ്രതിഷേധം; വിദ്യാർത്ഥികൾ നിയമപോരാട്ടത്തിലേക്ക്",
   "മനുഷ്യർ റോബോട്ടുകളാകരുത്; കലാകാരന്മാരോട് പ്രധാനമന്ത്രി മോദി"
  ],
- "context": "മോദിയുടെ സന്ദർശനത്തിന് മുന്നോടിയായി ഇന്ത്യ-കാനഡ വ്യാപാര കരാർ ഒപ്പിടാൻ സാധ്യത",
+ "context": "",
  "handled": [
   141182112,
   141182112,
@@ -75,131 +75,133 @@
   141182147
  ],
  "hook": {
-  "type": "secret",
-  "verbal": "കാനഡയുമായുള്ള വ്യാപാര കരാർ തടസ്സപ്പെട്ടതിന്റെ യഥാർത്ഥ കാരണം ഇതാണ്.",
-  "text": "വ്യാപാര കരാർ തടസ്സപ്പെട്ടത് എന്തുകൊണ്ട്?"
+  "type": "number",
+  "verbal": "എഴുപത്തിയഞ്ച് രൂപ ലാഭിക്കാം; ആധാർ ഇമെയിൽ അപ്ഡേറ്റ് ഇപ്പോൾ സൗജന്യമാണ്.",
+  "text": "ആധാർ ഇമെയിൽ അപ്ഡേറ്റ് സൗജന്യം!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "ഇന്ത്യ-കാനഡ വ്യാപാര കരാർ ഉടൻ നടക്കുമെന്ന് കരുതുന്നവർക്ക് തെറ്റി."
+   "text": "ആധാർ ഇമെയിൽ അപ്ഡേറ്റ് ചെയ്യാൻ ഇപ്പോഴും സെന്ററിൽ പോകുന്നുണ്ടോ?"
   },
   {
    "type": "number",
-   "text": "രണ്ട് രാജ്യങ്ങൾ, ഒരു വ്യാപാര കരാർ, പക്ഷേ പൂജ്യം സന്ദർശനങ്ങൾ."
+   "text": "എഴുപത്തിയഞ്ച് രൂപ ലാഭിക്കാം; ആധാർ ഇമെയിൽ അപ്ഡേറ്റ് ഇപ്പോൾ സൗജന്യമാണ്"
   },
   {
    "type": "result",
-   "text": "വ്യാപാര കരാർ പാതിവഴിയിൽ നിലച്ചു; കാരണം ഒരു കൊലപാതക ആരോപണം."
+   "text": "ആധാർ ദുരുപയോഗം ചെയ്താൽ ഉടൻ അറിയാം; ഇമെയിൽ അപ്ഡേറ്റ് ചെയ്യൂ"
   },
   {
    "type": "question",
-   "text": "ഇന്ത്യയും കാനഡയും തമ്മിലുള്ള വ്യാപാര കരാർ ഇപ്പോൾ എവിടെ നിൽക്കുന്നു?"
+   "text": "ആധാർ ഇമെയിൽ അപ്ഡേറ്റ് സൗജന്യമായി എങ്ങനെ ചെയ്യാം?"
   },
   {
    "type": "secret",
-   "text": "കാനഡയുമായുള്ള വ്യാപാര കരാർ തടസ്സപ്പെട്ടതിന്റെ യഥാർത്ഥ കാരണം ഇതാണ്."
+   "text": "ആധാർ ഇമെയിൽ അപ്ഡേറ്റ് ചെയ്യാൻ സെന്ററിൽ പോകേണ്ടതില്ലെന്ന് അറിയാമോ?"
   }
  ],
+ "style": "slides",
  "scenes": [
   {
-   "narration": "കാനഡയുമായുള്ള വ്യാപാര കരാർ തടസ്സപ്പെട്ടതിന്റെ യഥാർത്ഥ കാരണം ഇതാണ്. ഇന്ത്യയും കാനഡയും തമ്മിൽ ചർച്ച ചെയ്തിരുന്ന സിഇപിഎ കരാർ ഇപ്പോൾ പൂർണ്ണമായും നിലച്ചിരിക്കുകയാണ്.",
-   "keywords": "India Canada flags",
-   "image_prompt": "A cinematic split screen showing the national flags of India and Canada with a broken chain link between them, professional lighting, 4k",
-   "wiki_title": "India–Canada relations",
+   "narration": "എഴുപത്തിയഞ്ച് രൂപ ലാഭിക്കാം; ആധാർ ഇമെയിൽ അപ്ഡേറ്റ് ഇപ്പോൾ സൗജന്യമാണ്. ഡിസംബർ മുപ്പത്തിയൊന്ന് വരെയാണ് ഈ അവസരം.",
+   "keywords": "Aadhaar card",
+   "image_prompt": "A high-quality close-up of an Indian Aadhaar card placed on a wooden table with a smartphone next to it, soft lighting",
+   "wiki_title": "Aadhaar",
    "search_queries": [
-    "India Canada flags",
-    "trade agreement symbol"
+    "Indian Aadhaar card",
+    "Aadhaar card on table"
    ],
-   "title": "നിലവിലെ അവസ്ഥ",
+   "title": "സൗജന്യ അവസരം",
    "points": [
-    "സിഇപിഎ കരാർ നിലച്ചു",
-    "വ്യാപാര ചർച്ചകൾ തടസ്സപ്പെട്ടു"
+    "ഇമെയിൽ അപ്ഡേറ്റ് സൗജന്യം",
+    "അവസാന തീയതി: ഡിസംബർ 31"
    ]
   },
   {
-   "narration": "രണ്ടായിരത്തി ഇരുപത്തിമൂന്ന് സെപ്റ്റംബറിൽ കാനഡയിലെ സിഖ് നേതാവ് ഹർദീപ് സിംഗ് നിജ്ജറിന്റെ കൊലപാതകത്തിൽ ഇന്ത്യൻ ഏജൻസികൾക്ക് പങ്കുണ്ടെന്ന് ജസ്റ്റിൻ ട്രൂഡോ ആരോപിച്ചു.",
-   "keywords": "Justin Trudeau",
-   "image_prompt": "A serious portrait of Justin Trudeau speaking at a podium in the Canadian Parliament, news style photography",
-   "wiki_title": "Justin Trudeau",
+   "narration": "ആധാർ സെന്ററിൽ പോകേണ്ടതില്ല, ഔദ്യോഗിക ആപ്പ് വഴി വീട്ടിലിരുന്ന് തന്നെ ഇത് ചെയ്യാം. സാധാരണ എഴുപത്തിയഞ്ച് രൂപയാണ് ഇതിന് ചിലവാകുക.",
+   "keywords": "Smartphone App",
+   "image_prompt": "A person's hand holding a smartphone showing a government app interface, blurred background of a living room",
+   "wiki_title": "UIDAI",
    "search_queries": [
-    "Justin Trudeau Parliament",
-    "Hardeep Singh Nijjar"
+    "person using smartphone app",
+    "UIDAI official app interface"
    ],
-   "title": "കാരണം",
+   "title": "എങ്ങനെ ചെയ്യാം?",
    "points": [
-    "നിജ്ജർ കൊലപാതക ആരോപണം",
-    "ജസ്റ്റിൻ ട്രൂഡോയുടെ പ്രസ്താവന"
+    "സെന്ററിൽ പോകേണ്ടതില്ല",
+    "ഔദ്യോഗിക ആപ്പ് ഉപയോഗിക്കാം",
+    "ഫീസ്: എഴുപത്തിയഞ്ച് രൂപ ലാഭിക്കാം"
    ]
   },
   {
-   "narration": "ഈ ആരോപണം ഇന്ത്യ നിഷേധിച്ചു. പകരം കാനഡയിലെ ഖലിസ്ഥാൻ തീവ്രവാദികൾക്ക് അവിടെ അഭയവും പിന്തുണയും ലഭിക്കുന്നു എന്ന് ഇന്ത്യ തിരിച്ചടിച്ചു.",
-   "keywords": "S Jaishankar",
-   "image_prompt": "A determined expression of S Jaishankar during a press conference, diplomatic setting, high quality",
-   "wiki_title": "S. Jaishankar",
+   "narration": "ഇമെയിൽ ലിങ്ക് ചെയ്താൽ നിങ്ങളുടെ ആധാർ എവിടെ ഉപയോഗിച്ചാലും ഉടൻ നോട്ടിഫിക്കേഷൻ ലഭിക്കും. ഇത് ദുരുപയോഗം തടയാൻ സഹായിക്കും.",
+   "keywords": "Email Notification",
+   "image_prompt": "A digital conceptual image of a smartphone screen displaying a security alert notification with an Aadhaar logo",
+   "wiki_title": "Cybersecurity",
    "search_queries": [
-    "S Jaishankar press conference",
-    "Indian Ministry of External Affairs"
+    "email notification alert on phone",
+    "digital security notification"
    ],
-   "title": "ഇന്ത്യയുടെ മറുപടി",
+   "title": "സുരക്ഷയ്ക്ക്",
    "points": [
-    "ആരോപണം നിഷേധിച്ചു",
-    "ഖലിസ്ഥാൻ പിന്തുണയ്ക്കെതിരെ ഇന്ത്യ"
+    "തത്സമയ നോട്ടിഫിക്കേഷൻ",
+    "ദുരുപയോഗം തടയാം"
    ]
   },
   {
-   "narration": "തുടർന്ന് ഇരുരാജ്യങ്ങളും പരസ്പരം ഡിപ്ലോമാറ്റുകളെ പുറത്താക്കി. കാനഡ ഇന്ത്യൻ വിസ സേവനങ്ങളും താൽക്കാലികമായി നിർത്തിവെച്ചു.",
-   "keywords": "Diplomatic tension",
-   "image_prompt": "A symbolic image of two diplomats shaking hands but with a visible crack in the ground between them, cinematic lighting",
-   "wiki_title": "India–Canada relations",
+   "narration": "ആപ്പിൽ ലോഗിൻ ചെയ്ത് ഇമെയിൽ നൽകി ഒടിപി വഴി വെരിഫൈ ചെയ്യുക. ശേഷം ഫേസ് ഓതന്റിക്കേഷൻ പൂർത്തിയാക്കി സബ്മിറ്റ് ചെയ്യാം.",
+   "keywords": "Face Authentication",
+   "image_prompt": "A person scanning their face with a smartphone camera for biometric verification, futuristic blue light overlays",
+   "wiki_title": "Biometrics",
    "search_queries": [
-    "diplomatic expulsion",
-    "Canada visa office"
+    "face recognition smartphone",
+    "biometric authentication app"
    ],
-   "title": "പ്രത്യാഘാതങ്ങൾ",
+   "title": "ലളിതമായ രീതി",
    "points": [
-    "ഡിപ്ലോമാറ്റുകളെ പുറത്താക്കി",
-    "വിസ സേവനങ്ങൾ നിർത്തി"
+    "ഒടിപി വെരിഫിക്കേഷൻ",
+    "ഫേസ് ഓതന്റിക്കേഷൻ"
    ]
   },
   {
-   "narration": "ഈ കരാർ നടന്നാൽ ഐടി പ്രൊഫഷണൽസിന് കൂടുതൽ അവസരങ്ങളും കാർഷിക ഉൽപ്പന്നങ്ങളുടെ ഇറക്കുമതി തീരുവ കുറയ്ക്കലുമാണ് പ്രധാന ലക്ഷ്യം.",
-   "keywords": "Trade and IT",
-   "image_prompt": "A montage of IT professionals working on laptops and bags of lentils and wheat, representing trade, clean business style",
-   "wiki_title": "Comprehensive Economic Partnership Agreement",
+   "narration": "തിരിച്ചറിയൽ രേഖകളും വിലാസവും അപ്ഡേറ്റ് ചെയ്യാൻ ജൂൺ പതിനാല് രണ്ടായിരത്തി ഇരുപത്തിയേഴ് വരെ സൗജന്യ സേവനം ലഭ്യമാണ്.",
+   "keywords": "Document Update",
+   "image_prompt": "A collage of identity documents like passport and address proof with a green checkmark icon",
+   "wiki_title": "UIDAI",
    "search_queries": [
-    "IT professionals India",
-    "Agricultural trade India Canada"
+    "identity proof documents",
+    "address proof documents"
    ],
-   "title": "ലക്ഷ്യങ്ങൾ",
+   "title": "മറ്റു സൗജന്യങ്ങൾ",
    "points": [
-    "ഐടി മേഖലയിൽ അവസരങ്ങൾ",
-    "ഇറക്കുമതി തീരുവ കുറയ്ക്കാം"
+    "രേഖകൾ അപ്ഡേറ്റ് ചെയ്യാം",
+    "ജൂൺ 14, 2027 വരെ സൗജന്യം"
    ]
   },
   {
-   "narration": "നിലവിൽ പ്രധാനമന്ത്രി മോദിയുടെ സന്ദർശനമോ കരാർ ഒപ്പിടലോ ഔദ്യോഗികമായി സ്ഥിരീകരിച്ചിട്ടില്ല. ബന്ധങ്ങൾ മെച്ചപ്പെട്ടാൽ മാത്രമേ ഇത് സാധ്യമാകൂ.",
-   "keywords": "Narendra Modi",
-   "image_prompt": "A wide shot of the Canadian Parliament building in Ottawa under a grey sky, representing diplomatic coldness",
-   "wiki_title": "Narendra Modi",
-   "search_queries": [
-    "Narendra Modi official portrait",
-    "Parliament of Canada Ottawa"
-   ],
-   "title": "ഇനി എന്ത്?",
-   "points": [
-    "സന്ദർശനം സ്ഥിരീകരിച്ചിട്ടില്ല",
-    "ബന്ധങ്ങൾ മെച്ചപ്പെടണം"
-   ]
-  },
-  {
-   "narration": "ദിവസവും ഇതുപോലെ സങ്കീർണ്ണമായ വാർത്തകൾ ലളിതമായി മനസ്സിലാക്കാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.",
-   "keywords": "Follow page",
-   "image_prompt": "A friendly 3D animated character pointing to a follow button on a social media interface, vibrant colors",
+   "narration": "ഡിസംബർ മുപ്പത്തിയൊന്നിന് ശേഷം ഈ സേവനത്തിന് വീണ്ടും പണം നൽകേണ്ടി വരും. അതിനാൽ വേഗത്തിൽ അപ്ഡേറ്റ് ചെയ്യുക.",
+   "keywords": "Calendar Deadline",
+   "image_prompt": "A calendar page of December with the 31st date circled in red, dramatic lighting",
    "wiki_title": "",
    "search_queries": [
-    "social media follow icon",
-    "friendly character"
+    "December 31 calendar date",
+    "deadline clock"
+   ],
+   "title": "ഓർക്കുക",
+   "points": [
+    "ഡിസംബർ 31 അവസാന തീയതി",
+    "പിന്നീട് ഫീസ് നൽകണം"
+   ]
+  },
+  {
+   "narration": "ദിവസവും ഇതുപോലെ പ്രധാനപ്പെട്ട വിവരങ്ങൾ അറുപത് സെക്കൻഡിൽ അറിയാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.",
+   "keywords": "Follow Page",
+   "image_prompt": "A friendly 3D animated character pointing towards a follow button on a social media screen",
+   "wiki_title": "",
+   "search_queries": [
+    "follow button social media",
+    "friendly character pointing"
    ],
    "title": "കുട്ടേട്ടൻ",
    "points": [
@@ -208,14 +210,13 @@
    ]
   }
  ],
- "caption": "കാനഡ വ്യാപാര കരാറും diplomatic തർക്കവും 🇨🇦🇮🇳\n\nഇന്ത്യയും കാനഡയും തമ്മിൽ ചർച്ച ചെയ്തിരുന്ന സമഗ്ര സാമ്പത്തിക പങ്കാളിത്ത കരാർ (CEPA) നിലവിൽ വലിയ പ്രതിസന്ധിയിലാണ്. പ്രധാനമന്ത്രി നരേന്ദ്ര മോദിയുടെ സന്ദർശനത്തെക്കുറിച്ചും കരാർ ഒപ്പിടുമെന്നുമുള്ള റിപ്പോർട്ടുകൾക്കിടയിലും, ഇരുരാജ്യങ്ങളും തമ്മിലുള്ള ബന്ധം ചരിത്രത്തിലെ ഏറ്റവും മോശം അവസ്ഥയിലാണ്.\n\nരണ്ടായിരത്തി ഇരുപത്തിമൂന്ന് സെപ്റ്റംബറിൽ കാനഡയിലെ സിഖ് നേതാവ് ഹർദീപ് സിംഗ് നിജ്ജറിന്റെ കൊലപാതകത്തിൽ ഇന്ത്യൻ ഏജൻസികൾക്ക് പങ്കുണ്ടെന്ന് കാനഡ പ്രധാനമന്ത്രി ജസ്റ്റിൻ ട്രൂഡോ ആരോപിച്ചതാണ് പ്രശ്നങ്ങളുടെ തുടക്കം. ഈ ആരോപണം ഇന്ത്യ ശക്തമായി നിഷേധിച്ചു. പകരം, കാനഡയിലെ ഖലിസ്ഥാൻ തീവ്രവാദികൾക്ക് അവിടെ അഭയവും പിന്തുണയും ലഭിക്കുന്നു എന്ന് ഇന്ത്യ തിരിച്ചടിച്ചു.\n\nഇതിന്റെ ഫലമായി ഇരുരാജ്യങ്ങളും പരസ്പരം ഡിപ്ലോമാറ്റുകളെ പുറത്താക്കി. കാനഡ ഇന്ത്യൻ വിസ സേവനങ്ങൾ താൽക്കാലികമായി നിർത്തിവെച്ചു. ഈ കരാർ നടപ്പിലായാൽ ഇന്ത്യൻ ഐടി പ്രൊഫഷണൽസിന് കാനഡയിൽ കൂടുതൽ അവസരങ്ങൾ ലഭിക്കുകയും, കാർഷിക ഉൽപ്പന്നങ്ങളുടെ ഇറക്കുമതി തീരുവ കുറയുകയും ചെയ്യുമായിരുന്നു. എന്നാൽ നിലവിൽ പ്രധാനമന്ത്രി മോദിയുടെ സന്ദർശനമോ കരാർ ഒപ്പിടലോ ഔദ്യോഗികമായി സ്ഥിരീകരിച്ചിട്ടില്ല.\n\nരാജ്യങ്ങൾ തമ്മിലുള്ള രാഷ്ട്രീയ തർക്കങ്ങൾ വ്യാപാരത്തെയും സാധാരണക്കാരായ വിദ്യാർത്ഥികളെയും ബാധിക്കുന്നത് ശരിയാണോ? അതോ വ്യാപാരവും രാഷ്ട്രീയവും വേർതിരിച്ചു കാണണോ?\n\n📲 ദിവസവും ഇതുപോലെ സങ്കീർണ്ണമായ വാർത്തകൾ ലളിതമായി മനസ്സിലാക്കാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.\n\n#IndiaCanada #TradeAgreement #Modi #JustinTrudeau #Diplomacy #InternationalNews #Kuttettan #MalayalamNews\n\nഉറവിടം: Ministry of External Affairs (India), Global Affairs Canada, The Hindu, Reuters",
+ "caption": "ആധാർ ഇമെയിൽ അപ്ഡേറ്റ് സൗജന്യം! 📧\n\nആധാർ കാർഡിൽ ഇമെയിൽ ഐഡി ചേർക്കാനോ അപ്ഡേറ്റ് ചെയ്യാനോ ഉള്ള ഫീസ് യുഡിഎഐ (UIDAI) ഒഴിവാക്കി. ഡിസംബർ മുപ്പത്തിയൊന്ന് രണ്ടായിരത്തി ഇരുപത്തിയാറ് വരെയാണ് ഈ സൗജന്യ സേവനം ലഭ്യമാകുക. സാധാരണയായി എഴുപത്തിയഞ്ച് രൂപയാണ് ഇതിനായി ഈടാക്കാറുള്ളത്, എന്നാൽ ഇപ്പോൾ ആധാർ മൊബൈൽ ആപ്പ് വഴി ഇത് തികച്ചും സൗജന്യമായി ചെയ്യാം.\n\nസുരക്ഷ വർദ്ധിപ്പിക്കുക എന്നതാണ് ഈ നടപടിയുടെ പ്രധാന ലക്ഷ്യം. ഇമെയിൽ ലിങ്ക് ചെയ്യുന്നതോടെ, നിങ്ങളുടെ ആധാർ ഉപയോഗിച്ച് എവിടെയെങ്കിലും ഓതന്റിക്കേഷൻ നടത്തിയാൽ ഉടൻ തന്നെ നിങ്ങൾക്ക് ഇമെയിൽ വഴി നോട്ടിഫിക്കേഷൻ ലഭിക്കും. ഇത് വഴി ആധാർ ദുരുപയോഗം ചെയ്യപ്പെടുന്നത് തടയാനും ഉടൻ തിരിച്ചറിയാനും സാധിക്കും.\n\nആധാർ മൊബൈൽ ആപ്പ് ഡൗൺലോഡ് ചെയ്ത് ലോഗിൻ ചെയ്ത ശേഷം, ഇമെയിൽ ഐഡി നൽകി ഒടിപി വഴി വെരിഫൈ ചെയ്യാം. തുടർന്ന് ഫോൺ ക്യാമറ ഉപയോഗിച്ചുള്ള ഫേസ് ഓതന്റിക്കേഷൻ പൂർത്തിയാക്കിയാൽ അപ്ഡേറ്റ് സബ്മിറ്റ് ചെയ്യാം. ആധാർ സെന്ററുകളിൽ പോയി ചെയ്യുന്ന അപ്ഡേറ്റിന് ഈ ഇളവ് ലഭിക്കില്ലെന്ന കാര്യം പ്രത്യേകം ശ്രദ്ധിക്കുക.\n\nഇതുകൂടാതെ, തിരിച്ചറിയൽ രേഖകളും വിലാസവും അപ്ഡേറ്റ് ചെയ്യാൻ ജൂൺ പതിനാല് രണ്ടായിരത്തി ഇരുപത്തിയേഴ് വരെ സൗജന്യ സേവനം മൈ ആധാർ പോർട്ടലിൽ ലഭ്യമാണ്. കുട്ടികളുടെ ബയോമെട്രിക് അപ്ഡേറ്റ് സെപ്റ്റംബർ രണ്ടായിരത്തി ഇരുപത്തിയേഴ് വരെ സൗജന്യമായി തുടരും.\n\nഡിസംബർ മുപ്പത്തിയൊന്നിന് ശേഷം ഈ സൗജന്യ കാലാവധി അവസാനിക്കും, അതിനുശേഷം വീണ്ടും ഫീസ് നൽകേണ്ടി വരും. അതിനാൽ എത്രയും വേഗം ആപ്പ് വഴി ഇമെയിൽ അപ്ഡേറ്റ് ചെയ്യുന്നത് നന്നായിരിക്കും.\n\nനിങ്ങളുടെ ആധാർ കാർഡിൽ ഇമെയിൽ ലിങ്ക് ചെയ്തിട്ടുണ്ടോ? ഇത്തരം സെക്യൂരിറ്റി അലേർട്ടുകൾ വരുന്നത് വലിയൊരു ആശ്വാസമായിരിക്കില്ലേ?\n\n📲 ദിവസവും ഇതുപോലെ പ്രധാനപ്പെട്ട വിവരങ്ങൾ അറുപത് സെക്കൻഡിൽ അറിയാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.\n\n#Aadhaar #UIDAI #DigitalIndia #KeralaNews #AadhaarUpdate #TechTipsMalayalam #Kuttettan #GovtUpdates\n\nഉറവിടം: The Economic Times, UIDAI Official Portal, India Today",
  "cover": {
-  "tag": "വിശകലനം",
-  "top": "ഇന്ത്യ - കാനഡ",
-  "big": "വ്യാപാര കരാർ",
-  "highlight": "തടസ്സപ്പെട്ടത് എന്തുകൊണ്ട്?",
-  "teaser": "നിജ്ജർ കേസും വിസ പ്രശ്നങ്ങളും...",
-  "art_prompt": "A dramatic cinematic background showing the silhouettes of the Indian and Canadian maps facing each other with a glowing red crack dividing them, dark moody atmosphere, no text"
- },
- "style": "slides"
+  "tag": "ബ്രേക്കിംഗ്",
+  "top": "ആധാർ അപ്ഡേറ്റ്",
+  "big": "സൗജന്യം",
+  "highlight": "75 രൂപ ലാഭിക്കാം",
+  "teaser": "ഡിസംബർ 31 വരെ മാത്രം...",
+  "art_prompt": "Cinematic close-up of a modern smartphone displaying a digital identity card icon with a glowing blue email envelope floating above it, futuristic digital background with network lines, high resolution, 8k"
+ }
 }
