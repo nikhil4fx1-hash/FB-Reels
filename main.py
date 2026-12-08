@@ -57,9 +57,9 @@ VOICE_PROVIDER = (os.environ.get("VOICE_PROVIDER") or
 SARVAM_API_KEY = os.environ.get("SARVAM_API_KEY")
 SARVAM_SPEAKER = os.environ.get("SARVAM_SPEAKER") or "anushka"
 SARVAM_MODEL = os.environ.get("SARVAM_MODEL") or "bulbul:v2"
-GEMINI_TTS_MODEL = os.environ.get("GEMINI_TTS_MODEL") or "gemini-2.5-flash-preview-tts"
+GEMINI_TTS_API_KEY = os.environ.get("GEMINI_TTS_API_KEY")          # optional 2nd Google AI Studio key just for the narrator
+GEMINI_TTS_MODEL = os.environ.get("GEMINI_TTS_MODEL") or ""             # empty = auto-detect a TTS model
 GEMINI_TTS_VOICE = os.environ.get("GEMINI_TTS_VOICE") or "Kore"
-GEMINI_TTS_STYLE = (os.environ.get("GEMINI_TTS_STYLE") or "").strip()
 FB_API = "https://graph.facebook.com/v18.0"
 UA = {"User-Agent": "Mozilla/5.0"}
 COMMONS_UA = {"User-Agent": "ReelsBot/1.0 (personal project)"}
@@ -259,6 +259,9 @@ Inside JSON strings write line breaks as \\n.
 "scenes": 5 to 7 scenes following the STRUCTURE above (about 35-50 seconds). Each scene has:
   - "narration": 1-2 short spoken-style Malayalam sentences carrying REAL information
     (a fact, number or reason in every scene, except the CTA scene). Scene 1 starts with the chosen verbal hook.
+    The narration is read aloud by a speech engine, so write it exactly as it is SPOKEN: numbers, years, amounts,
+    percentages and abbreviations as Malayalam words (2000-ൽ -> രണ്ടായിരത്തിൽ, ICC -> ഐസിസി), the modern chillu
+    letters (ൽ ൻ ർ ൾ ൺ), no digits and no symbols. (Digits are fine in "points" and in the cover texts.)
     The LAST scene is the CTA, following the CTA RULES.
   - "keywords": 2-3 simple English words for stock footage matching THAT narration
   - "image_prompt": detailed English prompt for an AI image matching that scene
@@ -834,38 +837,8 @@ def get_scene_visual(i, scene):
 
 
 # ======================================================================
-# Voice (Sarvam / Gemini / ElevenLabs / edge-tts; one voice for the whole reel)
+# Voice (ElevenLabs first, edge-tts fallback; one voice for the whole reel)
 # ======================================================================
-def clean_malayalam_tts(text):
-    """Fixes hyphenated numbers before Malayalam suffixes for TTS (e.g. 5-ൽ -> 5 ൽ, 2000-ൽ -> 2000 ത്തിൽ)
-    without touching number ranges like 20-30."""
-    def _repl(m):
-        num_str = m.group(1)
-        suffix = m.group(2)
-        digits = num_str.replace(",", "")
-        zeros = len(digits) - len(digits.rstrip("0"))
-        if suffix.startswith("ാ"):              # -ാമത്, -ാം, -ാമത്തെ -> ആമത്, ആം
-            return f"{num_str} ആ{suffix[1:]}"
-        if zeros >= 7:                          # 1,00,00,000+ (കോടി)
-            if suffix == "ൽ":
-                return f"{num_str} യിൽ"
-            if suffix.startswith("ല"):
-                return f"{num_str} യി{suffix}"
-            return f"{num_str} {suffix}"
-        if zeros >= 3:                          # 1000, 2000, 3000, 10000 (ആയിരം) / ലക്ഷം
-            if suffix == "ൽ":
-                return f"{num_str} ത്തിൽ"
-            if suffix.startswith("ല"):          # ലെ, ലേക്ക്, ലൂടെ, ലാണ്, ലുള്ള
-                return f"{num_str} ത്തി{suffix}"
-            if suffix.startswith("ന"):          # ന്, ന്റെ, നോട്
-                return f"{num_str} ത്തി{suffix}"
-            if suffix.startswith("ഓ"):          # ഓളം -> ത്തോളം
-                return f"{num_str} ത്ത{suffix}"
-        return f"{num_str} {suffix}"
-
-    return re.sub(r"(\d[\d,]*)\s*[-–—]\s*([\u0D00-\u0D7F]+)", _repl, text or "")
-
-
 def eleven_tts(text, filename):
     payload = {"text": text, "model_id": ELEVENLABS_MODEL}
     if ELEVENLABS_MODEL != "eleven_v3":
@@ -911,52 +884,110 @@ def sarvam_tts(text, filename):
     return False
 
 
-def gemini_tts(text, filename):
-    """Google AI Studio (Gemini) text-to-speech with your existing GEMINI_API_KEY."""
-    if not GEMINI_API_KEY:
-        return False
-    url = (f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_TTS_MODEL}:generateContent"
-           f"?key={GEMINI_API_KEY}")
-    if "3.8" in GEMINI_TTS_MODEL:
-        req_part = {"text": text}
-        if GEMINI_TTS_STYLE:
-            req_part["speech_metadata"] = {"speaker": GEMINI_TTS_VOICE, "style": GEMINI_TTS_STYLE}
-    else:
-        style_prompts = {
-            "promote": "Say in an enthusiastic, persuasive promotional voice: ",
-        }
-        prefix = style_prompts.get(
-            GEMINI_TTS_STYLE.lower(),
-            f"Say in a {GEMINI_TTS_STYLE} style: " if GEMINI_TTS_STYLE
-            else "Say in a warm, energetic news-presenter voice: ",
-        )
-        req_part = {"text": prefix + text}
+_TTS_MODEL_CACHE = {}
 
-    payload = {"contents": [{"parts": [req_part]}],
+
+def pick_tts_model(key):
+    """GEMINI_TTS_MODEL if set, otherwise the first 'tts' model that this key can use (names change over time)."""
+    if GEMINI_TTS_MODEL:
+        return GEMINI_TTS_MODEL
+    if key in _TTS_MODEL_CACHE:
+        return _TTS_MODEL_CACHE[key]
+    model = "gemini-2.5-flash-preview-tts"
+    try:
+        data = requests.get("https://generativelanguage.googleapis.com/v1beta/models",
+                            params={"key": key, "pageSize": 200}, timeout=30).json()
+        names = [x["name"].split("/")[-1] for x in data.get("models", []) if "tts" in x.get("name", "").lower()]
+        model = ([n for n in names if "flash" in n] or names or [model])[0]
+    except Exception as e:
+        print(f"   ⚠️ TTS മോഡൽ പട്ടിക: {e}")
+    _TTS_MODEL_CACHE[key] = model
+    return model
+
+
+def gemini_tts(text, filename):
+    """Google AI Studio (Gemini) text-to-speech. Uses GEMINI_TTS_API_KEY first, then GEMINI_API_KEY, and waits
+    and retries when the free-tier per-minute limit is hit."""
+    keys = list(dict.fromkeys(k for k in (GEMINI_TTS_API_KEY, GEMINI_API_KEY) if k))
+    if not keys:
+        return False
+    payload = {"contents": [{"parts": [{"text": "Say in a warm, energetic news-presenter voice: " + text}]}],
                "generationConfig": {"responseModalities": ["AUDIO"],
                                     "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": GEMINI_TTS_VOICE}}}}}
-    try:
-        data = requests.post(url, json=payload, timeout=120).json()
-        part = data["candidates"][0]["content"]["parts"][0]
-        inline = part.get("inlineData") or part.get("inline_data")
-        pcm = base64.b64decode(inline["data"])
-        m = re.search(r"rate=(\d+)", inline.get("mimeType") or inline.get("mime_type") or "")
-        rate = int(m.group(1)) if m else 24000
-        with wave.open(filename, "wb") as w:
-            w.setnchannels(1)
-            w.setsampwidth(2)
-            w.setframerate(rate)
-            w.writeframes(pcm)
-        return True
-    except Exception as e:
-        print(f"   ⚠️ Gemini TTS: {str(e)[:120]} {str(locals().get('data', ''))[:150]}")
+    for attempt in range(3):
+        limited = False
+        for ki, key in enumerate(keys):
+            model = pick_tts_model(key)
+            try:
+                r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                                  params={"key": key}, json=payload, timeout=120)
+                data = r.json()
+                if "candidates" not in data:
+                    err = data.get("error", {}) if isinstance(data, dict) else {}
+                    if err.get("code") == 429 or err.get("status") == "RESOURCE_EXHAUSTED":
+                        limited = True
+                    print(f"   ⚠️ Gemini TTS (കീ {ki + 1}, {model}): {str(err.get('message', data))[:140]}")
+                    continue
+                part = data["candidates"][0]["content"]["parts"][0]
+                inline = part.get("inlineData") or part.get("inline_data")
+                pcm = base64.b64decode(inline["data"])
+                mt = re.search(r"rate=(\d+)", inline.get("mimeType") or inline.get("mime_type") or "")
+                with wave.open(filename, "wb") as w:
+                    w.setnchannels(1)
+                    w.setsampwidth(2)
+                    w.setframerate(int(mt.group(1)) if mt else 24000)
+                    w.writeframes(pcm)
+                return True
+            except Exception as e:
+                print(f"   ⚠️ Gemini TTS (കീ {ki + 1}): {str(e)[:120]}")
+        if not limited:
+            break
+        print("   ⏳ പരിധി എത്തി, 25 സെക്കൻഡ് കാത്തിരിക്കുന്നു...")
+        time.sleep(25)
     return False
+
+
+CHILLU_OLD_TO_NEW = [("\u0d28\u0d4d\u200d", "\u0d7b"), ("\u0d30\u0d4d\u200d", "\u0d7c"), ("\u0d32\u0d4d\u200d", "\u0d7d"),
+                     ("\u0d33\u0d4d\u200d", "\u0d7e"), ("\u0d23\u0d4d\u200d", "\u0d7a"), ("\u0d15\u0d4d\u200d", "\u0d7f")]
+NEEDS_SPEECH_FIX = re.compile(r"[0-9A-Za-z%\u20b9$&@#+=/]")
+
+
+def normalize_chillus(text):
+    """Old style chillu (ല + ് + ZWJ, e.g. 'ല്\u200d') confuses speech engines: use the single modern letters (ൽ ൻ ർ ൾ ൺ)."""
+    for old, new in CHILLU_OLD_TO_NEW:
+        text = text.replace(old, new)
+    return text
+
+
+def make_speakable(texts):
+    """Text for the narrator: modern chillus, and numbers / years / amounts / abbreviations written the way they
+    are SPOKEN in Malayalam (so '2000-ൽ' is read as 'രണ്ടായിരത്തിൽ' and not as nonsense)."""
+    texts = [normalize_chillus(t) for t in texts]
+    if not GEMINI_API_KEY or not any(NEEDS_SPEECH_FIX.search(t) for t in texts):
+        return texts
+    prompt = f"""You prepare Malayalam sentences for a text-to-speech engine. Rewrite each sentence so it is read correctly:
+- write every number, year, date, amount, percentage and symbol as the Malayalam WORDS that are spoken, with the
+  correct case ending (2000-ൽ -> രണ്ടായിരത്തിൽ, 2024 -> രണ്ടായിരത്തി ഇരുപത്തിനാല്, 15% -> പതിനഞ്ച് ശതമാനം,
+  ₹500 -> അഞ്ഞൂറ് രൂപ, 3 കാരണങ്ങൾ -> മൂന്ന് കാരണങ്ങൾ)
+- write English words and abbreviations in Malayalam script as they are pronounced (ICC -> ഐസിസി, IPL -> ഐപിഎൽ)
+- use only the modern chillu letters (ൽ ൻ ർ ൾ ൺ), never the old style with a joiner
+- keep meaning, order and punctuation. Do not add or remove information.
+Return ONLY JSON: {{"speech": [exactly {len(texts)} strings]}}
+SENTENCES: {json.dumps(texts, ensure_ascii=False)}"""
+    data = gemini_json(prompt)
+    out = data.get("speech") if isinstance(data, dict) else None
+    if isinstance(out, list) and len(out) == len(texts) and all(isinstance(x, str) and x.strip() for x in out):
+        print("   🗣️ അക്കങ്ങളും ചുരുക്കെഴുത്തുകളും ഉച്ചാരണ രൂപത്തിലേക്ക് മാറ്റി")
+        return [normalize_chillus(x.strip()) for x in out]
+    print("   ⚠️ ഉച്ചാരണ രൂപത്തിലേക്ക് മാറ്റാൻ കഴിഞ്ഞില്ല, ഒറിജിനൽ ടെക്സ്റ്റ് ഉപയോഗിക്കുന്നു")
+    return texts
 
 
 async def make_all_audio(scenes):
     """Returns list of audio file paths (same order as scenes) or None.
     VOICE_PROVIDER = sarvam | gemini | elevenlabs | edge. One voice for the whole reel: if the chosen
     provider fails on any scene, the whole reel falls back to edge-tts."""
+    texts = make_speakable([s["narration"] for s in scenes])
     providers = {"sarvam": (sarvam_tts, ".wav"), "gemini": (gemini_tts, ".wav"),
                  "elevenlabs": (eleven_tts, ".mp3")}
     if VOICE_PROVIDER in providers and not (VOICE_PROVIDER == "elevenlabs" and not ELEVENLABS_API_KEY):
@@ -965,7 +996,7 @@ async def make_all_audio(scenes):
         files = []
         for i, s in enumerate(scenes):
             fn = f"voice_{i}{ext}"
-            if not fn_tts(clean_malayalam_tts(s["narration"]), fn):
+            if not fn_tts(texts[i], fn):
                 files = None
                 break
             files.append(fn)
@@ -979,7 +1010,7 @@ async def make_all_audio(scenes):
     for i, s in enumerate(scenes):
         fn = f"voice_{i}.mp3"
         try:
-            await edge_tts_save(clean_malayalam_tts(s["narration"]), fn)
+            await edge_tts_save(texts[i], fn)
             files.append(fn)
         except Exception as e:
             print(f"   ❌ TTS error: {e}")
@@ -1008,70 +1039,12 @@ def build_scene_clip(path, kind, duration):
 
 
 def download_bgm(filename="bgm.mp3"):
-    """Picks a random curiosity / news / suspense / investigative background track."""
-    queries = [
-        "Kevin MacLeod Investigations",
-        "Kevin MacLeod NewsSting",
-        "Kevin MacLeod Sneaky Snitch",
-        "Kevin MacLeod Crypto",
-        "Kevin MacLeod Rising",
-        "Kevin MacLeod Impact",
-        "news background music",
-        "suspense background music",
-        "mystery background music",
-        "documentary background music",
-        "dramatic tension music",
-    ]
-    random.shuffle(queries)
-    for q in queries[:3]:
-        try:
-            res = requests.get(
-                "https://commons.wikimedia.org/w/api.php",
-                headers=COMMONS_UA,
-                timeout=30,
-                params={
-                    "action": "query",
-                    "format": "json",
-                    "generator": "search",
-                    "gsrsearch": f"{q} filetype:audio",
-                    "gsrnamespace": 6,
-                    "gsrlimit": 15,
-                    "prop": "imageinfo",
-                    "iiprop": "url|mime|size",
-                },
-            ).json()
-            pages = list(res.get("query", {}).get("pages", {}).values())
-            random.shuffle(pages)
-            for p in pages:
-                info = (p.get("imageinfo") or [{}])[0]
-                mime = info.get("mime", "")
-                size = info.get("size", 0)
-                url = info.get("url")
-                if not url or mime not in ("audio/mpeg", "audio/ogg", "application/ogg"):
-                    continue
-                if size < 150_000 or size > 15_000_000:
-                    continue
-                r = requests.get(url, headers=COMMONS_UA, timeout=60)
-                if r.status_code == 200 and len(r.content) > 100_000:
-                    ext = ".ogg" if "ogg" in mime else ".mp3"
-                    out = os.path.splitext(filename)[0] + ext
-                    with open(out, "wb") as f:
-                        f.write(r.content)
-                    print(f"   🎵 പശ്ചാത്തല സംഗീതം ({q}): {p.get('title', '').replace('File:', '')[:45]}")
-                    return out
-        except Exception as e:
-            print(f"   ⚠️ Commons BGM ({q}): {e}")
-
-    # Fallback: rhythmic / energetic tracks if Wikimedia Commons is unreachable
-    fallback_songs = (4, 6, 8, 9, 10, 12, 13, 15, 16)
+    links = [f"https://www.soundhelix.com/examples/mp3/SoundHelix-Song-{n}.mp3" for n in (1, 2, 3)]
     try:
-        song_no = random.choice(fallback_songs)
-        r = requests.get(f"https://www.soundhelix.com/examples/mp3/SoundHelix-Song-{song_no}.mp3",
-                         headers=UA, timeout=30)
+        r = requests.get(random.choice(links), headers=UA, timeout=30)
         if r.status_code == 200:
             with open(filename, "wb") as f:
                 f.write(r.content)
-            print(f"   🎵 പശ്ചാത്തല സംഗീതം: SoundHelix #{song_no}")
             return filename
     except Exception:
         pass
@@ -1301,6 +1274,12 @@ def _ease_out(x):
     return 1 - (1 - x) ** 3
 
 
+def current_style(state):
+    """slides = AI poster + animated text slides (no image search); photos = image search / your photos."""
+    s = ((state or {}).get("style") or REEL_STYLE or "slides").strip().lower()
+    return "photos" if s == "photos" else "slides"
+
+
 def fallback_points(scene):
     """If the script has no on-screen points (old script), take the first words of the narration chunks."""
     pts = []
@@ -1424,8 +1403,6 @@ def build_slide_clip(scene, idx, duration, t_start, total_dur, lead=0.0, bg_path
             m = int(c["total"] * min(1.0, max(0.0, (tk - 0.15) / type_time[k])))
             d = ImageDraw.Draw(img)
             shown = m
-            last_line_end = x0 + 60
-            last_li = 0
             for li, (cl, line) in enumerate(zip(c["clusters"], c["lines"])):
                 part = "".join(cl[:shown]) if shown > 0 else ""
                 shown = max(0, shown - len(cl))
@@ -1600,7 +1577,7 @@ def plan_custom_voice(voice_files, scenes):
     return list(scenes), durs, track.set_duration(total)
 
 
-async def build_reel(scenes, output="final_reel.mp4", scene_media=None, voice_files=None, cover=None):
+async def build_reel(scenes, output="final_reel.mp4", scene_media=None, voice_files=None, cover=None, style=None):
     if voice_files:
         print("\n[3] നിങ്ങളുടെ ശബ്ദം ഉപയോഗിക്കുന്നു...")
         keep, durations, voice = plan_custom_voice(voice_files, scenes)
@@ -1628,7 +1605,7 @@ async def build_reel(scenes, output="final_reel.mp4", scene_media=None, voice_fi
             t += d
         voice = CompositeAudioClip([a.set_start(st) for a, st in zip(audio_clips, starts)]).set_duration(t)
 
-    slides = REEL_STYLE == "slides"
+    slides = (style or REEL_STYLE) == "slides"
     cover_path, cd = None, 0.0
     LAST_COVER["path"] = None
     if slides and cover and os.environ.get("USE_COVER", "1") != "0":
@@ -1705,18 +1682,11 @@ async def build_reel(scenes, output="final_reel.mp4", scene_media=None, voice_fi
     bgm = download_bgm()
     if bgm:
         try:
-            b = AudioFileClip(bgm).volumex(0.09)
-            if b.duration < voice.duration:
-                repeats = int(voice.duration // b.duration) + 1
-                b = concatenate_audioclips([b] * repeats)
-            b = b.subclip(0, voice.duration)
-            try:
-                b = b.audio_fadeout(min(1.5, voice.duration * 0.15))
-            except Exception:
-                pass
+            b = AudioFileClip(bgm).volumex(0.08)
+            b = b.subclip(0, min(b.duration, voice.duration))
             final_audio = CompositeAudioClip([voice, b])
-        except Exception as e:
-            print(f"   ⚠️ BGM ചേർക്കാൻ കഴിഞ്ഞില്ല: {e}")
+        except Exception:
+            pass
 
     final_video = final_video.set_audio(final_audio).set_duration(voice.duration)
     print(f"ആകെ ദൈർഘ്യം: {voice.duration:.1f}s")
@@ -1763,10 +1733,9 @@ def upload_to_facebook(video_path, caption):
         print("🎉 റീൽസ് വിജയകരമായി പോസ്റ്റ് ചെയ്തു!")
         if LAST_COVER["path"]:
             try:        # best effort: Facebook may ignore this for Reels
-                with open(LAST_COVER["path"], "rb") as thumb_f:
-                    r = requests.post(f"{FB_API}/{video_id}/thumbnails",
-                                      data={"is_preferred": "true", "access_token": FB_PAGE_ACCESS_TOKEN},
-                                      files={"source": thumb_f}, timeout=90)
+                r = requests.post(f"{FB_API}/{video_id}/thumbnails",
+                                  data={"is_preferred": "true", "access_token": FB_PAGE_ACCESS_TOKEN},
+                                  files={"source": open(LAST_COVER["path"], "rb")}, timeout=90)
                 print(f"   thumbnail: {r.status_code} {r.text[:120]}")
             except Exception as e:
                 print(f"   thumbnail: {e}")
@@ -1775,6 +1744,7 @@ def upload_to_facebook(video_path, caption):
     return False
 
 
+# ======================================================================
 # ======================================================================
 # Keyword mode: you send search keywords, the bot finds the pictures
 # ======================================================================
@@ -2225,7 +2195,7 @@ def save_state(state):
         json.dump(state, f, ensure_ascii=False, indent=1)
 
 
-NON_KEYWORD = {"pick", "/pick", "preview", "/preview", "reel", "/reel", "post", "/post", "done", "/done", "auto", "/auto", "cancel", "/cancel",
+NON_KEYWORD = {"photos", "/photos", "slides", "/slides", "pick", "/pick", "preview", "/preview", "reel", "/reel", "post", "/post", "done", "/done", "auto", "/auto", "cancel", "/cancel",
                "trends", "/trends", "trending", "/trending", "news", "/news", "suggest", "/suggest",
                "yes", "y", "no", "n", "hi", "hii", "hello", "hey", "ok", "okay", "thanks", "thank you"}
 
@@ -2365,18 +2335,15 @@ def tg_post_files(method, data, files):
         return False
 
 
-PREVIEW_IDS = {"ids": []}
-
-
 async def preview():
     """Triggered by 'pick': finds AI-checked candidate pictures for every scene and sends them to you."""
     state = load_state()
     if not state or state.get("status") != "waiting_media":
         print("പ്രിവ്യൂ ചെയ്യാൻ ഒന്നുമില്ല.")
         return
-    if REEL_STYLE == "slides":
-        tg_send("ℹ️ സ്ലൈഡ് ശൈലിയിൽ ചിത്രങ്ങൾ തിരയേണ്ടതില്ല. നേരെ  reel  എന്ന് അയക്കൂ. "
-                "(ഫോട്ടോ ശൈലി വേണമെങ്കിൽ GitHub variable REEL_STYLE = photos ആക്കൂ.)")
+    if current_style(state) == "slides":
+        tg_send("ℹ️ ഇത് AI-ബാക്ക്ഗ്രൗണ്ട് (slides) ശൈലിയാണ്, ചിത്രങ്ങൾ തിരയേണ്ടതില്ല. നേരെ  reel  എന്ന് അയക്കൂ. "
+                "ഇമേജ് സെർച്ച് വേണമെങ്കിൽ  photos  എന്ന് അയക്കൂ, എന്നിട്ട്  pick .")
         return
     items, max_id, command_ids = collect_media(state)
     state["handled"] = (state.get("handled", []) + command_ids + PREVIEW_IDS.get("ids", []))[-50:]
@@ -2425,6 +2392,9 @@ async def preview():
     tg_send("\n".join(lines))
 
 
+PREVIEW_IDS = {"ids": []}
+
+
 async def plan():
     """Triggered by check_telegram.py when you send a topic. Writes the script and sends it to you."""
     state = load_state() or {}
@@ -2445,7 +2415,7 @@ async def plan():
         tg_send("❌ സ്ക്രിപ്റ്റ് ഉണ്ടാക്കാൻ കഴിഞ്ഞില്ല. വിഷയം ഒന്ന് മാറ്റി വീണ്ടും അയക്കൂ.")
         sys.exit(1)
 
-    state.update(status="waiting_media", topic=topic, scenes=scenes, caption=caption, cover=cover,
+    state.update(status="waiting_media", topic=topic, scenes=scenes, caption=caption, cover=cover, style=REEL_STYLE,
                  hook=(extra or {}).get("chosen_hook"), hooks=(extra or {}).get("hooks"), created=time.time())
     state.pop("candidates", None)
     hook = (extra or {}).get("chosen_hook") or {}
@@ -2474,13 +2444,14 @@ async def plan():
         "ഓപ്ഷണൽ: ഏതെങ്കിലും സ്ലൈഡിന്റെ ബാക്ക്ഗ്രൗണ്ടായി നിങ്ങളുടെ ഫോട്ടോ വേണമെങ്കിൽ അയക്കൂ (caption-ൽ സീൻ നമ്പർ).",
         "🎙️ സ്വന്തം ശബ്ദത്തിൽ വേണമെങ്കിൽ: ഈ സ്ക്രിപ്റ്റ് വായിച്ച് voice message അയക്കൂ (സീനുകൾക്കിടയിൽ ഒരു ചെറിയ ഇടവേള വിടൂ).",
         "വേറെ വിഷയം: /new വിഷയം   |   ഒഴിവാക്കാൻ: cancel", ""]
-    lines = [f"🎬 വിഷയം: {topic}"] + hook_lines + [""] + (instr_slides if REEL_STYLE == "slides" else instr_photos)
+    style_line = ("🎨 ശൈലി: SLIDES (AI ബാക്ക്ഗ്രൗണ്ട് + ടൈപ്പിങ് ടെക്സ്റ്റ്)  |  ഇമേജ് സെർച്ച് വേണമെങ്കിൽ  photos  എന്ന് അയക്കൂ"
+                  if REEL_STYLE == "slides" else
+                  "🎨 ശൈലി: PHOTOS (ഇമേജ് സെർച്ച്)  |  AI ബാക്ക്ഗ്രൗണ്ട് + ടൈപ്പിങ് ടെക്സ്റ്റ് വേണമെങ്കിൽ  slides  എന്ന് അയക്കൂ")
+    lines = [f"🎬 വിഷയം: {topic}"] + hook_lines + [style_line, ""] + (instr_slides if REEL_STYLE == "slides" else instr_photos)
     for i, s in enumerate(scenes, 1):
         lines.append(f"സീൻ {i}: {s['narration']}")
-        if REEL_STYLE == "slides":
-            lines.append("   🧾 " + "  •  ".join(s.get("points") or fallback_points(s)))
-        else:
-            lines.append(f"   🔎 തിരയാൻ: {s.get('wiki_title') or s.get('keywords') or ''}")
+        lines.append("   🧾 " + "  •  ".join(s.get("points") or fallback_points(s)))
+        lines.append(f"   🔎 തിരയാൻ: {s.get('wiki_title') or s.get('keywords') or ''}")
     if not tg_send("\n".join(lines)):
         print("❌ ടെലിഗ്രാമിൽ അയക്കാൻ കഴിഞ്ഞില്ല. സ്റ്റേറ്റ് സേവ് ചെയ്തില്ല.")
         sys.exit(1)
@@ -2505,6 +2476,10 @@ async def publish():
     items, max_id, command_ids = collect_media(state)
     scenes = state["scenes"]
     n = len(scenes)
+    style = current_style(state)
+    print(f"ശൈലി: {style}")
+    if style == "slides":      # AI-background style: only your own photos/videos/voice matter, no keyword search
+        items = [it for it in items if it["type"] in ("media", "voice")]
 
     n_media = sum(1 for it in items if it["type"] in ("media", "voice"))
     if n_media:
@@ -2541,7 +2516,7 @@ async def publish():
             scene_media = None
             picks = parse_picks([it["text"] for it in items if it["type"] == "pick"])
             preset = {}
-            for key, lst in (state.get("candidates") or {}).items():
+            for key, lst in ((state.get("candidates") or {}).items() if style == "photos" else []):
                 i = int(key)
                 files = []
                 for o in picks.get(i + 1, [1]):
@@ -2567,7 +2542,7 @@ async def publish():
                     scene_media = None
             tg_send("⚙️ റീൽ ഉണ്ടാക്കുന്നു, കുറച്ച് മിനിറ്റ് എടുക്കും...")
             video_path = await build_reel(scenes, scene_media=scene_media, voice_files=voice_files,
-                                          cover=state.get("cover"))
+                                          cover=state.get("cover"), style=style)
             ok = bool(video_path) and upload_to_facebook(video_path, state["caption"][:2200])
             tg_send("🎉 റീൽ പോസ്റ്റ് ചെയ്തു!" if ok else
                     "❌ റീൽ പോസ്റ്റ് ചെയ്യാൻ കഴിഞ്ഞില്ല. GitHub ലോഗ് നോക്കൂ.")

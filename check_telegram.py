@@ -14,7 +14,12 @@ REEL_WORDS = ("reel", "/reel", "post", "/post", "done", "/done")
 CANCEL_WORDS = ("cancel", "/cancel")
 AUTO_WORDS = ("auto", "/auto")
 PREVIEW_WORDS = ("pick", "/pick", "preview", "/preview")
-SLIDES = (os.environ.get("REEL_STYLE") or "slides").strip().lower() == "slides"
+STYLE_WORDS = {"photos": "photos", "/photos": "photos", "slides": "slides", "/slides": "slides"}
+DEFAULT_STYLE = (os.environ.get("REEL_STYLE") or "slides").strip().lower()
+
+
+def style_of(state):
+    return "photos" if ((state.get("style") or DEFAULT_STYLE) == "photos") else "slides"
 PICK_RE = re.compile(r"^\s*\d{1,2}\s*[:=]\s*\d(?:\+\d)*(?:[\s,;]+\d{1,2}\s*[:=]\s*\d(?:\+\d)*)*\s*$")
 SUGGEST_WORDS = ("trends", "/trends", "trending", "/trending", "news", "/news", "suggest", "/suggest")
 IGNORE = {"yes", "y", "no", "n", "hi", "hii", "hello", "hey", "ok", "okay", "thanks", "thank you", "/start", "/help"}
@@ -135,7 +140,7 @@ def main():
         if low.startswith("/new "):
             new_topic = text[5:].strip()
         elif (status in IDLE and text and not text.startswith("/") and low not in IGNORE
-              and low not in REEL_WORDS and low not in AUTO_WORDS and low not in PREVIEW_WORDS and low not in CANCEL_WORDS
+              and low not in REEL_WORDS and low not in AUTO_WORDS and low not in PREVIEW_WORDS and low not in STYLE_WORDS and low not in CANCEL_WORDS
               and low not in SUGGEST_WORDS
               and not low.rstrip(".)").isdigit()):
             new_topic = text
@@ -158,6 +163,15 @@ def main():
         if status == "waiting_media":
             if is_media:
                 media_count += 1
+            elif low in STYLE_WORDS:                     # switch this reel between image search and AI slides
+                state["style"] = STYLE_WORDS[low]
+                state["handled"] = (state.get("handled", []) + [uid])[-50:]
+                save(state)
+                if state["style"] == "photos":
+                    say("🖼️ ശൈലി: PHOTOS. ഓരോ സീനിനും കീവേഡ് അയക്കൂ (ഉദാ: 1 Kapil Dev), അല്ലെങ്കിൽ നിങ്ങളുടെ ഫോട്ടോ "
+                        "(caption-ൽ സീൻ നമ്പർ), അല്ലെങ്കിൽ  pick . പിന്നെ  reel  അയക്കൂ.")
+                else:
+                    say("🎞️ ശൈലി: SLIDES. AI പോസ്റ്ററും ടൈപ്പ് ചെയ്തുവരുന്ന പോയിന്റുകളും മാത്രം. നേരെ  reel  എന്ന് അയക്കൂ.")
             elif low in PREVIEW_WORDS:                   # show candidate pictures first
                 state["handled"] = (state.get("handled", []) + [uid])[-50:]
                 save(state)
@@ -165,7 +179,7 @@ def main():
             elif low in AUTO_WORDS:                      # use the bot's own keywords
                 return out("publish")
             elif low in REEL_WORDS:
-                if media_count > 0 or state.get("candidates") or SLIDES:   # slides style needs no pictures
+                if media_count > 0 or state.get("candidates") or style_of(state) == "slides":   # slides style needs no pictures
                     return out("publish")
                 state["offset"] = uid + 1
                 save(state)
