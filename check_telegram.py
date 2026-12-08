@@ -12,7 +12,7 @@ STATE_FILE = "pending.json"
 EXPIRE_HOURS = 24
 REEL_WORDS = ("reel", "/reel", "post", "/post", "done", "/done")
 CANCEL_WORDS = ("cancel", "/cancel")
-AUTO_WORDS = ("auto", "/auto")
+AUTO_WORDS = ("auto", "/auto", "ai", "/ai")
 PREVIEW_WORDS = ("pick", "/pick", "preview", "/preview")
 STYLE_WORDS = {"photos": "photos", "/photos": "photos", "slides": "slides", "/slides": "slides"}
 DEFAULT_STYLE = (os.environ.get("REEL_STYLE") or "slides").strip().lower()
@@ -176,7 +176,10 @@ def main():
                 state["handled"] = (state.get("handled", []) + [uid])[-50:]
                 save(state)
                 return out("preview")
-            elif low in AUTO_WORDS:                      # use the bot's own keywords
+            elif low in AUTO_WORDS:                      # auto = scrape internet images; ai = AI images first
+                state["image_mode"] = "ai" if low in ("ai", "/ai") else "scrape"
+                state["handled"] = (state.get("handled", []) + [uid])[-50:]
+                save(state)
                 return out("publish")
             elif low in REEL_WORDS:
                 if media_count > 0 or state.get("candidates") or style_of(state) == "slides":   # slides style needs no pictures
