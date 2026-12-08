@@ -1,8 +1,8 @@
 {
- "status": "choosing",
- "created": 1796724871.6904535,
- "offset": 141182208,
- "topic": "ആധാർ കാർഡിൽ ഇമെയിൽ അപ്ഡേറ്റ് സൗജന്യം; അവസാന തീയതി ഡിസംബർ 31\n   ↳ ആധാർ കാർഡിൽ ഇമെയിൽ അപ്ഡേറ്റ് ചെയ്യാൻ സൗജന്യ അവസരം ലഭിക്കുന്നു",
+ "status": "waiting_media",
+ "created": 1796726474.987779,
+ "offset": 141182209,
+ "topic": "സംസ്ഥാനത്ത് വൈദ്യുതി നിരക്ക് വർധിക്കുന്നു; ഏപ്രിൽ 1 മുതൽ പുതിയ താരിഫ്",
  "suggested_at": 1796725909.3723595,
  "seen_topics": [
   "സൈന്യത്തെ പിൻവലിച്ച് ട്രംപ്? ലോകരാജ്യങ്ങൾ ആശങ്കയിൽ",
@@ -66,7 +66,7 @@
   "നോയിഡയിലെ സൂപ്പർനോവ ടവറിൽ നിന്ന് സാഹസിക ചാട്ടം; വീഡിയോ വൈറൽ",
   "ഓഹരി വിപണിയിൽ മുന്നേറ്റം; സെൻസെക്സും നിഫ്റ്റിയും ഉയരുന്നു"
  ],
- "context": "",
+ "context": "കെഎസ്ഇബിയിലെ വൻ നഷ്ടത്തെത്തുടർന്ന് ഏപ്രിൽ ഒന്ന് മുതൽ വൈദ്യുതി നിരക്കുകളിൽ മാറ്റം വരുന്നു",
  "handled": [
   141182112,
   141182112,
@@ -76,189 +76,146 @@
  ],
  "hook": {
   "type": "number",
-  "verbal": "എഴുപത്തിയഞ്ച് രൂപ ലാഭിക്കാം; ആധാർ ഇമെയിൽ അപ്ഡേറ്റ് ഇപ്പോൾ സൗജന്യമാണ്.",
-  "text": "ആധാർ ഇമെയിൽ അപ്ഡേറ്റ് സൗജന്യം!"
+  "verbal": "അയ്യായിരം കോടി രൂപയുടെ നഷ്ടം; ഏപ്രിൽ ഒന്ന് മുതൽ വൈദ്യുതി നിരക്ക് വർധിക്കുന്നു",
+  "text": "അയ്യായിരം കോടി നഷ്ടം; നിരക്ക് വർധിക്കുന്നു!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "ആധാർ ഇമെയിൽ അപ്ഡേറ്റ് ചെയ്യാൻ ഇപ്പോഴും സെന്ററിൽ പോകുന്നുണ്ടോ?"
+   "text": "വെറും കുറച്ച് പൈസയുടെ വർധനയല്ല, ഇവിടെ നടക്കുന്നത് അയ്യായിരം കോടിയുടെ കണക്കുകളാണ്"
   },
   {
    "type": "number",
-   "text": "എഴുപത്തിയഞ്ച് രൂപ ലാഭിക്കാം; ആധാർ ഇമെയിൽ അപ്ഡേറ്റ് ഇപ്പോൾ സൗജന്യമാണ്"
+   "text": "അയ്യായിരം കോടി രൂപയുടെ നഷ്ടം; ഏപ്രിൽ ഒന്ന് മുതൽ കറന്റ് ബില്ല് കൂടും"
   },
   {
    "type": "result",
-   "text": "ആധാർ ദുരുപയോഗം ചെയ്താൽ ഉടൻ അറിയാം; ഇമെയിൽ അപ്ഡേറ്റ് ചെയ്യൂ"
+   "text": "കറന്റ് ബില്ലിൽ വൻ ഷോക്ക്; ഏപ്രിൽ ഒന്ന് മുതൽ പുതിയ താരിഫ് വരുന്നു"
   },
   {
    "type": "question",
-   "text": "ആധാർ ഇമെയിൽ അപ്ഡേറ്റ് സൗജന്യമായി എങ്ങനെ ചെയ്യാം?"
+   "text": "എന്തുകൊണ്ടാണ് ഏപ്രിൽ ഒന്ന് മുതൽ നമ്മുടെ വൈദ്യുതി നിരക്ക് വർധിക്കുന്നത്?"
   },
   {
    "type": "secret",
-   "text": "ആധാർ ഇമെയിൽ അപ്ഡേറ്റ് ചെയ്യാൻ സെന്ററിൽ പോകേണ്ടതില്ലെന്ന് അറിയാമോ?"
+   "text": "നിങ്ങളുടെ കറന്റ് ബില്ല് കൂടാൻ കാരണം കെഎസ്ഇബിയുടെ ഈ വൻ നഷ്ടങ്ങളാണ്"
   }
  ],
  "style": "slides",
  "scenes": [
   {
-   "narration": "എഴുപത്തിയഞ്ച് രൂപ ലാഭിക്കാം; ആധാർ ഇമെയിൽ അപ്ഡേറ്റ് ഇപ്പോൾ സൗജന്യമാണ്. ഡിസംബർ മുപ്പത്തിയൊന്ന് വരെയാണ് ഈ അവസരം.",
-   "keywords": "Aadhaar card",
-   "image_prompt": "A high-quality close-up of an Indian Aadhaar card placed on a wooden table with a smartphone next to it, soft lighting",
-   "wiki_title": "Aadhaar",
+   "narration": "അയ്യായിരം കോടി രൂപയുടെ നഷ്ടം; ഏപ്രിൽ ഒന്ന് മുതൽ വൈദ്യുതി നിരക്ക് വർധിക്കുന്നു. കെഎസ്ഇബിയുടെ വൻ സാമ്പത്തിക പ്രതിസന്ധിയാണ് ഈ തീരുമാനത്തിന് പിന്നിൽ.",
+   "keywords": "electricity bill Kerala",
+   "image_prompt": "A close-up shot of a Kerala electricity bill with a red warning arrow pointing upwards, cinematic lighting",
+   "wiki_title": "Kerala State Electricity Board",
    "search_queries": [
-    "Indian Aadhaar card",
-    "Aadhaar card on table"
+    "KSEB electricity bill Kerala",
+    "electricity meter Kerala"
    ],
-   "title": "സൗജന്യ അവസരം",
+   "title": "വലിയ ഷോക്ക്",
    "points": [
-    "ഇമെയിൽ അപ്ഡേറ്റ് സൗജന്യം",
-    "അവസാന തീയതി: ഡിസംബർ 31"
+    "ഏപ്രിൽ ഒന്ന് മുതൽ നിരക്ക് വർധന",
+    "അയ്യായിരം കോടി രൂപയുടെ നഷ്ടം"
    ]
   },
   {
-   "narration": "ആധാർ സെന്ററിൽ പോകേണ്ടതില്ല, ഔദ്യോഗിക ആപ്പ് വഴി വീട്ടിലിരുന്ന് തന്നെ ഇത് ചെയ്യാം. സാധാരണ എഴുപത്തിയഞ്ച് രൂപയാണ് ഇതിന് ചിലവാകുക.",
-   "keywords": "Smartphone App",
-   "image_prompt": "A person's hand holding a smartphone showing a government app interface, blurred background of a living room",
-   "wiki_title": "UIDAI",
+   "narration": "രണ്ടായിരത്തി ഇരുപത്തിയാറ്-ഇരുപത്തിയേഴ് വർഷത്തിന്റെ ആദ്യ ആറുമാസത്തിൽ മാത്രം ഏഴായിരത്തി ഇരുന്നൂറ്റി നാല് കോടി അറുപത്തിയെട്ട് ലക്ഷം രൂപ വൈദ്യുതി വാങ്ങാൻ ചിലവായി.",
+   "keywords": "power grid energy",
+   "image_prompt": "High voltage power lines and electrical transformers during a sunset, industrial look",
+   "wiki_title": "Kerala State Electricity Board",
    "search_queries": [
-    "person using smartphone app",
-    "UIDAI official app interface"
+    "electric power grid Kerala",
+    "power transmission towers"
    ],
-   "title": "എങ്ങനെ ചെയ്യാം?",
+   "title": "കാരണം",
    "points": [
-    "സെന്ററിൽ പോകേണ്ടതില്ല",
-    "ഔദ്യോഗിക ആപ്പ് ഉപയോഗിക്കാം",
-    "ഫീസ്: എഴുപത്തിയഞ്ച് രൂപ ലാഭിക്കാം"
+    "വൈദ്യുതി വാങ്ങാൻ വൻ ചിലവ്",
+    "ഏഴായിരത്തി ഇരുന്നൂറ്റി നാല് കോടി രൂപ"
    ]
   },
   {
-   "narration": "ഇമെയിൽ ലിങ്ക് ചെയ്താൽ നിങ്ങളുടെ ആധാർ എവിടെ ഉപയോഗിച്ചാലും ഉടൻ നോട്ടിഫിക്കേഷൻ ലഭിക്കും. ഇത് ദുരുപയോഗം തടയാൻ സഹായിക്കും.",
-   "keywords": "Email Notification",
-   "image_prompt": "A digital conceptual image of a smartphone screen displaying a security alert notification with an Aadhaar logo",
-   "wiki_title": "Cybersecurity",
-   "search_queries": [
-    "email notification alert on phone",
-    "digital security notification"
-   ],
-   "title": "സുരക്ഷയ്ക്ക്",
-   "points": [
-    "തത്സമയ നോട്ടിഫിക്കേഷൻ",
-    "ദുരുപയോഗം തടയാം"
-   ]
-  },
-  {
-   "narration": "ആപ്പിൽ ലോഗിൻ ചെയ്ത് ഇമെയിൽ നൽകി ഒടിപി വഴി വെരിഫൈ ചെയ്യുക. ശേഷം ഫേസ് ഓതന്റിക്കേഷൻ പൂർത്തിയാക്കി സബ്മിറ്റ് ചെയ്യാം.",
-   "keywords": "Face Authentication",
-   "image_prompt": "A person scanning their face with a smartphone camera for biometric verification, futuristic blue light overlays",
-   "wiki_title": "Biometrics",
-   "search_queries": [
-    "face recognition smartphone",
-    "biometric authentication app"
-   ],
-   "title": "ലളിതമായ രീതി",
-   "points": [
-    "ഒടിപി വെരിഫിക്കേഷൻ",
-    "ഫേസ് ഓതന്റിക്കേഷൻ"
-   ]
-  },
-  {
-   "narration": "തിരിച്ചറിയൽ രേഖകളും വിലാസവും അപ്ഡേറ്റ് ചെയ്യാൻ ജൂൺ പതിനാല് രണ്ടായിരത്തി ഇരുപത്തിയേഴ് വരെ സൗജന്യ സേവനം ലഭ്യമാണ്.",
-   "keywords": "Document Update",
-   "image_prompt": "A collage of identity documents like passport and address proof with a green checkmark icon",
-   "wiki_title": "UIDAI",
-   "search_queries": [
-    "identity proof documents",
-    "address proof documents"
-   ],
-   "title": "മറ്റു സൗജന്യങ്ങൾ",
-   "points": [
-    "രേഖകൾ അപ്ഡേറ്റ് ചെയ്യാം",
-    "ജൂൺ 14, 2027 വരെ സൗജന്യം"
-   ]
-  },
-  {
-   "narration": "ഡിസംബർ മുപ്പത്തിയൊന്നിന് ശേഷം ഈ സേവനത്തിന് വീണ്ടും പണം നൽകേണ്ടി വരും. അതിനാൽ വേഗത്തിൽ അപ്ഡേറ്റ് ചെയ്യുക.",
-   "keywords": "Calendar Deadline",
-   "image_prompt": "A calendar page of December with the 31st date circled in red, dramatic lighting",
+   "narration": "ഈ നഷ്ടം നികത്താൻ നാല് വർഷം കൊണ്ട് അയ്യായിരം കോടി രൂപ സർചാർജ് ആയി ഉപഭോക്താക്കളിൽ നിന്ന് ഈടാക്കും.",
+   "keywords": "money tax surcharge",
+   "image_prompt": "A conceptual image of coins being collected into a large fund, professional financial style",
    "wiki_title": "",
    "search_queries": [
-    "December 31 calendar date",
-    "deadline clock"
+    "financial surcharge concept",
+    "money collection animation"
    ],
-   "title": "ഓർക്കുക",
+   "title": "പുതിയ രീതി",
    "points": [
-    "ഡിസംബർ 31 അവസാന തീയതി",
-    "പിന്നീട് ഫീസ് നൽകണം"
+    "നാല് വർഷം സർചാർജ്",
+    "അയ്യായിരം കോടി തിരിച്ചെടുക്കും"
    ]
   },
   {
-   "narration": "ദിവസവും ഇതുപോലെ പ്രധാനപ്പെട്ട വിവരങ്ങൾ അറുപത് സെക്കൻഡിൽ അറിയാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.",
-   "keywords": "Follow Page",
-   "image_prompt": "A friendly 3D animated character pointing towards a follow button on a social media screen",
+   "narration": "കൂടാതെ പീക്ക് സമയങ്ങൾ രാത്രി പതിനൊന്നര മണി വരെയായി വർധിപ്പിച്ചു. നാല് ശതമാനം വരെ നിരക്ക് നേരിട്ട് കൂട്ടാൻ കഴിയുന്ന എഫ്പിപാസ് സംവിധാനവും വരുന്നു.",
+   "keywords": "clock night electricity",
+   "image_prompt": "A digital clock showing 11:30 PM next to a glowing light bulb in a dark room",
    "wiki_title": "",
    "search_queries": [
-    "follow button social media",
-    "friendly character pointing"
+    "digital clock night time",
+    "glowing light bulb dark background"
+   ],
+   "title": "മാറ്റങ്ങൾ",
+   "points": [
+    "പീക്ക് സമയം പതിനൊന്നര വരെ",
+    "നാല് ശതമാനം നേരിട്ടുള്ള വർധന"
+   ]
+  },
+  {
+   "narration": "നിരക്ക് വർധന അനിവാര്യമാണെന്ന് മന്ത്രി സണ്ണി ജോസഫ് പറയുമ്പോൾ, ഇത് ഭരണകൂടത്തിന്റെ mismanagement ആണെന്ന് പ്രതിപക്ഷം ആരോപിക്കുന്നു.",
+   "keywords": "political debate Kerala",
+   "image_prompt": "A split screen showing a government office building and a protest rally, cinematic style",
+   "wiki_title": "V. D. Satheesan",
+   "search_queries": [
+    "Sunny Joseph Minister Kerala",
+    "Kerala Legislative Assembly"
+   ],
+   "title": "രാഷ്ട്രീയം",
+   "points": [
+    "മന്ത്രി സണ്ണി ജോസഫ്: അനിവാര്യം",
+    "പ്രതിപക്ഷം: mismanagement"
+   ]
+  },
+  {
+   "narration": "ഡിസംബർ പതിനഞ്ചിന് ശേഷം പൊതുവിചാരണകൾ നടക്കും. അതിന് ശേഷമായിരിക്കും ഓരോ യൂണിറ്റിനും എത്ര വർധന വരുമെന്ന് തീരുമാനിക്കുക.",
+   "keywords": "public hearing meeting",
+   "image_prompt": "A public meeting hall with people discussing and a moderator at the podium",
+   "wiki_title": "Kerala State Electricity Regulatory Commission",
+   "search_queries": [
+    "public hearing meeting Kerala",
+    "KSERC office"
+   ],
+   "title": "ഇനി എന്ത്?",
+   "points": [
+    "പൊതുവിചാരണകൾ നടക്കും",
+    "യൂണിറ്റ് നിരക്ക് ഉടൻ തീരുമാനിക്കും"
+   ]
+  },
+  {
+   "narration": "ദിവസവും ഇതുപോലെ സങ്കീർണ്ണമായ വാർത്തകൾ സിമ്പിൾ ആയി മനസ്സിലാക്കാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.",
+   "keywords": "follow button social media",
+   "image_prompt": "A friendly 3D character pointing towards a follow button on a smartphone screen",
+   "wiki_title": "",
+   "search_queries": [
+    "follow button 3d animation",
+    "social media growth icon"
    ],
    "title": "കുട്ടേട്ടൻ",
    "points": [
     "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
-    "ദിവസവും 60 സെക്കൻഡ് വിശദീകരണം"
+    "ദിവസവും സിമ്പിൾ വിശദീകരണം"
    ]
   }
  ],
- "caption": "ആധാർ ഇമെയിൽ അപ്ഡേറ്റ് സൗജന്യം! 📧\n\nആധാർ കാർഡിൽ ഇമെയിൽ ഐഡി ചേർക്കാനോ അപ്ഡേറ്റ് ചെയ്യാനോ ഉള്ള ഫീസ് യുഡിഎഐ (UIDAI) ഒഴിവാക്കി. ഡിസംബർ മുപ്പത്തിയൊന്ന് രണ്ടായിരത്തി ഇരുപത്തിയാറ് വരെയാണ് ഈ സൗജന്യ സേവനം ലഭ്യമാകുക. സാധാരണയായി എഴുപത്തിയഞ്ച് രൂപയാണ് ഇതിനായി ഈടാക്കാറുള്ളത്, എന്നാൽ ഇപ്പോൾ ആധാർ മൊബൈൽ ആപ്പ് വഴി ഇത് തികച്ചും സൗജന്യമായി ചെയ്യാം.\n\nസുരക്ഷ വർദ്ധിപ്പിക്കുക എന്നതാണ് ഈ നടപടിയുടെ പ്രധാന ലക്ഷ്യം. ഇമെയിൽ ലിങ്ക് ചെയ്യുന്നതോടെ, നിങ്ങളുടെ ആധാർ ഉപയോഗിച്ച് എവിടെയെങ്കിലും ഓതന്റിക്കേഷൻ നടത്തിയാൽ ഉടൻ തന്നെ നിങ്ങൾക്ക് ഇമെയിൽ വഴി നോട്ടിഫിക്കേഷൻ ലഭിക്കും. ഇത് വഴി ആധാർ ദുരുപയോഗം ചെയ്യപ്പെടുന്നത് തടയാനും ഉടൻ തിരിച്ചറിയാനും സാധിക്കും.\n\nആധാർ മൊബൈൽ ആപ്പ് ഡൗൺലോഡ് ചെയ്ത് ലോഗിൻ ചെയ്ത ശേഷം, ഇമെയിൽ ഐഡി നൽകി ഒടിപി വഴി വെരിഫൈ ചെയ്യാം. തുടർന്ന് ഫോൺ ക്യാമറ ഉപയോഗിച്ചുള്ള ഫേസ് ഓതന്റിക്കേഷൻ പൂർത്തിയാക്കിയാൽ അപ്ഡേറ്റ് സബ്മിറ്റ് ചെയ്യാം. ആധാർ സെന്ററുകളിൽ പോയി ചെയ്യുന്ന അപ്ഡേറ്റിന് ഈ ഇളവ് ലഭിക്കില്ലെന്ന കാര്യം പ്രത്യേകം ശ്രദ്ധിക്കുക.\n\nഇതുകൂടാതെ, തിരിച്ചറിയൽ രേഖകളും വിലാസവും അപ്ഡേറ്റ് ചെയ്യാൻ ജൂൺ പതിനാല് രണ്ടായിരത്തി ഇരുപത്തിയേഴ് വരെ സൗജന്യ സേവനം മൈ ആധാർ പോർട്ടലിൽ ലഭ്യമാണ്. കുട്ടികളുടെ ബയോമെട്രിക് അപ്ഡേറ്റ് സെപ്റ്റംബർ രണ്ടായിരത്തി ഇരുപത്തിയേഴ് വരെ സൗജന്യമായി തുടരും.\n\nഡിസംബർ മുപ്പത്തിയൊന്നിന് ശേഷം ഈ സൗജന്യ കാലാവധി അവസാനിക്കും, അതിനുശേഷം വീണ്ടും ഫീസ് നൽകേണ്ടി വരും. അതിനാൽ എത്രയും വേഗം ആപ്പ് വഴി ഇമെയിൽ അപ്ഡേറ്റ് ചെയ്യുന്നത് നന്നായിരിക്കും.\n\nനിങ്ങളുടെ ആധാർ കാർഡിൽ ഇമെയിൽ ലിങ്ക് ചെയ്തിട്ടുണ്ടോ? ഇത്തരം സെക്യൂരിറ്റി അലേർട്ടുകൾ വരുന്നത് വലിയൊരു ആശ്വാസമായിരിക്കില്ലേ?\n\n📲 ദിവസവും ഇതുപോലെ പ്രധാനപ്പെട്ട വിവരങ്ങൾ അറുപത് സെക്കൻഡിൽ അറിയാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.\n\n#Aadhaar #UIDAI #DigitalIndia #KeralaNews #AadhaarUpdate #TechTipsMalayalam #Kuttettan #GovtUpdates\n\nഉറവിടം: The Economic Times, UIDAI Official Portal, India Today",
+ "caption": "ഏപ്രിൽ ഒന്ന് മുതൽ വൈദ്യുതി നിരക്ക് വർധിക്കുന്നു! ⚡\n\nകേരളത്തിലെ വൈദ്യുതി ഉപഭോക്താക്കളെ കാത്തിരിക്കുന്നത് വലിയൊരു നിരക്ക് വർധനവാണ്. രണ്ടായിരത്തി ഇരുപത്തിയേഴ് ഏപ്രിൽ ഒന്ന് മുതൽ പുതിയ താരിഫ് നിരക്കുകൾ നിലവിൽ വരും. കെഎസ്ഇബിയുടെ വൻ സാമ്പത്തിക പ്രതിസന്ധിയെത്തുടർന്ന് കേരള സ്റ്റേറ്റ് ഇലക്ട്രിസിറ്റി റെഗുലേറ്ററി കമ്മീഷൻ (KSERC) ആണ് പുതിയ നിയമങ്ങൾ പുറപ്പെടുവിച്ചത്.\n\nകെഎസ്ഇബിയുടെ അയ്യായിരം കോടി രൂപയുടെ റെഗുലേറ്ററി അസറ്റ് നഷ്ടം നികത്താനാണ് ഈ നീക്കം. രണ്ടായിരത്തി ഇരുപത്തിയാറ്-ഇരുപത്തിയേഴ് സാമ്പത്തിക വർഷത്തിന്റെ ആദ്യ ആറുമാസത്തിൽ മാത്രം വൈദ്യുതി വാങ്ങാൻ ഏഴായിരത്തി ഇരുന്നൂറ്റി നാല് കോടി അറുപത്തിയെട്ട് ലക്ഷം രൂപ ചിലവായി. ജൂലൈ മുതൽ സെപ്റ്റംബർ വരെയുള്ള കാലയളവിൽ മാത്രം തൊള്ളായിരത്തി എഴുപത്തിനാല് കോടി ഒന്ന് ലക്ഷം രൂപയാണ് ബോർഡിന് നഷ്ടമായത്.\n\nപുതിയ മാറ്റങ്ങൾ പ്രകാരം, നാല് വർഷം കൊണ്ട് അയ്യായിരം കോടി രൂപ സർചാർജ് ആയി ഉപഭോക്താക്കളിൽ നിന്ന് ഈടാക്കും. കൂടാതെ, ഉയർന്ന നിരക്ക് ഈടാക്കുന്ന പീക്ക് സമയങ്ങൾ വൈകുന്നേരം ആറു മണി മുതൽ രാത്രി പതിനൊന്നര മണി വരെയായി വർധിപ്പിച്ചു. എഫ്പിപാസ് (FPPAS) എന്ന പുതിയ സംവിധാനത്തിലൂടെ, മുൻകൂട്ടി അനുമതിയില്ലാതെ തന്നെ നാല് ശതമാനം വരെ നിരക്ക് നേരിട്ട് വർധിപ്പിക്കാൻ കെഎസ്ഇബിക്ക് ഇനി സാധിക്കും.\n\nമുൻപ് എൽഡിഎഫ് സർക്കാർ നൽകിയ ചെറിയ വർധനകൾക്ക് ശേഷം, ഇപ്പോൾ യുഡിഎഫ് സർക്കാരിന്റെ കാലത്താണ് ഈ വൻ മാറ്റങ്ങൾ വരുന്നത്. വൈദ്യുതി വാങ്ങുന്നതിനുള്ള ചിലവ് വർധിച്ചതിനാൽ നിരക്ക് കൂട്ടൽ അനിവാര്യമാണെന്ന് വൈദ്യുതി മന്ത്രി സണ്ണി ജോസഫ് വ്യക്തമാക്കി. എന്നാൽ, ഇത് സർക്കാരിന്റെ കൃത്യമായ പ്ലാനിംഗിന്റെ കുറവാണെന്നും, സർക്കാർ നികുതികൾ ഒഴിവാക്കിയാൽ ജനങ്ങളുടെ ഭാരം കുറയ്ക്കാമെന്നും പ്രതിപക്ഷ നേതാവ് കെ കൃഷ്ണൻകുട്ടി ആരോപിക്കുന്നു.\n\nഡിസംബർ പതിനഞ്ചിന് കെഎസ്ഇബി തങ്ങളുടെ നിർദ്ദേശങ്ങൾ സമർപ്പിച്ച ശേഷം, സംസ്ഥാന വ്യാപകമായി പൊതുവിചാരണകൾ നടക്കും. അതിനുശേഷമായിരിക്കും ഓരോ യൂണിറ്റിനും എത്ര രൂപ വർധന വരുമെന്ന് തീരുമാനിക്കുക.\n\nകറന്റ് ബില്ലിലെ ഈ വർധന സാധാരണക്കാരുടെ കുടുംബ ബജറ്റിനെ എങ്ങനെ ബാധിക്കും? സർക്കാർ നികുതികൾ ഒഴിവാക്കി നിരക്ക് കുറയ്ക്കാൻ കഴിയുമോ? നിങ്ങളുടെ അഭിപ്രായങ്ങൾ പങ്കുവെക്കൂ.\n\n📲 ദിവസവും ഇതുപോലെ സങ്കീർണ്ണമായ വാർത്തകൾ സിമ്പിൾ ആയി മനസ്സിലാക്കാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.\n\n#KSEB #KeralaElectricity #TariffHike #KeralaNews #ElectricityBill #SunnyJoseph #KSERC #KeralaPolitics\n\nഉറവിടം: mathrubhumi.com, deshabhimani.com, onmanorama.com, reporterlive.com",
  "cover": {
   "tag": "ബ്രേക്കിംഗ്",
-  "top": "ആധാർ അപ്ഡേറ്റ്",
-  "big": "സൗജന്യം",
-  "highlight": "75 രൂപ ലാഭിക്കാം",
-  "teaser": "ഡിസംബർ 31 വരെ മാത്രം...",
-  "art_prompt": "Cinematic close-up of a modern smartphone displaying a digital identity card icon with a glowing blue email envelope floating above it, futuristic digital background with network lines, high resolution, 8k"
- },
- "suggestions": [
-  {
-   "topic": "സംസ്ഥാനത്ത് വൈദ്യുതി നിരക്ക് വർധിക്കുന്നു; ഏപ്രിൽ 1 മുതൽ പുതിയ താരിഫ്",
-   "context": "കെഎസ്ഇബിയിലെ വൻ നഷ്ടത്തെത്തുടർന്ന് ഏപ്രിൽ ഒന്ന് മുതൽ വൈദ്യുതി നിരക്കുകളിൽ മാറ്റം വരുന്നു",
-   "where": "news"
-  },
-  {
-   "topic": "ബ്ലാസ്റ്റേഴ്സിന് ആവേശജയം; ചർച്ചിൽ ബ്രദേഴ്സിനെതിരെ ഹോം ഗ്രൗണ്ടിൽ വിജയം",
-   "context": "കേരള ബ്ലാസ്റ്റേഴ്സ് എഫ്സി തങ്ങളുടെ ഹോം ഗ്രൗണ്ടിൽ മികച്ച വിജയം സ്വന്തമാക്കി",
-   "where": "Google Trends"
-  },
-  {
-   "topic": "കേരളത്തിൽ വീണ്ടും മഴ; ന്യൂനമർദ്ദം ചുഴലിക്കാറ്റായി മാറാൻ സാധ്യത",
-   "context": "ന്യൂനമർദ്ദം ശക്തമാകാൻ സാധ്യതയുള്ളതിനാൽ കടൽ തീരത്ത് ജാഗ്രതാ നിർദ്ദേശം",
-   "where": "Google Trends"
-  },
-  {
-   "topic": "വെർച്വൽ ക്യൂ ബുക്ക് ചെയ്ത് എത്തിയില്ല 1.88 ലക്ഷം ഭക്തർ",
-   "context": "ശബരിമല ദർശനത്തിനായി വെർച്വൽ ക്യൂ ബുക്ക് ചെയ്ത ആയിരക്കണക്കിന് ആളുകൾ എത്തിയില്ല",
-   "where": "news"
-  },
-  {
-   "topic": "മേക്കപ്പിന് 11 ലക്ഷം രൂപ; ജപ്പാൻ പ്രധാനമന്ത്രിയുടെ വിവാദ ചെലവ്",
-   "context": "പൊളിറ്റിക്കൽ ഫണ്ടിൽ നിന്ന് മേക്കപ്പ് ആവശ്യങ്ങൾക്കായി പണം ചെലവിട്ടത് വിവാദമാകുന്നു",
-   "where": "news"
-  },
-  {
-   "topic": "ഗുരുവായൂർ ഫ്ലാറ്റ് സ്ഫോടനം: കാരണം വാതക ചോർച്ചയെന്ന് എൻ.ഐ.എ",
-   "context": "ഗുരുവായൂർ സ്ഫോടനത്തെക്കുറിച്ചുള്ള എൻ.ഐ.എ, എൻ.എസ്.ജി റിപ്പോർട്ടുകൾ പുറത്ത്",
-   "where": "news"
-  },
-  {
-   "topic": "നോയിഡയിലെ സൂപ്പർനോവ ടവറിൽ നിന്ന് സാഹസിക ചാട്ടം; വീഡിയോ വൈറൽ",
-   "context": "നോയിഡയിലെ ഉയർന്ന കെട്ടിടത്തിൽ നിന്നുള്ള ബേസ് ജമ്പ് വീഡിയോ സോഷ്യൽ മീഡിയയിൽ തരംഗമാകുന്നു",
-   "where": "Google Trends"
-  },
-  {
-   "topic": "ഓഹരി വിപണിയിൽ മുന്നേറ്റം; സെൻസെക്സും നിഫ്റ്റിയും ഉയരുന്നു",
-   "context": "ക്രൂഡ് ഓയിൽ വില കുറഞ്ഞതും ഏഷ്യൻ വിപണിയിലെ പോസിറ്റീവ് സൂചനകളും സെൻസെക്സിനെ ഉയർത്തി",
-   "where": "Google Trends"
-  }
- ]
+  "top": "കേരളം",
+  "big": "കറന്റ് നിരക്ക്",
+  "highlight": "വർധിക്കുന്നു!",
+  "teaser": "അയ്യായിരം കോടിയുടെ നഷ്ടം...",
+  "art_prompt": "A dramatic cinematic background featuring high-voltage electrical towers and glowing power lines against a stormy dark sky, no text, no people"
+ }
 }
