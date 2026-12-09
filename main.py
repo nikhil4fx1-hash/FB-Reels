@@ -230,7 +230,7 @@ Use only facts you actually found. Mark anything unconfirmed as "unconfirmed". N
             payload = {"contents": [{"parts": [{"text": prompt}]}], "tools": [{"google_search": {}}],
                        "generationConfig": {"temperature": 0.3, "maxOutputTokens": 8192}}
             try:
-                data = requests.post(url, json=payload, timeout=180).json()
+                data = requests.post(url, json=payload, timeout=90).json()
                 if "candidates" not in data:
                     err = data.get("error", {}) if isinstance(data, dict) else {}
                     if err.get("code") == 429 or err.get("status") == "RESOURCE_EXHAUSTED":
@@ -382,7 +382,7 @@ Exact structure:
                 if use_search:
                     payload["tools"] = [{"google_search": {}}]
                 try:
-                    data = requests.post(url, json=payload, timeout=180).json()
+                    data = requests.post(url, json=payload, timeout=90).json()
                     if 'candidates' not in data:
                         err = data.get("error", {}) if isinstance(data, dict) else {}
                         print(f"   ⚠️ {'search' if use_search else 'plain'}: {str(err.get('message', data))[:150]}")
@@ -2897,6 +2897,26 @@ def factsuggest():
     tg_send("\n".join(lines))
 
 
+def is_cancel_requested(offset):
+    """Checks Telegram/Worker mid-run to see if you sent 'cancel' while a reel was building."""
+    try:
+        if WORKER_URL:
+            updates = requests.get(f"{WORKER_URL}/updates", params={"offset": offset},
+                                   headers={"Authorization": f"Bearer {WORKER_API_KEY}"},
+                                   timeout=15).json().get("result", [])
+        else:
+            updates = tg("getUpdates", offset=offset, timeout=0,
+                         allowed_updates=json.dumps(["message"])).get("result", [])
+        for u in updates:
+            m = u.get("message") or {}
+            if str(m.get("chat", {}).get("id")) == str(TG_CHAT):
+                if (m.get("text") or "").strip().lower() in ("cancel", "/cancel"):
+                    return u["update_id"]
+    except Exception:
+        pass
+    return None
+
+
 async def publish():
     """Triggered by check_telegram.py when you type 'reel' (or 'auto')."""
     state = load_state()
@@ -2947,6 +2967,7 @@ async def publish():
             print(f"   ⚠️ ഫയൽ {k+1} എടുക്കാൻ കഴിഞ്ഞില്ല (20MB-ൽ കൂടുതലാകാം): {e}")
 
     ok = False
+    cancelled_uid = None
     try:
         if not check_facebook_permissions():
             tg_send("❌ ഫേസ്ബുക്ക് ടോക്കൺ പ്രശ്നം, റീൽ പോസ്റ്റ് ചെയ്തില്ല.\n" + fb_problem_text())
@@ -2978,24 +2999,42 @@ async def publish():
                 tg_send("📋 ചിത്രങ്ങൾ ഇങ്ങനെ ഉപയോഗിക്കുന്നു:\n" + summary)
                 if not any(scene_media):
                     scene_media = None
-            tg_send("⚙️ റീൽ ഉണ്ടാക്കുന്നു, കുറച്ച് മിനിറ്റ് എടുക്കും...")
-            CONTEXT["topic"] = state.get("topic", "")
-            style_idx = (state.get("cover_style_idx", -1) + 1) % len(COVER_THEMES)
-            state["cover_style_idx"] = style_idx
-            video_path = await build_reel(scenes, scene_media=scene_media, voice_files=voice_files,
-                                          cover=None if text_free else state.get("cover"), style=style,
-                                          image_mode=state.get("image_mode") or ("scrape" if text_free else None),
-                                          text_free=text_free, cover_style_idx=style_idx)
-            vid = upload_to_facebook(video_path, state["caption"][:2200]) if video_path else None
-            ok = bool(vid)
-            if ok:
-                post_first_comment(vid, first_comment_text(state.get("topic", "")))
-            tg_send("🎉 റീൽ പോസ്റ്റ് ചെയ്തു!" if ok else
-                    "❌ റീൽ പോസ്റ്റ് ചെയ്യാൻ കഴിഞ്ഞില്ല. GitHub ലോഗ് നോക്കൂ.")
+
+            cancelled_uid = is_cancel_requested(orig_offset)
+            if cancelled_uid:
+                print("🛑 ഉപയോക്താവ് cancel അയച്ചു, വീഡിയോ നിർമ്മാണം നിർത്തുന്നു.")
+            else:
+                tg_send("⚙️ റീൽ ഉണ്ടാക്കുന്നു, കുറച്ച് മിനിറ്റ് എടുക്കും...")
+                CONTEXT["topic"] = state.get("topic", "")
+                style_idx = (state.get("cover_style_idx", -1) + 1) % len(COVER_THEMES)
+                state["cover_style_idx"] = style_idx
+                video_path = await build_reel(scenes, scene_media=scene_media, voice_files=voice_files,
+                                              cover=None if text_free else state.get("cover"), style=style,
+                                              image_mode=state.get("image_mode") or ("scrape" if text_free else None),
+                                              text_free=text_free, cover_style_idx=style_idx)
+                cancelled_uid = is_cancel_requested(orig_offset)
+                if cancelled_uid:
+                    print("🛑 അപ്‌ലോഡിന് തൊട്ടുമുമ്പ് cancel ലഭിച്ചു, ഫേസ്ബുക്കിൽ പോസ്റ്റ് ചെയ്യുന്നില്ല.")
+                else:
+                    vid = upload_to_facebook(video_path, state["caption"][:2200]) if video_path else None
+                    ok = bool(vid)
+                    if ok:
+                        post_first_comment(vid, first_comment_text(state.get("topic", "")))
+                    tg_send("🎉 റീൽ പോസ്റ്റ് ചെയ്തു!" if ok else
+                            "❌ റീൽ പോസ്റ്റ് ചെയ്യാൻ കഴിഞ്ഞില്ല. GitHub ലോഗ് നോക്കൂ.")
     except Exception as e:
         import traceback
         traceback.print_exc()
         tg_send(f"❌ പിശക്: {str(e)[:200]}")
+
+    if cancelled_uid:
+        state["status"] = "cancelled"
+        state["offset"] = cancelled_uid + 1
+        for k in ("suggestions", "candidates", "image_mode", "text_mode"):
+            state.pop(k, None)
+        save_state(state)
+        tg_send("🗑️ നിങ്ങളുടെ നിർദ്ദേശപ്രകാരം റീൽ നിർമ്മാണം റദ്ദാക്കി. ഫേസ്ബുക്കിൽ പോസ്റ്റ് ചെയ്തിട്ടില്ല.")
+        return
 
     if ok:
         state["status"] = "posted"
