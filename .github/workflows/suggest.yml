@@ -42,7 +42,22 @@ jobs:
       - name: Save state
         if: always()
         run: |
-          git config user.name "reels-bot"
-          git config user.email "reels-bot@users.noreply.github.com"
-          git add pending.json || true
-          git diff --cached --quiet || (git commit -m "reels: update state" && git push)
+          if [ -f pending.json ] && ! git diff --quiet pending.json; then
+            cp pending.json /tmp/pending.json
+            git config user.name "reels-bot"
+            git config user.email "reels-bot@users.noreply.github.com"
+            for i in 1 2 3; do
+              git fetch origin main
+              git reset --hard origin/main
+              cp /tmp/pending.json pending.json
+              git add pending.json
+              if git diff --cached --quiet; then
+                exit 0
+              fi
+              if git commit -m "reels: update state" && git push origin main; then
+                exit 0
+              fi
+              sleep 2
+            done
+            exit 1
+          fi
