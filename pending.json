@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1796811638.1824949,
+ "status": "waiting_media",
+ "created": 1796811959.1289473,
  "offset": 141182277,
  "topic": "Sabarimala virtual q booking procedure",
  "suggested_at": 1796808904.0465744,
@@ -85,33 +85,139 @@
   141182274
  ],
  "hook": {
-  "type": "number",
-  "verbal": "ഒരൊറ്റ തട്ടിപ്പിലൂടെ ഒരു ഡോക്ടർക്ക് നഷ്ടമായത് ഒന്നരക്കോടി രൂപയാണ്.",
-  "text": "ഒരൊറ്റ തട്ടിപ്പിൽ 1.5 കോടി നഷ്ടമായി!"
+  "type": "result",
+  "verbal": "ശബരിമല വെർച്വൽ ക്യൂ ഇല്ലെങ്കിൽ പമ്പ കടക്കില്ല! ബുക്കിംഗ് ചെയ്യേണ്ടത് ഇങ്ങനെയാണ്!",
+  "text": "പമ്പ കടക്കില്ല!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "സിബിഐ ഉദ്യോഗസ്ഥർ എന്ന് വിശ്വസിച്ചതാണ് ഈ ഡോക്ടർക്ക് പറ്റിയ വലിയ തെറ്റ്."
+   "text": "വെറും ഫോട്ടോ മാത്രം അപ്‌ലോഡ് ചെയ്താൽ ശബരിമല ബുക്കിംഗ് കിട്ടില്ല!"
   },
   {
    "type": "number",
-   "text": "ഒരൊറ്റ തട്ടിപ്പിലൂടെ ഒരു ഡോക്ടർക്ക് നഷ്ടമായത് ഒന്നരക്കോടി രൂപയാണ്."
+   "text": "അഞ്ച് പേർക്ക് വരെ ഒന്നിച്ച് ബുക്ക് ചെയ്യാം ശബരിമല വെർച്വൽ ക്യൂ വഴി!"
   },
   {
    "type": "result",
-   "text": "എട്ടു ദിവസം വീട്ടിലിരുന്ന് ഡിജിറ്റൽ അറസ്റ്റിലായ ഡോക്ടർക്ക് ഒന്നരക്കോടി നഷ്ടമായി."
+   "text": "ശബരിമല വെർച്വൽ ക്യൂ ഇല്ലെങ്കിൽ പമ്പ കടക്കില്ല! ബുക്കിംഗ് ചെയ്യേണ്ടത് ഇങ്ങനെയാണ്!"
   },
   {
    "type": "question",
-   "text": "ഫോൺ കോളിലൂടെ നിങ്ങളെ അറസ്റ്റ് ചെയ്യാൻ കഴിയുമോ? ഇല്ല, പക്ഷേ ലക്ഷങ്ങൾ തട്ടാം."
+   "text": "വീട്ടിലിരുന്ന് ശബരിമല വെർച്വൽ ക്യൂ ബുക്ക് ചെയ്യുന്നത് എങ്ങനെയെന്ന് അറിയാമോ?"
   },
   {
    "type": "secret",
-   "text": "നിയമത്തിൽ ഒരുകടക്കൽ പോലുമില്ലാത്ത 'ഡിജിറ്റൽ അറസ്റ്റ്' എന്ന തട്ടിപ്പിനെക്കുറിച്ച് നിങ്ങൾക്കറിയാമോ?"
+   "text": "ശബരിമല വെർച്വൽ ക്യൂ ബുക്കിംഗിൽ വരാൻ പോകുന്ന നിർണായക മാറ്റങ്ങൾ ഇതാ!"
   }
  ],
  "style": "slides",
  "cover_style_idx": 3,
- "image_mode": "scrape"
+ "scenes": [
+  {
+   "narration": "ശബരിമല വെർച്വൽ ക്യൂ ഇല്ലെങ്കിൽ പമ്പ കടക്കില്ല! രണ്ടായിരത്തി ഇരുപത്തിയാറ് ഡിസംബർ എട്ടിന് ഹൈക്കോടതി ഈ ഉത്തരവ് കർശനമാക്കിയിരിക്കുകയാണ്.",
+   "keywords": "sabarimala temple forest pathanamthitta",
+   "image_prompt": "A beautiful cinematic eye-level shot of the misty hills surrounding the Sabarimala shrine in Kerala, high detail, no people",
+   "wiki_title": "Sabarimala",
+   "search_queries": [
+    "Sabarimala temple mist Kerala",
+    "Sabarimala forest path"
+   ],
+   "title": "നിയന്ത്രണം കർശനം",
+   "points": [
+    "വെർച്വൽ ക്യൂ നിർബന്ധം",
+    "ഹൈക്കോടതി നിർദ്ദേശം കർശനം",
+    "പമ്പയിൽ കർശന പരിശോധന"
+   ]
+  },
+  {
+   "narration": "പതിനെട്ട് വയസ്സിന് മുകളിലുള്ളവർക്ക് ശബരിമല ഓൺലൈൻ ഡോട്ട് ഓർഗ് എന്ന പോർട്ടലിൽ സൗജന്യമായി രജിസ്റ്റർ ചെയ്യാം.",
+   "keywords": "laptop computer register portal online",
+   "image_prompt": "A modern laptop on a wooden desk displaying a secure registration web page layout, clean workspace, no text",
+   "wiki_title": "Travancore Devaswom Board",
+   "search_queries": [
+    "Sabarimala online booking portal",
+    "laptop displaying online registration form"
+   ],
+   "title": "എങ്ങനെ തുടങ്ങണം?",
+   "points": [
+    "sabarimalaonline.org",
+    "പതിനെട്ട് വയസ്സിന് മുകളിലുള്ളവർക്ക്",
+    "രജിസ്ട്രേഷൻ സൗജന്യമാണ്"
+   ]
+  },
+  {
+   "narration": "മുപ്പത് കെബി മുതൽ ഒരു എംബി വരെയുള്ള ഫോട്ടോയും ആധാർ അല്ലെങ്കിൽ വോട്ടർ കാർഡും രജിസ്ട്രേഷനായി കരുതുക.",
+   "keywords": "aadhaar card photo documents",
+   "image_prompt": "An Indian identity card next to a digital camera on a clean minimal desk, high resolution, no text",
+   "wiki_title": "Aadhaar",
+   "search_queries": [
+    "Indian Aadhaar Card close up",
+    "Aadhaar card and passport photo mockups"
+   ],
+   "title": "വേണ്ട രേഖകൾ",
+   "points": [
+    "30 KB - 1 MB ഫോട്ടോ",
+    "ആധാർ അല്ലെങ്കിൽ വോട്ടർ ഐഡി",
+    "രേഖകൾ ഓൺലൈൻ അപ്‌ലോഡ്"
+   ]
+  },
+  {
+   "narration": "ഗ്രൂപ്പായി പോകുന്നവർക്ക് അഞ്ച് പേരെ വരെ ഒന്നിച്ച് ബുക്ക് ചെയ്യാം. എന്നാൽ അഞ്ച് വയസ്സിന് താഴെയുള്ള കുട്ടികൾക്ക് ഇത് ആവശ്യമില്ല.",
+   "keywords": "family dynamic group together",
+   "image_prompt": "An artistic silhouette of a family walking hand in hand during sunrise in India, warm colors, no text",
+   "wiki_title": "Pathanamthitta district",
+   "search_queries": [
+    "Indian family silhouette sunrise",
+    "Sabarimala transit spot scenery"
+   ],
+   "title": "ഗ്രൂപ്പ് ബുക്കിംഗ്",
+   "points": [
+    "പരമാവധി 5 പേർ",
+    "ഒരുമിച്ചുള്ള സ്ലോട്ട്",
+    "കുട്ടികൾക്ക് ബുക്കിംഗ് വേണ്ട"
+   ]
+  },
+  {
+   "narration": "വ്യാജ ടിക്കറ്റുകൾ തടയാൻ ഭാവിയിൽ തിരുപ്പതി മാതൃകയിൽ ആധാർ കാർഡ് നിർബന്ധമാക്കാൻ ദേവസ്വം ബോർഡ് പദ്ധതിയിടുന്നുണ്ട്.",
+   "keywords": "tirupati temple technology process secure",
+   "image_prompt": "A modern, high-tech server room with glowing green lights and secure digital locked patterns, futuristic, no text",
+   "wiki_title": "Tirumala Venkateswara Temple",
+   "search_queries": [
+    "Tirupati temple systems control",
+    "Aadhaar card digital verification scanner"
+   ],
+   "title": "ഭാവിയിലെ മാറ്റങ്ങൾ",
+   "points": [
+    "ആധാർ നിർബന്ധമാക്കും",
+    "തിരുപ്പതി മാതൃകയിൽ",
+    "വ്യാജന്മാർക്ക് പൂട്ടുവീഴും"
+   ]
+  },
+  {
+   "narration": "ഇതുപോലുള്ള പ്രധാനപ്പെട്ട വിവരങ്ങൾ ദിവസവും അറുപത് സെക്കൻഡിൽ അറിയാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ!",
+   "keywords": "mobile phone follow button screen",
+   "image_prompt": "A smartphone held by a hand showing a beautiful green follow button icon on screen, no text, clean background",
+   "wiki_title": "",
+   "search_queries": [
+    "smartphone held in hand screen follow button",
+    "minimalist graphic follow social media"
+   ],
+   "title": "ഫോളോ ചെയ്യൂ",
+   "points": [
+    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
+    "ദിവസവും 60 സെക്കൻഡിൽ",
+    "വേഗത്തിൽ വിവരങ്ങൾ അറിയാം"
+   ]
+  }
+ ],
+ "caption": "ശബരിമല വെർച്വൽ ക്യൂ ഇല്ലെങ്കിൽ പമ്പ കടക്കില്ല! ബുക്കിംഗ് ചെയ്യേണ്ടത് ഇങ്ങനെയാണ്! 📜\n\nശബരിമല തീർത്ഥാടനത്തിന് എത്തുന്ന ഭക്തരുടെ അനിയന്ത്രിതമായ തിരക്ക് നിയന്ത്രിക്കുന്നതിനായി തിരുവിതാംകൂർ ദേവസ്വം ബോർഡും കേരള പൊലീസും സംയുക്തമായി നടപ്പിലാക്കുന്ന ഓൺലൈൻ സംവിധാനമാണ് വെർച്വൽ ക്യൂ. രണ്ടായിരത്തി ഇരുപത്തിയാറ് ഡിസംബർ എട്ടിന്, ഹൈക്കോടതി പമ്പയിൽ വെർച്വൽ ക്യൂ പരിശോധന കർശനമാക്കാൻ ഉത്തരവിട്ടു. പ്രതിദിനം ലക്ഷത്തിലധികം ഭക്തർ എത്തുന്നതോടെ തിരക്ക് നിയന്ത്രിക്കാൻ ബുക്കിംഗ് ഇല്ലാത്തവരെ പമ്പ കടത്തിവിടില്ലെന്ന് കോടതി വ്യക്തമാക്കിയിട്ടുണ്ട്.\n\nബുക്കിംഗ് നടപടികൾ ലളിതമാണ്. പതിനെട്ട് വയസ്സോ അതിൽ കൂടുതലോ പ്രായമുള്ളവർക്ക് sabarimalaonline.org എന്ന ഔദ്യോഗിക പോർട്ടലിൽ കയറി രജിസ്റ്റർ ചെയ്യാം. പേര്, ജനനത്തീയതി, വിലാസം എന്നിവ നൽകി ഫോൺ നമ്പറിലോ ഇമെയിലിലോ വരുന്ന ഒടിപി വഴി വെരിഫിക്കേഷൻ പൂർത്തിയാക്കണം. തുടർന്ന് മുപ്പത് കെബി മുതൽ ഒരു എംബി വരെയുള്ള ജെപിഇജി ഫോർമാറ്റിലുള്ള പാസ്സ്‌പോർട്ട് സൈസ് ഫോട്ടോയും ആധാർ, വോട്ടർ ഐഡി, അല്ലെങ്കിൽ പാസ്‌പോർട്ട് എന്നിവയിലൊന്നിന്റെ നമ്പറും അപ്‌ലോഡ് ചെയ്യേണ്ടതുണ്ട്.\n\nലോഗിൻ ചെയ്ത ശേഷം തീയതിയും സമയവും റൂട്ടും തിരഞ്ഞെടുക്കാം. തീയതികളിൽ ലഭ്യമായ സ്ലോട്ടുകൾ പച്ച നിറത്തിലും പൂർത്തിയായവ ചുവപ്പ് നിറത്തിലും കാണിക്കും. ഒരു വ്യക്തിക്ക് തനിക്കൊപ്പമോ അല്ലെങ്കിൽ പരമാവധി അഞ്ച് പേർ അടങ്ങുന്ന ഒരു സംഘത്തിന് വേണ്ടിയോ ഒന്നിച്ച് ബുക്ക് ചെയ്യാൻ സാധിക്കും. എന്നാൽ അഞ്ച് വയസ്സിന് താഴെയുള്ള കുട്ടികൾക്ക് വെർച്വൽ ക്യൂ ബുക്കിംഗ് ആവശ്യമില്ല. ബുക്കിംഗ് പൂർത്തിയാകുമ്പോൾ ലഭിക്കുന്ന സൗജന്യ കൂപ്പൺ കൈവശം സൂക്ഷിക്കണം.\n\nരണ്ടായിരത്തി ഇരുപത്തിയാറ് ഒക്ടോബർ ഇരുപത്തിയൊൻപതിന് രാവിലെ പത്ത് മണി മുതലാണ് മണ്ഡല-മകരവിളക്ക് കാലത്തേക്കുള്ള ബുക്കിംഗ് ആരംഭിച്ചത്. തിരക്ക് പരിഗണിച്ച് ഹൈക്കോടതി അനുമതിയോടെ പ്രതിദിന സ്ലോട്ടുകൾ തൊണ്ണൂറായിരമായി ഉയർത്തിയിട്ടുണ്ട്. വരും സീസണുകളിൽ വ്യാജ ബുക്കിംഗുകൾ തടയാൻ ആധാർ കാർഡ് നിർബന്ധമാക്കാൻ ദേവസ്വം ബോർഡ് ആലോചിക്കുന്നുണ്ട്.\n\nസുരക്ഷ ഉറപ്പാക്കാനുള്ള വെർച്വൽ ക്യൂ നിർബന്ധമാക്കുന്ന നിയമത്തെക്കുറിച്ച് നിങ്ങളുടെ അഭിപ്രായം എന്താണ്? താഴെ കമന്റിൽ പങ്കുവെക്കൂ.\n\n📲 ഇതുപോലുള്ള കൃത്യമായ വിവരങ്ങൾ ദിവസവും അറുപത് സെക്കൻഡിൽ അറിയാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ!\n\n#Sabarimala #VirtualQueue #KeralaNews #TDB #Kuttettan #SabarimalaOnline #KeralaPolice #Trending\n\nഉറവിടം: sabarimalaonline.org, onmanorama.com, verdictum.in, thehindu.com",
+ "cover": {
+  "tag": "അറിയിപ്പ്",
+  "top": "ശബരിമല ഓൺലൈൻ",
+  "big": "ബുക്കിംഗ്",
+  "highlight": "പമ്പ കടക്കില്ല!",
+  "teaser": "ബുക്ക് ചെയ്യേണ്ടത് ഇങ്ങനെയാണ്...",
+  "art_prompt": "A cinematic dramatic wide-angle view of the golden roof of Sabarimala temple surrounded by deep green mountains during sunset, high quality, textless"
+ }
 }
