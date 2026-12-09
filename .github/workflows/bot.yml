@@ -55,9 +55,11 @@ jobs:
 
       - name: Install system dependencies
         if: steps.check.outputs.action == 'plan' || steps.check.outputs.action == 'publish' || steps.check.outputs.action == 'preview' || steps.check.outputs.action == 'factsuggest'
+        env:
+          DEBIAN_FRONTEND: noninteractive
         run: |
-          sudo apt-get update
-          sudo apt-get install -y ffmpeg imagemagick fonts-noto-core fonts-smc libfribidi0
+          sudo -E apt-get update
+          sudo -E apt-get install -y --no-install-recommends -o Dpkg::Options::="--force-confdef" -o Dpkg::Options::="--force-confold" ffmpeg fonts-noto-core fonts-smc libfribidi0
 
       - name: Install Python libraries
         if: steps.check.outputs.action == 'plan' || steps.check.outputs.action == 'publish' || steps.check.outputs.action == 'preview' || steps.check.outputs.action == 'factsuggest'
