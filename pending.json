@@ -86,7 +86,8 @@
   141182277,
   141182280,
   141182292,
-  141182294
+  141182294,
+  141182306
  ],
  "hook": {
   "type": "number",
@@ -217,5 +218,6 @@
   "highlight": "കർശന നടപടി!",
   "teaser": "മുറി ബുക്കിംഗിലെ വ്യാജന്മാരെ പൂട്ടാൻ പുത",
   "art_prompt": "A close-up dramatic low-angle shot of a traditional wooden gavel on a polished wooden desk, with soft warm light casting long shadows in a courtroom setting, highly detailed, text-free."
- }
+ },
+ "image_mode": "scrape"
 }
