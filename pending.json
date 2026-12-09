@@ -1,7 +1,7 @@
 {
- "status": "cancelled",
- "created": 1796799286.7518768,
- "offset": 141182260,
+ "status": "waiting_media",
+ "created": 1796799683.0026107,
+ "offset": 141182261,
  "topic": "ട്രെയിൻ ടിക്കറ്റ് റദ്ദാക്കൽ: പുതിയ നിയമങ്ങൾ ശ്രദ്ധിക്കുക\n   ↳ ടിക്കറ്റ് റദ്ദാക്കുന്ന രീതിയിൽ വന്ന മാറ്റങ്ങൾ യാത്രക്കാർ അറിഞ്ഞിരിക്കണം",
  "suggested_at": 1796798523.9575067,
  "seen_topics": [
@@ -83,147 +83,119 @@
  ],
  "hook": {
   "type": "result",
-  "verbal": "ഒരു രൂപ പോലും തിരികെ കിട്ടില്ല; ട്രെയിൻ ടിക്കറ്റ് റദ്ദാക്കുന്നതിൽ റെയിൽവേ കൊണ്ടുവന്ന പുതിയ മാറ്റങ്ങൾ ഇവയാണ്.",
-  "text": "ഒരു രൂപയും കിട്ടില്ല!"
+  "verbal": "ടിക്കറ്റ് ക്യാൻസൽ ചെയ്യുമ്പോൾ പണം നഷ്ടപ്പെടാതിരിക്കാൻ ഈ നിയമങ്ങൾ അറിഞ്ഞിരിക്കണം",
+  "text": "ടിക്കറ്റ് ക്യാൻസലേഷൻ നിയമങ്ങൾ"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "എട്ട് മണിക്കൂറിന് മുൻപ് ടിക്കറ്റ് ക്യാൻസൽ ചെയ്തില്ലെങ്കിൽ പൈസ കിട്ടില്ല!"
+   "text": "ടിക്കറ്റ് ക്യാൻസൽ ചെയ്യുമ്പോൾ ഈ തെറ്റ് ചെയ്യരുത്"
   },
   {
    "type": "number",
-   "text": "എട്ട് മണിക്കൂർ; ട്രെയിൻ ടിക്കറ്റ് റീഫണ്ട് കിട്ടാനുള്ള അവസാന സമയം!"
+   "text": "ടിക്കറ്റ് ക്യാൻസൽ ചെയ്യുമ്പോൾ 60 രൂപ നഷ്ടപ്പെടും"
   },
   {
    "type": "result",
-   "text": "ഒരു രൂപ പോലും തിരികെ കിട്ടില്ല; പുതിയ റെയിൽവേ നിയമം ശ്രദ്ധിക്കുക!"
+   "text": "ടിക്കറ്റ് ക്യാൻസൽ ചെയ്താൽ പണം തിരികെ കിട്ടില്ല"
   },
   {
    "type": "question",
-   "text": "ട്രെയിൻ ടിക്കറ്റ് ക്യാൻസൽ ചെയ്താൽ ഇനി എത്ര രൂപ തിരികെ കിട്ടും?"
+   "text": "ടിക്കറ്റ് ക്യാൻസൽ ചെയ്താൽ പണം തിരികെ ലഭിക്കുമോ?"
   },
   {
    "type": "secret",
-   "text": "പലരും അറിയാതെ പോകുന്ന റെയിൽവേയുടെ പുതിയ റീഫണ്ട് നിയമങ്ങൾ ഇവയാണ്!"
+   "text": "ടിക്കറ്റ് ക്യാൻസലേഷനിലെ രഹസ്യ നിയമങ്ങൾ"
   }
  ],
  "style": "slides",
  "cover_style_idx": 0,
  "scenes": [
   {
-   "narration": "ഒരു രൂപ പോലും തിരികെ കിട്ടില്ല; ട്രെയിൻ ടിക്കറ്റ് റദ്ദാക്കുന്നതിൽ റെയിൽവേ കൊണ്ടുവന്ന പുതിയ മാറ്റങ്ങൾ ഇവയാണ്. യാത്ര തുടങ്ങാൻ എട്ട് മണിക്കൂറിൽ കുറവ് സമയമേ ഉള്ളൂ എങ്കിൽ ഇനി റീഫണ്ട് ലഭിക്കില്ല.",
+   "narration": "ടിക്കറ്റ് ക്യാൻസൽ ചെയ്യുമ്പോൾ പണം നഷ്ടപ്പെടാതിരിക്കാൻ ഈ നിയമങ്ങൾ അറിഞ്ഞിരിക്കണം. യാത്രയ്ക്ക് നാൽപ്പത്തെട്ട് മണിക്കൂറിന് മുൻപ് ക്യാൻസൽ ചെയ്താൽ അറുപത് രൂപയും ജിഎസ്ടിയും മാത്രം കുറയ്ക്കും.",
    "keywords": "train ticket cancellation",
-   "image_prompt": "A close-up of a smartphone screen showing a train ticket cancellation page with a red 'No Refund' alert, cinematic lighting",
+   "image_prompt": "A high-quality close-up shot of an Indian Railways digital ticket on a smartphone screen, with a blurred train station in the background, cinematic lighting.",
    "wiki_title": "Indian Railways",
    "search_queries": [
-    "IRCTC mobile app ticket",
-    "Indian Railways train ticket"
+    "Indian Railways ticket on phone",
+    "Indian train station background blurred"
    ],
-   "title": "പുതിയ നിയമം",
+   "title": "ശ്രദ്ധിക്കുക!",
    "points": [
-    "റീഫണ്ട് ലഭിക്കില്ല",
-    "8 മണിക്കൂർ പരിധി"
+    "പണം നഷ്ടപ്പെടാതിരിക്കാൻ",
+    "48 മണിക്കൂർ മുൻപ്",
+    "₹60 + GST മാത്രം"
    ]
   },
   {
-   "narration": "യാത്രയ്ക്ക് എഴുപത്തിരണ്ട് മണിക്കൂറിന് മുൻപ് റദ്ദാക്കിയാൽ പരമാവധി തുക ലഭിക്കും. എഴുപത്തിരണ്ടിനും ഇരുപത്തിനാല് മണിക്കൂറിനും ഇടയിലാണെങ്കിൽ ഇരുപത്തിയഞ്ച് ശതമാനവും, ഇരുപത്തിനാല് മുതൽ എട്ട് മണിക്കൂർ വരെയാണെങ്കിൽ അൻപത് ശതമാനവും കുറയ്ക്കും.",
-   "keywords": "refund slabs",
-   "image_prompt": "A digital infographic showing a timeline from 72 hours to 8 hours with percentage deductions, professional design",
-   "wiki_title": "Indian Railways",
+   "narration": "എന്നാൽ യാത്രയ്ക്ക് നാല് മണിക്കൂറിന് താഴെ സമയം ബാക്കിയുള്ളപ്പോൾ കൺഫേംഡ് ടിക്കറ്റുകൾ ക്യാൻസൽ ചെയ്താൽ പണം തിരികെ ലഭിക്കില്ല.",
+   "keywords": "no refund train",
+   "image_prompt": "A frustrated passenger looking at a mobile phone screen in a busy railway station, dramatic shadows, cinematic style.",
+   "wiki_title": "",
    "search_queries": [
-    "railway refund chart",
-    "digital clock counting down"
+    "frustrated man looking at phone station",
+    "empty railway seat cinematic"
    ],
-   "title": "റീഫണ്ട് സ്ലാബുകൾ",
+   "title": "പണം നഷ്ടപ്പെടും",
    "points": [
-    "72 മണിക്കൂർ: മാക്സിമം റീഫണ്ട്",
-    "24-8 മണിക്കൂർ: 50% കുറയ്ക്കും"
+    "4 മണിക്കൂറിൽ താഴെ",
+    "പണം ലഭിക്കില്ല"
    ]
   },
   {
-   "narration": "ക്ലാസ്സുകൾക്ക് അനുസരിച്ച് നിശ്ചിത തുകാകും ഈടാക്കുക. എസി ഫസ്റ്റ് ക്ലാസ്സിൽ ഇരുനൂറ്റി നാല് രൂപയും, എസി രണ്ടാം ക്ലാസ്സിൽ ഇരുനൂറ് രൂപയും, സ്ലീപ്പർ ക്ലാസ്സിൽ നൂറ്റി ഇരുപത് രൂപയുമാണ് മിനിമം ചാർജ്.",
-   "keywords": "cancellation charges",
-   "image_prompt": "Different classes of Indian train coaches like AC First Class and Sleeper Class in a split screen",
-   "wiki_title": "Indian Railways",
+   "narration": "വെയിറ്റിംഗ് ലിസ്റ്റ് ഇ-ടിക്കറ്റുകൾ ചാർട്ട് തയ്യാറാക്കുമ്പോൾ ഓട്ടോമാറ്റിക്കായി ക്യാൻസൽ ചെയ്യപ്പെടുകയും പണം തിരികെ ലഭിക്കുകയും ചെയ്യും.",
+   "keywords": "automatic refund process",
+   "image_prompt": "A digital animation of money being transferred from a digital wallet to a bank account, clean and modern motion graphics.",
+   "wiki_title": "Indian Railway Catering and Tourism Corporation",
    "search_queries": [
-    "Indian Railways AC First Class coach",
-    "Indian Railways Sleeper coach"
+    "digital money transfer animation",
+    "smartphone banking app interface"
    ],
-   "title": "മിനിമം ചാർജ്",
+   "title": "വെയിറ്റിംഗ് ടിക്കറ്റുകൾ",
    "points": [
-    "AC 1st: 240 രൂപ",
-    "Sleeper: 120 രൂപ"
+    "ഓട്ടോമാറ്റിക് ക്യാൻസലേഷൻ",
+    "പണം തിരികെ ലഭിക്കും"
    ]
   },
   {
-   "narration": "മറ്റു പ്രധാന മാറ്റങ്ങൾ എന്തൊക്കെയാണെന്നോ? ബോർഡിംഗ് പോയിന്റ് മാറ്റാൻ ഇനി യാത്രയ്ക്ക് മുപ്പത് മിനിറ്റ് മുൻപ് വരെ സമയമുണ്ട്. കൂടാതെ പിആർഎസ് കൗണ്ടർ ടിക്കറ്റുകൾ ഏത് സ്റ്റേഷനിലും റദ്ദാക്കാം.",
-   "keywords": "boarding point change",
-   "image_prompt": "A passenger talking to a railway counter clerk at a busy Indian railway station",
-   "wiki_title": "Indian Railways",
+   "narration": "തത്കാൽ ടിക്കറ്റ് കൺഫേംഡ് ആണെങ്കിൽ ക്യാൻസൽ ചെയ്താൽ പണം തിരികെ ലഭിക്കില്ല. എന്നാൽ വെയിറ്റിംഗ് ലിസ്റ്റ് തത്കാൽ ടിക്കറ്റുകൾക്ക് റീഫണ്ട് ലഭിക്കും.",
+   "keywords": "tatkal ticket rules",
+   "image_prompt": "A fast-moving train passing through a station at high speed, motion blur, representing the urgency of Tatkal booking.",
+   "wiki_title": "",
    "search_queries": [
-    "Indian Railway PRS counter",
-    "Railway station boarding point"
+    "Indian express train motion blur",
+    "fast train passing station"
    ],
-   "title": "മറ്റു മാറ്റങ്ങൾ",
+   "title": "തത്കാൽ നിയമം",
    "points": [
-    "ബോർഡിംഗ് മാറ്റം: 30 മിനിറ്റ് മുൻപ്",
-    "ഏത് സ്റ്റേഷനിലും ക്യാൻസൽ ചെയ്യാം"
+    "കൺഫേംഡ് തത്കാൽ: റീഫണ്ട് ഇല്ല",
+    "വെയിറ്റിംഗ് തത്കാൽ: റീഫണ്ട് ഉണ്ട്"
    ]
   },
   {
-   "narration": "തത്കാൽ ടിക്കറ്റുകൾക്ക് ആധാർ വെരിഫിക്കേഷൻ നിർബന്ധമാക്കി. ട്രെയിൻ മൂന്ന് മണിക്കൂറിൽ കൂടുതൽ വൈകിയാൽ ടിഡിആർ ഫയൽ ചെയ്ത് പണം തിരികെ ലഭിക്കും.",
-   "keywords": "Tatkal Aadhaar TDR",
-   "image_prompt": "An Aadhaar card placed next to a train ticket on a table, soft focus background",
-   "wiki_title": "Aadhaar",
-   "search_queries": [
-    "Aadhaar card India",
-    "IRCTC TDR filing"
-   ],
-   "title": "ശ്രദ്ധിക്കുക",
-   "points": [
-    "തത്കാൽ: ആധാർ നിർബന്ധം",
-    "3 മണിക്കൂർ വൈകിയാൽ TDR"
-   ]
-  },
-  {
-   "narration": "അറിയാതെ പോയാൽ വലിയ തുക നഷ്ടമാകുന്ന നിയമങ്ങളാണ് ഇവ. അതിനാൽ ടിക്കറ്റ് റദ്ദാക്കണമെങ്കിൽ എട്ട് മണിക്കൂർ മുൻപേ അത് ചെയ്യുക.",
-   "keywords": "passenger alert",
-   "image_prompt": "A worried passenger looking at their phone at a railway platform, cinematic depth of field",
-   "wiki_title": "Indian Railways",
-   "search_queries": [
-    "Indian railway passenger",
-    "railway platform India"
-   ],
-   "title": "ഇനി എന്ത്?",
-   "points": [
-    "8 മണിക്കൂർ മുൻപേ ചെയ്യുക",
-    "പണം നഷ്ടപ്പെടാതിരിക്കാം"
-   ]
-  },
-  {
-   "narration": "ദിവസവും ഇതുപോലെ പ്രധാന വാർത്തകൾ അറുപത് സെക്കൻഡിൽ വിശദീകരിച്ച് കിട്ടാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.",
-   "keywords": "follow CTA",
-   "image_prompt": "A friendly animated character representing 'Kuttettan' pointing towards a follow button",
+   "narration": "അതുകൊണ്ട് ടിക്കറ്റ് ബുക്ക് ചെയ്യുമ്പോൾ തന്നെ ക്യാൻസലേഷൻ സമയം കൃത്യമായി മനസ്സിലാക്കുക. ദിവസവും ഇതുപോലെ പ്രധാനപ്പെട്ട വിവരങ്ങൾ അറിയാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.",
+   "keywords": "follow for more",
+   "image_prompt": "A friendly and professional news presenter character icon or a clean 'Follow' button animation on a bright background.",
    "wiki_title": "",
    "search_queries": [
     "follow button animation",
-    "social media growth icon"
+    "news update icon"
    ],
-   "title": "കുട്ടേട്ടൻ",
+   "title": "ഇനി ശ്രദ്ധിക്കണം",
    "points": [
+    "സമയം കൃത്യമായി നോക്കുക",
     "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
-    "ദിവസവും 60 സെക്കൻഡ് വിശദീകരണം"
+    "ദിവസവും 60 സെക്കൻഡ് വിവരങ്ങൾ"
    ]
   }
  ],
- "caption": "ഒരു രൂപ പോലും തിരികെ കിട്ടില്ല! 🚂\n\nട്രെയിൻ ടിക്കറ്റ് റദ്ദാക്കുന്ന രീതിയിൽ ഇന്ത്യൻ റെയിൽവേ വലിയ മാറ്റങ്ങൾ വരുത്തിയിരിക്കുകയാണ്. രണ്ടായിരത്തി ഇരുപത്തി ആറ് ഏപ്രിലിൽ മുതൽ നടപ്പിലാക്കിയ പുതിയ നിയമങ്ങൾ യാത്രക്കാർ അറിഞ്ഞിരിക്കണം. ഇനി confirmed ടിക്കറ്റുകൾ റദ്ദാക്കുമ്പോൾ സമയപരിധി വളരെ കർശനമാണ്.\n\nയാത്രയ്ക്ക് എട്ട് മണിക്കൂറിൽ കുറവ് സമയമേ ഉള്ളൂ എങ്കിൽ ടിക്കറ്റ് റദ്ദാക്കിയാലും ഒരു രൂപ പോലും റീഫണ്ടായി ലഭിക്കില്ല. എഴുപത്തിരണ്ട് മണിക്കൂറിന് മുൻപ് റദ്ദാക്കിയാൽ പരമാവധി തുക ലഭിക്കും. എഴുപത്തിരണ്ടിനും ഇരുപത്തിനാല് മണിക്കൂറിനും ഇടയിലാണെങ്കിൽ ഇരുപത്തിയഞ്ച് ശതമാനവും, ഇരുപത്തിനാല് മുതൽ എട്ട് മണിക്കൂർ വരെയാണെങ്കിൽ അൻപത് ശതമാനവും തുക കുറയ്ക്കും.\n\nടിക്കറ്റ് ക്ലാസ്സുകൾക്ക് അനുസരിച്ച് മിനിമം ക്യാൻസൽ ചാർജുകളും നിശ്ചയിച്ചിട്ടുണ്ട്. എസി ഫസ്റ്റ് ക്ലാസ്സിൽ ഇരുനൂറ്റി നാല് രൂപയും, എസി രണ്ടാം ക്ലാസ്സിൽ ഇരുനൂറ് രൂപയും, സ്ലീപ്പർ ക്ലാസ്സിൽ നൂറ്റി ഇരുപത് രൂപയുമാണ് ഈടാക്കുക. കൂടാതെ, തത്കാൽ ടിക്കറ്റുകൾക്ക് ആധാർ വെരിഫിക്കേഷൻ നിർബന്ധമാക്കിയിട്ടുണ്ട്. ട്രെയിൻ മൂന്ന് മണിക്കൂറിൽ കൂടുതൽ വൈകിയാൽ ടിഡിആർ ഫയൽ ചെയ്ത് പണം തിരികെ ലഭിക്കും.\n\nടിക്കറ്റ് ബുക്കിംഗിലെ ദുരുപയോഗം കുറയ്ക്കാനും സീറ്റുകൾ വെറുതെ ഒഴുകിപ്പോകാതിരിക്കാനുമാണ് റെയിൽവേ ഈ കർശന നടപടി സ്വീകരിച്ചിരിക്കുന്നത്. ബോർഡിംഗ് പോയിന്റ് മാറ്റാൻ യാത്രയ്ക്ക് മുപ്പത് മിനിറ്റ് മുൻപ് വരെ സമയമുണ്ടെന്നതും പിആർഎസ് കൗണ്ടർ ടിക്കറ്റുകൾ ഏത് സ്റ്റേഷനിലും റദ്ദാക്കാം എന്നതും യാത്രക്കാർക്ക് ഗുണകരമാകുന്ന മാറ്റങ്ങളാണ്.\n\nപുതിയ നിയമങ്ങൾ കാരണം പല യാത്രക്കാർക്കും, പ്രത്യേകിച്ച് എസി യാത്രക്കാർക്കും വലിയ തുക നഷ്ടമായതായി റിപ്പോർട്ടുകളുണ്ട്. എട്ട് മണിക്കൂർ എന്ന പരിധി പലരും ശ്രദ്ധിക്കാതെ പോകുന്നതാണ് ഇതിന് കാരണം.\n\nടിക്കറ്റ് ക്യാൻസൽ ചെയ്ത് പണം നഷ്ടപ്പെട്ട അനുഭവം നിങ്ങൾക്കുണ്ടോ? റെയിൽവേയുടെ ഈ പുതിയ നിയമം ന്യായമാണോ? നിങ്ങളുടെ അഭിപ്രായങ്ങൾ താഴെ പങ്കുവെക്കൂ.\n\n📲 ദിവസവും ഇതുപോലെ പ്രധാന വാർത്തകൾ അറുപത് സെക്കൻഡിൽ വിശദീകരിച്ച് കിട്ടാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.\n\n#IndianRailways #IRCTC #TrainTicket #RefundRules #RailwayNews #TravelTips #KeralaNews #Kuttettan\n\nഉറവിടം: Mathrubhumi, The Times of India, IRCTC Official Guidelines, Manorama News",
+ "caption": "ടിക്കറ്റ് ക്യാൻസൽ ചെയ്യുമ്പോൾ പണം നഷ്ടപ്പെടാതിരിക്കാൻ ഇത് അറിഞ്ഞിരിക്കണം 🚆\n\nട്രെയിൻ യാത്രക്കാർ അറിഞ്ഞിരിക്കേണ്ട പുതിയ നിയമങ്ങൾ. ടിക്കറ്റ് ക്യാൻസൽ ചെയ്യുമ്പോൾ പണം തിരികെ ലഭിക്കണമെങ്കിൽ സമയക്രമം വളരെ പ്രധാനമാണ്. യാത്രയ്ക്ക് നാൽപ്പത്തെട്ട് മണിക്കൂറിന് മുൻപ് ടിക്കറ്റ് ക്യാൻസൽ ചെയ്താൽ അറുപത് രൂപയും ജിഎസ്ടിയും മാത്രമാണ് കുറയ്ക്കുന്നത്.\n\nഎന്നാൽ യാത്രയ്ക്ക് നാല് മണിക്കൂറിന് താഴെ സമയം ബാക്കിയുള്ളപ്പോൾ കൺഫേംഡ് ടിക്കറ്റുകൾ ക്യാൻസൽ ചെയ്താൽ പണം തിരികെ ലഭിക്കില്ല. സീറ്റുകൾ വെറുതെ കിടക്കാതിരിക്കാനും റെയിൽവേ വരുമാനം സംരക്ഷിക്കാനുമാണ് ഇത്തരം കർശന നിയമങ്ങൾ നിലവിലുള്ളത്.\n\nവെയിറ്റിംഗ് ലിസ്റ്റ് ഇ-ടിക്കറ്റുകൾ ചാർട്ട് തയ്യാറാക്കുമ്പോൾ ഓട്ടോമാറ്റിക്കായി ക്യാൻസൽ ചെയ്യപ്പെടുകയും പണം തിരികെ ലഭിക്കുകയും ചെയ്യും. എന്നാൽ തത്കാൽ ടിക്കറ്റുകൾ കൺഫേംഡ് ആണെങ്കിൽ ക്യാൻസൽ ചെയ്താൽ ഒരു രൂപ പോലും തിരികെ ലഭിക്കില്ല എന്നത് പ്രത്യേകം ശ്രദ്ധിക്കുക. വെയിറ്റിംഗ് ലിസ്റ്റ് തത്കാൽ ടിക്കറ്റുകൾക്ക് മാത്രം റീഫണ്ട് ലഭിക്കും.\n\nടിക്കറ്റുകൾ ഓൺലൈനായി ബുക്ക് ചെയ്യുന്നവർ ഇ-ടിക്കറ്റ് വഴി തന്നെ ക്യാൻസൽ ചെയ്യണം. കൗണ്ടർ ടിക്കറ്റുകൾ സ്റ്റേഷനിൽ പോയി മാത്രം ക്യാൻസൽ ചെയ്യാവൂ.\n\nയാത്രകൾ പ്ലാൻ ചെയ്യുമ്പോൾ ഈ കാര്യങ്ങൾ ശ്രദ്ധിച്ചാൽ പണം നഷ്ടപ്പെടുന്നത് ഒഴിവാക്കാം. നിങ്ങളുടെ യാത്രകൾ സുരക്ഷിതവും ലാഭകരവുമാകട്ടെ.\n\nനിങ്ങൾ എപ്പോഴെങ്കിലും ടിക്കറ്റ് ക്യാൻസൽ ചെയ്തപ്പോൾ പണം തിരികെ ലഭിക്കാൻ വൈകിയോ? നിങ്ങളുടെ അനുഭവം താഴെ കമന്റ് ചെയ്യൂ.\n\n📲 ദിവസവും ഇതുപോലെ പ്രധാനപ്പെട്ട വിവരങ്ങൾ 60 സെക്കൻഡിൽ അറിയാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.\n\n#IndianRailways #IRCTC #TrainTicket #TravelTips #KeralaNews #Kuttettan #MalayalamNews #RailwayRules #TravelSafety\n\nഉറവിടം: IRCTC Official Website, Indian Railways Passenger Rules",
  "cover": {
   "tag": "ബ്രേക്കിംഗ്",
-  "top": "റെയിൽവേ പുതിയ നിയമം",
-  "big": "റീഫണ്ട് മാറ്റം",
-  "highlight": "ഒരു രൂപയും കിട്ടില്ല!",
-  "teaser": "എട്ട് മണിക്കൂർ ശ്രദ്ധിക്കുക...",
-  "art_prompt": "Cinematic close-up of a train ticket being torn or a digital screen showing a refund failure, dramatic lighting, railway station atmosphere, no text"
+  "top": "ട്രെയിൻ ടിക്കറ്റ്",
+  "big": "ക്യാൻസലേഷൻ",
+  "highlight": "പണം നഷ്ടപ്പെടും!",
+  "teaser": "പുതിയ നിയമങ്ങൾ ശ്രദ്ധിക്കുക...",
+  "art_prompt": "A dramatic, cinematic shot of an empty railway track stretching into a foggy horizon at dawn, high contrast, moody atmosphere, no text, no people."
  }
 }
