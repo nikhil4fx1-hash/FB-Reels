@@ -1,8 +1,8 @@
 {
- "status": "posted",
- "created": 1796809467.107216,
- "offset": 141182276,
- "topic": "വ്യാജ CBI ഉദ്യോഗസ്ഥർ; ലക്ഷങ്ങൾ നഷ്ടമായി,ระวัง",
+ "status": "planning",
+ "created": 1796811638.1824949,
+ "offset": 141182277,
+ "topic": "Sabarimala virtual q booking procedure",
  "suggested_at": 1796808904.0465744,
  "seen_topics": [
   "കേരള നിയമസഭയിൽ സ്വകാര്യ സർവകലാശാല ബിൽ പാസ്സ്",
@@ -66,7 +66,7 @@
   "അഫ്ഗാനിസ്ഥാൻ പാകിസ്ഥാനെ ആക്രമിച്ചു; സംഘർഷം രൂക്ഷമാകുന്നു",
   "ഇന്നത്തെ സ്വർണ്ണവില: മാറ്റങ്ങൾ അറിയാം"
  ],
- "context": "സിബിഐ ഉദ്യോഗസ്ഥരെന്ന വ്യാജേന ആളുകളെ ഭീഷണിപ്പെടുത്തി പണം തട്ടുന്ന തട്ടിപ്പ് രീതി",
+ "context": "",
  "handled": [
   141182112,
   141182112,
@@ -113,127 +113,5 @@
  ],
  "style": "slides",
  "cover_style_idx": 3,
- "scenes": [
-  {
-   "narration": "ഒരൊറ്റ തട്ടിപ്പിലൂടെ ഒരു ഡോക്ടർക്ക് നഷ്ടമായത് ഒന്നരക്കോടി രൂപയാണ്. കോഴിക്കോട്ടെ എഴുപത്തിനാല് വയസ്സുള്ള ഡോക്ടറെ എട്ടുദിവസം ഡിജിറ്റൽ അറസ്റ്റിലാക്കി തട്ടിപ്പുകാർ പണം തട്ടിയത് ഇങ്ങനെയാണ്.",
-   "keywords": "scam money loss",
-   "image_prompt": "A stressed elderly man looking at a smartphone screen with a shocked expression, cinematic lighting, high contrast",
-   "wiki_title": "Kozhikode",
-   "search_queries": [
-    "stressed elderly Indian man smartphone",
-    "Kozhikode city street"
-   ],
-   "title": "വലിയ തട്ടിപ്പ്",
-   "points": [
-    "1.55 കോടി രൂപ നഷ്ടം",
-    "കോഴിക്കോട്ടെ ഡോക്ടർ",
-    "8 ദിവസം ഡിജിറ്റൽ അറസ്റ്റ്"
-   ]
-  },
-  {
-   "narration": "സിബിഐ ഉദ്യോഗസ്ഥരെന്ന വ്യാജേന വീഡിയോ കോളിലൂടെയാണ് ഇവർ ഭീഷണിപ്പെടുത്തുന്നത്. പോലീസ് യൂണിഫോമും ഓഫീസിന്റെ പശ്ചാത്തലവും ഉപയോഗിച്ച് ഇവർ നിങ്ങളെ മാനസികമായി തളർത്തും.",
-   "keywords": "fake police video call",
-   "image_prompt": "A smartphone screen showing a man in a police uniform in a fake office background during a video call, blurry background",
-   "wiki_title": "Central Bureau of Investigation",
-   "search_queries": [
-    "Indian police officer video call",
-    "fake police station background"
-   ],
-   "title": "രീതി",
-   "points": [
-    "വ്യാജ സിബിഐ ഉദ്യോഗസ്ഥർ",
-    "വീഡിയോ കോൾ ഭീഷണി",
-    "യൂണിഫോം ഉപയോഗിച്ച വഞ്ചന"
-   ]
-  },
-  {
-   "narration": "അക്കൗണ്ടിലെ പണം വെരിഫിക്കേഷനായി ആർബിഐക്ക് അയച്ചുതരാൻ ഇവർ ആവശ്യപ്പെടും. പണം തിരിച്ചുകിട്ടുമെന്ന് വിശ്വസിപ്പിച്ച് ലക്ഷങ്ങൾ തട്ടുന്ന രീതിയാണിത്.",
-   "keywords": "money transfer fraud",
-   "image_prompt": "Close up of fingers typing on a banking app on a smartphone, digital currency symbols floating around",
-   "wiki_title": "Reserve Bank of India",
-   "search_queries": [
-    "mobile banking transfer",
-    "RBI logo official"
-   ],
-   "title": "കെണി",
-   "points": [
-    "വെരിഫിക്കേഷൻ ഫീസ്‌",
-    "ആർബിഐക്ക് അയക്കാൻ നിർബന്ധം",
-    "പണം തിരികെ കിട്ടില്ല"
-   ]
-  },
-  {
-   "narration": "കേരളത്തിൽ മാത്രം രണ്ടായിരത്തി ഇരുന്നൂറ്റി എൺപത്തിയെട്ട് കോടി രൂപയാണ് കഴിഞ്ഞ നാല് വർഷത്തിനിടയിൽ സൈബർ തട്ടിപ്പിലൂടെ നഷ്ടമായത്. എറണാകുളത്താണ് ഏറ്റവും കൂടുതൽ തട്ടിപ്പുകൾ നടന്നത്.",
-   "keywords": "cyber crime statistics",
-   "image_prompt": "Digital map of Kerala with red warning icons and currency symbols popping up, high tech interface",
-   "wiki_title": "Kerala",
-   "search_queries": [
-    "Kerala map digital",
-    "cyber crime data visualization"
-   ],
-   "title": "സ്ഥിതിവിവരക്കണക്കുകൾ",
-   "points": [
-    "2,288 കോടി രൂപ നഷ്ടം",
-    "ഏറ്റവും കൂടുതൽ എറണാകുളത്ത്",
-    "കഴിഞ്ഞ 4 വർഷത്തെ കണക്ക്"
-   ]
-  },
-  {
-   "narration": "ഓർത്തു വെക്കുക, നിയമത്തിൽ ഡിജിറ്റൽ അറസ്റ്റ് എന്നൊരു സംവിധാനമില്ല. ഒരു അന്വേഷണ ഏജൻസിയും വെരിഫിക്കേഷനായി പണം ആവശ്യപ്പെടില്ല.",
-   "keywords": "legal warning",
-   "image_prompt": "A gavel resting on a law book with a large red 'X' mark over a smartphone, symbolic of illegal digital arrest",
-   "wiki_title": "Bharatiya Nyaya Sanhita",
-   "search_queries": [
-    "judge gavel law book",
-    "legal warning sign"
-   ],
-   "title": "സത്യം",
-   "points": [
-    "ഡിജിറ്റൽ അറസ്റ്റ് നിയമവിരുദ്ധം",
-    "പണം ആവശ്യപ്പെടില്ല",
-    "ഭയപ്പെടേണ്ടതില്ല"
-   ]
-  },
-  {
-   "narration": "ഇത്തരം കോളുകൾ വന്നാൽ ഉടൻ ഫോൺ കട്ട് ചെയ്യുക. ഉടൻ തന്നെ ആയിരത്തി തൊള്ളായിരത്തി മുപ്പത് എന്ന നമ്പറിലോ സൈബർ ക്രൈം പോർട്ടലിലോ പരാതിപ്പെടുക.",
-   "keywords": "cyber crime reporting",
-   "image_prompt": "A hand pressing the red end call button on a smartphone, with 1930 number displayed clearly on screen",
-   "wiki_title": "Cybercrime",
-   "search_queries": [
-    "end call button smartphone",
-    "cyber crime portal India"
-   ],
-   "title": "പരിഹാരം",
-   "points": [
-    "ഫോൺ ഉടൻ കട്ട് ചെയ്യുക",
-    "ഹെൽപ്പ്ലൈൻ 1930",
-    "cybercrime.gov.in"
-   ]
-  },
-  {
-   "narration": "ദിവസവും ഇതുപോലെ വാർത്തകൾ അറുപത് സെക്കൻഡിൽ ലളിതമായി മനസ്സിലാക്കാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.",
-   "keywords": "follow page",
-   "image_prompt": "A friendly cartoon character mascot 'Kuttettan' pointing towards a follow button, bright colors",
-   "wiki_title": "",
-   "search_queries": [
-    "social media follow button",
-    "friendly mascot illustration"
-   ],
-   "title": "കൂടുതൽ അറിയാൻ",
-   "points": [
-    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
-    "ദിവസവും 60 സെക്കൻഡ് വിശദീകരണം"
-   ]
-  }
- ],
- "caption": "ഡിജിറ്റൽ അറസ്റ്റ്: ഒന്നരക്കോടി രൂപ തട്ടിയെ വ്യാജ സിബിഐ ഉദ്യോഗസ്ഥർ! 🚨\n\nകോഴിക്കോട്ടെ എഴുപത്തിനാല് വയസ്സുള്ള ഒരു ഡോക്ടറെ എട്ടുദിവസം \"ഡിജിറ്റൽ അറസ്റ്റിലാക്കി\" ഒന്നരക്കോടി രൂപ തട്ടിയെ ഞെട്ടിക്കുന്ന തട്ടിപ്പിന്റെ വാർത്തയാണ് ഇപ്പോൾ പുറത്തുവരുന്നത്. സിബിഐ ഉദ്യോഗസ്ഥരെന്ന വ്യാജേന വീഡിയോ കോളിലൂടെ ഡോക്ടറെ ഭീഷണിപ്പെടുത്തുകയും, അദ്ദേഹത്തിന്റെ പേരിൽ വ്യാജ അക്കൗണ്ടുകൾ ഉണ്ടെന്ന് വിശ്വസിപ്പിക്കുകയും ചെയ്തു.\n\nപോലീസ് യൂണിഫോമും ഓഫീസിന്റെ പശ്ചാത്തലവും ഉപയോഗിച്ച് വീഡിയോ കോളിൽ വന്ന തട്ടിപ്പുകാർ, ഡോക്ടറെ മാനസികമായി തളർത്തി. തുടർന്ന് അക്കൗണ്ടിലെ പണം വെരിഫിക്കേഷനായി റിസർവ് ബാങ്ക് ഓഫ് ഇന്ത്യക്ക് അയച്ചുതരാൻ അവർ ആവശ്യപ്പെട്ടു. പണം തിരിച്ചുകിട്ടുമെന്ന് വിശ്വസിപ്പിച്ച ഇവർ മൂന്ന് തവണകളായി ഒന്നരക്കോടി രൂപ തട്ടിയെടുത്തു.\n\nയഥാർത്ഥത്തിൽ \"ഡിജിറ്റൽ അറസ്റ്റ്\" എന്നൊരു നിയമ സംവിധാനം ഇന്ത്യയിലില്ല. അന്വേഷണ ഏജൻസികൾ ഒരിക്കലും വീഡിയോ കോളിലൂടെ ആരെയും അറസ്റ്റ് ചെയ്യില്ല, വെരിഫിക്കേഷനായി പണം ആവശ്യപ്പെടുകയുമില്ല. ഇത് പൂർണ്ണമായും വ്യാജമായ ഒരു രീതിയാണ്.\n\nകേരളത്തിൽ മാത്രം കഴിഞ്ഞ നാല് വർഷത്തിനിടയിൽ രണ്ടായിരത്തി ഇരുന്നൂറ്റി എൺപത്തിയെട്ട് കോടി രൂപയാണ് സൈബർ തട്ടിപ്പിലൂടെ നഷ്ടമായത്. ഇതിൽ ഏറ്റവും കൂടുതൽ തട്ടിപ്പുകൾ റിപ്പോർട്ട് ചെയ്തത് എറണാകുളത്താണ്. കോട്ടയത്ത് സമാനമായ രീതിയിൽ ഒന്നരക്കോടി രൂപ തട്ടിയ കേസിൽ മൂന്ന് പേരെ സിബിഐ നേരത്തെ അറസ്റ്റ് ചെയ്തിരുന്നു.\n\nഇത്തരം കോളുകൾ വന്നാൽ ഭയപ്പെടാതെ ഉടൻ തന്നെ ഫോൺ കട്ട് ചെയ്യുക. തുടർന്ന് ദേശീയ സൈബർ ക്രൈം ഹെൽപ്പ്ലൈൻ നമ്പറായ 1930-ൽ വിളിക്കുകയോ cybercrime.gov.in എന്ന പോർട്ടലിൽ പരാതി നൽകുകയോ ചെയ്യുക.\n\nനമ്മുടെ വീട്ടിലെ മുതിർന്നവർ പലപ്പോഴും ഇത്തരം ഭീഷണികൾക്ക് മുന്നിൽ പെടാറുണ്ട്. അവർക്ക് ഇത്തരം തട്ടിപ്പുകളെക്കുറിച്ച് അവബോധം നൽകാൻ നമുക്ക് സാധിക്കുമോ? നിങ്ങളുടെ അഭിപ്രായങ്ങൾ താഴെ പങ്കുവെക്കൂ.\n\n📲 ദിവസവും ഇതുപോലെ വാർത്തകൾ അറുപത് സെക്കൻഡിൽ ലളിതമായി മനസ്സിലാക്കാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.\n\n#CyberCrime #DigitalArrest #KeralaNews #CBI #FraudAlert #Kozhikode #CyberSecurity #Kuttettan\n\nഉറവിടം: The Hindu, Mathrubhumi News, Manorama News, India Today",
- "cover": {
-  "tag": "ജാഗ്രത",
-  "top": "കോഴിക്കോട്ടെ ഡോക്ടർ",
-  "big": "ഒന്നരക്കോടി തട്ടിപ്പ്",
-  "highlight": "ഡിജിറ്റൽ അറസ്റ്റ്!",
-  "teaser": "നിയമത്തിലില്ലാത്ത ഈ തട്ടിപ്പ് എങ്ങനെ നടന",
-  "art_prompt": "A cinematic close-up of a smartphone screen showing a blurred police uniform on a video call, surrounded by scattered Indian currency notes and a dark, moody atmosphere."
- },
  "image_mode": "scrape"
 }
