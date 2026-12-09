@@ -42,6 +42,11 @@ jobs:
         env:
           PYTHONUNBUFFERED: '1'
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_4U: ${{ secrets.GEMINI_API_KEY_4U }}
+          GEMINI_API_KEY_TG: ${{ secrets.GEMINI_API_KEY_TG }}
+          GEMINI_API_KEY_FX: ${{ secrets.GEMINI_API_KEY_FX }}
+          GEMINI_API_KEY_FX1: ${{ secrets.GEMINI_API_KEY_FX1 }}
+          GEMINI_API_KEY_FX2: ${{ secrets.GEMINI_API_KEY_FX2 }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
@@ -65,14 +70,20 @@ jobs:
         env:
           PYTHONUNBUFFERED: '1'
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_4U: ${{ secrets.GEMINI_API_KEY_4U }}
+          GEMINI_API_KEY_TG: ${{ secrets.GEMINI_API_KEY_TG }}
+          GEMINI_API_KEY_FX: ${{ secrets.GEMINI_API_KEY_FX }}
+          GEMINI_API_KEY_FX1: ${{ secrets.GEMINI_API_KEY_FX1 }}
+          GEMINI_API_KEY_FX2: ${{ secrets.GEMINI_API_KEY_FX2 }}
+          GEMINI_TTS_API_KEY: ${{ secrets.GEMINI_TTS_API_KEY }}   # optional legacy 2nd Google AI Studio key for the narrator
           HF_API_KEY: ${{ secrets.HF_API_KEY }}
+          POLLINATIONS_API_KEY: ${{ secrets.POLLINATIONS_API_KEY }}
           FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           # Reel strategy (GitHub: Settings > Secrets and variables > Actions > Variables). All optional.
           REEL_GOAL: ${{ vars.REEL_GOAL }}
           REEL_STYLE: ${{ vars.REEL_STYLE }}            # slides (default) | photos
           VOICE_PROVIDER: ${{ vars.VOICE_PROVIDER }}    # edge (default) | sarvam | gemini | elevenlabs
-          GEMINI_TTS_API_KEY: ${{ secrets.GEMINI_TTS_API_KEY }}   # optional 2nd Google AI Studio key for the narrator
           SARVAM_API_KEY: ${{ secrets.SARVAM_API_KEY }}
           SARVAM_SPEAKER: ${{ vars.SARVAM_SPEAKER }}
           SARVAM_MODEL: ${{ vars.SARVAM_MODEL }}
@@ -80,6 +91,7 @@ jobs:
           GEMINI_TTS_VOICE: ${{ vars.GEMINI_TTS_VOICE }}
           GEMINI_TTS_STYLE: ${{ vars.GEMINI_TTS_STYLE }}   # promote (default) | friendly
           GEMINI_IMAGE_MODEL: ${{ vars.GEMINI_IMAGE_MODEL }}
+          USE_GEMINI_IMAGE: ${{ vars.USE_GEMINI_IMAGE }}
           AI_POSTER: ${{ vars.AI_POSTER }}
           PAGE_NAME: ${{ vars.PAGE_NAME }}
           PAGE_AUDIENCE: ${{ vars.PAGE_AUDIENCE }}
