@@ -60,14 +60,10 @@ SARVAM_MODEL = os.environ.get("SARVAM_MODEL") or "bulbul:v2"
 GEMINI_TTS_API_KEY = os.environ.get("GEMINI_TTS_API_KEY")          # optional legacy 2nd key just for the narrator
 GEMINI_TTS_MODEL = os.environ.get("GEMINI_TTS_MODEL") or ""        # empty = auto-detect & rotate all TTS models
 GEMINI_TTS_VOICE = os.environ.get("GEMINI_TTS_VOICE") or "Kore"
-GEMINI_TTS_STYLE = (os.environ.get("GEMINI_TTS_STYLE") or "promote").strip().lower()   # promote | friendly
-TTS_STYLES = {
-    "promote": "Say in an energetic, persuasive, promotional voice that sounds excited and confident: ",
-    "friendly": "Say in a friendly, warm, conversational voice: ",
-}
+GEMINI_TTS_STYLE = (os.environ.get("GEMINI_TTS_STYLE") or "promote").strip().lower()
 FB_API = "https://graph.facebook.com/v18.0"
 UA = {"User-Agent": "Mozilla/5.0"}
-COMMONS_UA = {"User-Agent": "ReelsBot/1.0 (personal project)"}
+COMMONS_UA = {"User-Agent": "ReelsBot/1.0 (https://github.com/nikhil4fx; reelsbot@users.noreply.github.com)"}
 W, H = 1080, 1920
 MAX_REEL_SECONDS = 88
 USED_VIDEO_IDS = set()
@@ -537,11 +533,11 @@ def pexels_photo(keywords, filename):
         res = requests.get("https://api.pexels.com/v1/search",
                            headers={"Authorization": PEXELS_API_KEY},
                            params={"query": keywords, "orientation": "portrait", "per_page": 10},
-                           timeout=30).json()
+                           timeout=20).json()
         photos = res.get("photos", [])
         if photos:
             url = random.choice(photos)["src"]["large2x"]
-            save_fitted(requests.get(url, timeout=60).content, filename)
+            save_fitted(requests.get(url, timeout=20).content, filename)
             return True
     except Exception as e:
         print(f"   ⚠️ Pexels photo: {e}")
@@ -552,10 +548,10 @@ def commons_photo(keywords, filename):
     """No API key needed. Real photos from Wikimedia Commons."""
     try:
         res = requests.get(
-            "https://commons.wikimedia.org/w/api.php", headers=COMMONS_UA, timeout=30,
+            "https://commons.wikimedia.org/w/api.php", headers=COMMONS_UA, timeout=20,
             params={"action": "query", "format": "json", "generator": "search",
                     "gsrsearch": f"{keywords} filetype:bitmap", "gsrnamespace": 6,
-                    "gsrlimit": 15, "prop": "imageinfo", "iiprop": "url|mime",
+                    "gsrlimit": 12, "prop": "imageinfo", "iiprop": "url|mime",
                     "iiurlwidth": 1200}).json()
         pages = list(res.get("query", {}).get("pages", {}).values())
         random.shuffle(pages)
@@ -566,7 +562,7 @@ def commons_photo(keywords, filename):
             url = info.get("thumburl") or info.get("url")
             if not url:
                 continue
-            r = requests.get(url, headers=COMMONS_UA, timeout=60)
+            r = requests.get(url, headers=COMMONS_UA, timeout=20)
             if r.status_code == 200:
                 save_fitted(r.content, filename)
                 return True
@@ -620,8 +616,7 @@ def try_huggingface(prompt, filename):
 
 
 def try_gemini_image(prompt, filename):
-    """Disabled by default (free-tier API keys have limit: 0 for image generation).
-    Set USE_GEMINI_IMAGE=1 only if you attach a billed key."""
+    """Disabled by default (free-tier API keys have limit: 0 for image generation)."""
     if not USE_GEMINI_IMAGE or not GEMINI_KEYS:
         return False
     model = os.environ.get('GEMINI_IMAGE_MODEL') or 'gemini-2.5-flash-image'
@@ -682,7 +677,7 @@ def wiki_entity_urls(entity):
     try:
         hits, query_text = [], entity
         for _ in range(2):                      # 2nd round = Wikipedia's "did you mean" spelling fix
-            sr = requests.get(api, headers=COMMONS_UA, timeout=30,
+            sr = requests.get(api, headers=COMMONS_UA, timeout=20,
                               params={"action": "query", "format": "json", "list": "search",
                                       "srsearch": query_text, "srlimit": 1,
                                       "srinfo": "suggestion", "srenablerewrites": 1}).json()
@@ -694,9 +689,9 @@ def wiki_entity_urls(entity):
                 break
         if hits:
             title = hits[0]["title"]
-            im = requests.get(api, headers=COMMONS_UA, timeout=30,
+            im = requests.get(api, headers=COMMONS_UA, timeout=20,
                               params={"action": "query", "format": "json", "titles": title,
-                                      "prop": "images|pageimages", "imlimit": 40,
+                                      "prop": "images|pageimages", "imlimit": 30,
                                       "piprop": "thumbnail", "pithumbsize": 1200}).json()
             files = []
             for p in im.get("query", {}).get("pages", {}).values():
@@ -709,10 +704,10 @@ def wiki_entity_urls(entity):
                     if low.endswith((".jpg", ".jpeg", ".png")) and \
                             not any(w in low for w in BAD_FILE_WORDS + CHART_WORDS):
                         files.append(name)
-            files.sort(key=lambda n: 0 if n.lower().endswith((".jpg", ".jpeg")) else 1)   # photos before png charts
-            files = files[:20]
+            files.sort(key=lambda n: 0 if n.lower().endswith((".jpg", ".jpeg")) else 1)
+            files = files[:15]
             if files:
-                info = requests.get(api, headers=COMMONS_UA, timeout=30,
+                info = requests.get(api, headers=COMMONS_UA, timeout=20,
                                     params={"action": "query", "format": "json", "titles": "|".join(files),
                                             "prop": "imageinfo", "iiprop": "url|size", "iiurlwidth": 1200}).json()
                 for p in info.get("query", {}).get("pages", {}).values():
@@ -734,7 +729,7 @@ def wiki_photo(entity, filename):
         if url in USED_IMG_URLS:
             continue
         try:
-            r = requests.get(url, headers=COMMONS_UA, timeout=60)
+            r = requests.get(url, headers=COMMONS_UA, timeout=20)
             if r.status_code == 200:
                 save_fitted(r.content, filename)
                 USED_IMG_URLS.add(url)
@@ -757,12 +752,12 @@ def fetch_news_image(filename="news_img.jpg"):
                 url = d["decoded_url"]
         except Exception as e:
             print(f"   ⚠️ link decoder: {e}")
-        html = requests.get(url, headers=UA, timeout=30).text
+        html = requests.get(url, headers=UA, timeout=20).text
         m = (re.search(r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)', html) or
              re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image["\']', html))
         if m:
             img_url = m.group(1).replace("&amp;", "&")
-            r = requests.get(img_url, headers=UA, timeout=40)
+            r = requests.get(img_url, headers=UA, timeout=20)
             if r.status_code == 200:
                 save_fitted(r.content, filename)
                 return True
@@ -774,17 +769,17 @@ def fetch_news_image(filename="news_img.jpg"):
 def openverse_photo(keywords, filename):
     """No key needed (anonymous, rate-limited). Creative-Commons photos."""
     try:
-        res = requests.get("https://api.openverse.org/v1/images/", headers=COMMONS_UA, timeout=30,
-                           params={"q": keywords, "page_size": 20, "license_type": "commercial",
+        res = requests.get("https://api.openverse.org/v1/images/", headers=COMMONS_UA, timeout=20,
+                           params={"q": keywords, "page_size": 15, "license_type": "commercial",
                                    "mature": "false", "aspect_ratio": "tall"}).json()
         results = res.get("results", [])
         random.shuffle(results)
-        for r in results[:6]:
+        for r in results[:5]:
             url = r.get("url")
             if not url:
                 continue
             try:
-                resp = requests.get(url, headers=UA, timeout=40)
+                resp = requests.get(url, headers=UA, timeout=20)
                 if resp.status_code == 200 and resp.headers.get("content-type", "").startswith("image"):
                     save_fitted(resp.content, filename)
                     return True
@@ -800,7 +795,7 @@ def loremflickr_photo(keywords, filename):
     try:
         tags = ",".join(keywords.replace(",", " ").split()[:2])
         url = f"https://loremflickr.com/{W}/{H}/{urllib.parse.quote(tags)}?random={random.randint(1, 99999)}"
-        r = requests.get(url, headers=UA, timeout=60)
+        r = requests.get(url, headers=UA, timeout=25)
         if r.status_code == 200 and r.headers.get("content-type", "").startswith("image"):
             save_fitted(r.content, filename)
             return True
@@ -826,17 +821,17 @@ def keyword_variants(kw):
 
 
 def scene_search_queries(scene):
-    """Precise phrases the script writer gave for this scene, then the Wikipedia title and the plain keywords."""
+    """Top 2 precise phrases for this scene so scraping + AI check finishes quickly."""
     qs = list(scene.get("search_queries") or [])
     for extra in (as_text(scene.get("wiki_title")), as_text(scene.get("keywords"))):
         if extra.strip():
             qs.append(extra.strip())
-    return list(dict.fromkeys(q for q in qs if q))[:4]
+    return list(dict.fromkeys(q for q in qs if q))[:2]
 
 
-def get_scene_visual(i, scene, mode=None):
-    """Returns (path, 'video' | 'image'). Never ends on a blank gradient unless
-    every source failed AND there is no earlier image to reuse."""
+def get_scene_visual(i, scene, mode=None, images_only=False):
+    """Returns (path, 'video' | 'image'). Uses fast Flash AI image filtering so mismatched
+    images are rejected without hanging, and falls back to earlier verified photos instead of random ones."""
     kw = as_text(scene.get("keywords")).strip() or "news"
     prompt = as_text(scene.get("image_prompt")).strip() or kw
     vpath = f"scene_{i}.mp4"
@@ -848,7 +843,7 @@ def get_scene_visual(i, scene, mode=None):
         LAST_GOOD_IMAGE["path"] = ipath
         return ipath, "image"
 
-    if mode == "ai":                               # AI images first; scraping below is the fallback
+    if mode == "ai":
         for name, fn in (("Gemini", try_gemini_image), ("Pollinations", try_pollinations)):
             if name == "Gemini" and not USE_GEMINI_IMAGE:
                 continue
@@ -856,58 +851,56 @@ def get_scene_visual(i, scene, mode=None):
             if fn(prompt, ipath):
                 return done(name)
             time.sleep(2)
-    # ---- topic-specific pictures first ----
+
+    # ---- topic-specific pictures with fast Flash AI verification ----
     if i == 0:
         print("   -> വാർത്തയുടെ ചിത്രം...")
         if fetch_news_image("news_img.jpg"):
             shutil.copy("news_img.jpg", ipath)
             return done("News article")
     entity = as_text(scene.get("wiki_title")).strip()
-    for qi, q in enumerate(scene_search_queries(scene)):
-        print(f"   -> തിരയൽ + AI പരിശോധന ('{q}')...")
-        got = fetch_query_images(q, 1, f"auto{i}_{qi}", as_text(scene.get("narration")), CONTEXT["topic"])
-        if got:
-            shutil.copy(got[0][0], ipath)
-            return done("Search + AI check")
     if entity:
         print(f"   -> Wikipedia ('{entity}')...")
         if wiki_photo(entity, ipath):
             return done("Wikipedia")
+    for qi, q in enumerate(scene_search_queries(scene)):
+        print(f"   -> തിരയൽ + AI പരിശോധന ('{q}')...")
+        got = fetch_query_images(q, 1, f"auto{i}_{qi}", as_text(scene.get("narration")), CONTEXT["topic"], use_ai=True)
+        if got:
+            shutil.copy(got[0][0], ipath)
+            return done("Search + AI check")
 
-    # ---- videos ----
-    for v in variants[:2]:
-        if PEXELS_API_KEY:
-            print(f"   -> Pexels വീഡിയോ ('{v}')...")
-            if pexels_video(v, vpath):
-                return vpath, "video"
-        if PIXABAY_API_KEY:
-            print(f"   -> Pixabay വീഡിയോ ('{v}')...")
-            if pixabay_video(v, vpath):
-                return vpath, "video"
-    print(f"   -> Commons വീഡിയോ ('{kw}')...")
-    cv = commons_video(kw, vpath)
-    if cv:
-        return cv, "video"
+    # ---- videos (skipped in slides mode since only still images are used) ----
+    if not images_only:
+        for v in variants[:2]:
+            if PEXELS_API_KEY:
+                print(f"   -> Pexels വീഡിയോ ('{v}')...")
+                if pexels_video(v, vpath):
+                    return vpath, "video"
+            if PIXABAY_API_KEY:
+                print(f"   -> Pixabay വീഡിയോ ('{v}')...")
+                if pixabay_video(v, vpath):
+                    return vpath, "video"
+        print(f"   -> Commons വീഡിയോ ('{kw}')...")
+        cv = commons_video(kw, vpath)
+        if cv:
+            return cv, "video"
 
-    # ---- photos ----
-    for v in variants:
-        if PEXELS_API_KEY:
-            print(f"   -> Pexels ഫോട്ടോ ('{v}')...")
-            if pexels_photo(v, ipath):
-                return done("Pexels")
-        print(f"   -> Commons ഫോട്ടോ ('{v}')...")
-        if commons_photo(v, ipath):
-            return done("Commons")
-    for v in variants[:3]:
-        print(f"   -> Openverse ('{v}')...")
-        if openverse_photo(v, ipath):
-            return done("Openverse")
-    for v in variants[:2]:
-        print(f"   -> LoremFlickr ('{v}')...")
-        if loremflickr_photo(v, ipath):
-            return done("LoremFlickr")
+    # ---- reuse an earlier AI-verified scene picture instead of inserting random unrelated photos ----
+    prev = LAST_GOOD_IMAGE["path"]
+    if prev and os.path.exists(prev):
+        shutil.copy(prev, ipath)
+        print("   ♻️ മുൻ സീനിലെ ചിത്രം വീണ്ടും ഉപയോഗിക്കുന്നു")
+        return ipath, "image"
 
-    # ---- AI images ----
+    # ---- only if no earlier verified image exists at all: check broad keyword with AI ----
+    if variants:
+        got = fetch_query_images(variants[0], 1, f"auto{i}_fb", as_text(scene.get("narration")), CONTEXT["topic"], use_ai=True)
+        if got:
+            shutil.copy(got[0][0], ipath)
+            return done("Fallback Search + AI check")
+
+    # ---- AI images (only when mode is None) ----
     for name, fn in (() if mode else (("Gemini", try_gemini_image), ("Pollinations", try_pollinations))):
         if name == "Gemini" and not USE_GEMINI_IMAGE:
             continue
@@ -915,13 +908,6 @@ def get_scene_visual(i, scene, mode=None):
         if fn(prompt, ipath):
             return done(name)
         time.sleep(2)
-
-    # ---- reuse an earlier scene's picture instead of a blank colour ----
-    prev = LAST_GOOD_IMAGE["path"]
-    if prev and os.path.exists(prev):
-        shutil.copy(prev, ipath)
-        print("   ♻️ മുൻ സീനിലെ ചിത്രം വീണ്ടും ഉപയോഗിക്കുന്നു")
-        return ipath, "image"
 
     print("   -> ഗ്രേഡിയന്റ് (അവസാന മാർഗം)")
     make_gradient(ipath)
@@ -1013,20 +999,16 @@ def get_tts_models(api_key):
 
 
 def gemini_tts(text, filename):
-    """Promotional voice first; if that fails, the friendly voice."""
-    first = TTS_STYLES.get(GEMINI_TTS_STYLE, TTS_STYLES["promote"])
-    for prefix in dict.fromkeys((first, TTS_STYLES["friendly"])):
-        if _gemini_tts_once(text, filename, prefix):
-            return True
-    return False
+    """Speaks pure Malayalam text directly so English style instructions are never read aloud."""
+    return _gemini_tts_once(text, filename)
 
 
-def _gemini_tts_once(text, filename, prefix):
+def _gemini_tts_once(text, filename):
     """Tries every available TTS model across 4U -> TG -> FX -> FX1 -> FX2 before sleeping on rate limits."""
     if not GEMINI_KEYS:
         return False
     payload = {
-        "contents": [{"parts": [{"text": prefix + text}]}],
+        "contents": [{"parts": [{"text": text}]}],
         "generationConfig": {
             "responseModalities": ["AUDIO"],
             "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": GEMINI_TTS_VOICE}}},
@@ -1410,7 +1392,7 @@ def _ease_out(x):
 
 
 def current_style(state):
-    """slides = AI poster + animated text slides (no image search); photos = image search / your photos."""
+    """slides = AI poster + animated text slides; photos = image search / your photos."""
     s = ((state or {}).get("style") or REEL_STYLE or "slides").strip().lower()
     return "photos" if s == "photos" else "slides"
 
@@ -1560,7 +1542,7 @@ def build_slide_clip(scene, idx, duration, t_start, total_dur, lead=0.0, bg_path
 # Multi-theme stylish cover poster (brush strokes, rounded cards, photo inset)
 # ======================================================================
 COVER_THEMES = [
-    # 0: Royal Navy & Gold Paint Brush
+    # 0: Royal Navy & Gold Paint Brush + Top-Right Photo Card
     {"name": "royal_brush", "bg1": (12, 22, 58), "bg2": (6, 10, 28), "style": "brush", "photo_layout": "inset",
      "tag_bg": (218, 32, 48), "tag_fg": (255, 255, 255),
      "top_bg": (255, 208, 0), "top_fg": (25, 12, 12),
@@ -1581,7 +1563,7 @@ COVER_THEMES = [
      "big_fg": (255, 255, 255), "big_stroke": (4, 32, 26),
      "hi_bg": (220, 38, 38), "hi_fg": (255, 255, 255),
      "sub_bg": (15, 42, 46), "sub_fg": (110, 231, 183)},
-    # 3: Crimson Breaking Spotlight + Framed Photo
+    # 3: Crimson Breaking Spotlight + Top-Right Photo Card
     {"name": "crimson_spotlight", "bg1": (68, 10, 22), "bg2": (16, 12, 22), "style": "glass", "photo_layout": "inset",
      "tag_bg": (250, 204, 21), "tag_fg": (20, 10, 10),
      "top_bg": (255, 255, 255), "top_fg": (165, 15, 25),
@@ -1724,7 +1706,7 @@ def _photo_card(path, size, radius=30, angle=0):
 
 
 def fetch_cover_photo(scenes, out="cover_photo.jpg"):
-    """Finds one clean related photo from scene 1 metadata for the cover card."""
+    """Finds one AI-verified related photo from scene 1 metadata for the cover card."""
     if not scenes:
         return None
     s0 = scenes[0]
@@ -1732,15 +1714,15 @@ def fetch_cover_photo(scenes, out="cover_photo.jpg"):
     if entity and wiki_photo(entity, out):
         return out
     for q in scene_search_queries(s0)[:2]:
-        if PEXELS_API_KEY and pexels_photo(q, out):
-            return out
-        if commons_photo(q, out):
+        got = fetch_query_images(q, 1, "cover", as_text(s0.get("narration")), CONTEXT["topic"], use_ai=True)
+        if got:
+            shutil.copy(got[0][0], out)
             return out
     return None
 
 
 def make_poster(cover, art_path=None, out="cover.jpg", photo_path=None, style_idx=None):
-    """Stylish multi-theme cover poster with paint-brush/glass boxes, safe text fit, and optional photo card."""
+    """Stylish multi-theme cover poster with paint-brush/glass boxes, safe text fit, and non-overlapping photo card."""
     cover = cover or {}
     top, big, highlight = cover.get("top", ""), cover.get("big", ""), cover.get("highlight", "")
     if not (top or big or highlight):
@@ -1768,13 +1750,13 @@ def make_poster(cover, art_path=None, out="cover.jpg", photo_path=None, style_id
         glow = _glow_sprite(950, th["top_bg"], 42)
         canvas.alpha_composite(glow, ((W - glow.width) // 2, 420))
 
-        # Keep everything inside Facebook's safe zone (x=50..930, y=265..1330)
+        # Keep everything inside Facebook's safe zone (x=50..930, y=250..1330)
         cx = 490
         max_w = 840
         has_photo = bool(photo_path and os.path.exists(photo_path))
         y = 265
 
-        # Top pill badge ("ബ്രേക്കിംഗ്" etc.)
+        # Top-left pill badge ("ബ്രേക്കിംഗ്" etc.)
         tag = cover.get("tag") or "ബ്രേക്കിംഗ്"
         d = ImageDraw.Draw(canvas)
         tag_f = _cover_font(tag, 44)
@@ -1783,47 +1765,47 @@ def make_poster(cover, art_path=None, out="cover.jpg", photo_path=None, style_id
         bb = tag_f.getbbox(tag)
         d.text((64 + (tw - d.textlength(tag, font=tag_f)) / 2, y + (78 - (bb[3] - bb[1])) / 2 - bb[1]),
                tag, font=tag_f, fill=th["tag_fg"])
-        y += 102
 
-        # Optional related photo card on top
-        if has_photo and th["photo_layout"] == "top_hero":
-            pcard = _photo_card(photo_path, (760, 340), radius=32, angle=-1)
+        # Photo layout: either top-right inset card beside badge, or wide top hero card
+        if has_photo and th["photo_layout"] == "inset":
+            pcard = _photo_card(photo_path, (370, 220), radius=26, angle=2)
+            canvas.alpha_composite(pcard, (510, y - 35))
+            y += 235
+        elif has_photo and th["photo_layout"] == "top_hero":
+            y += 100
+            pcard = _photo_card(photo_path, (760, 320), radius=32, angle=-1)
             canvas.alpha_composite(pcard, (int(cx - pcard.width / 2), y - 16))
-            y += 350
+            y += 330
+        else:
+            y += 105
 
         draw_box = _brush_banner if th["style"] == "brush" else _rounded_card
 
         if top:
             bh = draw_box(canvas, cx, y, top, th["top_bg"], th["top_fg"],
                           max_w=max_w, max_h=145, start_size=72, min_size=26, angle=-1.5)
-            y += bh + 24
+            y += bh + 22
 
         if big:
             d = ImageDraw.Draw(canvas)
-            f, lines, line_h = _fit_box_text(d, big, max_w, 280, 175, min_size=56, max_lines=2)
+            f, lines, line_h = _fit_box_text(d, big, max_w, 270, 175, min_size=56, max_lines=2)
             for ln in lines:
                 lw = d.textlength(ln, font=f)
                 bb = f.getbbox(ln)
                 d.text((cx - lw / 2, y - bb[1]), ln, font=f, fill=th["big_fg"],
                        stroke_width=10, stroke_fill=th["big_stroke"])
                 y += line_h
-            y += 22
+            y += 20
 
         if highlight:
             bh = draw_box(canvas, cx, y, highlight, th["hi_bg"], th["hi_fg"],
-                          max_w=max_w, max_h=160, start_size=82, min_size=28, angle=1.2, stroke=3)
-            y += bh + 24
+                          max_w=max_w, max_h=155, start_size=82, min_size=28, angle=1.2, stroke=3)
+            y += bh + 22
 
         teaser = cover.get("teaser", "")
         if teaser and y < 1210:
             _rounded_card(canvas, cx, y, teaser, th["sub_bg"], th["sub_fg"],
                           max_w=max_w, max_h=120, start_size=52, min_size=22, angle=0, radius=26)
-            y += 125
-
-        # Floating bottom-left photo card if room remains above Facebook caption zone
-        if has_photo and th["photo_layout"] == "inset" and y < 1140:
-            pcard = _photo_card(photo_path, (420, 240), radius=26, angle=-3)
-            canvas.alpha_composite(pcard, (58, min(y - 10, 1110)))
 
         canvas.convert("RGB").save(out, quality=92)
         print(f"   🎨 പോസ്റ്റർ തീം: {th['name']}")
@@ -2022,11 +2004,11 @@ async def build_reel(scenes, output="final_reel.mp4", scene_media=None, voice_fi
     for i, scene in enumerate(keep):
         print(f"\nസീൻ {i+1}: {scene['narration'][:50]}...")
         duration = durations[i]
-        if slides:                         # animated text slide: no image search at all
+        if slides:                         # animated text slide
             own = scene_media[i] if (scene_media and i < len(scene_media) and scene_media[i]) else []
             bg_path = next((p for p, k in own if k == "image"), None)
-            if not bg_path and image_mode:          # auto (scrape) / ai: picture behind the flashing points
-                bg_path, kind_ = get_scene_visual(i, scene, image_mode)
+            if not bg_path and image_mode and i < len(keep) - 1:   # scrape + AI-verify story scenes, skip final CTA slide
+                bg_path, kind_ = get_scene_visual(i, scene, image_mode, images_only=True)
                 if kind_ != "image":
                     bg_path = None
             video_parts.append(build_slide_clip(scene, i, duration, t_starts[i], total_dur,
@@ -2061,7 +2043,6 @@ async def build_reel(scenes, output="final_reel.mp4", scene_media=None, voice_fi
         time.sleep(1)
 
     print("\n[5] വീഡിയോ എഡിറ്റ് ചെയ്യുന്നു...")
-    # poster-style cover as the first frames (Facebook often uses the first frame as the thumbnail)
     LAST_COVER["path"] = None
     used_images = [p for ps in (scene_media or []) for (p, k) in (ps or []) if k == "image"]
     used_images += [f"scene_{i}.jpg" for i in range(len(video_parts)) if os.path.exists(f"scene_{i}.jpg")]
@@ -2161,7 +2142,7 @@ def upload_to_facebook(video_path, caption):
     if res3.get('success'):
         print("🎉 റീൽസ് വിജയകരമായി പോസ്റ്റ് ചെയ്തു!")
         if LAST_COVER["path"]:
-            try:        # best effort: Facebook may ignore this for Reels
+            try:
                 r = requests.post(f"{FB_API}/{video_id}/thumbnails",
                                   data={"is_preferred": "true", "access_token": FB_PAGE_ACCESS_TOKEN},
                                   files={"source": open(LAST_COVER["path"], "rb")}, timeout=90)
@@ -2177,14 +2158,14 @@ def upload_to_facebook(video_path, caption):
 # Keyword mode: you send search keywords, the bot finds the pictures
 # ======================================================================
 def gemini_json(prompt):
-    """Small helper: ask Gemini (no search) across all keys/models and return the parsed JSON object, or None."""
+    """Small helper: ask Gemini (no search) across keys/models and return the parsed JSON object, or None."""
     for tag, api_key in GEMINI_KEYS:
-        for model in _ordered_text_models(api_key):
+        for model in _ordered_text_models(api_key)[:2]:
             if (tag, model) in _EXHAUSTED_TEXT:
                 continue
             url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
             try:
-                data = requests.post(url, json={"contents": [{"parts": [{"text": prompt}]}]}, timeout=90).json()
+                data = requests.post(url, json={"contents": [{"parts": [{"text": prompt}]}]}, timeout=45).json()
                 if "candidates" not in data:
                     err = data.get("error", {}) if isinstance(data, dict) else {}
                     if err.get("code") == 429 or err.get("status") == "RESOURCE_EXHAUSTED":
@@ -2216,8 +2197,7 @@ def to_english_queries(queries):
 
 
 def parse_keyword_messages(texts):
-    """Your keyword messages -> list of (scene number or None, [queries]).  One line = one scene.
-    Examples:  '1 Sanju Samson batting'   |   'Kerala cricket stadium, cheering fans'"""
+    """Your keyword messages -> list of (scene number or None, [queries]).  One line = one scene."""
     rows = []
     for t in texts:
         for line in t.splitlines():
@@ -2236,16 +2216,16 @@ def cand_pexels(q):
     if not PEXELS_API_KEY:
         return []
     res = requests.get("https://api.pexels.com/v1/search", headers={"Authorization": PEXELS_API_KEY},
-                       params={"query": q, "orientation": "portrait", "per_page": 15}, timeout=30).json()
+                       params={"query": q, "orientation": "portrait", "per_page": 10}, timeout=15).json()
     return [p["src"]["large2x"] for p in res.get("photos", [])]
 
 
 def cand_pixabay(q):
     if not PIXABAY_API_KEY:
         return []
-    res = requests.get("https://pixabay.com/api/", timeout=30,
+    res = requests.get("https://pixabay.com/api/", timeout=15,
                        params={"key": PIXABAY_API_KEY, "q": q[:100], "image_type": "photo",
-                               "orientation": "vertical", "per_page": 20, "safesearch": "true"}).json()
+                               "orientation": "vertical", "per_page": 12, "safesearch": "true"}).json()
     return [h.get("largeImageURL") or h.get("webformatURL") for h in res.get("hits", [])
             if h.get("largeImageURL") or h.get("webformatURL")]
 
@@ -2255,9 +2235,9 @@ def cand_wikipedia(q):
 
 
 def cand_commons(q):
-    res = requests.get("https://commons.wikimedia.org/w/api.php", headers=COMMONS_UA, timeout=30,
+    res = requests.get("https://commons.wikimedia.org/w/api.php", headers=COMMONS_UA, timeout=15,
                        params={"action": "query", "format": "json", "generator": "search",
-                               "gsrsearch": f"{q} filetype:bitmap", "gsrnamespace": 6, "gsrlimit": 25,
+                               "gsrsearch": f"{q} filetype:bitmap", "gsrnamespace": 6, "gsrlimit": 15,
                                "prop": "imageinfo", "iiprop": "url|mime|size", "iiurlwidth": 1200}).json()
     urls = []
     for p in res.get("query", {}).get("pages", {}).values():
@@ -2273,8 +2253,8 @@ def cand_commons(q):
 
 
 def cand_openverse(q):
-    res = requests.get("https://api.openverse.org/v1/images/", headers=COMMONS_UA, timeout=30,
-                       params={"q": q, "page_size": 20, "license_type": "commercial", "mature": "false"}).json()
+    res = requests.get("https://api.openverse.org/v1/images/", headers=COMMONS_UA, timeout=15,
+                       params={"q": q, "page_size": 12, "license_type": "commercial", "mature": "false"}).json()
     urls = []
     for r in res.get("results", []):
         u = r.get("url") or r.get("thumbnail")
@@ -2291,7 +2271,7 @@ def cand_openverse(q):
 def cand_flickr(q):
     tags = ",".join(q.replace(",", " ").split()[:2])
     return [f"https://loremflickr.com/{W}/{H}/{urllib.parse.quote(tags)}?lock={random.randint(1, 99999)}"
-            for _ in range(4)]
+            for _ in range(3)]
 
 
 def query_variants(q):
@@ -2310,59 +2290,52 @@ def query_variants(q):
     return list(dict.fromkeys(out))
 
 
-def gemini_model_order():
-    if _MODEL_ORDER["list"] is None:
-        prefs = ['gemini-3.8-flash', 'gemini-3.1-pro-preview', 'gemma-4-31b-it', 'gemma-4-26b-a4b-it']
-        avail = get_available_models()
-        _MODEL_ORDER["list"] = [m for m in prefs if m in avail] + [m for m in avail if m not in prefs]
-    return _MODEL_ORDER["list"]
-
-
 def gemini_vision_json(prompt, images):
-    """Ask Gemini a question about several JPEG images across all keys/models; returns the parsed JSON answer or None."""
+    """Fast Flash-only vision check on small thumbnails (15s timeout, max 2 quick attempts)."""
     parts = [{"text": prompt}]
     for i, b in enumerate(images):
         parts.append({"text": f"Image {i}:"})
         parts.append({"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(b).decode()}})
+    tried = 0
     for tag, api_key in GEMINI_KEYS:
-        for model in _ordered_text_models(api_key)[:3]:
-            if (tag, model) in _EXHAUSTED_TEXT:
+        avail = get_available_models(api_key)
+        fast_models = [m for m in ("gemini-3.8-flash", "gemini-2.5-flash")
+                       if m in avail and (tag, m) not in _EXHAUSTED_TEXT]
+        if not fast_models:
+            continue
+        model = fast_models[0]
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
+        try:
+            data = requests.post(url, json={"contents": [{"parts": parts}],
+                                            "generationConfig": {"temperature": 0}}, timeout=15).json()
+            if "candidates" not in data:
+                err = data.get("error", {}) if isinstance(data, dict) else {}
+                if err.get("code") == 429 or err.get("status") == "RESOURCE_EXHAUSTED":
+                    _EXHAUSTED_TEXT.add((tag, model))
+                tried += 1
+                if tried >= 2:
+                    break
                 continue
-            url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
-            for attempt in range(2):
-                try:
-                    data = requests.post(url, json={"contents": [{"parts": parts}],
-                                                    "generationConfig": {"temperature": 0}}, timeout=120).json()
-                    if "candidates" not in data:
-                        err = data.get("error", {}) if isinstance(data, dict) else {}
-                        if err.get("code") == 429 or err.get("status") == "RESOURCE_EXHAUSTED":
-                            _EXHAUSTED_TEXT.add((tag, model))
-                            break
-                        continue
-                    text = "".join(p.get("text", "") for p in data["candidates"][0]["content"]["parts"])
-                    a, b = text.find("{"), text.rfind("}")
-                    if a >= 0 and b > a:
-                        return json.loads(text[a:b + 1], strict=False)
-                except Exception:
-                    if attempt == 0:
-                        time.sleep(4)
+            text = "".join(p.get("text", "") for p in data["candidates"][0]["content"]["parts"])
+            a, b = text.find("{"), text.rfind("}")
+            if a >= 0 and b > a:
+                return json.loads(text[a:b + 1], strict=False)
+        except Exception:
+            tried += 1
+            if tried >= 2:
+                break
     return None
 
 
 def refine_queries(topic, entries):
-    """Short keywords like 'icc' or 'Bcci' are ambiguous. Gemini rewrites each one using the story and the
-    scene narration (e.g. 'icc' in a cricket story -> 'International Cricket Council').
-    entries = [(scene_no, narration, [keywords])]  ->  {keyword: refined phrase}"""
+    """Short keywords like 'icc' or 'Bcci' are ambiguous. Gemini rewrites each one using the story context."""
     if not GEMINI_KEYS or not entries:
         return {}
     lines = [f'Scene {no}: narration: "{narr}" | keywords typed: {json.dumps(qs, ensure_ascii=False)}'
              for no, narr, qs in entries]
     prompt = f"""A news reel about: '{topic}'.
 For each scene the editor typed short photo-search keywords. Rewrite EVERY keyword into ONE precise English
-photo-search phrase that fits THIS story and removes ambiguity. Examples for a cricket story: 'icc' ->
-'International Cricket Council logo' (not a building), 'bcci' -> 'BCCI Board of Control for Cricket in India',
-'batting' -> 'Indian batsman batting in a Test match'. Keep people's names exactly. Prefer phrases that return
-real photos: a person's name with his role, a team, a stadium, an organisation's logo or building, a typical action.
+photo-search phrase that fits THIS story and removes ambiguity. Keep people's names exactly.
 
 {chr(10).join(lines)}
 
@@ -2377,11 +2350,11 @@ Return ONLY a JSON object that maps each original keyword (exactly as typed) to 
 
 
 def cand_flickr_limited(q):
-    return cand_flickr(q)[:3]
+    return cand_flickr(q)[:2]
 
 
-def gather_candidates(query, per_source=4, total=12):
-    """Picture URLs for a phrase from every source (a few from each), so the AI can choose the best."""
+def gather_candidates(query, per_source=2, total=5):
+    """Collects up to 5 candidate URLs quickly and stops early."""
     sources = [("Pexels", cand_pexels), ("Pixabay", cand_pixabay), ("Wikipedia", cand_wikipedia),
                ("Commons", cand_commons), ("Openverse", cand_openverse)]
     seen, cands = set(), []
@@ -2398,11 +2371,11 @@ def gather_candidates(query, per_source=4, total=12):
             seen.add(u)
             cands.append({"name": name, "url": u})
             k += 1
-            if k >= per_source:
+            if k >= per_source or len(cands) >= total:
                 break
         if len(cands) >= total:
             break
-    if len(cands) < 3:                           # last resort: random Flickr photos with these tags
+    if len(cands) < 2:
         for u in cand_flickr_limited(query):
             if u not in seen:
                 cands.append({"name": "Flickr", "url": u})
@@ -2410,10 +2383,10 @@ def gather_candidates(query, per_source=4, total=12):
 
 
 def download_candidates(cands):
-    """Downloads the candidates in parallel. Adds data / w / h to each; drops failures."""
+    """Downloads candidates in parallel with a 10s timeout."""
     def load(c):
         try:
-            r = requests.get(c["url"], headers=COMMONS_UA, timeout=30)
+            r = requests.get(c["url"], headers=COMMONS_UA, timeout=10)
             if r.status_code != 200 or not r.headers.get("content-type", "").startswith("image"):
                 return None
             im = Image.open(io.BytesIO(r.content))
@@ -2423,35 +2396,28 @@ def download_candidates(cands):
         except Exception:
             return None
     from concurrent.futures import ThreadPoolExecutor
-    with ThreadPoolExecutor(max_workers=6) as ex:
+    with ThreadPoolExecutor(max_workers=5) as ex:
         return [c for c in ex.map(load, cands) if c]
 
 
 def rank_images(cands, query, narration, topic):
-    """Gemini looks at the pictures and returns the numbers of the ones that really fit, best first.
-    Returns None when the check is not available (then the normal order is used)."""
+    """Gemini checks the candidate thumbnails and returns ONLY the numbers that genuinely fit the story."""
     if not GEMINI_KEYS or not cands:
         return None
     thumbs = []
-    for c in cands:
+    for c in cands[:4]:
         im = Image.open(io.BytesIO(c["data"])).convert("RGB")
-        im.thumbnail((384, 384))
+        im.thumbnail((256, 256))
         buf = io.BytesIO()
-        im.save(buf, "JPEG", quality=70)
+        im.save(buf, "JPEG", quality=60)
         thumbs.append(buf.getvalue())
     prompt = f"""You are choosing a photo for one scene of a short news video.
 Story topic: {topic}
 What the narrator says in this scene: {narration}
-Search phrase the editor wants: {query}
+Search phrase: {query}
 
 Look at the numbered images. Return ONLY JSON like {{"good": [3, 0]}} = image numbers that fit, best first.
-An image is GOOD only if it clearly shows what the search phrase means IN THIS STORY (for a cricket story 'ICC'
-means the International Cricket Council, not a building with the same letters) and it is a real, sharp photo
-(or a clean logo when the phrase asks for an organisation).
-It is NOT good if it is: a chart, graph, table, map or screenshot full of text; a watermarked stock preview;
-blurry or tiny; a cartoon; about a different person, place or thing; or graphic (blood, injured or dead people,
-close-ups of grieving victims).
-If nothing fits return {{"good": []}}. Return at most 4 numbers."""
+Reject charts, graphs, watermarks, blurry/tiny images, unrelated places/people, or graphic violence. If nothing fits return {{"good": []}}."""
     data = gemini_vision_json(prompt, thumbs)
     if not isinstance(data, dict):
         return None
@@ -2461,31 +2427,33 @@ If nothing fits return {{"good": []}}. Return at most 4 numbers."""
             i = int(i)
         except Exception:
             continue
-        if 0 <= i < len(cands) and i not in good:
+        if 0 <= i < len(thumbs) and i not in good:
             good.append(i)
     return good
 
 
-def fetch_query_images(query, n, tag, narration="", topic=""):
-    """Finds up to n pictures for a phrase: collects candidates from all sources, lets Gemini pick the ones
-    that really match the story, and falls back to shorter versions of the phrase if nothing fits."""
+def fetch_query_images(query, n, tag, narration="", topic="", use_ai=True):
+    """Finds up to n sharp scraped pictures for a phrase and verifies them with fast Flash AI."""
     topic = topic or CONTEXT["topic"]
     got = []
-    variants = query_variants(query)[:3]        # full phrase + two shorter ones (single words are too vague)
+    variants = query_variants(query)[:2]
     for v_i, v in enumerate(variants):
         if len(got) >= n:
             break
         loaded = download_candidates(gather_candidates(v))
         sharp = [c for c in loaded if max(c["w"], c["h"]) >= MIN_LONG and min(c["w"], c["h"]) >= MIN_SHORT]
-        pool = sharp if len(sharp) >= 2 else [c for c in loaded if max(c["w"], c["h"]) >= 500]
+        pool = sharp if sharp else [c for c in loaded if max(c["w"], c["h"]) >= 500]
         if not pool:
             print(f"      ↪ '{v}': ചിത്രങ്ങളൊന്നും കിട്ടിയില്ല")
             continue
-        order = rank_images(pool, v, narration, topic)
-        if order is None:
-            order = list(range(len(pool)))          # AI check not available: use source order
+        if use_ai:
+            order = rank_images(pool, v, narration, topic)
+            if order is None:
+                order = list(range(len(pool)))
+            else:
+                print(f"      🤖 AI പരിശോധന: {len(order)}/{min(len(pool), 4)} ചിത്രം യോജിച്ചു ('{v}')")
         else:
-            print(f"      🤖 AI പരിശോധന: {len(order)}/{len(pool)} ചിത്രം യോജിച്ചു ('{v}')")
+            order = list(range(len(pool)))
         for idx in order:
             if len(got) >= n:
                 break
@@ -2507,7 +2475,7 @@ def scene_numbers_from_caption(cap):
 
 
 def plan_slots(items, n):
-    """Who gets what: your photos and keyword lines assigned to scenes (nothing is downloaded or searched here)."""
+    """Who gets what: your photos and keyword lines assigned to scenes."""
     slots = [{"media": [], "kw": []} for _ in range(n)]
     loose = []
     for it in items:
@@ -2542,21 +2510,14 @@ def plan_slots(items, n):
 
 
 def build_scene_media(items, n, scenes=None, topic="", preset=None):
-    """Mixes your photos/videos and keyword lines into one list of pictures per scene.
-      - photo/video whose caption is a scene number ('3' or '3, 4')  -> that scene
-      - keyword line that starts with a scene number ('3 Sanju Samson') -> that scene
-      - everything WITHOUT a scene number is spread, in the order you sent it, over the scenes
-        that have nothing yet
-      - a scene that stays empty (or whose keyword finds nothing) uses the bot's own keywords (auto)
-    Keywords are made precise with the story context and every candidate picture is checked by Gemini.
-    Returns (list with one [(path, kind), ...] per scene, summary text)."""
+    """Mixes your photos/videos and keyword lines into one list of pictures per scene."""
     slots = plan_slots(items, n)
 
     def narration(i):
         return as_text(scenes[i].get("narration")) if scenes and i < len(scenes) else ""
 
     preset = preset or {}
-    for i in preset:                      # pictures you already chose in the preview: no new search for these
+    for i in preset:
         if 0 <= i < n:
             slots[i]["kw"] = []
     all_q = [q for s in slots for q in s["kw"]]
@@ -2571,15 +2532,15 @@ def build_scene_media(items, n, scenes=None, topic="", preset=None):
         qs = list(dict.fromkeys(s["kw"]))
         found_kw, shown = 0, []
         if qs:
-            n_each = 2 if (len(qs) == 1 and not imgs) else 1     # one keyword = 2 pictures
+            n_each = 2 if (len(qs) == 1 and not imgs) else 1
             print(f"\nസീൻ {i+1} കീവേഡ്: {qs}")
             for k, q in enumerate(qs):
                 base = english.get(q, q)
                 phrase = refined.get(base, base)
                 shown.append(q if phrase == q else f"{q} → {phrase}")
-                got = fetch_query_images(phrase, n_each, f"{i}_{k}", narration(i), topic)
+                got = fetch_query_images(phrase, n_each, f"{i}_{k}", narration(i), topic, use_ai=True)
                 if not got and phrase != base:
-                    got = fetch_query_images(base, n_each, f"{i}_{k}b", narration(i), topic)
+                    got = fetch_query_images(base, n_each, f"{i}_{k}b", narration(i), topic, use_ai=True)
                 found_kw += len(got)
                 imgs += got
         result.append(imgs)
@@ -2644,8 +2605,7 @@ NON_KEYWORD = {"photos", "/photos", "slides", "/slides", "pick", "/pick", "previ
 
 
 def collect_media(state):
-    """Everything you sent since state['offset'], in order.
-    Returns (items, last update id, ids of reel/auto commands). Item = {'type':'media','file_id','kind','caption'} or {'type':'text','text'}."""
+    """Everything you sent since state['offset'], in order."""
     if WORKER_URL:
         updates = requests.get(f"{WORKER_URL}/updates", params={"offset": state.get("offset", 0)},
                                headers={"Authorization": f"Bearer {WORKER_API_KEY}"},
@@ -2688,7 +2648,7 @@ def collect_media(state):
 
 
 def assign_media(i, n, media):
-    """Spread the user's media over the scenes (works for fewer or more files than scenes)."""
+    """Spread the user's media over the scenes."""
     m = len(media)
     a, b = (i * m) // n, ((i + 1) * m) // n
     chosen = media[a:b]
@@ -2701,7 +2661,7 @@ PICK_RE = re.compile(r"^\s*\d{1,2}\s*[:=]\s*\d(?:\+\d)*(?:[\s,;]+\d{1,2}\s*[:=]\
 
 
 def parse_picks(texts):
-    """'1:2 3:1+2' -> {1: [2], 3: [1, 2]}  (scene number : option number(s))."""
+    """'1:2 3:1+2' -> {1: [2], 3: [1, 2]}."""
     picks = {}
     for t in texts:
         for scene, opts in re.findall(r"(\d{1,2})\s*[:=]\s*(\d(?:\+\d)*)", t):
@@ -2710,7 +2670,7 @@ def parse_picks(texts):
 
 
 def collect_candidates(queries, narration, topic, want=5):
-    """Several AI-checked pictures for a scene (from all its search phrases). Returns [{url,name,data}]."""
+    """Several AI-checked pictures for a scene (used in 'pick' preview mode)."""
     out, seen = [], set()
     for q in queries:
         if len(out) >= want:
@@ -2723,14 +2683,14 @@ def collect_candidates(queries, narration, topic, want=5):
                 continue
             order = rank_images(pool, v, narration, topic)
             if order is None:
-                order = list(range(min(3, len(pool))))       # AI check unavailable
+                order = list(range(min(3, len(pool))))
             for idx in order:
                 c = pool[idx]
                 if c["url"] not in seen and len(out) < want:
                     seen.add(c["url"])
                     out.append(c)
             if out:
-                break                                         # this phrase gave results: next phrase
+                break
     return out
 
 
@@ -2793,7 +2753,7 @@ async def preview():
     scenes, topic = state["scenes"], state.get("topic", "")
     n = len(scenes)
     CONTEXT["topic"] = topic
-    for it in items:                                  # nothing is downloaded: we only need to know who has own media
+    for it in items:
         if it["type"] == "media":
             it["path"] = "tg:" + it["file_id"]
     slots = plan_slots(items, n)
@@ -2808,12 +2768,12 @@ async def preview():
     candidates, empty = {}, []
     for i, s in enumerate(slots):
         if s["media"]:
-            continue                                   # you gave your own picture for this scene
+            continue
         narr = as_text(scenes[i].get("narration"))
         if s["kw"]:
             queries = [refined.get(english.get(q, q), english.get(q, q)) for q in dict.fromkeys(s["kw"])]
         else:
-            queries = scene_search_queries(scenes[i])[:3]
+            queries = scene_search_queries(scenes[i])[:2]
         found = collect_candidates(queries, narr, topic)
         print(f"സീൻ {i+1}: {len(found)} ചിത്രം ({queries})")
         if not found:
@@ -2885,7 +2845,7 @@ async def plan():
              "വേറെ വിഷയം: /new വിഷയം   |   ഒഴിവാക്കാൻ: cancel", ""]
     instr_slides = [
         "🖼️ ഈ റീൽ ടെക്സ്റ്റ്-സ്ലൈഡ് ശൈലിയിലാണ്: AI പോസ്റ്റർ + ഓരോ സീനിലും ടൈപ്പ് ചെയ്തുവരുന്ന പ്രധാന പോയിന്റുകൾ (താഴെ 🧾 കാണാം).",
-        "ഇങ്ങനെ മതിയെങ്കിൽ  reel  എന്ന് അയക്കൂ.",
+        "ഇങ്ങനെ മതിയെങ്കിൽ  reel  എന്ന് അയക്കൂ. ഇന്റർനെറ്റ് ചിത്രങ്ങൾ ബാക്ക്ഗ്രൗണ്ടിൽ വേണമെങ്കിൽ  auto  അയക്കൂ.",
         "ഓപ്ഷണൽ: ഏതെങ്കിലും സ്ലൈഡിന്റെ ബാക്ക്ഗ്രൗണ്ടായി നിങ്ങളുടെ ഫോട്ടോ വേണമെങ്കിൽ അയക്കൂ (caption-ൽ സീൻ നമ്പർ).",
         "🎙️ സ്വന്തം ശബ്ദത്തിൽ വേണമെങ്കിൽ: ഈ സ്ക്രിപ്റ്റ് വായിച്ച് voice message അയക്കൂ (സീനുകൾക്കിടയിൽ ഒരു ചെറിയ ഇടവേള വിടൂ).",
         "വേറെ വിഷയം: /new വിഷയം   |   ഒഴിവാക്കാൻ: cancel", ""]
@@ -2902,7 +2862,7 @@ async def plan():
         sys.exit(1)
     tg_send("📝 പോസ്റ്റ് ടെക്സ്റ്റ് (ക്യാപ്ഷൻ):\n\n" + caption)
     save_state(state)
-    if not check_facebook_permissions():       # warn now, before you spend time on pictures
+    if not check_facebook_permissions():
         tg_send("⚠️ മുന്നറിയിപ്പ്: ഫേസ്ബുക്ക് ടോക്കൺ ഇപ്പോൾ പ്രവർത്തിക്കുന്നില്ല, റീൽ പോസ്റ്റ് ആകില്ല.\n"
                 + fb_problem_text())
     print("✅ സ്ക്രിപ്റ്റ് അയച്ചു. ഇനി ഫോട്ടോകൾക്കായി കാത്തിരിക്കുന്നു.")
@@ -2943,7 +2903,7 @@ async def publish():
     if not state or state.get("status") != "waiting_media":
         print("പോസ്റ്റ് ചെയ്യാൻ ഒന്നുമില്ല.")
         return
-    state["status"] = "posting"      # if this run crashes, the same reel is not retried forever
+    state["status"] = "posting"
     save_state(state)
 
     orig_offset = state.get("offset", 0)
@@ -2952,11 +2912,11 @@ async def publish():
     n = len(scenes)
     style = current_style(state)
     text_free = state.get("text_mode") == "none"
-    if text_free:                      # no slide text: pictures and videos only
+    if text_free:
         style = "photos"
         print("ടെക്സ്റ്റ് സ്ലൈഡ് ഇല്ലാതെ ഉണ്ടാക്കുന്നു")
     print(f"ശൈലി: {style}")
-    if style == "slides":      # AI-background style: only your own photos/videos/voice matter, no keyword search
+    if style == "slides":
         items = [it for it in items if it["type"] in ("media", "voice")]
 
     n_media = sum(1 for it in items if it["type"] in ("media", "voice"))
@@ -3041,7 +3001,6 @@ async def publish():
         state["status"] = "posted"
         state["offset"] = (max_id + 1) if max_id is not None else orig_offset
     else:
-        # keep everything you sent; ignore the old 'reel' command; typing 'reel' again retries
         state["status"] = "waiting_media"
         state["offset"] = orig_offset
         state["handled"] = (state.get("handled", []) + command_ids)[-50:]
