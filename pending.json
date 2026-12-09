@@ -85,7 +85,8 @@
   141182274,
   141182277,
   141182280,
-  141182292
+  141182292,
+  141182294
  ],
  "hook": {
   "type": "number",
@@ -216,5 +217,6 @@
   "highlight": "ഡൽഹിയിലെത്തി!",
   "teaser": "ടാറ്റ ഗ്രൂപ്പിന്റെ വൻകിട മാറ്റം...",
   "art_prompt": "Cinematic wide shot of a modern commercial airliner landing at a major airport during sunrise, dramatic lighting, no text, photorealistic"
- }
+ },
+ "text_mode": "none"
 }
