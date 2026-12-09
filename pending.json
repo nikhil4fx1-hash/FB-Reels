@@ -1,8 +1,8 @@
 {
  "status": "waiting_media",
- "created": 1796798881.5563447,
- "offset": 141182257,
- "topic": "15 ലക്ഷം പേരുടെ വിവരങ്ങൾ ചോർന്നു; ഉടൻ തിരുത്തുക",
+ "created": 1796799286.7518768,
+ "offset": 141182258,
+ "topic": "ട്രെയിൻ ടിക്കറ്റ് റദ്ദാക്കൽ: പുതിയ നിയമങ്ങൾ ശ്രദ്ധിക്കുക\n   ↳ ടിക്കറ്റ് റദ്ദാക്കുന്ന രീതിയിൽ വന്ന മാറ്റങ്ങൾ യാത്രക്കാർ അറിഞ്ഞിരിക്കണം",
  "suggested_at": 1796798523.9575067,
  "seen_topics": [
   "നരഭോജിക്കടുവയെ തേടി കുങ്കിയാനകളും; വനംവകുപ്പിന്റെ പുതിയ നീക്കം",
@@ -66,7 +66,7 @@
   "88% ബിസിനസ്സുകളും കൈക്കൂലി നൽകുന്നു; ഞെട്ടിക്കുന്ന റിപ്പോർട്ട്",
   "നിക്ക് കിരയോസ് വിവാദം: യൂജീനി ബുഷാർഡ് രംഗത്ത്"
  ],
- "context": "ഗൾഫുകാർ ഉൾപ്പെടെയുള്ളവരുടെ വിവരങ്ങൾ കൈമാറിയ സംഭവം; തിരുത്താൻ ഡിസംബർ 31 വരെ സമയം",
+ "context": "",
  "handled": [
   141182112,
   141182112,
@@ -82,135 +82,133 @@
   141182253
  ],
  "hook": {
-  "type": "number",
-  "verbal": "പതിനഞ്ച് ലക്ഷം പേരുടെ വിദേശ വിവരങ്ങൾ ഇപ്പോൾ ഇൻകം ടാക്സ് വകുപ്പിന്റെ കൈവശമുണ്ട്.",
-  "text": "15 ലക്ഷം പേരുടെ വിവരങ്ങൾ കൈമാറി!"
+  "type": "result",
+  "verbal": "ഒരു രൂപ പോലും തിരികെ കിട്ടില്ല; ട്രെയിൻ ടിക്കറ്റ് റദ്ദാക്കുന്നതിൽ റെയിൽവേ കൊണ്ടുവന്ന പുതിയ മാറ്റങ്ങൾ ഇവയാണ്.",
+  "text": "ഒരു രൂപയും കിട്ടില്ല!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "വിദേശ ആസ്തികൾ മറച്ചുവെച്ചാൽ ഇനി രക്ഷയില്ല, വലിയ അപകടം വരുന്നു!"
+   "text": "എട്ട് മണിക്കൂറിന് മുൻപ് ടിക്കറ്റ് ക്യാൻസൽ ചെയ്തില്ലെങ്കിൽ പൈസ കിട്ടില്ല!"
   },
   {
    "type": "number",
-   "text": "പതിനഞ്ച് ലക്ഷം പേരുടെ വിദേശ വിവരങ്ങൾ ഇൻകം ടാക്സ് വകുപ്പിന്റെ കൈവശമുണ്ട്!"
+   "text": "എട്ട് മണിക്കൂർ; ട്രെയിൻ ടിക്കറ്റ് റീഫണ്ട് കിട്ടാനുള്ള അവസാന സമയം!"
   },
   {
    "type": "result",
-   "text": "വിദേശ ബാങ്ക് ബാലൻസ് മറച്ചുവെച്ചാൽ ഏഴ് വർഷം വരെ ജയിൽ ശിക്ഷ!"
+   "text": "ഒരു രൂപ പോലും തിരികെ കിട്ടില്ല; പുതിയ റെയിൽവേ നിയമം ശ്രദ്ധിക്കുക!"
   },
   {
    "type": "question",
-   "text": "ഗൾഫിലുള്ളവർക്കും വിദേശത്ത് പഠിച്ചവർക്കും ഇൻകം ടാക്സ് നോട്ടീസ് വരുമോ?"
+   "text": "ട്രെയിൻ ടിക്കറ്റ് ക്യാൻസൽ ചെയ്താൽ ഇനി എത്ര രൂപ തിരികെ കിട്ടും?"
   },
   {
    "type": "secret",
-   "text": "നിങ്ങളുടെ വിദേശ ബാങ്ക് വിവരങ്ങൾ ഇന്ത്യക്ക് അറിയാം, തിരുത്താൻ സമയം കുറവാണ്!"
+   "text": "പലരും അറിയാതെ പോകുന്ന റെയിൽവേയുടെ പുതിയ റീഫണ്ട് നിയമങ്ങൾ ഇവയാണ്!"
   }
  ],
  "style": "slides",
  "cover_style_idx": 0,
  "scenes": [
   {
-   "narration": "പതിനഞ്ച് ലക്ഷം പേരുടെ വിദേശ വിവരങ്ങൾ ഇപ്പോൾ ഇൻകം ടാക്സ് വകുപ്പിന്റെ കൈവശമുണ്ട്. ഗൾഫുകാർ ഉൾപ്പെടെയുള്ളവർക്ക് ഇത് വലിയൊരു മുന്നറിയിപ്പാണ്.",
-   "keywords": "Income Tax India",
-   "image_prompt": "A dramatic close-up of an official Income Tax Department of India seal on a document with a digital background of data flowing",
-   "wiki_title": "Income Tax Department",
+   "narration": "ഒരു രൂപ പോലും തിരികെ കിട്ടില്ല; ട്രെയിൻ ടിക്കറ്റ് റദ്ദാക്കുന്നതിൽ റെയിൽവേ കൊണ്ടുവന്ന പുതിയ മാറ്റങ്ങൾ ഇവയാണ്. യാത്ര തുടങ്ങാൻ എട്ട് മണിക്കൂറിൽ കുറവ് സമയമേ ഉള്ളൂ എങ്കിൽ ഇനി റീഫണ്ട് ലഭിക്കില്ല.",
+   "keywords": "train ticket cancellation",
+   "image_prompt": "A close-up of a smartphone screen showing a train ticket cancellation page with a red 'No Refund' alert, cinematic lighting",
+   "wiki_title": "Indian Railways",
    "search_queries": [
-    "Income Tax Department India office",
-    "Indian government tax documents"
+    "IRCTC mobile app ticket",
+    "Indian Railways train ticket"
    ],
-   "title": "മുന്നറിയിപ്പ്",
+   "title": "പുതിയ നിയമം",
    "points": [
-    "15 ലക്ഷം പേരുടെ വിവരങ്ങൾ",
-    "ഇൻകം ടാക്സ് വകുപ്പിന് ലഭിച്ചു"
+    "റീഫണ്ട് ലഭിക്കില്ല",
+    "8 മണിക്കൂർ പരിധി"
    ]
   },
   {
-   "narration": "ഗൾഫിൽ ജോലി ചെയ്യുന്നവർ, തിരിച്ചുവന്ന പ്രവാസികൾ, വിദേശത്ത് പഠനം പൂർത്തിയാക്കിയവർ എന്നിവരടങ്ങുന്ന വലിയൊരു വിഭാഗമാണ് ഇതിൽ ഉൾപ്പെടുന്നത്.",
-   "keywords": "NRI Gulf",
-   "image_prompt": "A montage of a professional man in a Gulf city skyline and a student with a graduation cap in a foreign university",
-   "wiki_title": "Nonresident Indian",
+   "narration": "യാത്രയ്ക്ക് എഴുപത്തിരണ്ട് മണിക്കൂറിന് മുൻപ് റദ്ദാക്കിയാൽ പരമാവധി തുക ലഭിക്കും. എഴുപത്തിരണ്ടിനും ഇരുപത്തിനാല് മണിക്കൂറിനും ഇടയിലാണെങ്കിൽ ഇരുപത്തിയഞ്ച് ശതമാനവും, ഇരുപത്തിനാല് മുതൽ എട്ട് മണിക്കൂർ വരെയാണെങ്കിൽ അൻപത് ശതമാനവും കുറയ്ക്കും.",
+   "keywords": "refund slabs",
+   "image_prompt": "A digital infographic showing a timeline from 72 hours to 8 hours with percentage deductions, professional design",
+   "wiki_title": "Indian Railways",
    "search_queries": [
-    "Dubai skyline professional",
-    "International student graduation"
+    "railway refund chart",
+    "digital clock counting down"
    ],
-   "title": "ആരൊക്കെയാണ്?",
+   "title": "റീഫണ്ട് സ്ലാബുകൾ",
    "points": [
-    "ഗൾഫ് പ്രവാസികൾ",
-    "വിദേശ വിദ്യാർത്ഥികൾ",
-    "തിരിച്ചുവന്നവർ"
+    "72 മണിക്കൂർ: മാക്സിമം റീഫണ്ട്",
+    "24-8 മണിക്കൂർ: 50% കുറയ്ക്കും"
    ]
   },
   {
-   "narration": "വിദേശത്തെ ബാങ്ക് നിക്ഷേപങ്ങൾ, ഓഹരികൾ, വസ്തുവകകൾ എന്നിവ കൃത്യമായി വെളിപ്പെടുത്താത്തവർ ഉടൻ വിവരങ്ങൾ തിരുത്തണം.",
-   "keywords": "Foreign Assets",
-   "image_prompt": "3D icons of a gold coin, a bank building, and a house key floating over a digital map",
-   "wiki_title": "",
+   "narration": "ക്ലാസ്സുകൾക്ക് അനുസരിച്ച് നിശ്ചിത തുകാകും ഈടാക്കുക. എസി ഫസ്റ്റ് ക്ലാസ്സിൽ ഇരുനൂറ്റി നാല് രൂപയും, എസി രണ്ടാം ക്ലാസ്സിൽ ഇരുനൂറ് രൂപയും, സ്ലീപ്പർ ക്ലാസ്സിൽ നൂറ്റി ഇരുപത് രൂപയുമാണ് മിനിമം ചാർജ്.",
+   "keywords": "cancellation charges",
+   "image_prompt": "Different classes of Indian train coaches like AC First Class and Sleeper Class in a split screen",
+   "wiki_title": "Indian Railways",
    "search_queries": [
-    "foreign bank account concept",
-    "international real estate icons"
+    "Indian Railways AC First Class coach",
+    "Indian Railways Sleeper coach"
    ],
-   "title": "എന്ത് തിരുത്തണം?",
+   "title": "മിനിമം ചാർജ്",
    "points": [
-    "ബാങ്ക് നിക്ഷേപങ്ങൾ",
-    "വിദേശ ഓഹരികൾ",
-    "വസ്തുവകകൾ"
+    "AC 1st: 240 രൂപ",
+    "Sleeper: 120 രൂപ"
    ]
   },
   {
-   "narration": "അന്താരാഷ്ട്ര കരാറുകൾ വഴി രാജ്യങ്ങൾ തമ്മിൽ വിവരങ്ങൾ കൈമാറുന്ന ഓട്ടോമാറ്റിക് എക്സ്ചേഞ്ച് ഓഫ് ഇൻഫർമേഷൻ സംവിധാനത്തിലൂടെയാണ് ഈ വിവരങ്ങൾ ലഭിച്ചത്.",
-   "keywords": "Data Exchange",
-   "image_prompt": "A futuristic digital visualization of data packets moving across a globe from Gulf countries to India",
-   "wiki_title": "Common Reporting Standard",
+   "narration": "മറ്റു പ്രധാന മാറ്റങ്ങൾ എന്തൊക്കെയാണെന്നോ? ബോർഡിംഗ് പോയിന്റ് മാറ്റാൻ ഇനി യാത്രയ്ക്ക് മുപ്പത് മിനിറ്റ് മുൻപ് വരെ സമയമുണ്ട്. കൂടാതെ പിആർഎസ് കൗണ്ടർ ടിക്കറ്റുകൾ ഏത് സ്റ്റേഷനിലും റദ്ദാക്കാം.",
+   "keywords": "boarding point change",
+   "image_prompt": "A passenger talking to a railway counter clerk at a busy Indian railway station",
+   "wiki_title": "Indian Railways",
    "search_queries": [
-    "global data transfer visualization",
-    "digital world map connection"
+    "Indian Railway PRS counter",
+    "Railway station boarding point"
    ],
-   "title": "എങ്ങനെ ലഭിച്ചു?",
+   "title": "മറ്റു മാറ്റങ്ങൾ",
    "points": [
-    "രാജ്യങ്ങൾ തമ്മിൽ വിവര കൈമാറ്റം",
-    "AEOI സംവിധാനം"
+    "ബോർഡിംഗ് മാറ്റം: 30 മിനിറ്റ് മുൻപ്",
+    "ഏത് സ്റ്റേഷനിലും ക്യാൻസൽ ചെയ്യാം"
    ]
   },
   {
-   "narration": "ഇത് മറച്ചുവെച്ചാൽ ബ്ലാക്ക് മണി ആക്ട് പ്രകാരം ഏഴ് വർഷം വരെ ജയിൽ ശിക്ഷയും നികുതിയുടെ നൂറ്റി ഇരുപത് ശതമാനം വരെ പിഴയും ലഭിക്കാം.",
-   "keywords": "Legal Penalty",
-   "image_prompt": "A judge's gavel hitting a wooden block next to a stack of currency and a legal law book",
-   "wiki_title": "Black Money (Undisclosed Foreign Income and Assets) and Imposition of Tax Act, 2015",
+   "narration": "തത്കാൽ ടിക്കറ്റുകൾക്ക് ആധാർ വെരിഫിക്കേഷൻ നിർബന്ധമാക്കി. ട്രെയിൻ മൂന്ന് മണിക്കൂറിൽ കൂടുതൽ വൈകിയാൽ ടിഡിആർ ഫയൽ ചെയ്ത് പണം തിരികെ ലഭിക്കും.",
+   "keywords": "Tatkal Aadhaar TDR",
+   "image_prompt": "An Aadhaar card placed next to a train ticket on a table, soft focus background",
+   "wiki_title": "Aadhaar",
    "search_queries": [
-    "judge gavel law",
-    "prison bars silhouette"
+    "Aadhaar card India",
+    "IRCTC TDR filing"
    ],
-   "title": "ശിക്ഷകൾ",
+   "title": "ശ്രദ്ധിക്കുക",
    "points": [
-    "7 വർഷം വരെ ജയിൽ",
-    "120% വരെ പിഴ"
+    "തത്കാൽ: ആധാർ നിർബന്ധം",
+    "3 മണിക്കൂർ വൈകിയാൽ TDR"
    ]
   },
   {
-   "narration": "ഈ വിവരങ്ങൾ തിരുത്താൻ ഡിസംബർ മുപ്പത്തിയൊന്ന് രണ്ടായിരത്തി ഇരുപത്തിയാറ് വരെയാണ് സമയം. ഇതിനകം എഴുനൂറ്റിയമ്പതിലധികം പേർക്ക് നോട്ടീസ് ലഭിച്ചു കഴിഞ്ഞു.",
-   "keywords": "Deadline",
-   "image_prompt": "A calendar page showing December 31 with a red circle around the date and a clock ticking nearby",
-   "wiki_title": "",
+   "narration": "അറിയാതെ പോയാൽ വലിയ തുക നഷ്ടമാകുന്ന നിയമങ്ങളാണ് ഇവ. അതിനാൽ ടിക്കറ്റ് റദ്ദാക്കണമെങ്കിൽ എട്ട് മണിക്കൂർ മുൻപേ അത് ചെയ്യുക.",
+   "keywords": "passenger alert",
+   "image_prompt": "A worried passenger looking at their phone at a railway platform, cinematic depth of field",
+   "wiki_title": "Indian Railways",
    "search_queries": [
-    "December 31 calendar",
-    "deadline clock"
+    "Indian railway passenger",
+    "railway platform India"
    ],
-   "title": "അവസാന തീയതി",
+   "title": "ഇനി എന്ത്?",
    "points": [
-    "ഡിസംബർ 31, 2026",
-    "750+ പേർക്ക് നോട്ടീസ് ലഭിച്ചു"
+    "8 മണിക്കൂർ മുൻപേ ചെയ്യുക",
+    "പണം നഷ്ടപ്പെടാതിരിക്കാം"
    ]
   },
   {
-   "narration": "ദിവസവും ഇതുപോലെ സങ്കീർണ്ണമായ വാർത്തകൾ അറുപത് സെക്കൻഡിൽ ലളിതമായി മനസ്സിലാക്കാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.",
-   "keywords": "Follow Kuttettan",
-   "image_prompt": "A friendly animated character pointing towards a follow button on a smartphone screen",
+   "narration": "ദിവസവും ഇതുപോലെ പ്രധാന വാർത്തകൾ അറുപത് സെക്കൻഡിൽ വിശദീകരിച്ച് കിട്ടാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.",
+   "keywords": "follow CTA",
+   "image_prompt": "A friendly animated character representing 'Kuttettan' pointing towards a follow button",
    "wiki_title": "",
    "search_queries": [
     "follow button animation",
-    "smartphone social media"
+    "social media growth icon"
    ],
    "title": "കുട്ടേട്ടൻ",
    "points": [
@@ -219,13 +217,13 @@
    ]
   }
  ],
- "caption": "15 ലക്ഷം പേരുടെ വിവരങ്ങൾ കൈമാറി! 🚨\n\nഗൾഫ് പ്രവാസികൾ ഉൾപ്പെടെ ഏകദേശം പതിനഞ്ച് ലക്ഷം പേരുടെ വിദേശ ആസ്തികളും വരുമാന വിവരങ്ങളും ഇന്ത്യൻ ഇൻകം ടാക്സ് വകുപ്പിന്റെ കൈവശം എത്തിയിരിക്കുകയാണ്. വിദേശത്തെ ബാങ്ക് നിക്ഷേപങ്ങൾ, ഓഹരികൾ, വസ്തുവകകൾ എന്നിവ കൃത്യമായി വെളിപ്പെടുത്താത്തവർക്ക് ഇത് വലിയൊരു തിരിച്ചടിയാകും. വിവരങ്ങൾ തിരുത്താൻ ഡിസംബർ 31, 2026 വരെയാണ് സമയം നൽകിയിരിക്കുന്നത്.\n\nഅന്താരാഷ്ട്ര കരാറുകളുടെ ഭാഗമായ 'ഓട്ടോമാറ്റിക് എക്സ്ചേഞ്ച് ഓഫ് ഇൻഫർമേഷൻ' (AEOI) സംവിധാനത്തിലൂടെയാണ് വിവിധ രാജ്യങ്ങൾ ഇന്ത്യയുമായി ഈ വിവരങ്ങൾ പങ്കുവെച്ചത്. ഇതിലൂടെ നികുതി വെട്ടിപ്പ് തടയുക എന്നതാണ് സർക്കാരിന്റെ ലക്ഷ്യം. ഗൾഫിൽ ജോലി ചെയ്യുന്നവർ, പഠനം പൂർത്തിയാക്കി തിരിച്ചുവന്നവർ, വിദേശത്ത് നിക്ഷേപങ്ങളുള്ളവർ എന്നിവരെല്ലാം ഈ പട്ടികയിൽ ഉൾപ്പെട്ടേക്കാം.\n\nവിവരങ്ങൾ മറച്ചുവെച്ചാൽ ബ്ലാക്ക് മണി ആക്ട് 2015 പ്രകാരം കനത്ത ശിക്ഷകളാണ് കാത്തിരിക്കുന്നത്. ആറുമാസം മുതൽ ഏഴുവർഷം വരെ ജയിൽ ശിക്ഷ ലഭിക്കാം. കൂടാതെ, നികുതിയുടെ 120 ശതമാനം വരെ പിഴയും, വെളിപ്പെടുത്താത്ത വിദേശ ബാങ്ക് അക്കൗണ്ടുകൾക്ക് വർഷം 10 ലക്ഷം രൂപ വരെ പിഴയും ഈടാക്കും. ഈ സാമ്പത്തിക വർഷം ഇതിനകം എഴുനൂറ്റിയമ്പതിലധികം പേർക്ക് നോട്ടീസ് അയച്ചു കഴിഞ്ഞു.\n\nവിദേശ രാജ്യങ്ങളിലെ ബാങ്ക് അക്കൗണ്ടുകളും നിക്ഷേപങ്ങളും ഇപ്പോൾ ഇത്ര വേഗത്തിൽ ഇന്ത്യയിലെ ടാക്സ് വകുപ്പിന് അറിയാം എന്നത് പലരെയും ഞെട്ടിക്കുന്ന കാര്യമാണ്. വിവരങ്ങൾ തിരുത്താൻ നൽകിയിരിക്കുന്ന സമയപരിധിക്കുള്ളിൽ നടപടികൾ പൂർത്തിയാക്കി നിയമനടപടികളിൽ നിന്ന് രക്ഷപ്പെടാൻ പ്രവാസികൾ ശ്രദ്ധിക്കണം.\n\nരാജ്യങ്ങൾ തമ്മിൽ ഇത്രത്തോളം കൃത്യമായി വിവരങ്ങൾ കൈമാറുന്ന ഈ കാലത്ത്, അറിയാതെ പോലും തെറ്റുകൾ സംഭവിക്കുന്നത് വലിയ നിയമക്കുരുക്കുകളിലേക്ക് നയിക്കില്ലേ? നിങ്ങളുടെ അഭിപ്രായങ്ങൾ പങ്കുവെക്കൂ.\n\n📲 ദിവസവും ഇതുപോലെ സങ്കീർണ്ണമായ വാർത്തകൾ അറുപത് സെക്കൻഡിൽ ലളിതമായി മനസ്സിലാക്കാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.\n\n#IncomeTax #NRI #GulfMalayali #BlackMoneyAct #KeralaNews #TaxAlert #Kuttettan #FinancialAwareness\n\nഉറവിടം: Manorama Online",
+ "caption": "ഒരു രൂപ പോലും തിരികെ കിട്ടില്ല! 🚂\n\nട്രെയിൻ ടിക്കറ്റ് റദ്ദാക്കുന്ന രീതിയിൽ ഇന്ത്യൻ റെയിൽവേ വലിയ മാറ്റങ്ങൾ വരുത്തിയിരിക്കുകയാണ്. രണ്ടായിരത്തി ഇരുപത്തി ആറ് ഏപ്രിലിൽ മുതൽ നടപ്പിലാക്കിയ പുതിയ നിയമങ്ങൾ യാത്രക്കാർ അറിഞ്ഞിരിക്കണം. ഇനി confirmed ടിക്കറ്റുകൾ റദ്ദാക്കുമ്പോൾ സമയപരിധി വളരെ കർശനമാണ്.\n\nയാത്രയ്ക്ക് എട്ട് മണിക്കൂറിൽ കുറവ് സമയമേ ഉള്ളൂ എങ്കിൽ ടിക്കറ്റ് റദ്ദാക്കിയാലും ഒരു രൂപ പോലും റീഫണ്ടായി ലഭിക്കില്ല. എഴുപത്തിരണ്ട് മണിക്കൂറിന് മുൻപ് റദ്ദാക്കിയാൽ പരമാവധി തുക ലഭിക്കും. എഴുപത്തിരണ്ടിനും ഇരുപത്തിനാല് മണിക്കൂറിനും ഇടയിലാണെങ്കിൽ ഇരുപത്തിയഞ്ച് ശതമാനവും, ഇരുപത്തിനാല് മുതൽ എട്ട് മണിക്കൂർ വരെയാണെങ്കിൽ അൻപത് ശതമാനവും തുക കുറയ്ക്കും.\n\nടിക്കറ്റ് ക്ലാസ്സുകൾക്ക് അനുസരിച്ച് മിനിമം ക്യാൻസൽ ചാർജുകളും നിശ്ചയിച്ചിട്ടുണ്ട്. എസി ഫസ്റ്റ് ക്ലാസ്സിൽ ഇരുനൂറ്റി നാല് രൂപയും, എസി രണ്ടാം ക്ലാസ്സിൽ ഇരുനൂറ് രൂപയും, സ്ലീപ്പർ ക്ലാസ്സിൽ നൂറ്റി ഇരുപത് രൂപയുമാണ് ഈടാക്കുക. കൂടാതെ, തത്കാൽ ടിക്കറ്റുകൾക്ക് ആധാർ വെരിഫിക്കേഷൻ നിർബന്ധമാക്കിയിട്ടുണ്ട്. ട്രെയിൻ മൂന്ന് മണിക്കൂറിൽ കൂടുതൽ വൈകിയാൽ ടിഡിആർ ഫയൽ ചെയ്ത് പണം തിരികെ ലഭിക്കും.\n\nടിക്കറ്റ് ബുക്കിംഗിലെ ദുരുപയോഗം കുറയ്ക്കാനും സീറ്റുകൾ വെറുതെ ഒഴുകിപ്പോകാതിരിക്കാനുമാണ് റെയിൽവേ ഈ കർശന നടപടി സ്വീകരിച്ചിരിക്കുന്നത്. ബോർഡിംഗ് പോയിന്റ് മാറ്റാൻ യാത്രയ്ക്ക് മുപ്പത് മിനിറ്റ് മുൻപ് വരെ സമയമുണ്ടെന്നതും പിആർഎസ് കൗണ്ടർ ടിക്കറ്റുകൾ ഏത് സ്റ്റേഷനിലും റദ്ദാക്കാം എന്നതും യാത്രക്കാർക്ക് ഗുണകരമാകുന്ന മാറ്റങ്ങളാണ്.\n\nപുതിയ നിയമങ്ങൾ കാരണം പല യാത്രക്കാർക്കും, പ്രത്യേകിച്ച് എസി യാത്രക്കാർക്കും വലിയ തുക നഷ്ടമായതായി റിപ്പോർട്ടുകളുണ്ട്. എട്ട് മണിക്കൂർ എന്ന പരിധി പലരും ശ്രദ്ധിക്കാതെ പോകുന്നതാണ് ഇതിന് കാരണം.\n\nടിക്കറ്റ് ക്യാൻസൽ ചെയ്ത് പണം നഷ്ടപ്പെട്ട അനുഭവം നിങ്ങൾക്കുണ്ടോ? റെയിൽവേയുടെ ഈ പുതിയ നിയമം ന്യായമാണോ? നിങ്ങളുടെ അഭിപ്രായങ്ങൾ താഴെ പങ്കുവെക്കൂ.\n\n📲 ദിവസവും ഇതുപോലെ പ്രധാന വാർത്തകൾ അറുപത് സെക്കൻഡിൽ വിശദീകരിച്ച് കിട്ടാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.\n\n#IndianRailways #IRCTC #TrainTicket #RefundRules #RailwayNews #TravelTips #KeralaNews #Kuttettan\n\nഉറവിടം: Mathrubhumi, The Times of India, IRCTC Official Guidelines, Manorama News",
  "cover": {
-  "tag": "അലേർട്ട്",
-  "top": "വിദേശ വിവരങ്ങൾ",
-  "big": "കൈമാറി!",
-  "highlight": "15 ലക്ഷം പേർ",
-  "teaser": "തിരുത്താൻ ഡിസംബർ 31 വരെ...",
-  "art_prompt": "A cinematic close-up of a digital world map with glowing data lines connecting Gulf countries to India, gold coins and legal documents in the background, dramatic lighting, 8k, no text"
+  "tag": "ബ്രേക്കിംഗ്",
+  "top": "റെയിൽവേ പുതിയ നിയമം",
+  "big": "റീഫണ്ട് മാറ്റം",
+  "highlight": "ഒരു രൂപയും കിട്ടില്ല!",
+  "teaser": "എട്ട് മണിക്കൂർ ശ്രദ്ധിക്കുക...",
+  "art_prompt": "Cinematic close-up of a train ticket being torn or a digital screen showing a refund failure, dramatic lighting, railway station atmosphere, no text"
  }
 }
