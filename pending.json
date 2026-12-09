@@ -1,8 +1,8 @@
 {
- "status": "posted",
- "created": 1796823064.5576422,
- "offset": 141182305,
- "topic": "Air India-യുടെ ആദ്യ എയർബസ് A350-1000 ഡൽഹിയിലെത്തി",
+ "status": "planning",
+ "created": 1796824598.1349525,
+ "offset": 141182306,
+ "topic": "ശബരിമലയിൽ മുറി ബുക്കിംഗ് ദുരുപയോഗം: നടപടിയുമായി ഹൈക്കോടതി.",
  "suggested_at": 1796821261.4663222,
  "seen_topics": [
   "ഇന്ത്യൻ വനിതാ ക്രിക്കറ്റ് ടീമിന് നേപ്പാലിനെതിരെ വിജയം",
@@ -117,106 +117,5 @@
  ],
  "style": "slides",
  "cover_style_idx": 2,
- "scenes": [
-  {
-   "narration": "നാലുനൂറ്റി എഴുപത് വിമാനങ്ങളുടെ ഓർഡറിൽ ആദ്യ എയർബസ് ഡൽഹിയിലെത്തി! എയർ ഇന്ത്യയുടെ ചരിത്രത്തിലെ വലിയ വഴിത്തിരിവാണിത്.",
-   "keywords": "Air India Airbus A350-1000 Delhi airport",
-   "image_prompt": "An Airbus A350-1000 aircraft painted in Air India livery landing at Delhi airport, cinematic lighting, 4k",
-   "wiki_title": "Air India",
-   "search_queries": [
-    "Air India Airbus A350 Delhi airport",
-    "Air India fleet modernization"
-   ],
-   "title": "പ്രധാന വാർത്ത",
-   "points": [
-    "ആദ്യ എയർബസ് ഡൽഹിയിൽ",
-    "ചരിത്രപരമായ തുടക്കം"
-   ]
-  },
-  {
-   "narration": "ഇന്ദിരാഗാന്ധി അന്താരാഷ്ട്ര വിമാനത്താവളത്തിലാണ് വിമാനം എത്തിച്ചേർന്നത്. എയർബസ് എ മുന്നൂറ്റി അമ്പത് ഡാഷ് ആയിരം മോഡലാണ് ഇപ്പോൾ എത്തിയിരിക്കുന്നത്.",
-   "keywords": "Delhi airport landing aviation",
-   "image_prompt": "Wide body passenger aircraft on the tarmac at Indira Gandhi International Airport Delhi, realistic photo",
-   "wiki_title": "Indira Gandhi International Airport",
-   "search_queries": [
-    "Delhi airport tarmac aircraft",
-    "Air India wide body plane"
-   ],
-   "title": "എത്തിച്ചേർന്ന സ്ഥലം",
-   "points": [
-    "ഡൽഹി വിമാനത്താവളം",
-    "ഏറ്റവും പുതിയ മോഡൽ"
-   ]
-  },
-  {
-   "narration": "ടാറ്റ ഗ്രൂപ്പ് ഏറ്റെടുക്കലിന് ശേഷം പ്രഖ്യാപിച്ച മെഗാ ഓർഡറിന്റെ ഭാഗമാണിത്. പഴയ ബോയിംഗ് വിമാനങ്ങൾക്ക് പകരമായാണ് ഈ ആധുനിക വിമാനങ്ങൾ എത്തുന്നത്.",
-   "keywords": "Tata Group aircraft order modernization",
-   "image_prompt": "Modern commercial airplane interior and exterior design, airline modernization concept",
-   "wiki_title": "Tata Group",
-   "search_queries": [
-    "Tata Group Air India acquisition",
-    "Air India 470 aircraft order"
-   ],
-   "title": "പശ്ചാത്തലം",
-   "points": [
-    "ടാറ്റ ഗ്രൂപ്പ് ഓർഡർ",
-    "പഴയ വിമാനങ്ങൾക്ക് മാറ്റം"
-   ]
-  },
-  {
-   "narration": "അമേരിക്കയിലേക്കും യൂറോപ്പിലേക്കുമുള്ള ദീർഘദൂര സർവീസുകൾ ലക്ഷ്യമിട്ടാണ് ഈ നീക്കം. റോൾസ് റോയ്സ് എഞ്ചിനുകൾ ഉപയോഗിക്കുന്നതിനാൽ ഇതിന് ഇന്ധനക്ഷമത വളരെ കൂടുതലാണ്.",
-   "keywords": "long haul flight fuel efficiency engine",
-   "image_prompt": "Jet engine of a modern wide body passenger aircraft close up, engineering marvel",
-   "wiki_title": "Rolls-Royce Trent XWB",
-   "search_queries": [
-    "Rolls Royce Trent XWB engine A350",
-    "Air India long haul routes"
-   ],
-   "title": "പ്രത്യേകതകൾ",
-   "points": [
-    "കൂടുതൽ ഇന്ധനക്ഷമത",
-    "ദീർഘദൂര യാത്രകൾ"
-   ]
-  },
-  {
-   "narration": "യാത്രക്കാർക്കായി തികച്ചും പുതിയ കാബിൻ അനുഭവവും ആധുനിക വിനോദ സംവിധാനങ്ങളും ഇതിലുണ്ട്. ഇത് ഗൾഫ് മലയാളികൾക്കും അമേരിക്കൻ യാത്രികർക്കും വലിയ സൗകര്യമാകും.",
-   "keywords": "passenger cabin luxury flight comfort",
-   "image_prompt": "Luxury business class cabin interior of a modern commercial airplane, comfortable seating",
-   "wiki_title": "Wide-body aircraft",
-   "search_queries": [
-    "Air India A350 cabin interior",
-    "modern airline passenger experience"
-   ],
-   "title": "യാത്രക്കാർക്ക്",
-   "points": [
-    "പുതിയ കാബിൻ അനുഭവം",
-    "മികച്ച സൗകര്യങ്ങൾ"
-   ]
-  },
-  {
-   "narration": "ലോകോത്തര നിലവാരത്തിലേക്ക് എയർ ഇന്ത്യ മാറുന്നത് കാണാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ. ദിവസവും ഇതുപോലെ അറുപത് സെക്കൻഡിൽ പ്രധാന വാർത്തകൾ അറിയൂ.",
-   "keywords": "social media follow us news update",
-   "image_prompt": "Smartphone showing news updates and social media following concept, vibrant background",
-   "wiki_title": "",
-   "search_queries": [
-    "social media follow button concept",
-    "news channel branding"
-   ],
-   "title": "തുടർന്ന് അറിയാൻ",
-   "points": [
-    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
-    "പ്രധാന വാർത്തകൾ ദിവസവും"
-   ]
-  }
- ],
- "caption": "✈️ എയർ ഇന്ത്യയുടെ ആദ്യ എയർബസ് ഡൽഹിയിൽ!\n\nഎയർ ഇന്ത്യയുടെ ഫ്ലീറ്റ് നവീകരണ പദ്ധതിയിൽ നിർണായകമായ ഒരു നാഴികക്കല്ല് പിന്നിട്ടിരിക്കുന്നു. എയർ ഇന്ത്യയുടെ ആദ്യ എയർബസ് എ മുന്നൂറ്റി അമ്പത് ഡാഷ് ആയിരം ഡൽഹിയിലെത്തിയിരിക്കുകയാണ്. ഇന്ദിരാഗാന്ധി അന്താരാഷ്ട്ര വിമാനത്താവളത്തിലാണ് ഈ അത്യാധുനിക വൈഡ് ബോഡി വിമാനം എത്തിച്ചേർന്നത്. ഈ ഡെലിവറി എയർ ഇന്ത്യയുടെ ദീർഘദൂര യാത്രാ ശേഷി വർധിപ്പിക്കുന്നതിൽ വലിയ പങ്കുവഹിക്കും.\n\nടാറ്റ ഗ്രൂപ്പ് എയർ ഇന്ത്യയെ ഏറ്റെടുത്തതിന് ശേഷം പ്രഖ്യാപിച്ച ചരിത്രപരമായ നാലുനൂറ്റി എഴുപത് വിമാനങ്ങളുടെ മെഗാ ഓർഡറിന്റെ ഭാഗമായാണ് ഈ വിമാനം എത്തിയിരിക്കുന്നത്. പഴയ തലമുറയിലുള്ള ബോയിംഗ് വിമാനങ്ങൾക്ക് പകരമായി കൂടുതൽ ഇന്ധനക്ഷമതയുള്ളതും ആധുനികവുമായ വിമാനങ്ങൾ നിരത്തിലിറക്കുക എന്നതാണ് ഇതിന്റെ പ്രധാന ലക്ഷ്യം. മിഡിൽ ഈസ്റ്റ് എയർലൈൻസുകളുമായും മറ്റ് ആഗോള ഭീമന്മാരുമായും മത്സരിക്കാൻ ഈ വിമാനങ്ങൾ എയർ ഇന്ത്യയെ സഹായിക്കും.\n\nഎയർബസ് എ മുന്നൂറ്റി അമ്പത് ഡാഷ് ആയിരം വിമാനത്തിന് റോൾസ് റോയ്സ് എഞ്ചിനുകളാണ് കരുത്ത് പകരുന്നത്. ഇതിന്റെ ഭാരം കുറഞ്ഞ കോമ്പോസിറ്റ് മെറ്റീരിയൽ നിർമ്മാണം ഇന്ധനക്ഷമത വർദ്ധിപ്പിക്കുന്നുവെന്ന് വ്യോമയാന വിദഗ്ധർ ചൂണ്ടിക്കാണിക്കുന്നു. അമേരിക്ക, യൂറോപ്പ്, ആസ്ട്രേലിയ തുടങ്ങിയ ദീർഘദൂര റൂട്ടുകളിൽ നോൺ സ്റ്റോപ്പ് സർവീസുകൾ നടത്താൻ ഈ വിമാനങ്ങൾക്ക് സാധിക്കും.\n\nയാത്രക്കാർക്കായി തികച്ചും പുതിയ കാബിൻ ഇന്റീരിയറുകൾ, മികച്ച സീറ്റിംഗ്, ആധുനിക ഇൻ ഫ്ലൈറ്റ് എന്റർടൈൻമെന്റ് സംവിധാനങ്ങൾ എന്നിവ ഈ വിമാനത്തിൽ സജ്ജീകരിച്ചിട്ടുണ്ട്. ഗൾഫ് നാടുകളിൽ നിന്നും അമേരിക്കയിലേക്കും മറ്റും യാത്ര ചെയ്യുന്ന മലയാളികൾക്കും ഈ മാറ്റം വലിയ തോതിൽ പ്രയോജനപ്പെടും. പൈലറ്റുമാരുടെയും ക്രൂ അംഗങ്ങളുടെയും പരിശീലനത്തിന് ശേഷം ഈ വിമാനങ്ങൾ ഉടൻ തന്നെ സർവീസ് ആരംഭിക്കും.\n\nഎയർ ഇന്ത്യയുടെ ഈ വലിയ മാറ്റം ഗൾഫ് യാത്രക്കാരുടെ യാത്രാ അനുഭവത്തെ എങ്ങനെ സ്വാധീനിക്കുമെന്ന് നിങ്ങൾ കരുതുന്നു?\n\n📲 ഇതുപോലുള്ള വാർത്തകൾ ദിവസവും 60 സെക്കൻഡിൽ അറിയാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.\n\n#AirIndia #AirbusA350 #TataGroup #DelhiAirport #AviationNews #MalayalamNews #Kuttettan\n\nഉറവിടം: Air India Official Press Releases, Airbus Newsroom, The Economic Times Aviation Section, Business Standard",
- "cover": {
-  "tag": "ബ്രേക്കിംഗ്",
-  "top": "എയർ ഇന്ത്യ",
-  "big": "ആദ്യ എയർബസ്",
-  "highlight": "ഡൽഹിയിലെത്തി!",
-  "teaser": "ടാറ്റ ഗ്രൂപ്പിന്റെ വൻകിട മാറ്റം...",
-  "art_prompt": "Cinematic wide shot of a modern commercial airliner landing at a major airport during sunrise, dramatic lighting, no text, photorealistic"
- },
  "text_mode": "none"
 }
