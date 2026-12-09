@@ -1,7 +1,7 @@
 {
- "status": "posted",
+ "status": "waiting_media",
  "created": 1796836898.3071878,
- "offset": 141182322,
+ "offset": 141182320,
  "topic": "ശബരിമല പതിനെട്ടാംപടിയിലെ ജോലി",
  "suggested_at": 1796836416.1201172,
  "seen_topics": [
@@ -120,7 +120,7 @@
   }
  ],
  "style": "slides",
- "cover_style_idx": 1,
+ "cover_style_idx": 0,
  "scenes": [
   {
    "narration": "ശബരിമല പതിനെട്ടാംപടിയിലെ ജോലി പോലീസ് ആക്ടിന്റെ പരിധിയിൽ വരില്ലെന്ന് എഡിജിപി പി വിജയൻ വ്യക്തമാക്കി.",
