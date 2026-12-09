@@ -20,6 +20,8 @@ DEFAULT_STYLE = (os.environ.get("REEL_STYLE") or "slides").strip().lower()
 
 def style_of(state):
     return "photos" if ((state.get("style") or DEFAULT_STYLE) == "photos") else "slides"
+
+
 PICK_RE = re.compile(r"^\s*\d{1,2}\s*[:=]\s*\d(?:\+\d)*(?:[\s,;]+\d{1,2}\s*[:=]\s*\d(?:\+\d)*)*\s*$")
 SUGGEST_WORDS = ("trends", "/trends", "trending", "/trending", "news", "/news", "suggest", "/suggest")
 IGNORE = {"yes", "y", "no", "n", "hi", "hii", "hello", "hey", "ok", "okay", "thanks", "thank you", "/start", "/help"}
@@ -35,8 +37,7 @@ def tg(method, **params):
 
 
 def get_updates(offset):
-    """Reads messages from the Cloudflare Worker (instant mode) or straight from Telegram (polling mode).
-    Problems are printed in the log AND sent to you on Telegram, so nothing fails silently."""
+    """Reads messages from the Cloudflare Worker (instant mode) or straight from Telegram (polling mode)."""
     if WORKER_URL:
         r = requests.get(f"{WORKER_URL}/updates", params={"offset": offset},
                          headers={"Authorization": f"Bearer {WORKER_API_KEY}"}, timeout=30)
@@ -89,12 +90,10 @@ def main():
         save(state)
         say("⌛ 24 മണിക്കൂർ കഴിഞ്ഞു, ആ റീൽ ഒഴിവാക്കി. പുതിയ വിഷയം അയക്കാം.")
 
-    if status == "planning":          # an earlier plan run did not finish: retry
-        return out("plan")
-
     updates = get_updates(state.get("offset", 0))
     media_count, last_id = 0, None
     handled = set(state.get("handled", []))
+
     for u in updates:
         uid = u["update_id"]
         last_id = uid
@@ -107,6 +106,15 @@ def main():
         low = text.lower()
         is_media = bool(m.get("photo") or m.get("video") or m.get("voice") or m.get("audio") or
                         (m.get("document") or {}).get("mime_type", "").startswith(("image/", "video/", "audio/")))
+
+        # ---- global cancel: always resets any stuck state (including posting/planning) ----
+        if low in CANCEL_WORDS:
+            state.update(status="cancelled", offset=uid + 1)
+            for k in ("suggestions", "candidates", "image_mode", "text_mode"):
+                state.pop(k, None)
+            save(state)
+            say("🗑️ റദ്ദാക്കി. പുതിയ വിഷയം അയക്കാം, അല്ലെങ്കിൽ 'trends' അയക്കൂ.")
+            return out("none")
 
         # ---- a number picks one of the suggested trending topics ----
         suggestions = state.get("suggestions") or []
@@ -138,7 +146,7 @@ def main():
 
         # ---- command: show the latest trending topics right now ----
         if low in SUGGEST_WORDS:
-            if status == "waiting_media":       # photos are being collected: don't overwrite anything
+            if status == "waiting_media":
                 say("⏳ ഒരു റീൽ ഫോട്ടോകൾക്കായി കാത്തിരിക്കുന്നു. ഫോട്ടോ അയച്ച് 'reel' അയക്കൂ, "
                     "അല്ലെങ്കിൽ 'cancel' അയച്ച ശേഷം 'trends' അയക്കൂ.")
                 state["handled"] = (state.get("handled", []) + [uid])[-50:]
@@ -164,19 +172,11 @@ def main():
             save(state)
             return out("plan")
 
-        # ---- cancel also clears an open suggestion list ----
-        if status == "choosing" and low in CANCEL_WORDS:
-            state.update(status="cancelled", offset=uid + 1)
-            state.pop("suggestions", None)
-            save(state)
-            say("🗑️ ലിസ്റ്റ് ഒഴിവാക്കി. അടുത്ത മണിക്കൂറിൽ പുതിയ നിർദ്ദേശങ്ങൾ വരും.")
-            return out("none")
-
         # ---- reel already planned, waiting for photos ----
         if status == "waiting_media":
             if is_media:
                 media_count += 1
-            elif low in STYLE_WORDS:                     # switch this reel between image search and AI slides
+            elif low in STYLE_WORDS:
                 state["style"] = STYLE_WORDS[low]
                 state["handled"] = (state.get("handled", []) + [uid])[-50:]
                 save(state)
@@ -185,37 +185,35 @@ def main():
                         "(caption-ൽ സീൻ നമ്പർ), അല്ലെങ്കിൽ  pick . പിന്നെ  reel  അയക്കൂ.")
                 else:
                     say("🎞️ ശൈലി: SLIDES. AI പോസ്റ്ററും ടൈപ്പ് ചെയ്തുവരുന്ന പോയിന്റുകളും മാത്രം. നേരെ  reel  എന്ന് അയക്കൂ.")
-            elif low in NOTEXT_WORDS:                    # reel without slide text (pictures/videos only)
+            elif low in NOTEXT_WORDS:
                 state["text_mode"] = "none"
                 state["handled"] = (state.get("handled", []) + [uid])[-50:]
                 save(state)
                 say("🔇 ടെക്സ്റ്റ് സ്ലൈഡ് ഇല്ലാതെ റീൽ ഉണ്ടാക്കും. ഇനി 'auto' അല്ലെങ്കിൽ 'ai' അയക്കൂ.")
-            elif low in PREVIEW_WORDS:                   # show candidate pictures first
+            elif low in PREVIEW_WORDS:
                 state["handled"] = (state.get("handled", []) + [uid])[-50:]
                 save(state)
                 return out("preview")
-            elif low in AUTO_WORDS:                      # auto = scrape internet images; ai = AI images first
+            elif low in AUTO_WORDS:
                 state["image_mode"] = "ai" if low in ("ai", "/ai") else "scrape"
                 state["handled"] = (state.get("handled", []) + [uid])[-50:]
                 save(state)
                 return out("publish")
             elif low in REEL_WORDS:
-                if media_count > 0 or state.get("candidates") or style_of(state) == "slides":   # slides style needs no pictures
+                if media_count > 0 or state.get("candidates") or style_of(state) == "slides":
                     return out("publish")
                 state["offset"] = uid + 1
                 save(state)
                 say("📸 കീവേഡോ ഫോട്ടോയോ ഒന്നും കിട്ടിയില്ല. അവ അയച്ച ശേഷം 'reel' എന്ന് ടൈപ്പ് ചെയ്യൂ. "
                     "ബോട്ടിന്റെ സ്വന്തം കീവേഡ് മതിയെങ്കിൽ 'auto' അയക്കൂ.")
-            elif low in CANCEL_WORDS:
-                state.update(status="cancelled", offset=uid + 1)
-                save(state)
-                say("🗑️ റദ്ദാക്കി. പുതിയ വിഷയം അയക്കാം.")
-                return out("none")
-            elif PICK_RE.fullmatch(text or ""):          # '1:2 3:1' = choices, not keywords
+            elif PICK_RE.fullmatch(text or ""):
                 pass
             elif (text and not text.startswith("/") and low not in IGNORE
-                  and not low.rstrip(".)").isdigit()):    # a keyword message
+                  and not low.rstrip(".)").isdigit()):
                 media_count += 1
+
+    if status == "planning":          # an earlier plan run did not finish: retry
+        return out("plan")
 
     if status in IDLE and last_id is not None:   # ignore chatter, don't re-read it every time
         state["offset"] = last_id + 1
