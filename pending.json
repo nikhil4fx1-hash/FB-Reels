@@ -82,7 +82,8 @@
   141182253,
   141182262,
   141182267,
-  141182274
+  141182274,
+  141182277
  ],
  "hook": {
   "type": "result",
@@ -219,5 +220,6 @@
   "highlight": "പമ്പ കടക്കില്ല!",
   "teaser": "ബുക്ക് ചെയ്യേണ്ടത് ഇങ്ങനെയാണ്...",
   "art_prompt": "A cinematic dramatic wide-angle view of the golden roof of Sabarimala temple surrounded by deep green mountains during sunset, high quality, textless"
- }
+ },
+ "image_mode": "scrape"
 }
