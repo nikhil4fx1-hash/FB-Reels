@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1796831639.7686155,
+ "status": "waiting_media",
+ "created": 1796831940.4884305,
  "offset": 141182313,
  "topic": "മ്യൂച്വൽ ഫണ്ട്: കുടുംബാംഗങ്ങളുടെ മരണശേഷം പണം എങ്ങനെ തിരിച്ചുകിട്ടും?\n   ↳ കുടുംബാംഗങ്ങളുടെ മരണശേഷം ക്ലെയിം ചെയ്യാത്ത മ്യൂച്വൽ ഫണ്ട് തുകകൾ തിരികെ ലഭിക്കാനുള്ള സർക്കാർ പോർട്ടലിനെക്കുറിച്ച് അറിയാം",
  "suggested_at": 1796826721.4959118,
@@ -92,31 +92,132 @@
  ],
  "hook": {
   "type": "result",
-  "verbal": "കടുവയെ വെടിവെച്ചുകൊല്ലാൻ നൽകിയ അനുമതി ഹൈക്കോടതി അടിയന്തരമായി തടഞ്ഞു!",
-  "text": "വെടിവെച്ചു കൊല്ലാനുള്ള ഉത്തരവ് കോടതി തടഞ്ഞു"
+  "verbal": "മരിച്ചവരുടെ പേരിലുള്ള മ്യൂച്വൽ ഫണ്ട് പണം തിരിച്ചെടുക്കാൻ ഒരു സർക്കാർ പോർട്ടലുണ്ട്.",
+  "text": "മരിച്ചവരുടെ പണം തിരികെ കിട്ടാൻ സർക്കാർ പോർട്ടൽ!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "കടുവയെ കൊല്ലാൻ തമിഴ്നാട് വനംവകുപ്പ് എടുത്ത തെറ്റായ തീരുമാനം കോടതി തടഞ്ഞു!"
+   "text": "നോമിനിയെ വെക്കാതെ മ്യൂച്വൽ ഫണ്ടിൽ പണം നിക്ഷേപിച്ചാൽ കുടുംബത്തിന് അത് നഷ്ടമായേക്കാം."
   },
   {
    "type": "number",
-   "text": "2 പേരെ കൊന്ന വണ്ടലൂർ മൃഗശാലയിലെ കടുവ പുറത്തുചാടി!"
+   "text": "ഏഴ് വർഷം ക്ലെയിം ചെയ്തില്ലെങ്കിൽ നിങ്ങളുടെ മ്യൂച്വൽ ഫണ്ട് പണം സർക്കാരിലേക്ക് പോകും."
   },
   {
    "type": "result",
-   "text": "കടുവയെ വെടിവെച്ചുകൊല്ലാൻ നൽകിയ അനുമതി ഹൈക്കോടതി അടിയന്തരമായി തടഞ്ഞു!"
+   "text": "മരിച്ചവരുടെ പേരിലുള്ള മ്യൂച്വൽ ഫണ്ട് പണം തിരിച്ചെടുക്കാൻ ഈ സർക്കാർ പോർട്ടൽ സഹായിക്കും."
   },
   {
    "type": "question",
-   "text": "ചെന്നൈ ഭീതിയിലാഴ്ത്തിയ കടുവയെ വെടിവെച്ചു കൊല്ലാൻ വനം വകുപ്പ് ഉത്തരവിട്ടത് എന്തിന്?"
+   "text": "മരിച്ച കുടുംബാംഗത്തിന്റെ മ്യൂച്വൽ ഫണ്ട് നിക്ഷേപം എങ്ങനെ തിരിച്ചെടുക്കുമെന്ന് അറിയാമോ?"
   },
   {
    "type": "secret",
-   "text": "കടുവയെ കൊല്ലാൻ ചീഫ് വൈൽഡ് ലൈഫ് വാർഡൻ നൽകിയ രഹസ്യ ഉത്തരവ് വിവാദത്തിൽ!"
+   "text": "ക്ലെയിം ചെയ്യാത്ത മ്യൂച്വൽ ഫണ്ട് പണം വീണ്ടെടുക്കാൻ ഒരു പ്രത്യേക സർക്കാർ സംവിധാനമുണ്ട്."
   }
  ],
  "style": "slides",
- "cover_style_idx": 4
+ "cover_style_idx": 4,
+ "scenes": [
+  {
+   "narration": "മരിച്ചവരുടെ പേരിലുള്ള മ്യൂച്വൽ ഫണ്ട് പണം തിരിച്ചെടുക്കാൻ ഒരു സർക്കാർ പോർട്ടലുണ്ട്. കോടിക്കണക്കിന് രൂപയാണ് ഇത്തരത്തിൽ ക്ലെയിം ചെയ്യപ്പെടാതെ കിടക്കുന്നത്.",
+   "keywords": "government portal money",
+   "image_prompt": "A professional digital interface showing a government financial portal with Indian currency symbols, cinematic lighting.",
+   "wiki_title": "Mutual fund",
+   "search_queries": [
+    "Indian government financial portal website",
+    "Mutual fund investment documents India"
+   ],
+   "title": "പ്രധാന വിവരം",
+   "points": [
+    "പണം തിരികെ ലഭിക്കാൻ പോർട്ടൽ",
+    "കോടികൾ ക്ലെയിം ചെയ്യപ്പെടാത്തവ"
+   ]
+  },
+  {
+   "narration": "നിക്ഷേപകൻ മരിക്കുകയോ വിലാസം മാറുന്നതോ കാരണം ഏഴ് വർഷം ക്ലെയിം ചെയ്തില്ലെങ്കിൽ ഈ തുക ഐഇപിഎഫ് എന്ന സർക്കാർ ഫണ്ടിലേക്ക് മാറ്റപ്പെടും.",
+   "keywords": "clock years money",
+   "image_prompt": "A conceptual image of a clock showing seven years passing and money moving into a government vault.",
+   "wiki_title": "Ministry of Corporate Affairs",
+   "search_queries": [
+    "IEPF India logo Ministry of Corporate Affairs",
+    "Indian currency notes in a safe vault"
+   ],
+   "title": "ഏഴ് വർഷത്തെ നിയമം",
+   "points": [
+    "ഏഴ് വർഷം കഴിഞ്ഞാൽ സർക്കാരിലേക്ക്",
+    "ഐഇപിഎഫ് ഫണ്ടിലേക്ക് മാറ്റും"
+   ]
+  },
+  {
+   "narration": "ഐഇപിഎഫ് വെബ്സൈറ്റിലെ ഐഇപിഎഫ് അഞ്ച് എന്ന ഓൺലൈൻ ഫോം പൂരിപ്പിച്ച് നൽകിയാൽ ഈ തുക തിരികെ ചോദിക്കാവുന്നതാണ്.",
+   "keywords": "online form computer",
+   "image_prompt": "A person filling out an official online form on a laptop screen, focus on the form fields.",
+   "wiki_title": "Investor Education and Protection Fund",
+   "search_queries": [
+    "IEPF-5 online form website screenshot",
+    "Person using laptop for financial work"
+   ],
+   "title": "എങ്ങനെ അപേക്ഷിക്കാം?",
+   "points": [
+    "ഐഇപിഎഫ് അഞ്ച് ഫോം നൽകണം",
+    "ഓൺലൈനായി അപേക്ഷിക്കാം"
+   ]
+  },
+  {
+   "narration": "നിക്ഷേപത്തിൽ നോമിനി ഉണ്ടെങ്കിൽ മരിച്ച വ്യക്തിയുടെ ഡെത്ത് സർട്ടിഫിക്കറ്റും നോമിനിയുടെ കെവൈസിയും നൽകി പണം എളുപ്പത്തിൽ കൈമാറ്റം ചെയ്യാം.",
+   "keywords": "nominee documents death certificate",
+   "image_prompt": "A set of official documents including a death certificate and identity cards on a wooden desk.",
+   "wiki_title": "Know your customer",
+   "search_queries": [
+    "Indian death certificate document",
+    "PAN card and Aadhaar card on table"
+   ],
+   "title": "നോമിനി ഉണ്ടെങ്കിൽ",
+   "points": [
+    "ഡെത്ത് സർട്ടിഫിക്കറ്റ് വേണം",
+    "നോമിനിക്ക് പണം വേഗത്തിൽ കിട്ടും"
+   ]
+  },
+  {
+   "narration": "എന്നാൽ നോമിനി ഇല്ലാത്ത പക്ഷം സക്സഷൻ സർട്ടിഫിക്കറ്റ് പോലുള്ള നിയമപരമായ രേഖകൾ ഹാജരാക്കേണ്ടി വരും. ഇത് അല്പം സങ്കീർണ്ണമായ പ്രക്രിയയാണ്.",
+   "keywords": "court legal document",
+   "image_prompt": "A legal succession certificate with a judge's gavel in the background, professional law office setting.",
+   "wiki_title": "Succession certificate",
+   "search_queries": [
+    "Indian court legal documents",
+    "Lawyer office desk with files"
+   ],
+   "title": "നോമിനി ഇല്ലെങ്കിൽ",
+   "points": [
+    "സക്സഷൻ സർട്ടിഫിക്കറ്റ് വേണം",
+    "നിയമ നടപടികൾ ആവശ്യമാണ്"
+   ]
+  },
+  {
+   "narration": "ഇത്തരം സാമ്പത്തിക കാര്യങ്ങൾ ലളിതമായി ദിവസവും അറുപത് സെക്കൻഡിൽ മനസ്സിലാക്കാൻ കുട്ടേട്ടൻ പേജ് ഇപ്പോൾ തന്നെ ഫോളോ ചെയ്യൂ.",
+   "keywords": "follow button social media",
+   "image_prompt": "A friendly illustration of a person pointing to a follow button on a smartphone screen.",
+   "wiki_title": "Facebook",
+   "search_queries": [
+    "Follow button animation social media",
+    "Person using smartphone happily"
+   ],
+   "title": "ഫോളോ ചെയ്യൂ",
+   "points": [
+    "ദിവസവും 60 സെക്കൻഡ് വിശദീകരണം",
+    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ"
+   ]
+  }
+ ],
+ "caption": "മരിച്ചവരുടെ മ്യൂച്വൽ ഫണ്ട് പണം തിരികെ കിട്ടാൻ സർക്കാർ പോർട്ടൽ! 💰\n\nഇന്ത്യയിലെ മ്യൂച്വൽ ഫണ്ട് നിക്ഷേപങ്ങളിൽ കോടിക്കണക്കിന് രൂപയാണ് അവകാശികളില്ലാതെ കെട്ടിക്കിടക്കുന്നത്. നിക്ഷേപകന്റെ മരണം, നോമിനിയെ വെക്കാതിരിക്കുക, അല്ലെങ്കിൽ വിലാസവും ഫോൺ നമ്പറും മാറുന്നത് കാരണം കമ്പനികൾക്ക് നിക്ഷേപകരെ ബന്ധപ്പെടാൻ കഴിയാത്തത് എന്നിവയാണ് ഇതിന് പ്രധാന കാരണം.\n\nഎന്താണ് നിയമം? 📜\nതുടർച്ചയായി ഏഴ് വർഷം ഒരു നിക്ഷേപത്തിൽ നിന്ന് ഡിവിഡന്റോ മറ്റ് തുകകളോ ക്ലെയിം ചെയ്തില്ലെങ്കിൽ, ആ പണം കേന്ദ്ര സർക്കാരിന്റെ ഇൻവെസ്റ്റർ എഡ്യൂക്കേഷൻ ആൻഡ് പ്രൊട്ടക്ഷൻ ഫണ്ടിലേക്ക് (IEPF) മാറ്റും. മിനിസ്ട്രി ഓഫ് കോർപ്പറേറ്റ് അഫയേഴ്സിന് കീഴിലുള്ള ഈ ഫണ്ടിൽ നിന്ന് പണം തിരികെ ലഭിക്കാൻ iepf.gov.in എന്ന പോർട്ടൽ വഴി അപേക്ഷിക്കാം. ഇതിനായി ഐഇപിഎഫ്-5 (IEPF-5) എന്ന ഫോം ഓൺലൈനായി പൂരിപ്പിക്കണം.\n\nനോമിനി ഉണ്ടെങ്കിൽ എളുപ്പം! ✅\nനിക്ഷേപത്തിൽ നോമിനിയെ ചേർത്തിട്ടുണ്ടെങ്കിൽ പണം തിരികെ ലഭിക്കാൻ വലിയ പ്രയാസമില്ല. മരിച്ച വ്യക്തിയുടെ ഡെത്ത് സർട്ടിഫിക്കറ്റ്, നോമിനിയുടെ പാൻ കാർഡ്, ആധാർ കാർഡ്, ബാങ്ക് വിവരങ്ങൾ എന്നിവ മ്യൂച്വൽ ഫണ്ട് കമ്പനിക്ക് (AMC) നൽകിയാൽ മതി. ഇതിനെ 'ട്രാൻസ്മിഷൻ' എന്നാണ് വിളിക്കുന്നത്.\n\nനോമിനി ഇല്ലെങ്കിൽ എന്ത് ചെയ്യും? ⚖️\nനോമിനി ഇല്ലാത്ത സാഹചര്യത്തിൽ നിയമപരമായ അവകാശികൾക്ക് പണം ലഭിക്കാൻ സക്സഷൻ സർട്ടിഫിക്കറ്റ്, പ്രൊബേറ്റ് ഓഫ് വിൽ അല്ലെങ്കിൽ കോടതി ഉത്തരവ് എന്നിവ ഹാജരാക്കേണ്ടി വരും. ഇത് അല്പം സമയമെടുക്കുന്ന പ്രക്രിയയാണ്. അതുകൊണ്ട് തന്നെ എല്ലാ നിക്ഷേപങ്ങളിലും നോമിനിയെ ചേർക്കാൻ സെബി (SEBI) ഇപ്പോൾ കർശന നിർദ്ദേശം നൽകിയിട്ടുണ്ട്.\n\nനിങ്ങളുടെ കുടുംബാംഗങ്ങളുടെ നിക്ഷേപങ്ങളെക്കുറിച്ച് കൃത്യമായ ധാരണ ഉണ്ടോ? നോമിനികളെ ചേർത്തിട്ടുണ്ടെന്ന് ഉറപ്പുവരുത്തിയിട്ടുണ്ടോ? ഇത്തരം സാമ്പത്തിക അറിവുകൾ എല്ലാവരിലേക്കും എത്തിക്കാൻ ഈ വീഡിയോ ഷെയർ ചെയ്യാം. \n\n📲 ഇതുപോലെ പ്രധാനപ്പെട്ട വാർത്തകളുടെ ലളിതമായ വിശദീകരണങ്ങൾ ദിവസവും ലഭിക്കാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.\n\n#MutualFund #IEPF #FinancialAwareness #MalayalamNews #Kuttettan #InvestmentTips #Kerala #FinanceMalayalam\n\nഉറവിടം: SEBI Official Guidelines, IEPF Portal (iepf.gov.in), AMFI Investor Education",
+ "cover": {
+  "tag": "അറിവ്",
+  "top": "മ്യൂച്വൽ ഫണ്ട്",
+  "big": "പണം",
+  "highlight": "തിരികെ ലഭിക്കാൻ!",
+  "teaser": "മരിച്ചവരുടെ നിക്ഷേപം എങ്ങനെ എടുക്കാം?",
+  "art_prompt": "A cinematic close-up of a digital tablet screen showing financial growth charts and a government seal, soft bokeh background, professional lighting, gold and blue tones."
+ }
 }
