@@ -89,7 +89,8 @@
   141182294,
   141182306,
   141182308,
-  141182314
+  141182314,
+  141182321
  ],
  "hook": {
   "type": "result",
@@ -220,5 +221,6 @@
   "highlight": "പരിധിയിൽ വരില്ല!",
   "teaser": "എഡിജിപി പി വിജയന്റെ വ്യക്തമാക്കൽ...",
   "art_prompt": "Cinematic dramatic lighting of Sabarimala sacred steps at night, golden lights, professional editorial photography, no text, no people"
- }
+ },
+ "image_mode": "scrape"
 }
