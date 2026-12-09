@@ -1,8 +1,8 @@
 {
- "status": "choosing",
- "created": 1796789034.5403514,
- "offset": 141182251,
- "topic": "ഗാവസ്കർ vs ഗംഭീർ: ക്രിക്കറ്റ് ലോകത്തെ പുതിയ തർക്കം",
+ "status": "waiting_media",
+ "created": 1796792885.0321271,
+ "offset": 141182252,
+ "topic": "ചുഴലിക്കാറ്റ് 'കാണി': കേരളതീരത്ത് ജാഗ്രത നിർദ്ദേശം",
  "suggested_at": 1796792365.1235812,
  "seen_topics": [
   "16 ലക്ഷത്തിന്റെ കാറിനായി 'തൊട്ടുനിൽപ്പ്'; വൈറലായി വിചിത്ര മത്സരം",
@@ -66,7 +66,7 @@
   "US വിമാനത്തിന്റെ ദുരൂഹ റഷ്യൻ യാത്രകൾ ചർച്ചയാകുന്നു",
   "ചെന്നൈ വണ്ടലൂർ മൃഗശാലയിൽ പുലി ഇറങ്ങി, പരിഭ്രാന്തി"
  ],
- "context": "ഗൗതം ഗംഭീറിനെതിരെ മുൻ താരം സുനിൽ ഗാവസ്കർ നടത്തിയ പരാമർശങ്ങൾ ചർച്ചയാകുന്നു.",
+ "context": "കേരളതീരത്ത് ചുഴലിക്കാറ്റ് രൂപപ്പെട്ടതിനാൽ മത്സ്യബന്ധനത്തിന് പോകരുതെന്ന് മുന്നറിയിപ്പ്",
  "handled": [
   141182112,
   141182112,
@@ -82,179 +82,116 @@
  ],
  "hook": {
   "type": "question",
-  "verbal": "സുനിൽ ഗാവസ്കറെ ഗൗതം ഗംഭീർ പരസ്യമായി പരിഹസിച്ചത് എന്തിനാണ്?",
-  "text": "ഗാവസ്കർ vs ഗംഭീർ പോര്!"
+  "verbal": "കേരളതീരത്ത് കാണി ചുഴലിക്കാറ്റ് രൂപപ്പെട്ടോ?",
+  "text": "ചുഴലിക്കാറ്റ് ജാഗ്രത!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "ഗംഭീറിനെ വിമർശിച്ച ഗാവസ്കർക്ക് പിഴച്ചോ? ഇന്ത്യൻ ക്രിക്കറ്റിലെ തുറന്ന പോര്!"
+   "text": "ചുഴലിക്കാറ്റ് മുന്നറിയിപ്പുകളെക്കുറിച്ചുള്ള വലിയ തെറ്റിധാരണ!"
   },
   {
    "type": "number",
-   "text": "മുപ്പത് വർഷത്തെ എൻആർഐ പദവി; ഗാവസ്കർക്കെതിരെ ഗംഭീർ തുറന്നടിക്കാൻ കാരണം!"
+   "text": "കേരളതീരത്ത് നിലവിലുള്ള കാലാവസ്ഥാ മുന്നറിയിപ്പുകൾ എന്തൊക്കെ?"
   },
   {
    "type": "result",
-   "text": "ഇതിഹാസങ്ങൾ നേർക്കുനേർ; ഇന്ത്യൻ ക്രിക്കറ്റിനെ പിടിച്ചുലച്ച് ഗാവസ്കർ-ഗംഭീർ തർക്കം!"
+   "text": "അറബിക്കടലിലെ പുതിയ ചുഴലിക്കാറ്റ് മുന്നറിയിപ്പ്!"
   },
   {
    "type": "question",
-   "text": "സുനിൽ ഗാവസ്കറെ ഗൗതം ഗംഭീർ പരസ്യമായി പരിഹസിച്ചത് എന്തിനാണ്?"
+   "text": "കേരളതീരത്ത് കാണി ചുഴലിക്കാറ്റ് രൂപപ്പെട്ടോ?"
   },
   {
    "type": "secret",
-   "text": "കളത്തിന് പുറത്തെ തർക്കം; ഗാവസ്കറും ഗംഭീറും തമ്മിലുള്ള പോരിന്റെ യഥാർത്ഥ കാരണം!"
+   "text": "കാലാവസ്ഥാ മുന്നറിയിപ്പുകൾക്ക് പിന്നിലെ യാഥാർത്ഥ്യം!"
   }
  ],
  "style": "slides",
  "scenes": [
   {
-   "narration": "സുനിൽ ഗാവസ്കറെ ഗൗതം ഗംഭീർ പരസ്യമായി പരിഹസിച്ചത് എന്തിനാണ്? ന്യൂസിലൻഡിനെതിരായ രണ്ടാം ടെസ്റ്റ് സമനിലയിലായതിന് പിന്നാലെയാണ് ഇന്ത്യൻ ക്രിക്കറ്റിലെ പുതിയ പോര് തുടങ്ങിയത്.",
-   "keywords": "cricket test match",
-   "image_prompt": "Cinematic shot of an empty cricket stadium under overcast rainy skies, red leather cricket ball resting on the wet grass pitch, dramatic mood, photorealistic, 8k",
-   "wiki_title": "Sunil Gavaskar",
+   "narration": "കേരളതീരത്ത് കാണി ചുഴലിക്കാറ്റ് രൂപപ്പെട്ടോ എന്ന് പലരും ചോദിക്കുന്നു. ഔദ്യോഗിക വിവരങ്ങൾ നോക്കാം.",
+   "keywords": "kerala coast weather alert sea waves",
+   "image_prompt": "Cinematic shot of rough Arabian sea near Kerala coast with dark storm clouds, moody lighting, highly detailed",
+   "wiki_title": "Kerala",
    "search_queries": [
-    "Sunil Gavaskar commentator India",
-    "Gautam Gambhir head coach India"
+    "Kerala coast rough sea waves",
+    "Arabian sea weather alert clouds"
    ],
-   "title": "തുടക്കം",
+   "title": "പ്രധാന ചോദ്യം",
    "points": [
-    "ഗാവസ്കർ vs ഗംഭീർ പോര്",
-    "ന്യൂസിലൻഡ് ടെസ്റ്റ് സമനില",
-    "വിമർശനവുമായി ഗാവസ്കർ"
+    "കേരളതീരത്ത് ജാഗ്രത",
+    "വ്യാജ പ്രചാരണങ്ങൾ ഒഴിവാക്കുക"
    ]
   },
   {
-   "narration": "മുഹമ്മദ് സിറാജിനെ പ്ലേയിങ് ഇലവനിൽ നിന്ന് ഒഴിവാക്കിയതിനെയും, ഗംഭീറിന്റെ ടെസ്റ്റ് തന്ത്രങ്ങളെയും സ്പോർട്സ് കോളത്തിലൂടെ ഗാവസ്കർ രൂക്ഷമായി വിമർശിച്ചിരുന്നു.",
-   "keywords": "cricket bowling action",
-   "image_prompt": "Fast bowler bowling with a red test cricket ball on an international pitch, dynamic motion blur, stadium background, cinematic lighting",
-   "wiki_title": "Mohammed Siraj",
+   "narration": "എന്നാൽ ഔദ്യോഗിക കാലാവസ്ഥാ നിരീക്ഷണ കേന്ദ്രങ്ങളുടെ റിപ്പോർട്ടുകളിൽ ഇങ്ങനെയൊരു ചുഴലിക്കാറ്റിനെക്കുറിച്ച് പരാമർശമില്ല.",
+   "keywords": "imd office weather department meteorology",
+   "image_prompt": "Indian Meteorological Department office building with satellite dishes and weather monitoring equipment, realistic",
+   "wiki_title": "India Meteorological Department",
    "search_queries": [
-    "Mohammed Siraj bowling Test match",
-    "Sunil Gavaskar studio analysis"
+    "IMD weather office India",
+    "meteorological department monitoring station"
    ],
-   "title": "കാരണം 1",
+   "title": "വസ്തുതകൾ",
    "points": [
-    "സിറാജിനെ ഒഴിവാക്കി",
-    "തന്ത്രങ്ങളിൽ അതൃപ്തി",
-    "ഗാവസ്കറുടെ രൂക്ഷവിമർശനം"
+    "ഔദ്യോഗിക സ്ഥിരീകരണമില്ല",
+    "സൂക്ഷ്മ നിരീക്ഷണം തുടരുന്നു"
    ]
   },
   {
-   "narration": "ഇതോടെ മുപ്പത് വർഷമായി എൻആർഐ പദവിയിൽ കഴിയുന്നവരും ബാറ്റ് തൊടാത്തവരുമാണ് ഉപദേശിക്കുന്നതെന്ന് ക്രൈസ്റ്റ്ചർച്ചിൽ ഗംഭീർ തുറന്നടിച്ചു. എന്നെ അടിച്ചാൽ തിരിച്ചടിക്കുമെന്നും ഗംഭീർ മുന്നറിയിപ്പ് നൽകി.",
-   "keywords": "press conference microphone",
-   "image_prompt": "Professional sports press conference setting with multiple microphones on a wooden table, intense focused atmosphere, dramatic studio lighting",
-   "wiki_title": "Gautam Gambhir",
+   "narration": "അറബിക്കടലിൽ രൂപപ്പെടുന്ന ന്യൂനമർദ്ദങ്ങളുടെ പശ്ചാത്തലത്തിൽ മത്സ്യബന്ധനത്തിന് സാധാരണയായി കർശന മുന്നറിയിപ്പുകൾ നൽകാറുണ്ട്.",
+   "keywords": "fishing boats kerala fishermen harbour",
+   "image_prompt": "Traditional fishing boats parked safely in a Kerala harbor during a weather warning, overcast sky",
+   "wiki_title": "Fishing",
    "search_queries": [
-    "Gautam Gambhir press conference Christchurch",
-    "Gautam Gambhir angry expression"
+    "Kerala fishermen boats harbour",
+    "fishing boats parked rough weather"
    ],
-   "title": "ഗംഭീറിന്റെ മറുപടി",
+   "title": "മത്സ്യബന്ധനം",
    "points": [
-    "30 വർഷത്തെ എൻആർഐ പരിഹാസം",
-    "ബാറ്റ് തൊടാത്തവർ എന്ന് ആക്ഷേപം",
-    "വാർത്താസമ്മേളനത്തിൽ പൊട്ടിത്തെറി"
+    "മത്സ്യബന്ധനത്തിന് കർശന നിയന്ത്രണം",
+    "തീരത്ത് ജാഗ്രതാ നിർദ്ദേശം"
    ]
   },
   {
-   "narration": "എന്നാൽ ടീമിന്റെ ശ്രദ്ധ മാറ്റാതിരിക്കാൻ ഇപ്പോൾ മറുപടിയില്ലെന്ന് ഗാവസ്കർ വ്യക്തമാക്കി. പിന്നാലെ ഗംഭീറിന്റേത് അതിരുവിട്ട പെരുമാറ്റമാണെന്ന് മുൻ നായകൻ കപിൽ ദേവും തുറന്നടിച്ചു.",
-   "keywords": "cricket legend captain",
-   "image_prompt": "Portrait style capture of legendary Indian cricket icons discussing quietly, dignified mature expression, soft indoor lighting, photorealistic",
-   "wiki_title": "Kapil Dev",
-   "search_queries": [
-    "Kapil Dev speaking interview",
-    "Sunil Gavaskar calm reaction"
-   ],
-   "title": "പ്രതികരണം",
-   "points": [
-    "ഗാവസ്കറുടെ മൗനം",
-    "കപിൽ ദേവിന്റെ പിന്തുണ",
-    "പരിധിവിട്ടെന്ന് വിമർശനം"
-   ]
-  },
-  {
-   "narration": "തുടർന്ന് മുംബൈയിലെ പുരസ്കാര വേദിയിൽ ഗംഭീറിനെ പരിഹസിച്ച് ചിരിച്ചുകൊണ്ട് സീരിയസ് ആകരുതെന്ന് ഗാവസ്കർ തിരിച്ചടിച്ചു. കളത്തിന് പുറത്തെ ഈ വാക്പോര് ടീം ഇന്ത്യയെയും ബാധിച്ചേക്കാം.",
-   "keywords": "cricket awards ceremony",
-   "image_prompt": "Elegant golden cricket award trophy gleaming on a dark podium stage with warm bokeh lights, prestigious celebratory sports event atmosphere",
-   "wiki_title": "CEAT Cricket Rating",
-   "search_queries": [
-    "Sunil Gavaskar CEAT Cricket Awards",
-    "Indian cricket team tension coach"
-   ],
-   "title": "ഇനി എന്ത്?",
-   "points": [
-    "അവാർഡ് വേദിയിലെ മറുപടി",
-    "ബിസിസിഐക്ക് അതൃപ്തി",
-    "ടീമിന് വലിയ സമ്മർദ്ദം"
-   ]
-  },
-  {
-   "narration": "ഇത്തരം പ്രധാന സ്പോർട്സ് വാർത്തകൾ ചുരുങ്ങിയ സമയത്തിൽ ലളിതമായി അറിയാൻ കുട്ടേട്ടൻ പേജ് ഇപ്പോൾ തന്നെ ഫോളോ ചെയ്യൂ.",
-   "keywords": "smartphone social follow",
-   "image_prompt": "Clean modern smartphone screen showing a stylish Malayalam sports news update graphic, vibrant modern background, sharp digital illustration",
+   "narration": "വ്യാജ വാർത്തകളിൽ ആശങ്കപ്പെടാതെ ഔദ്യോഗിക കേന്ദ്രങ്ങളുടെ അറിയിപ്പുകൾ മാത്രം വിശ്വസിക്കുക.",
+   "keywords": "smartphone news alert notification safety first",
+   "image_prompt": "Person checking weather alert on smartphone with serious expression, close up, cinematic lighting",
    "wiki_title": "",
    "search_queries": [
-    "Cricket news update smartphone Kerala",
-    "Indian sports analysis mobile"
+    "smartphone weather alert notification",
+    "person reading news on phone"
    ],
-   "title": "ഫോളോ ചെയ്യൂ",
+   "title": "ശ്രദ്ധിക്കുക",
+   "points": [
+    "ഔദ്യോഗിക അറിയിപ്പുകൾ മാത്രം",
+    "ആശങ്കപ്പെടേണ്ടതില്ല"
+   ]
+  },
+  {
+   "narration": "ഇതുപോലുള്ള പ്രധാന വാർത്തകളും കാലാവസ്ഥാ വിവരങ്ങളും കൃത്യസമയത്ത് അറിയാൻ കുട്ടേട്ടൻ പേജ് ഇപ്പോൾ തന്നെ ഫോളോ ചെയ്യൂ.",
+   "keywords": "follow us social media news updates",
+   "image_prompt": "Minimalist graphic showing follow button and news update symbol on digital screen, vibrant colors",
+   "wiki_title": "",
+   "search_queries": [
+    "social media follow button design",
+    "news update digital graphic"
+   ],
+   "title": "കുട്ടേട്ടൻ",
    "points": [
     "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
-    "വിശ്വസനീയ വാർത്തകൾ",
-    "വേഗത്തിൽ അറിയാം"
+    "കൃത്യമായ വാർത്തകൾ അറിയാൻ"
    ]
   }
  ],
- "caption": "ഗാവസ്കർ vs ഗംഭീർ: ക്രിക്കറ്റ് ലോകത്തെ പിടിച്ചുകുലുക്കി പുതിയ വാക്പോര്! 🏏\n\nഇന്ത്യൻ പുരുഷ ക്രിക്കറ്റ് ടീം മുഖ്യപരിശീലകൻ ഗൗതം ഗംഭീറും ഇതിഹാസ താരം സുനിൽ ഗാവസ്കറും തമ്മിലുള്ള തുറന്ന വാക്പോര് ക്രിക്കറ്റ് ലോകത്ത് വലിയ ചർച്ചയാകുന്നു. 2026 ഡിസംബർ ഒന്നിന് ന്യൂസിലൻഡുമായുള്ള രണ്ടാം ടെസ്റ്റ് സമനിലയിലായതിന് പിന്നാലെയാണ് പ്രശ്നങ്ങൾ തുടങ്ങിയത്. പേസർ മുഹമ്മദ് സിറാജിനെ മത്സരങ്ങളിൽ നിന്ന് ഒഴിവാക്കിയതിനെയും ശുഭ്മൻ ഗില്ലിന്റെ കീഴിലിറങ്ങിയ ടീമിന്റെ ടെസ്റ്റ് തന്ത്രങ്ങളെയും ഗാവസ്കർ രൂക്ഷമായി വിമർശിച്ചിരുന്നു. വൈറ്റ് ബോൾ ക്രിക്കറ്റിൽ നിന്നല്ല, ടെസ്റ്റ് ക്രിക്കറ്റിലാണ് കോച്ചിന്റെ തന്ത്രപരമായ പിന്തുണ കൂടുതൽ ആവശ്യമെന്നായിരുന്നു ഗാവസ്കറുടെ നിലപാട്.\n\nഇതിന് മറുപടിയായി ക്രൈസ്റ്റ്ചർച്ചിലെ വാർത്താസമ്മേളനത്തിൽ ഗംഭീർ അതിരൂക്ഷമായ വാക്കുകളോടെ തിരിച്ചടിച്ചു. പേരെടുത്ത് പറഞ്ഞില്ലെങ്കിലും, കഴിഞ്ഞ 30 വർഷമായി എൻആർഐ പദവിയിൽ കഴിയുന്നവരും ജീവിതത്തിൽ ഒരിക്കൽ പോലും ബാറ്റ് തൊട്ടിട്ടില്ലാത്തവരുമാണ് ടീമിനെ ഉപദേശിക്കുന്നതെന്ന് ഗംഭീർ ആക്ഷേപിച്ചു. 'നിങ്ങൾ എന്നെ അടിക്കാൻ ഉദ്ദേശിക്കുന്നുവെങ്കിൽ, ഞാൻ തിരിച്ചടിക്കുമ്പോൾ അത് താങ്ങാൻ കഴിയുന്ന അളവിൽ മാത്രം അടിക്കുക' എന്നായിരുന്നു ഗംഭീറിന്റെ പ്രതികരണം.\n\nഈ വിഷയത്തിൽ പ്രകോപിതനാകാതെ മാന്യമായ നിശബ്ദത പാലിക്കുകയാണ് ഗാവസ്കർ ചെയ്തത്. വരാനിരിക്കുന്ന ശ്രീലങ്കൻ പരമ്പരയും ജനുവരി 21-ന് തുടങ്ങുന്ന ബോർഡർ-ഗവാസ്കർ ട്രോഫിയും മുന്നിൽ നിൽക്കെ ടീമിന്റെ ഏകാഗ്രത നഷ്ടപ്പെടാതിരിക്കാനാണ് ഇപ്പോൾ മിണ്ടാത്തതെന്ന് ഡിസംബർ രണ്ടിന് ഗാവസ്കർ വ്യക്തമാക്കി. സീസൺ അവസാനിച്ച ശേഷം കൃത്യമായ മറുപടി നൽകാമെന്നും അദ്ദേഹം കൂട്ടിച്ചേർത്തു. അതേസമയം ഗംഭീറിന്റെ പെരുമാറ്റം തരംതാണതാണെന്നും മുൻ ഇതിഹാസങ്ങളെ പരസ്യമായി അപമാനിക്കുന്നത് കോച്ചിന്റെ പദവിക്ക് ചേർന്നതല്ലെന്നും 1983 ലോകകപ്പ് നായകൻ കപിൽ ദേവ് കുറ്റപ്പെടുത്തി.\n\nഡിസംബർ 8, 9 തീയതികളിൽ മുംബൈയിൽ നടന്ന സിയറ്റ് അവാർഡ് വേദിയിൽ 'റസിഡന്റ് ഇന്ത്യൻ ക്രിക്കറ്റർ' എന്ന് ഗാവസ്കർ സ്വയം വിശേഷിപ്പിച്ചതും, 'ബി ഹാപ്പി, ഡോണ്ട് ബി സീരിയസ്' (ഹിന്ദിയിൽ ഗംഭീർ എന്നാൽ സീരിയസ്) എന്ന് ചിരിച്ചുകൊണ്ട് പറഞ്ഞതും വലിയ കൗതുകമായി.\n\nഇത്തരം തർക്കങ്ങൾ ടീം ഇന്ത്യയുടെ ഡ്രസിങ് റൂം അന്തരീക്ഷത്തെയും വരുന്ന മത്സരങ്ങളിലെ പ്രകടനത്തെയും എങ്ങനെ ബാധിക്കുമെന്നാണ് ആരാധകർ ഉറ്റുനോക്കുന്നത്.\n\nഒരു കോച്ച് എന്ന നിലയിൽ ഗംഭീർ കാണിക്കുന്ന ഈ ആക്രമണോത്സുകതയാണോ, അതോ മുതിർന്ന താരങ്ങളുടെ തന്ത്രപരമായ ഉപദേശങ്ങളാണോ ഇന്ത്യൻ ക്രിക്കറ്റിന് ഇപ്പോൾ കൂടുതൽ ഗുണം ചെയ്യുക? നിങ്ങളുടെ അഭിപ്രായം താഴെ കുറിക്കൂ.\n\n📲 ഇതുപോലുള്ള സ്പോർട്സ് വിശകലനങ്ങളും വാർത്തകളും വേഗത്തിൽ അറിയാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.\n\n#GavaskarVsGambhir #IndianCricket #GautamGambhir #SunilGavaskar #BCCI #TeamIndia #CricketNews #Kuttettan",
+ "caption": "⚠️ കേരളതീരത്ത് കാണി ചുഴലിക്കാറ്റ് രൂപപ്പെട്ടെന്ന പ്രചാരണത്തിന് പിന്നിലെ യാഥാർത്ഥ്യം എന്താണ്?\n\nകേരളതീരത്ത് ചുഴലിക്കാറ്റ് രൂപപ്പെട്ടുവെന്നും മത്സ്യബന്ധനത്തിന് പോകരുതെന്നും ഉള്ള തരത്തിലുള്ള ചർച്ചകൾ സമൂഹമാധ്യമങ്ങളിൽ സജീവമാകാറുണ്ട്. എന്നാൽ, ഇന്ത്യൻ കാലാവസ്ഥാ വകുപ്പിന്റെയോ മറ്റ് ഔദ്യോഗിക കാലാവസ്ഥാ നിരീക്ഷണ കേന്ദ്രങ്ങളുടെയോ ഔദ്യോഗിക രേഖകളിൽ ഇങ്ങനെയൊരു ചുഴലിക്കാറ്റിനെക്കുറിച്ചുള്ള സ്ഥിരീകരണങ്ങളോ റിപ്പോർട്ടുകളോ ലഭ്യമല്ല.\n\nഅറബിക്കടലിൽ രൂപപ്പെടുന്ന ചെറിയ ന്യൂനമർദ്ദങ്ങളുടെയോ കാലാവസ്ഥാ വ്യതിയാനങ്ങളുടെയോ പശ്ചാത്തലത്തിൽ മത്സ്യബന്ധന തൊഴിലാളികൾക്ക് ജാഗ്രതാ നിർദ്ദേശം നൽകാറുണ്ട്. ഇത്തരം സന്ദർഭങ്ങളിൽ കടൽ പ്രക്ഷുബ്ധമാകാനും ഉയർന്ന തിരമാലകൾ ഉണ്ടാകാനും സാധ്യതയുള്ളതുകൊണ്ടാണ് സംസ്ഥാന ദുരന്ത നിവാരണ അതോറിറ്റിയും ഐഎംഡിയും മുൻകരുതൽ നിർദ്ദേശങ്ങൾ പുറപ്പെടുവിക്കുന്നത്.\n\nവ്യാജ വാർത്തകളും തെറ്റായ പ്രചാരണങ്ങളും ആളുകളിൽ പരിഭ്രാന്തി പരത്താറുണ്ട്. അതിനാൽ കാലാവസ്ഥാ മുന്നറിയിപ്പുകൾക്കായി ഔദ്യോഗിക ഏജൻസികൾ നൽകുന്ന വിവരങ്ങൾ മാത്രം ആശ്രയിക്കുക.\n\nഇതുപോലുള്ള തെറ്റായ വാർത്തകളും കാലാവസ്ഥാ മുന്നറിയിപ്പുകളിലെ യാഥാർത്ഥ്യങ്ങളും അറിയാൻ ഈ പേജ് ശ്രദ്ധിക്കുക.\n\n📲 ദിവസവും ഇതുപോലെ 60 സെക്കൻഡിൽ വസ്തുതാപരമായ വിശദീകരണം കിട്ടാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.\n\n#KeralaWeather #CycloneAlert #IMD #Kuttettan #WeatherUpdate #KeralaCoast #FishingBan #NewsUpdates\n\nഉറവിടം: India Meteorological Department (IMD), Kerala State Disaster Management Authority (KSDMA), Malayala Manorama, Mathrubhumi",
  "cover": {
-  "tag": "",
-  "top": "",
-  "big": "",
-  "highlight": "",
-  "teaser": "",
-  "art_prompt": ""
- },
- "suggestions": [
-  {
-   "topic": "ചുഴലിക്കാറ്റ് 'കാണി': കേരളതീരത്ത് ജാഗ്രത നിർദ്ദേശം",
-   "context": "കേരളതീരത്ത് ചുഴലിക്കാറ്റ് രൂപപ്പെട്ടതിനാൽ മത്സ്യബന്ധനത്തിന് പോകരുതെന്ന് മുന്നറിയിപ്പ്",
-   "where": "news"
-  },
-  {
-   "topic": "ശബരിമല തിരക്ക്: പാസ് ഉള്ളവർക്ക് മാത്രം പ്രവേശനം",
-   "context": "ശബരിമലയിലെ തിരക്ക് നിയന്ത്രിക്കാൻ പാസ് ഉള്ളവർക്ക് മാത്രം പ്രവേശനം നൽകാൻ ഹൈക്കോടതി നിർദ്ദേശം",
-   "where": "Google Trends"
-  },
-  {
-   "topic": "കേരളത്തിൽ സ്വകാര്യ സർവ്വകലാശാലാ ബിൽ നിയമസഭ പാസ്സാക്കി",
-   "context": "സംസ്ഥാനത്ത് സ്വകാര്യ സർവ്വകലാശാലകൾ തുടങ്ങുന്നതിനുള്ള ബിൽ നിയമസഭ അംഗീകരിച്ചു",
-   "where": "news"
-  },
-  {
-   "topic": "16 ലക്ഷത്തിന്റെ കാറിനായി നാലാം ദിവസവും കാത്തിരിപ്പ്",
-   "context": "കാറിനായുള്ള മത്സരത്തിൽ പങ്കെടുക്കാൻ നിരവധി പേർ ദിവസങ്ങളായി ക്യൂ നിൽക്കുന്നത് വൈറലാകുന്നു",
-   "where": "news"
-  },
-  {
-   "topic": "കാലാവധി കഴിഞ്ഞ ഭക്ഷണപദാർത്ഥങ്ങളുടെ വൻശേഖരം കണ്ടെത്തി",
-   "context": "കൊതുക് നിവാരണ പരിശോധനയ്ക്കിടെ വീട്ടിൽ കാലാവധി കഴിഞ്ഞ ഭക്ഷണപദാർത്ഥങ്ങൾ വിൽക്കുന്നത് കണ്ടെത്തി",
-   "where": "news"
-  },
-  {
-   "topic": "തെലങ്കാനയിൽ നിപ വൈറസ് ജാഗ്രത: മുൻകരുതലുകൾ വേണം",
-   "context": "തെലങ്കാനയിൽ നിപ വൈറസ് ഭീഷണിയുണ്ടെന്ന് ആരോഗ്യവകുപ്പ് അറിയിച്ചു",
-   "where": "news"
-  },
-  {
-   "topic": "US വിമാനത്തിന്റെ ദുരൂഹ റഷ്യൻ യാത്രകൾ ചർച്ചയാകുന്നു",
-   "context": "അമേരിക്കൻ വിമാനം ദിവസങ്ങൾക്കിടെ പലതവണ റഷ്യ സന്ദർശിച്ചത് വലിയ ചർച്ചയായി",
-   "where": "news"
-  },
-  {
-   "topic": "ചെന്നൈ വണ്ടലൂർ മൃഗശാലയിൽ പുലി ഇറങ്ങി, പരിഭ്രാന്തി",
-   "context": "ചെന്നൈയിലെ വണ്ടലൂർ മൃഗശാലാ പരിസരത്ത് പുലി ഇറങ്ങിയത് വലിയ பரபரപ്പായി",
-   "where": "Google Trends"
-  }
- ]
+  "tag": "ബ്രേക്കിംഗ്",
+  "top": "കേരളതീരത്ത് ജാഗ്രത",
+  "big": "ചുഴലിക്കാറ്റ്",
+  "highlight": "വ്യാജ പ്രചാരണം!",
+  "teaser": "യഥാർത്ഥ വസ്തുത എന്താണ്...",
+  "art_prompt": "Cinematic and dramatic dark sea with stormy waves and overcast skies, no people, no text, realistic photography style"
+ }
 }
