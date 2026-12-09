@@ -1,8 +1,8 @@
 {
- "status": "choosing",
- "created": 1796831940.4884305,
- "offset": 141182315,
- "topic": "മ്യൂച്വൽ ഫണ്ട്: കുടുംബാംഗങ്ങളുടെ മരണശേഷം പണം എങ്ങനെ തിരിച്ചുകിട്ടും?\n   ↳ കുടുംബാംഗങ്ങളുടെ മരണശേഷം ക്ലെയിം ചെയ്യാത്ത മ്യൂച്വൽ ഫണ്ട് തുകകൾ തിരികെ ലഭിക്കാനുള്ള സർക്കാർ പോർട്ടലിനെക്കുറിച്ച് അറിയാം",
+ "status": "planning",
+ "created": 1796834107.6771917,
+ "offset": 141182316,
+ "topic": "സ്വർണ്ണവിലയും വെള്ളിവിലയും കുതിക്കുന്നു; വൻ വർദ്ധനവ്",
  "suggested_at": 1796833951.1631176,
  "seen_topics": [
   "ഇന്ത്യ-കാനഡ വ്യാപാര കരാർ: നിബന്ധനകളുമായി ഇന്ത്യ",
@@ -66,7 +66,7 @@
   "പുതിയ വിദേശകാര്യ സെക്രട്ടറിയായി പവൻ കപൂർ",
   "ബിഹാറിലെ ഉർദു സ്കൂളുകൾക്ക് ഇനി ഞായറാഴ്ച അവധി"
  ],
- "context": "",
+ "context": "നാല് ദിവസത്തിനുള്ളിൽ സ്വർണ്ണവിലയിൽ വൻ വർദ്ധനവ്; വെള്ളിവില 1.62 ലക്ഷത്തിന് മുകളിൽ.",
  "handled": [
   141182112,
   141182112,
@@ -120,148 +120,5 @@
  ],
  "style": "slides",
  "cover_style_idx": 0,
- "scenes": [
-  {
-   "narration": "മരിച്ചവരുടെ പേരിലുള്ള മ്യൂച്വൽ ഫണ്ട് പണം തിരിച്ചെടുക്കാൻ ഒരു സർക്കാർ പോർട്ടലുണ്ട്. കോടിക്കണക്കിന് രൂപയാണ് ഇത്തരത്തിൽ ക്ലെയിം ചെയ്യപ്പെടാതെ കിടക്കുന്നത്.",
-   "keywords": "government portal money",
-   "image_prompt": "A professional digital interface showing a government financial portal with Indian currency symbols, cinematic lighting.",
-   "wiki_title": "Mutual fund",
-   "search_queries": [
-    "Indian government financial portal website",
-    "Mutual fund investment documents India"
-   ],
-   "title": "പ്രധാന വിവരം",
-   "points": [
-    "പണം തിരികെ ലഭിക്കാൻ പോർട്ടൽ",
-    "കോടികൾ ക്ലെയിം ചെയ്യപ്പെടാത്തവ"
-   ]
-  },
-  {
-   "narration": "നിക്ഷേപകൻ മരിക്കുകയോ വിലാസം മാറുന്നതോ കാരണം ഏഴ് വർഷം ക്ലെയിം ചെയ്തില്ലെങ്കിൽ ഈ തുക ഐഇപിഎഫ് എന്ന സർക്കാർ ഫണ്ടിലേക്ക് മാറ്റപ്പെടും.",
-   "keywords": "clock years money",
-   "image_prompt": "A conceptual image of a clock showing seven years passing and money moving into a government vault.",
-   "wiki_title": "Ministry of Corporate Affairs",
-   "search_queries": [
-    "IEPF India logo Ministry of Corporate Affairs",
-    "Indian currency notes in a safe vault"
-   ],
-   "title": "ഏഴ് വർഷത്തെ നിയമം",
-   "points": [
-    "ഏഴ് വർഷം കഴിഞ്ഞാൽ സർക്കാരിലേക്ക്",
-    "ഐഇപിഎഫ് ഫണ്ടിലേക്ക് മാറ്റും"
-   ]
-  },
-  {
-   "narration": "ഐഇപിഎഫ് വെബ്സൈറ്റിലെ ഐഇപിഎഫ് അഞ്ച് എന്ന ഓൺലൈൻ ഫോം പൂരിപ്പിച്ച് നൽകിയാൽ ഈ തുക തിരികെ ചോദിക്കാവുന്നതാണ്.",
-   "keywords": "online form computer",
-   "image_prompt": "A person filling out an official online form on a laptop screen, focus on the form fields.",
-   "wiki_title": "Investor Education and Protection Fund",
-   "search_queries": [
-    "IEPF-5 online form website screenshot",
-    "Person using laptop for financial work"
-   ],
-   "title": "എങ്ങനെ അപേക്ഷിക്കാം?",
-   "points": [
-    "ഐഇപിഎഫ് അഞ്ച് ഫോം നൽകണം",
-    "ഓൺലൈനായി അപേക്ഷിക്കാം"
-   ]
-  },
-  {
-   "narration": "നിക്ഷേപത്തിൽ നോമിനി ഉണ്ടെങ്കിൽ മരിച്ച വ്യക്തിയുടെ ഡെത്ത് സർട്ടിഫിക്കറ്റും നോമിനിയുടെ കെവൈസിയും നൽകി പണം എളുപ്പത്തിൽ കൈമാറ്റം ചെയ്യാം.",
-   "keywords": "nominee documents death certificate",
-   "image_prompt": "A set of official documents including a death certificate and identity cards on a wooden desk.",
-   "wiki_title": "Know your customer",
-   "search_queries": [
-    "Indian death certificate document",
-    "PAN card and Aadhaar card on table"
-   ],
-   "title": "നോമിനി ഉണ്ടെങ്കിൽ",
-   "points": [
-    "ഡെത്ത് സർട്ടിഫിക്കറ്റ് വേണം",
-    "നോമിനിക്ക് പണം വേഗത്തിൽ കിട്ടും"
-   ]
-  },
-  {
-   "narration": "എന്നാൽ നോമിനി ഇല്ലാത്ത പക്ഷം സക്സഷൻ സർട്ടിഫിക്കറ്റ് പോലുള്ള നിയമപരമായ രേഖകൾ ഹാജരാക്കേണ്ടി വരും. ഇത് അല്പം സങ്കീർണ്ണമായ പ്രക്രിയയാണ്.",
-   "keywords": "court legal document",
-   "image_prompt": "A legal succession certificate with a judge's gavel in the background, professional law office setting.",
-   "wiki_title": "Succession certificate",
-   "search_queries": [
-    "Indian court legal documents",
-    "Lawyer office desk with files"
-   ],
-   "title": "നോമിനി ഇല്ലെങ്കിൽ",
-   "points": [
-    "സക്സഷൻ സർട്ടിഫിക്കറ്റ് വേണം",
-    "നിയമ നടപടികൾ ആവശ്യമാണ്"
-   ]
-  },
-  {
-   "narration": "ഇത്തരം സാമ്പത്തിക കാര്യങ്ങൾ ലളിതമായി ദിവസവും അറുപത് സെക്കൻഡിൽ മനസ്സിലാക്കാൻ കുട്ടേട്ടൻ പേജ് ഇപ്പോൾ തന്നെ ഫോളോ ചെയ്യൂ.",
-   "keywords": "follow button social media",
-   "image_prompt": "A friendly illustration of a person pointing to a follow button on a smartphone screen.",
-   "wiki_title": "Facebook",
-   "search_queries": [
-    "Follow button animation social media",
-    "Person using smartphone happily"
-   ],
-   "title": "ഫോളോ ചെയ്യൂ",
-   "points": [
-    "ദിവസവും 60 സെക്കൻഡ് വിശദീകരണം",
-    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ"
-   ]
-  }
- ],
- "caption": "മരിച്ചവരുടെ മ്യൂച്വൽ ഫണ്ട് പണം തിരികെ കിട്ടാൻ സർക്കാർ പോർട്ടൽ! 💰\n\nഇന്ത്യയിലെ മ്യൂച്വൽ ഫണ്ട് നിക്ഷേപങ്ങളിൽ കോടിക്കണക്കിന് രൂപയാണ് അവകാശികളില്ലാതെ കെട്ടിക്കിടക്കുന്നത്. നിക്ഷേപകന്റെ മരണം, നോമിനിയെ വെക്കാതിരിക്കുക, അല്ലെങ്കിൽ വിലാസവും ഫോൺ നമ്പറും മാറുന്നത് കാരണം കമ്പനികൾക്ക് നിക്ഷേപകരെ ബന്ധപ്പെടാൻ കഴിയാത്തത് എന്നിവയാണ് ഇതിന് പ്രധാന കാരണം.\n\nഎന്താണ് നിയമം? 📜\nതുടർച്ചയായി ഏഴ് വർഷം ഒരു നിക്ഷേപത്തിൽ നിന്ന് ഡിവിഡന്റോ മറ്റ് തുകകളോ ക്ലെയിം ചെയ്തില്ലെങ്കിൽ, ആ പണം കേന്ദ്ര സർക്കാരിന്റെ ഇൻവെസ്റ്റർ എഡ്യൂക്കേഷൻ ആൻഡ് പ്രൊട്ടക്ഷൻ ഫണ്ടിലേക്ക് (IEPF) മാറ്റും. മിനിസ്ട്രി ഓഫ് കോർപ്പറേറ്റ് അഫയേഴ്സിന് കീഴിലുള്ള ഈ ഫണ്ടിൽ നിന്ന് പണം തിരികെ ലഭിക്കാൻ iepf.gov.in എന്ന പോർട്ടൽ വഴി അപേക്ഷിക്കാം. ഇതിനായി ഐഇപിഎഫ്-5 (IEPF-5) എന്ന ഫോം ഓൺലൈനായി പൂരിപ്പിക്കണം.\n\nനോമിനി ഉണ്ടെങ്കിൽ എളുപ്പം! ✅\nനിക്ഷേപത്തിൽ നോമിനിയെ ചേർത്തിട്ടുണ്ടെങ്കിൽ പണം തിരികെ ലഭിക്കാൻ വലിയ പ്രയാസമില്ല. മരിച്ച വ്യക്തിയുടെ ഡെത്ത് സർട്ടിഫിക്കറ്റ്, നോമിനിയുടെ പാൻ കാർഡ്, ആധാർ കാർഡ്, ബാങ്ക് വിവരങ്ങൾ എന്നിവ മ്യൂച്വൽ ഫണ്ട് കമ്പനിക്ക് (AMC) നൽകിയാൽ മതി. ഇതിനെ 'ട്രാൻസ്മിഷൻ' എന്നാണ് വിളിക്കുന്നത്.\n\nനോമിനി ഇല്ലെങ്കിൽ എന്ത് ചെയ്യും? ⚖️\nനോമിനി ഇല്ലാത്ത സാഹചര്യത്തിൽ നിയമപരമായ അവകാശികൾക്ക് പണം ലഭിക്കാൻ സക്സഷൻ സർട്ടിഫിക്കറ്റ്, പ്രൊബേറ്റ് ഓഫ് വിൽ അല്ലെങ്കിൽ കോടതി ഉത്തരവ് എന്നിവ ഹാജരാക്കേണ്ടി വരും. ഇത് അല്പം സമയമെടുക്കുന്ന പ്രക്രിയയാണ്. അതുകൊണ്ട് തന്നെ എല്ലാ നിക്ഷേപങ്ങളിലും നോമിനിയെ ചേർക്കാൻ സെബി (SEBI) ഇപ്പോൾ കർശന നിർദ്ദേശം നൽകിയിട്ടുണ്ട്.\n\nനിങ്ങളുടെ കുടുംബാംഗങ്ങളുടെ നിക്ഷേപങ്ങളെക്കുറിച്ച് കൃത്യമായ ധാരണ ഉണ്ടോ? നോമിനികളെ ചേർത്തിട്ടുണ്ടെന്ന് ഉറപ്പുവരുത്തിയിട്ടുണ്ടോ? ഇത്തരം സാമ്പത്തിക അറിവുകൾ എല്ലാവരിലേക്കും എത്തിക്കാൻ ഈ വീഡിയോ ഷെയർ ചെയ്യാം. \n\n📲 ഇതുപോലെ പ്രധാനപ്പെട്ട വാർത്തകളുടെ ലളിതമായ വിശദീകരണങ്ങൾ ദിവസവും ലഭിക്കാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.\n\n#MutualFund #IEPF #FinancialAwareness #MalayalamNews #Kuttettan #InvestmentTips #Kerala #FinanceMalayalam\n\nഉറവിടം: SEBI Official Guidelines, IEPF Portal (iepf.gov.in), AMFI Investor Education",
- "cover": {
-  "tag": "അറിവ്",
-  "top": "മ്യൂച്വൽ ഫണ്ട്",
-  "big": "പണം",
-  "highlight": "തിരികെ ലഭിക്കാൻ!",
-  "teaser": "മരിച്ചവരുടെ നിക്ഷേപം എങ്ങനെ എടുക്കാം?",
-  "art_prompt": "A cinematic close-up of a digital tablet screen showing financial growth charts and a government seal, soft bokeh background, professional lighting, gold and blue tones."
- },
- "image_mode": "scrape",
- "suggestions": [
-  {
-   "topic": "സ്വർണ്ണവിലയും വെള്ളിവിലയും കുതിക്കുന്നു; വൻ വർദ്ധനവ്",
-   "context": "നാല് ദിവസത്തിനുള്ളിൽ സ്വർണ്ണവിലയിൽ വൻ വർദ്ധനവ്; വെള്ളിവില 1.62 ലക്ഷത്തിന് മുകളിൽ.",
-   "where": "Google Trends"
-  },
-  {
-   "topic": "ISL പോയിന്റ് ടേബിളിൽ ചെന്നൈയിൻ എഫ്‌സി മുന്നേറുന്നു",
-   "context": "നോർത്ത് ഈസ്റ്റ് യുണൈറ്റഡിനെ തോൽപ്പിച്ച് ചെന്നൈയിൻ എഫ്‌സി നാലാം സ്ഥാനത്തേക്ക് ഉയർന്നു.",
-   "where": "Google Trends"
-  },
-  {
-   "topic": "ശർമിള ടാഗോറിന്റെ ജന്മദിനം; കരീനയുടെ പോസ്റ്റ് വൈറൽ",
-   "context": "ശർമിള ടാഗോറിന്റെ ജന്മദിനത്തിൽ കരീന കപൂർ പങ്കുവെച്ച ചിത്രങ്ങൾ സോഷ്യൽ മീഡിയയിൽ തരംഗമാകുന്നു.",
-   "where": "Google Trends / Instagram"
-  },
-  {
-   "topic": "യശസ്വി ജയ്‌സ്വാളിന്റെ ഐപിഎൽ ട്രാൻസ്ഫർ ചർച്ചകൾ",
-   "context": "യശസ്വി ജയ്‌സ്വാളിന്റെ ഐപിഎൽ ടീം മാറ്റത്തെക്കുറിച്ചുള്ള അഭ്യൂഹങ്ങൾ സോഷ്യൽ മീഡിയയിൽ ചർച്ചയാകുന്നു.",
-   "where": "Google Trends / X"
-  },
-  {
-   "topic": "കാനഡ വിസ അപേക്ഷകർ ശ്രദ്ധിക്കുക; പുതിയ നിയമങ്ങൾ",
-   "context": "മുൻപത്തെ വിസ നിരസങ്ങൾ എല്ലാം വെളിപ്പെടുത്താതെ കാനഡയിലേക്ക് പ്രവേശനം ലഭിക്കില്ലെന്ന് റിപ്പോർട്ട്.",
-   "where": "News / Google Trends"
-  },
-  {
-   "topic": "കോഴിക്കോട് ബീച്ചിലെ ആഘോഷങ്ങൾക്ക് ജില്ലാ കളക്ടർ വിലക്ക്",
-   "context": "ബീച്ച് പരിസരത്തെ അനധികൃത ആഘോഷങ്ങൾക്ക് നിയന്ത്രണം ഏർപ്പെടുത്തി ജില്ലാ ഭരണകൂടം.",
-   "where": "Google Trends / News"
-  },
-  {
-   "topic": "പുതിയ വിദേശകാര്യ സെക്രട്ടറിയായി പവൻ കപൂർ",
-   "context": "വിക്രം മിസ്രിക്ക് ശേഷം ഡിസംബർ 30-ന് പവൻ കപൂർ ചുമതലയേൽക്കും.",
-   "where": "News / Google Trends"
-  },
-  {
-   "topic": "ബിഹാറിലെ ഉർദു സ്കൂളുകൾക്ക് ഇനി ഞായറാഴ്ച അവധി",
-   "context": "വെള്ളിയാഴ്ചയ്ക്ക് പകരം ഞായറാഴ്ച അവധി നൽകാനുള്ള ബിഹാർ സർക്കാരിന്റെ തീരുമാനം വിവാദമാകുന്നു.",
-   "where": "Google Trends / News"
-  }
- ]
+ "image_mode": "scrape"
 }
