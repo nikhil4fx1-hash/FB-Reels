@@ -1,8 +1,8 @@
 {
- "status": "choosing",
- "created": 1796792885.0321271,
- "offset": 141182256,
- "topic": "ചുഴലിക്കാറ്റ് 'കാണി': കേരളതീരത്ത് ജാഗ്രത നിർദ്ദേശം",
+ "status": "waiting_media",
+ "created": 1796798881.5563447,
+ "offset": 141182257,
+ "topic": "15 ലക്ഷം പേരുടെ വിവരങ്ങൾ ചോർന്നു; ഉടൻ തിരുത്തുക",
  "suggested_at": 1796798523.9575067,
  "seen_topics": [
   "നരഭോജിക്കടുവയെ തേടി കുങ്കിയാനകളും; വനംവകുപ്പിന്റെ പുതിയ നീക്കം",
@@ -66,7 +66,7 @@
   "88% ബിസിനസ്സുകളും കൈക്കൂലി നൽകുന്നു; ഞെട്ടിക്കുന്ന റിപ്പോർട്ട്",
   "നിക്ക് കിരയോസ് വിവാദം: യൂജീനി ബുഷാർഡ് രംഗത്ത്"
  ],
- "context": "കേരളതീരത്ത് ചുഴലിക്കാറ്റ് രൂപപ്പെട്ടതിനാൽ മത്സ്യബന്ധനത്തിന് പോകരുതെന്ന് മുന്നറിയിപ്പ്",
+ "context": "ഗൾഫുകാർ ഉൾപ്പെടെയുള്ളവരുടെ വിവരങ്ങൾ കൈമാറിയ സംഭവം; തിരുത്താൻ ഡിസംബർ 31 വരെ സമയം",
  "handled": [
   141182112,
   141182112,
@@ -82,161 +82,150 @@
   141182253
  ],
  "hook": {
-  "type": "question",
-  "verbal": "കേരളതീരത്ത് കാണി ചുഴലിക്കാറ്റ് രൂപപ്പെട്ടോ?",
-  "text": "ചുഴലിക്കാറ്റ് ജാഗ്രത!"
+  "type": "number",
+  "verbal": "പതിനഞ്ച് ലക്ഷം പേരുടെ വിദേശ വിവരങ്ങൾ ഇപ്പോൾ ഇൻകം ടാക്സ് വകുപ്പിന്റെ കൈവശമുണ്ട്.",
+  "text": "15 ലക്ഷം പേരുടെ വിവരങ്ങൾ കൈമാറി!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "ചുഴലിക്കാറ്റ് മുന്നറിയിപ്പുകളെക്കുറിച്ചുള്ള വലിയ തെറ്റിധാരണ!"
+   "text": "വിദേശ ആസ്തികൾ മറച്ചുവെച്ചാൽ ഇനി രക്ഷയില്ല, വലിയ അപകടം വരുന്നു!"
   },
   {
    "type": "number",
-   "text": "കേരളതീരത്ത് നിലവിലുള്ള കാലാവസ്ഥാ മുന്നറിയിപ്പുകൾ എന്തൊക്കെ?"
+   "text": "പതിനഞ്ച് ലക്ഷം പേരുടെ വിദേശ വിവരങ്ങൾ ഇൻകം ടാക്സ് വകുപ്പിന്റെ കൈവശമുണ്ട്!"
   },
   {
    "type": "result",
-   "text": "അറബിക്കടലിലെ പുതിയ ചുഴലിക്കാറ്റ് മുന്നറിയിപ്പ്!"
+   "text": "വിദേശ ബാങ്ക് ബാലൻസ് മറച്ചുവെച്ചാൽ ഏഴ് വർഷം വരെ ജയിൽ ശിക്ഷ!"
   },
   {
    "type": "question",
-   "text": "കേരളതീരത്ത് കാണി ചുഴലിക്കാറ്റ് രൂപപ്പെട്ടോ?"
+   "text": "ഗൾഫിലുള്ളവർക്കും വിദേശത്ത് പഠിച്ചവർക്കും ഇൻകം ടാക്സ് നോട്ടീസ് വരുമോ?"
   },
   {
    "type": "secret",
-   "text": "കാലാവസ്ഥാ മുന്നറിയിപ്പുകൾക്ക് പിന്നിലെ യാഥാർത്ഥ്യം!"
+   "text": "നിങ്ങളുടെ വിദേശ ബാങ്ക് വിവരങ്ങൾ ഇന്ത്യക്ക് അറിയാം, തിരുത്താൻ സമയം കുറവാണ്!"
   }
  ],
  "style": "slides",
+ "cover_style_idx": 0,
  "scenes": [
   {
-   "narration": "കേരളതീരത്ത് കാണി ചുഴലിക്കാറ്റ് രൂപപ്പെട്ടോ എന്ന് പലരും ചോദിക്കുന്നു. ഔദ്യോഗിക വിവരങ്ങൾ നോക്കാം.",
-   "keywords": "kerala coast weather alert sea waves",
-   "image_prompt": "Cinematic shot of rough Arabian sea near Kerala coast with dark storm clouds, moody lighting, highly detailed",
-   "wiki_title": "Kerala",
+   "narration": "പതിനഞ്ച് ലക്ഷം പേരുടെ വിദേശ വിവരങ്ങൾ ഇപ്പോൾ ഇൻകം ടാക്സ് വകുപ്പിന്റെ കൈവശമുണ്ട്. ഗൾഫുകാർ ഉൾപ്പെടെയുള്ളവർക്ക് ഇത് വലിയൊരു മുന്നറിയിപ്പാണ്.",
+   "keywords": "Income Tax India",
+   "image_prompt": "A dramatic close-up of an official Income Tax Department of India seal on a document with a digital background of data flowing",
+   "wiki_title": "Income Tax Department",
    "search_queries": [
-    "Kerala coast rough sea waves",
-    "Arabian sea weather alert clouds"
+    "Income Tax Department India office",
+    "Indian government tax documents"
    ],
-   "title": "പ്രധാന ചോദ്യം",
+   "title": "മുന്നറിയിപ്പ്",
    "points": [
-    "കേരളതീരത്ത് ജാഗ്രത",
-    "വ്യാജ പ്രചാരണങ്ങൾ ഒഴിവാക്കുക"
+    "15 ലക്ഷം പേരുടെ വിവരങ്ങൾ",
+    "ഇൻകം ടാക്സ് വകുപ്പിന് ലഭിച്ചു"
    ]
   },
   {
-   "narration": "എന്നാൽ ഔദ്യോഗിക കാലാവസ്ഥാ നിരീക്ഷണ കേന്ദ്രങ്ങളുടെ റിപ്പോർട്ടുകളിൽ ഇങ്ങനെയൊരു ചുഴലിക്കാറ്റിനെക്കുറിച്ച് പരാമർശമില്ല.",
-   "keywords": "imd office weather department meteorology",
-   "image_prompt": "Indian Meteorological Department office building with satellite dishes and weather monitoring equipment, realistic",
-   "wiki_title": "India Meteorological Department",
+   "narration": "ഗൾഫിൽ ജോലി ചെയ്യുന്നവർ, തിരിച്ചുവന്ന പ്രവാസികൾ, വിദേശത്ത് പഠനം പൂർത്തിയാക്കിയവർ എന്നിവരടങ്ങുന്ന വലിയൊരു വിഭാഗമാണ് ഇതിൽ ഉൾപ്പെടുന്നത്.",
+   "keywords": "NRI Gulf",
+   "image_prompt": "A montage of a professional man in a Gulf city skyline and a student with a graduation cap in a foreign university",
+   "wiki_title": "Nonresident Indian",
    "search_queries": [
-    "IMD weather office India",
-    "meteorological department monitoring station"
+    "Dubai skyline professional",
+    "International student graduation"
    ],
-   "title": "വസ്തുതകൾ",
+   "title": "ആരൊക്കെയാണ്?",
    "points": [
-    "ഔദ്യോഗിക സ്ഥിരീകരണമില്ല",
-    "സൂക്ഷ്മ നിരീക്ഷണം തുടരുന്നു"
+    "ഗൾഫ് പ്രവാസികൾ",
+    "വിദേശ വിദ്യാർത്ഥികൾ",
+    "തിരിച്ചുവന്നവർ"
    ]
   },
   {
-   "narration": "അറബിക്കടലിൽ രൂപപ്പെടുന്ന ന്യൂനമർദ്ദങ്ങളുടെ പശ്ചാത്തലത്തിൽ മത്സ്യബന്ധനത്തിന് സാധാരണയായി കർശന മുന്നറിയിപ്പുകൾ നൽകാറുണ്ട്.",
-   "keywords": "fishing boats kerala fishermen harbour",
-   "image_prompt": "Traditional fishing boats parked safely in a Kerala harbor during a weather warning, overcast sky",
-   "wiki_title": "Fishing",
-   "search_queries": [
-    "Kerala fishermen boats harbour",
-    "fishing boats parked rough weather"
-   ],
-   "title": "മത്സ്യബന്ധനം",
-   "points": [
-    "മത്സ്യബന്ധനത്തിന് കർശന നിയന്ത്രണം",
-    "തീരത്ത് ജാഗ്രതാ നിർദ്ദേശം"
-   ]
-  },
-  {
-   "narration": "വ്യാജ വാർത്തകളിൽ ആശങ്കപ്പെടാതെ ഔദ്യോഗിക കേന്ദ്രങ്ങളുടെ അറിയിപ്പുകൾ മാത്രം വിശ്വസിക്കുക.",
-   "keywords": "smartphone news alert notification safety first",
-   "image_prompt": "Person checking weather alert on smartphone with serious expression, close up, cinematic lighting",
+   "narration": "വിദേശത്തെ ബാങ്ക് നിക്ഷേപങ്ങൾ, ഓഹരികൾ, വസ്തുവകകൾ എന്നിവ കൃത്യമായി വെളിപ്പെടുത്താത്തവർ ഉടൻ വിവരങ്ങൾ തിരുത്തണം.",
+   "keywords": "Foreign Assets",
+   "image_prompt": "3D icons of a gold coin, a bank building, and a house key floating over a digital map",
    "wiki_title": "",
    "search_queries": [
-    "smartphone weather alert notification",
-    "person reading news on phone"
+    "foreign bank account concept",
+    "international real estate icons"
    ],
-   "title": "ശ്രദ്ധിക്കുക",
+   "title": "എന്ത് തിരുത്തണം?",
    "points": [
-    "ഔദ്യോഗിക അറിയിപ്പുകൾ മാത്രം",
-    "ആശങ്കപ്പെടേണ്ടതില്ല"
+    "ബാങ്ക് നിക്ഷേപങ്ങൾ",
+    "വിദേശ ഓഹരികൾ",
+    "വസ്തുവകകൾ"
    ]
   },
   {
-   "narration": "ഇതുപോലുള്ള പ്രധാന വാർത്തകളും കാലാവസ്ഥാ വിവരങ്ങളും കൃത്യസമയത്ത് അറിയാൻ കുട്ടേട്ടൻ പേജ് ഇപ്പോൾ തന്നെ ഫോളോ ചെയ്യൂ.",
-   "keywords": "follow us social media news updates",
-   "image_prompt": "Minimalist graphic showing follow button and news update symbol on digital screen, vibrant colors",
+   "narration": "അന്താരാഷ്ട്ര കരാറുകൾ വഴി രാജ്യങ്ങൾ തമ്മിൽ വിവരങ്ങൾ കൈമാറുന്ന ഓട്ടോമാറ്റിക് എക്സ്ചേഞ്ച് ഓഫ് ഇൻഫർമേഷൻ സംവിധാനത്തിലൂടെയാണ് ഈ വിവരങ്ങൾ ലഭിച്ചത്.",
+   "keywords": "Data Exchange",
+   "image_prompt": "A futuristic digital visualization of data packets moving across a globe from Gulf countries to India",
+   "wiki_title": "Common Reporting Standard",
+   "search_queries": [
+    "global data transfer visualization",
+    "digital world map connection"
+   ],
+   "title": "എങ്ങനെ ലഭിച്ചു?",
+   "points": [
+    "രാജ്യങ്ങൾ തമ്മിൽ വിവര കൈമാറ്റം",
+    "AEOI സംവിധാനം"
+   ]
+  },
+  {
+   "narration": "ഇത് മറച്ചുവെച്ചാൽ ബ്ലാക്ക് മണി ആക്ട് പ്രകാരം ഏഴ് വർഷം വരെ ജയിൽ ശിക്ഷയും നികുതിയുടെ നൂറ്റി ഇരുപത് ശതമാനം വരെ പിഴയും ലഭിക്കാം.",
+   "keywords": "Legal Penalty",
+   "image_prompt": "A judge's gavel hitting a wooden block next to a stack of currency and a legal law book",
+   "wiki_title": "Black Money (Undisclosed Foreign Income and Assets) and Imposition of Tax Act, 2015",
+   "search_queries": [
+    "judge gavel law",
+    "prison bars silhouette"
+   ],
+   "title": "ശിക്ഷകൾ",
+   "points": [
+    "7 വർഷം വരെ ജയിൽ",
+    "120% വരെ പിഴ"
+   ]
+  },
+  {
+   "narration": "ഈ വിവരങ്ങൾ തിരുത്താൻ ഡിസംബർ മുപ്പത്തിയൊന്ന് രണ്ടായിരത്തി ഇരുപത്തിയാറ് വരെയാണ് സമയം. ഇതിനകം എഴുനൂറ്റിയമ്പതിലധികം പേർക്ക് നോട്ടീസ് ലഭിച്ചു കഴിഞ്ഞു.",
+   "keywords": "Deadline",
+   "image_prompt": "A calendar page showing December 31 with a red circle around the date and a clock ticking nearby",
    "wiki_title": "",
    "search_queries": [
-    "social media follow button design",
-    "news update digital graphic"
+    "December 31 calendar",
+    "deadline clock"
+   ],
+   "title": "അവസാന തീയതി",
+   "points": [
+    "ഡിസംബർ 31, 2026",
+    "750+ പേർക്ക് നോട്ടീസ് ലഭിച്ചു"
+   ]
+  },
+  {
+   "narration": "ദിവസവും ഇതുപോലെ സങ്കീർണ്ണമായ വാർത്തകൾ അറുപത് സെക്കൻഡിൽ ലളിതമായി മനസ്സിലാക്കാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.",
+   "keywords": "Follow Kuttettan",
+   "image_prompt": "A friendly animated character pointing towards a follow button on a smartphone screen",
+   "wiki_title": "",
+   "search_queries": [
+    "follow button animation",
+    "smartphone social media"
    ],
    "title": "കുട്ടേട്ടൻ",
    "points": [
     "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
-    "കൃത്യമായ വാർത്തകൾ അറിയാൻ"
+    "ദിവസവും 60 സെക്കൻഡ് വിശദീകരണം"
    ]
   }
  ],
- "caption": "⚠️ കേരളതീരത്ത് കാണി ചുഴലിക്കാറ്റ് രൂപപ്പെട്ടെന്ന പ്രചാരണത്തിന് പിന്നിലെ യാഥാർത്ഥ്യം എന്താണ്?\n\nകേരളതീരത്ത് ചുഴലിക്കാറ്റ് രൂപപ്പെട്ടുവെന്നും മത്സ്യബന്ധനത്തിന് പോകരുതെന്നും ഉള്ള തരത്തിലുള്ള ചർച്ചകൾ സമൂഹമാധ്യമങ്ങളിൽ സജീവമാകാറുണ്ട്. എന്നാൽ, ഇന്ത്യൻ കാലാവസ്ഥാ വകുപ്പിന്റെയോ മറ്റ് ഔദ്യോഗിക കാലാവസ്ഥാ നിരീക്ഷണ കേന്ദ്രങ്ങളുടെയോ ഔദ്യോഗിക രേഖകളിൽ ഇങ്ങനെയൊരു ചുഴലിക്കാറ്റിനെക്കുറിച്ചുള്ള സ്ഥിരീകരണങ്ങളോ റിപ്പോർട്ടുകളോ ലഭ്യമല്ല.\n\nഅറബിക്കടലിൽ രൂപപ്പെടുന്ന ചെറിയ ന്യൂനമർദ്ദങ്ങളുടെയോ കാലാവസ്ഥാ വ്യതിയാനങ്ങളുടെയോ പശ്ചാത്തലത്തിൽ മത്സ്യബന്ധന തൊഴിലാളികൾക്ക് ജാഗ്രതാ നിർദ്ദേശം നൽകാറുണ്ട്. ഇത്തരം സന്ദർഭങ്ങളിൽ കടൽ പ്രക്ഷുബ്ധമാകാനും ഉയർന്ന തിരമാലകൾ ഉണ്ടാകാനും സാധ്യതയുള്ളതുകൊണ്ടാണ് സംസ്ഥാന ദുരന്ത നിവാരണ അതോറിറ്റിയും ഐഎംഡിയും മുൻകരുതൽ നിർദ്ദേശങ്ങൾ പുറപ്പെടുവിക്കുന്നത്.\n\nവ്യാജ വാർത്തകളും തെറ്റായ പ്രചാരണങ്ങളും ആളുകളിൽ പരിഭ്രാന്തി പരത്താറുണ്ട്. അതിനാൽ കാലാവസ്ഥാ മുന്നറിയിപ്പുകൾക്കായി ഔദ്യോഗിക ഏജൻസികൾ നൽകുന്ന വിവരങ്ങൾ മാത്രം ആശ്രയിക്കുക.\n\nഇതുപോലുള്ള തെറ്റായ വാർത്തകളും കാലാവസ്ഥാ മുന്നറിയിപ്പുകളിലെ യാഥാർത്ഥ്യങ്ങളും അറിയാൻ ഈ പേജ് ശ്രദ്ധിക്കുക.\n\n📲 ദിവസവും ഇതുപോലെ 60 സെക്കൻഡിൽ വസ്തുതാപരമായ വിശദീകരണം കിട്ടാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.\n\n#KeralaWeather #CycloneAlert #IMD #Kuttettan #WeatherUpdate #KeralaCoast #FishingBan #NewsUpdates\n\nഉറവിടം: India Meteorological Department (IMD), Kerala State Disaster Management Authority (KSDMA), Malayala Manorama, Mathrubhumi",
+ "caption": "15 ലക്ഷം പേരുടെ വിവരങ്ങൾ കൈമാറി! 🚨\n\nഗൾഫ് പ്രവാസികൾ ഉൾപ്പെടെ ഏകദേശം പതിനഞ്ച് ലക്ഷം പേരുടെ വിദേശ ആസ്തികളും വരുമാന വിവരങ്ങളും ഇന്ത്യൻ ഇൻകം ടാക്സ് വകുപ്പിന്റെ കൈവശം എത്തിയിരിക്കുകയാണ്. വിദേശത്തെ ബാങ്ക് നിക്ഷേപങ്ങൾ, ഓഹരികൾ, വസ്തുവകകൾ എന്നിവ കൃത്യമായി വെളിപ്പെടുത്താത്തവർക്ക് ഇത് വലിയൊരു തിരിച്ചടിയാകും. വിവരങ്ങൾ തിരുത്താൻ ഡിസംബർ 31, 2026 വരെയാണ് സമയം നൽകിയിരിക്കുന്നത്.\n\nഅന്താരാഷ്ട്ര കരാറുകളുടെ ഭാഗമായ 'ഓട്ടോമാറ്റിക് എക്സ്ചേഞ്ച് ഓഫ് ഇൻഫർമേഷൻ' (AEOI) സംവിധാനത്തിലൂടെയാണ് വിവിധ രാജ്യങ്ങൾ ഇന്ത്യയുമായി ഈ വിവരങ്ങൾ പങ്കുവെച്ചത്. ഇതിലൂടെ നികുതി വെട്ടിപ്പ് തടയുക എന്നതാണ് സർക്കാരിന്റെ ലക്ഷ്യം. ഗൾഫിൽ ജോലി ചെയ്യുന്നവർ, പഠനം പൂർത്തിയാക്കി തിരിച്ചുവന്നവർ, വിദേശത്ത് നിക്ഷേപങ്ങളുള്ളവർ എന്നിവരെല്ലാം ഈ പട്ടികയിൽ ഉൾപ്പെട്ടേക്കാം.\n\nവിവരങ്ങൾ മറച്ചുവെച്ചാൽ ബ്ലാക്ക് മണി ആക്ട് 2015 പ്രകാരം കനത്ത ശിക്ഷകളാണ് കാത്തിരിക്കുന്നത്. ആറുമാസം മുതൽ ഏഴുവർഷം വരെ ജയിൽ ശിക്ഷ ലഭിക്കാം. കൂടാതെ, നികുതിയുടെ 120 ശതമാനം വരെ പിഴയും, വെളിപ്പെടുത്താത്ത വിദേശ ബാങ്ക് അക്കൗണ്ടുകൾക്ക് വർഷം 10 ലക്ഷം രൂപ വരെ പിഴയും ഈടാക്കും. ഈ സാമ്പത്തിക വർഷം ഇതിനകം എഴുനൂറ്റിയമ്പതിലധികം പേർക്ക് നോട്ടീസ് അയച്ചു കഴിഞ്ഞു.\n\nവിദേശ രാജ്യങ്ങളിലെ ബാങ്ക് അക്കൗണ്ടുകളും നിക്ഷേപങ്ങളും ഇപ്പോൾ ഇത്ര വേഗത്തിൽ ഇന്ത്യയിലെ ടാക്സ് വകുപ്പിന് അറിയാം എന്നത് പലരെയും ഞെട്ടിക്കുന്ന കാര്യമാണ്. വിവരങ്ങൾ തിരുത്താൻ നൽകിയിരിക്കുന്ന സമയപരിധിക്കുള്ളിൽ നടപടികൾ പൂർത്തിയാക്കി നിയമനടപടികളിൽ നിന്ന് രക്ഷപ്പെടാൻ പ്രവാസികൾ ശ്രദ്ധിക്കണം.\n\nരാജ്യങ്ങൾ തമ്മിൽ ഇത്രത്തോളം കൃത്യമായി വിവരങ്ങൾ കൈമാറുന്ന ഈ കാലത്ത്, അറിയാതെ പോലും തെറ്റുകൾ സംഭവിക്കുന്നത് വലിയ നിയമക്കുരുക്കുകളിലേക്ക് നയിക്കില്ലേ? നിങ്ങളുടെ അഭിപ്രായങ്ങൾ പങ്കുവെക്കൂ.\n\n📲 ദിവസവും ഇതുപോലെ സങ്കീർണ്ണമായ വാർത്തകൾ അറുപത് സെക്കൻഡിൽ ലളിതമായി മനസ്സിലാക്കാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.\n\n#IncomeTax #NRI #GulfMalayali #BlackMoneyAct #KeralaNews #TaxAlert #Kuttettan #FinancialAwareness\n\nഉറവിടം: Manorama Online",
  "cover": {
-  "tag": "ബ്രേക്കിംഗ്",
-  "top": "കേരളതീരത്ത് ജാഗ്രത",
-  "big": "ചുഴലിക്കാറ്റ്",
-  "highlight": "വ്യാജ പ്രചാരണം!",
-  "teaser": "യഥാർത്ഥ വസ്തുത എന്താണ്...",
-  "art_prompt": "Cinematic and dramatic dark sea with stormy waves and overcast skies, no people, no text, realistic photography style"
- },
- "image_mode": "scrape",
- "cover_style_idx": 0,
- "suggestions": [
-  {
-   "topic": "AI-കൾ സ്വന്തമായി ഭാഷ സംസാരിക്കുന്നു! മൈക്രോസോഫ്റ്റിന്റെ മുന്നറിയിപ്പ്",
-   "context": "AI സിസ്റ്റങ്ങൾ മനുഷ്യർക്ക് മനസ്സിലാകാത്ത സ്വന്തം ഭാഷ വികസിപ്പിച്ചതായി മൈക്രോസോഫ്റ്റ് മുന്നറിയിപ്പ് നൽകുന്നു",
-   "where": "Google Trends"
-  },
-  {
-   "topic": "15 ലക്ഷം പേരുടെ വിവരങ്ങൾ ചോർന്നു; ഉടൻ തിരുത്തുക",
-   "context": "ഗൾഫുകാർ ഉൾപ്പെടെയുള്ളവരുടെ വിവരങ്ങൾ കൈമാറിയ സംഭവം; തിരുത്താൻ ഡിസംബർ 31 വരെ സമയം",
-   "where": "news"
-  },
-  {
-   "topic": "മീറ്റിംഗുകൾ റെക്കോർഡ് ചെയ്യാൻ പുതിയ ഹെഡ്‌ഫോണുകൾ; Nothing Ear Note",
-   "context": "മീറ്റിംഗ് റെക്കോർഡിംഗ് സൗകര്യമുള്ള പുതിയ ഹെഡ്‌ഫോണുകൾ Nothing വിപണിയിലെത്തിക്കുന്നു",
-   "where": "Google Trends"
-  },
-  {
-   "topic": "സച്ചിൻ ടെണ്ടുൽക്കറിൽ നിന്ന് മോട്ടിവേഷൻ; തിരിച്ചുവരവ് ഒരുക്കി ആയുഷ് മ्हाത്രെ",
-   "context": "പരിക്കേറ്റ ആയുഷ് മ्हाത്രെക്ക് സച്ചിൻ നൽകിയ പിന്തുണ സോഷ്യൽ മീഡിയയിൽ ചർച്ചയാകുന്നു",
-   "where": "Google Trends"
-  },
-  {
-   "topic": "ഇന്ത്യ-കാനഡ വ്യാപാര കരാർ: നിബന്ധനകളുമായി ഇന്ത്യ",
-   "context": "കാനഡയിൽ നിന്നുള്ള നിക്ഷേപം ഉറപ്പാക്കിയാൽ മാത്രമേ വിപണി പ്രവേശനം നൽകൂ എന്ന് ഇന്ത്യ",
-   "where": "news"
-  },
-  {
-   "topic": "എകെജി സെന്റർ ഭൂമി അളക്കാൻ ഹൈക്കോടതി നിർദ്ദേശം",
-   "context": "എകെജി സെന്ററിലെ ഭൂമി അളന്ന് അഞ്ചാഴ്ചയ്ക്കകം റിപ്പോർട്ട് സമർപ്പിക്കാൻ കോടതി ഉത്തരവിട്ടു",
-   "where": "news"
-  },
-  {
-   "topic": "88% ബിസിനസ്സുകളും കൈക്കൂലി നൽകുന്നു; ഞെട്ടിക്കുന്ന റിപ്പോർട്ട്",
-   "context": "മുനിസിപ്പൽ ഓഫീസർമാർക്കും മറ്റും കൈക്കൂലി നൽകുന്നതായി ഭൂരിഭാഗം ബിസിനസ്സുകളും സമ്മതിക്കുന്നു",
-   "where": "news"
-  },
-  {
-   "topic": "നിക്ക് കിരയോസ് വിവാദം: യൂജീനി ബുഷാർഡ് രംഗത്ത്",
-   "context": "ചാരിറ്റി ഇവന്റിലെ സംഭവത്തിൽ തനിക്ക് പങ്കില്ലെന്ന് യൂജീനി ബുഷാർഡ് വ്യക്തമാക്കി",
-   "where": "Google Trends"
-  }
- ]
+  "tag": "അലേർട്ട്",
+  "top": "വിദേശ വിവരങ്ങൾ",
+  "big": "കൈമാറി!",
+  "highlight": "15 ലക്ഷം പേർ",
+  "teaser": "തിരുത്താൻ ഡിസംബർ 31 വരെ...",
+  "art_prompt": "A cinematic close-up of a digital world map with glowing data lines connecting Gulf countries to India, gold coins and legal documents in the background, dramatic lighting, 8k, no text"
+ }
 }
