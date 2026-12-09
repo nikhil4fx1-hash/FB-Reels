@@ -83,7 +83,8 @@
   141182262,
   141182267,
   141182274,
-  141182277
+  141182277,
+  141182280
  ],
  "hook": {
   "type": "result",
@@ -220,5 +221,6 @@
   "highlight": "ചരിത്ര നിമിഷം!",
   "teaser": "ഇന്ത്യയിലാദ്യമായി ഈ ആഡംബര വിമാനം...",
   "art_prompt": "Cinematic visual of a giant commercial airplane descending from a dramatic sunset sky towards a modern airport runway with lights, artistic and realistic styling."
- }
+ },
+ "text_mode": "none"
 }
