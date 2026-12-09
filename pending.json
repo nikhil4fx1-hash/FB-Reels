@@ -1,7 +1,7 @@
 {
- "status": "waiting_media",
+ "status": "posted",
  "created": 1796779130.9027119,
- "offset": 141182235,
+ "offset": 141182236,
  "topic": "കേരളത്തിൽ സ്വകാര്യ സർവകലാശാല ബിൽ പാസായി; ചർച്ചകൾ സജീവം",
  "suggested_at": 1796773266.8831325,
  "seen_topics": [
@@ -75,7 +75,8 @@
   141182147,
   141182227,
   141182229,
-  141182231
+  141182231,
+  141182235
  ],
  "hook": {
   "type": "number",
@@ -210,5 +211,6 @@
   "highlight": "₹1 ലക്ഷം കോടി",
   "teaser": "സ്വകാര്യ സർവകലാശാലകൾക്ക് അംഗീകാരം...",
   "art_prompt": "Dramatic wide shot of modern grand university glass structures glowing at twilight, cinematic lighting, ultra-realistic architectural render, no people, no text"
- }
+ },
+ "image_mode": "ai"
 }
