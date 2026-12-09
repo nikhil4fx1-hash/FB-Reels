@@ -19,6 +19,33 @@ MAX_SEEN = 60
 UA = {"User-Agent": "Mozilla/5.0"}
 
 
+def load_gemini_keys():
+    """Collects GEMINI_API_KEY_4U, _TG, _FX, _FX1, _FX2 (and legacy GEMINI_API_KEY) in priority order."""
+    priority = ["4U", "TG", "FX", "FX1", "FX2"]
+    found = {}
+    for env_name, val in os.environ.items():
+        val = (val or "").strip()
+        if not val:
+            continue
+        if env_name.startswith("GEMINI_API_KEY_"):
+            tag = env_name.split("GEMINI_API_KEY_", 1)[1] or "EXTRA"
+            found[tag] = val
+        elif env_name == "GEMINI_API_KEY":
+            found["MAIN"] = val
+
+    ordered = []
+    seen_vals = set()
+    for tag in priority + [t for t in found if t not in priority]:
+        key = found.get(tag)
+        if key and key not in seen_vals:
+            seen_vals.add(key)
+            ordered.append((tag, key))
+    return ordered
+
+
+GEMINI_KEYS = load_gemini_keys()
+
+
 # ---------------- helpers ----------------
 def tg_send(text):
     ok = True
@@ -83,36 +110,51 @@ def fetch_news():
 
 
 # ---------------- Gemini ----------------
-def gemini_models():
+_MODELS_CACHE = {}
+_EXHAUSTED = set()
+
+
+def gemini_models(api_key):
+    if api_key in _MODELS_CACHE:
+        return _MODELS_CACHE[api_key]
     prefs = ['gemini-3.8-flash', 'gemini-3.1-pro-preview', 'gemma-4-31b-it', 'gemma-4-26b-a4b-it']
     try:
-        data = requests.get(f"https://generativelanguage.googleapis.com/v1beta/models?key={GEMINI_API_KEY}",
+        data = requests.get(f"https://generativelanguage.googleapis.com/v1beta/models?key={api_key}",
                             timeout=30).json()
         avail = [m['name'].split('/')[-1] for m in data.get('models', [])
                  if 'generateContent' in m.get('supportedGenerationMethods', [])]
     except Exception:
         avail = []
-    return [m for m in prefs if m in avail] + [m for m in avail if m not in prefs]
+    ordered = [m for m in prefs if m in avail] + [m for m in avail if m not in prefs]
+    _MODELS_CACHE[api_key] = ordered
+    return ordered
 
 
 def call_gemini(prompt):
-    for model in gemini_models():
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={GEMINI_API_KEY}"
-        for use_search in (True, False):
-            payload = {"contents": [{"parts": [{"text": prompt}]}]}
-            if use_search:
-                payload["tools"] = [{"google_search": {}}]
-            try:
-                data = requests.post(url, json=payload, timeout=120).json()
-                if "candidates" not in data:
-                    continue
-                parts = data["candidates"][0]["content"]["parts"]
-                text = "".join(p.get("text", "") for p in parts).strip()
-                a, b = text.find("{"), text.rfind("}")
-                if a >= 0 and b > a:
-                    return json.loads(text[a:b + 1], strict=False)
-            except Exception as e:
-                print(f"   ⚠️ {model}: {e}")
+    for tag, api_key in GEMINI_KEYS:
+        for model in gemini_models(api_key):
+            if (tag, model) in _EXHAUSTED:
+                continue
+            url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
+            for use_search in (True, False):
+                payload = {"contents": [{"parts": [{"text": prompt}]}]}
+                if use_search:
+                    payload["tools"] = [{"google_search": {}}]
+                try:
+                    data = requests.post(url, json=payload, timeout=120).json()
+                    if "candidates" not in data:
+                        err = data.get("error", {}) if isinstance(data, dict) else {}
+                        if err.get("code") == 429 or err.get("status") == "RESOURCE_EXHAUSTED":
+                            _EXHAUSTED.add((tag, model))
+                            break
+                        continue
+                    parts = data["candidates"][0]["content"]["parts"]
+                    text = "".join(p.get("text", "") for p in parts).strip()
+                    a, b = text.find("{"), text.rfind("}")
+                    if a >= 0 and b > a:
+                        return json.loads(text[a:b + 1], strict=False)
+                except Exception as e:
+                    print(f"   ⚠️ ({tag}, {model}): {e}")
     return None
 
 
