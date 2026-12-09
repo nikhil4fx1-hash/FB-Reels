@@ -88,7 +88,8 @@
   141182292,
   141182294,
   141182306,
-  141182308
+  141182308,
+  141182314
  ],
  "hook": {
   "type": "result",
@@ -219,5 +220,6 @@
   "highlight": "തിരികെ ലഭിക്കാൻ!",
   "teaser": "മരിച്ചവരുടെ നിക്ഷേപം എങ്ങനെ എടുക്കാം?",
   "art_prompt": "A cinematic close-up of a digital tablet screen showing financial growth charts and a government seal, soft bokeh background, professional lighting, gold and blue tones."
- }
+ },
+ "image_mode": "scrape"
 }
