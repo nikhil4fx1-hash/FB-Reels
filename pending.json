@@ -1,7 +1,7 @@
 {
- "status": "posted",
+ "status": "cancelled",
  "created": 1796830162.7491586,
- "offset": 141182311,
+ "offset": 141182312,
  "topic": "തമിഴ്‌നാട്ടിൽ പുലിയെ വേട്ടയാടാൻ അനുമതി; വിവാദമായ തീരുമാനം",
  "suggested_at": 1796826721.4959118,
  "seen_topics": [
@@ -241,6 +241,5 @@
   "highlight": "കോടതി വിലക്കി!",
   "teaser": "കടുവയെ കൊല്ലാൻ ഉത്തരവിട്ട വനംവകുപ്പിന് ക",
   "art_prompt": "A close up of a majestic Bengal tiger emerging from dark foliage under heavy rain, dramatic side lighting, photorealistic, with no text or logos"
- },
- "image_mode": "scrape"
+ }
 }
