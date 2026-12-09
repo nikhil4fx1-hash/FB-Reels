@@ -1,8 +1,8 @@
 {
- "status": "cancelled",
- "created": 1796830162.7491586,
- "offset": 141182312,
- "topic": "തമിഴ്‌നാട്ടിൽ പുലിയെ വേട്ടയാടാൻ അനുമതി; വിവാദമായ തീരുമാനം",
+ "status": "planning",
+ "created": 1796831639.7686155,
+ "offset": 141182313,
+ "topic": "മ്യൂച്വൽ ഫണ്ട്: കുടുംബാംഗങ്ങളുടെ മരണശേഷം പണം എങ്ങനെ തിരിച്ചുകിട്ടും?\n   ↳ കുടുംബാംഗങ്ങളുടെ മരണശേഷം ക്ലെയിം ചെയ്യാത്ത മ്യൂച്വൽ ഫണ്ട് തുകകൾ തിരികെ ലഭിക്കാനുള്ള സർക്കാർ പോർട്ടലിനെക്കുറിച്ച് അറിയാം",
  "suggested_at": 1796826721.4959118,
  "seen_topics": [
   "യൂട്യൂബർ ഷാൽബിൻ പിടിയിൽ: പരാതിയും അറസ്റ്റും",
@@ -66,7 +66,7 @@
   "ഇബ്രാഹിം അലി ഖാൻ: ഒറി വെളിപ്പെടുത്തിയ വിവാദങ്ങൾ",
   "തമിഴ്‌നാട്ടിൽ പുലിയെ വേട്ടയാടാൻ അനുമതി; വിവാദമായ തീരുമാനം"
  ],
- "context": "രക്ഷപ്പെട്ട പുലിയെ വേട്ടയാടാൻ ചീഫ് വൈൽഡ് ലൈഫ് വാർഡൻ നൽകിയ അനുമതി ഹൈക്കോടതി ഇടപെട്ടതോടെ വിവാദമായി",
+ "context": "",
  "handled": [
   141182112,
   141182112,
@@ -118,128 +118,5 @@
   }
  ],
  "style": "slides",
- "cover_style_idx": 4,
- "scenes": [
-  {
-   "narration": "കടുവയെ വെടിവെച്ചുകൊല്ലാൻ നൽകിയ അനുമതി ഹൈക്കോടതി അടിയന്തരമായി തടഞ്ഞു! വണ്ടലൂർ മൃഗശാലയിൽ നിന്ന് രക്ഷപ്പെട്ട ടി മുപ്പത്തിയേഴ് എന്ന കടുവയെ കൊല്ലാൻ വന്യജീവി വകുപ്പ് നൽകിയ വിവാദ ഉത്തരവാണ് ഹൈക്കോടതി റദ്ദാക്കിയത്.",
-   "keywords": "tiger court forest",
-   "image_prompt": "A powerful Bengal tiger crouching in the dense Indian jungle, a subtle silhouette of a judicial gavel in the background, dramatic lighting.",
-   "wiki_title": "Arignar Anna Zoological Park",
-   "search_queries": [
-    "Arignar Anna Zoological Park Chennai tiger",
-    "Madras High Court building Chennai"
-   ],
-   "title": "കോടതി ഇടപെടൽ",
-   "points": [
-    "കടുവയെ കൊല്ലാനുള്ള ഉത്തരവ്",
-    "ഹൈക്കോടതി തടഞ്ഞു",
-    "ടി-37 കടുവ രക്ഷപ്പെട്ടു"
-   ]
-  },
-  {
-   "narration": "രണ്ട് പേരുടെ മരണത്തിന് കാരണക്കാരനായ ഈ പന്ത്രണ്ട് വയസ്സുള്ള കടുവയെ കഴിഞ്ഞ സെപ്റ്റംബറിലാണ് പിടികൂടിയത്. എന്നാൽ കൂടിന്റെ പൂട്ടിലെ തകരാറുമൂലം ഡിസംബർ അഞ്ചിന് ഇത് മൃഗശാലയിൽ നിന്ന് രക്ഷപ്പെടുകയായിരുന്നു.",
-   "keywords": "broken lock cage",
-   "image_prompt": "A closeup of a rusted steel lock and latch broken on a heavy metal animal cage, twilight, deep green forest backdrop.",
-   "wiki_title": "Mudumalai Tiger Reserve",
-   "search_queries": [
-    "empty metal cage forest India",
-    "Bengal tiger in rescue center India"
-   ],
-   "title": "കടുവ രക്ഷപ്പെട്ടു",
-   "points": [
-    "കൂട്ടിലെ പൂട്ടിൽ തകരാർ",
-    "12 വയസ്സുള്ള കടുവ",
-    "രണ്ട് പേരെ കൊന്ന ചരിത്രം"
-   ]
-  },
-  {
-   "narration": "മുപ്പതിലധികം ഡോക്ടർമാരും മുന്നൂറിലധികം ഉദ്യോഗസ്ഥരും കടുവയ്ക്കായി തിരച്ചിൽ ആരംഭിച്ചു. കടുവ റോഡിൽ ഇറങ്ങിയതോടെ പരിഭ്രാന്തിയിലായ ചീഫ് വൈൽഡ് ലൈഫ് വാർഡൻ രാകേഷ് കുമാർ ദോഗ്ര കടുവയെ വെടിവെക്കാൻ ഉത്തരവിടുകയായിരുന്നു.",
-   "keywords": "search forest guards",
-   "image_prompt": "Indian forest guards in uniform holding scanning devices and thermal cameras, standing on a forest path at dusk.",
-   "wiki_title": "Chengalpattu district",
-   "search_queries": [
-    "forest guards patrol India",
-    "thermal drone search operation forest India"
-   ],
-   "title": "കൊല്ലാൻ ഉത്തരവ്",
-   "points": [
-    "മുന്നൂറിലധികം പേരുടെ തിരച്ചിൽ",
-    "റോഡിലിറങ്ങി പരിഭ്രാന്തി",
-    "വെടിവെക്കാൻ വനംവകുപ്പ് ഉത്തരവ്"
-   ]
-  },
-  {
-   "narration": "മൃഗക്ഷേമ സംഘടനയായ പിഎഫ്സിഐ നൽകിയ ഹർജി പരിഗണിച്ച ഹൈക്കോടതി ഈ ഉത്തരവ് അടിയന്തരമായി സ്റ്റേ ചെയ്തു. കടുവയെ ജീവനോടെയേ പിടികൂടാവൂ എന്ന് ജസ്റ്റിസുമാരായ എൻ സതീഷ് കുമാർ, ജി കെ മുത്തുകുമാർ എന്നിവർ ഉത്തരവിട്ടു.",
-   "keywords": "courtroom gavel justice",
-   "image_prompt": "A modern Indian High Court bench with a wooden table, law books, and the Emblem of India displayed on the wall behind.",
-   "wiki_title": "Madras High Court",
-   "search_queries": [
-    "court bench India judge gavel",
-    "High Court advocate arguments India"
-   ],
-   "title": "കോടതി സ്റ്റേ",
-   "points": [
-    "ഹൈക്കോടതി അടിയന്തര സ്റ്റേ",
-    "മൃഗക്ഷേമ സംഘടനകളുടെ ഹർജി",
-    "ജീവനോടെ പിടികൂടാൻ ഉത്തരവ്"
-   ]
-  },
-  {
-   "narration": "മയക്കുവെടി വെക്കാനുള്ള സാധ്യതകൾ പരിശോധിക്കാതെയാണ് കടുവയെ വെടിവെക്കാൻ ഉത്തരവിട്ടതെന്ന് കോടതി വിലയിരുത്തി. കടുവയെ കൊല്ലരുത് എന്ന് മുഖ്യമന്ത്രി വിജയ് വനം വകുപ്പിന് നിർദ്ദേശം നൽകിയിട്ടുണ്ട്.",
-   "keywords": "press minister statement",
-   "image_prompt": "An official Indian state government press briefing room with multiple microphones on the podium, clean and professional lighting.",
-   "wiki_title": "Wildlife Protection Act, 1972",
-   "search_queries": [
-    "government minister press conference India",
-    "Wildlife Protection Act legal document India"
-   ],
-   "title": "കോടതിയുടെ ചോദ്യം",
-   "points": [
-    "വന്യജീവി നിയമ ലംഘനം",
-    "മയക്കുവെടി വെക്കാൻ നിർദ്ദേശം",
-    "കൊല്ലരുതെന്ന് മുഖ്യമന്ത്രി"
-   ]
-  },
-  {
-   "narration": "കുങ്കിയാനകളെയും അത്യാധുനിക ഡ്രോണുകളെയും ഉപയോഗിച്ച് ചെങ്കൽപ്പേട്ട് വനമേഖലയിൽ കടുവയ്ക്കായുള്ള സുരക്ഷിത തെരച്ചിൽ തുടരുകയാണ്. കടുവയെ പിടികൂടി ഡിസംബർ പതിനൊന്നിനകം റിപ്പോർട്ട് നൽകാൻ വനം വകുപ്പിനോട് കോടതി ആവശ്യപ്പെട്ടിട്ടുണ്ട്.",
-   "keywords": "kumki elephant search",
-   "image_prompt": "A massive trained kumki elephant guided by forest rangers through dense South Indian jungle brush, sunny day.",
-   "wiki_title": "Arignar Anna Zoological Park",
-   "search_queries": [
-    "kumki elephant search wild animal Mudumalai",
-    "thermal drone Anna university research forest"
-   ],
-   "title": "സുരക്ഷിത തെരച്ചിൽ",
-   "points": [
-    "രണ്ട് കുങ്കിയാനകൾ രംഗത്ത്",
-    "തെർമൽ ഡ്രോൺ തെരച്ചിൽ",
-    "ഡിസംബർ 11-നകം റിപ്പോർട്ട്"
-   ]
-  },
-  {
-   "narration": "ദിവസവും ഇതുപോലെ വിവിധ വാർത്തകളുടെ കൃത്യമായ പശ്ചാത്തലവും വസ്തുതകളും അറുപത് സെക്കൻഡിൽ അറിയാൻ കുട്ടേട്ടൻ ഫേസ്ബുക്ക് പേജ് ഇപ്പോൾത്തന്നെ ഫോളോ ചെയ്യൂ!",
-   "keywords": "follow social media",
-   "image_prompt": "A smartphone held by a hand displaying a green vector follow button on a sleek news application, bright background.",
-   "wiki_title": "",
-   "search_queries": [
-    "smartphone news app follow button",
-    "hand tapping social media follow screen"
-   ],
-   "title": "ഫോളോ ചെയ്യൂ",
-   "points": [
-    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
-    "വാർത്തകളുടെ വസ്തുതകൾ അറിയാം",
-    "ദിവസവും പുതിയ അപ്ഡേറ്റുകൾ"
-   ]
-  }
- ],
- "caption": "കടുവയെ വെടിവെച്ചുകൊല്ലാൻ നൽകിയ അനുമതി ഹൈക്കോടതി തടഞ്ഞു! 🐅🚨\n\nതമിഴ്‌നാട്ടിലെ വണ്ടലൂർ മൃഗശാലയിലെ പ്രത്യേക പുനരധിവാസ കേന്ദ്രത്തിൽ നിന്നും രക്ഷപ്പെട്ട 12 വയസ്സുള്ള ടി-37 എന്ന കടുവയെ വെടിവെച്ചു കൊല്ലാൻ ചീഫ് വൈൽഡ് ലൈഫ് വാർഡൻ നൽകിയ വിവാദ ഉത്തരവാണ് ചെന്നൈ ഹൈക്കോടതി അടിയന്തരമായി ഇടപെട്ട് റദ്ദാക്കിയത്. മൃഗക്ഷേമ സംഘടനയായ പി.എഫ്.സി.ഐ നൽകിയ അടിയന്തര ഹർജിയിലാണ് ജസ്റ്റിസുമാരായ എൻ. സതീഷ് കുമാർ, ജി.കെ. മുത്തുകുമാർ എന്നിവരടങ്ങുന്ന ബെഞ്ച് ഉത്തരവ് തടഞ്ഞത്.\n\nകഴിഞ്ഞ ഓഗസ്റ്റ് മാസത്തിൽ നീലഗിരിയിലെ ഗൂഡല്ലൂരിൽ രണ്ട് തോട്ടം തൊഴിലാളികളെ കൊലപ്പെടുത്തിയ കടുവയാണിത്. തുടർന്ന് സെപ്റ്റംബർ 19-ന് ഇതിനെ വനം വകുപ്പ് പിടികൂടുകയായിരുന്നു. കടുവയ്ക്ക് പരിക്കുകളും പ്രായക്കൂടുതലും ഉള്ളതിനാലാണ് വണ്ടലൂരിലെ പുനരധിവാസ കേന്ദ്രത്തിൽ സൂക്ഷിച്ചത്. എന്നാൽ കൂടിന്റെ പൂട്ടിലെ തകരാർ കാരണം ഡിസംബർ 5-ന് ഇത് രക്ഷപ്പെടുകയായിരുന്നു.\n\nഡിസംബർ 8-ന് രാവിലെ ചീഫ് വൈൽഡ് ലൈഫ് വാർഡൻ രാകേഷ് കുമാർ ദോഗ്ര കടുവയെ കൊല്ലാൻ ഉത്തരവിട്ടു. എന്നാൽ കടുവയെ മയക്കുവെടി വെക്കാനോ പിടികൂടാനോ സാധ്യമല്ല എന്ന് പൂർണ്ണമായി ഉറപ്പുവരുത്താതെ ധൃതിപിടിച്ച് ഇത്തരമൊരു ഉത്തരവ് പുറപ്പെടുവിച്ചത് നിയമവിരുദ്ധമാണെന്ന് ഹൈക്കോടതി നിരീക്ഷിച്ചു. വന്യജീവി സംരക്ഷണ നിയമം സെക്ഷൻ 11(1)(എ) പ്രകാരം ജീവനോടെ പിടിക്കാൻ കഴിയില്ലെന്ന് ഉറപ്പാക്കിയാൽ മാത്രമേ കൊല്ലാൻ അനുമതിയുള്ളൂ.\n\nസംഭവത്തിന് പിന്നാലെ തമിഴ്‌നാട് വനം മന്ത്രി ആർ.വി. രഞ്ജിത്ത് കുമാർ മുഖ്യമന്ത്രി വിജയ്‌യുടെ നിർദ്ദേശപ്രകാരം കടുവയെ ജീവനോടെ പിടികൂടുമെന്ന് വ്യക്തമാക്കി. നിലവിൽ മുതുമലയിൽ നിന്നുള്ള 2 കുങ്കിയാനകളെയും അത്യാധുനിക തെർമൽ ഡ്രോണുകളെയും ഉപയോഗിച്ച് ചെങ്കൽപ്പേട്ട് വനത്തിൽ കഠിനമായ തിരച്ചിൽ തുടരുകയാണ്. കടുവയെ ജീവനോടെ പിടികൂടി ഡിസംബർ 11-നകം റിപ്പോർട്ട് സമർപ്പിക്കാനാണ് കോടതി നിർദ്ദേശിച്ചിരിക്കുന്നത്.\n\nനരഭോജിയായ ഒരു വന്യമൃഗം ജനവാസ മേഖലയ്ക്ക് അടുത്തെത്തുമ്പോൾ പൊതുജന സുരക്ഷയാണോ അതോ വന്യജീവികളുടെ സംരക്ഷണ അവകാശമാണോ ആദ്യം പരിഗണിക്കേണ്ടത്? നിങ്ങളുടെ അഭിപ്രായങ്ങൾ താഴെ പങ്കുവെക്കൂ!\n\n📲 ദിവസവും ഇതുപോലെ വാർത്തകളുടെ സത്യാവസ്ഥകൾ 60 സെക്കൻഡിൽ വിശദമായി അറിയാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ!\n\n#Kuttettan #TamilNadu #TigerAttack #HighCourt #WildlifeProtection #VandalurZoo #KeralaNews #TrendingMalayalam\n\nഉറവിടം: The News Minute, NDTV Profit, Samakalika Malayalam",
- "cover": {
-  "tag": "ബ്രേക്കിംഗ്",
-  "top": "തമിഴ്‌നാട്ടിൽ വിവാദം!",
-  "big": "കടുവവേട്ട!",
-  "highlight": "കോടതി വിലക്കി!",
-  "teaser": "കടുവയെ കൊല്ലാൻ ഉത്തരവിട്ട വനംവകുപ്പിന് ക",
-  "art_prompt": "A close up of a majestic Bengal tiger emerging from dark foliage under heavy rain, dramatic side lighting, photorealistic, with no text or logos"
- }
+ "cover_style_idx": 4
 }
