@@ -4,6 +4,7 @@ import os
 import re
 import json
 import time
+import subprocess
 import requests
 
 TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN")
@@ -61,9 +62,27 @@ def say(text):
     tg("sendMessage", chat_id=CHAT, text=text)
 
 
-def save(state):
+def save(state, sync_now=False):
     with open(STATE_FILE, "w", encoding="utf-8") as f:
         json.dump(state, f, ensure_ascii=False, indent=1)
+    if sync_now and os.path.isdir(".git"):
+        try:
+            subprocess.run(["git", "config", "user.name", "reels-bot"], check=True)
+            subprocess.run(["git", "config", "user.email", "reels-bot@users.noreply.github.com"], check=True)
+            for _ in range(3):
+                subprocess.run(["git", "fetch", "origin", "main"], check=True)
+                subprocess.run(["git", "reset", "--hard", "origin/main"], check=True)
+                with open(STATE_FILE, "w", encoding="utf-8") as f:
+                    json.dump(state, f, ensure_ascii=False, indent=1)
+                subprocess.run(["git", "add", STATE_FILE], check=True)
+                if subprocess.run(["git", "diff", "--cached", "--quiet"]).returncode == 0:
+                    return
+                subprocess.run(["git", "commit", "-m", "reels: update state"], check=True)
+                if subprocess.run(["git", "push", "origin", "main"]).returncode == 0:
+                    return
+                time.sleep(2)
+        except Exception as e:
+            print(f"⚠️ Immediate state sync: {e}")
 
 
 def out(action):
@@ -72,6 +91,20 @@ def out(action):
     if path:
         with open(path, "a") as f:
             f.write(f"action={action}\n")
+
+
+def parse_replied_list(reply_text):
+    """Extracts {1: {'topic': '...', 'context': '...'}, ...} when replying directly to a suggestion message."""
+    items = {}
+    cur_num = None
+    for line in (reply_text or "").splitlines():
+        m = re.match(r"^\s*(\d{1,2})\.\s+(.+)$", line)
+        if m:
+            cur_num = int(m.group(1))
+            items[cur_num] = {"topic": m.group(2).strip(), "context": ""}
+        elif cur_num is not None and line.strip().startswith("↳"):
+            items[cur_num]["context"] = line.strip().lstrip("↳").strip()
+    return items
 
 
 def main():
@@ -87,7 +120,7 @@ def main():
 
     if status == "waiting_media" and time.time() - state.get("created", 0) > EXPIRE_HOURS * 3600:
         state["status"] = status = "expired"
-        save(state)
+        save(state, sync_now=True)
         say("⌛ 24 മണിക്കൂർ കഴിഞ്ഞു, ആ റീൽ ഒഴിവാക്കി. പുതിയ വിഷയം അയക്കാം.")
 
     updates = get_updates(state.get("offset", 0))
@@ -107,33 +140,37 @@ def main():
         is_media = bool(m.get("photo") or m.get("video") or m.get("voice") or m.get("audio") or
                         (m.get("document") or {}).get("mime_type", "").startswith(("image/", "video/", "audio/")))
 
-        # ---- global cancel: always resets any stuck state (including posting/planning) ----
+        # ---- global cancel: always resets any stuck state immediately ----
         if low in CANCEL_WORDS:
             state.update(status="cancelled", offset=uid + 1)
             for k in ("suggestions", "candidates", "image_mode", "text_mode"):
                 state.pop(k, None)
-            save(state)
-            say("🗑️ റദ്ദാക്കി. പുതിയ വിഷയം അയക്കാം, അല്ലെങ്കിൽ 'trends' അയക്കൂ.")
+            save(state, sync_now=True)
+            say("🗑️ റദ്ദാക്കി. പുതിയ വിഷയം അയക്കാം, അല്ലെങ്കിൽ 'trends' / 'fact' അയക്കൂ.")
             return out("none")
 
         # ---- a number picks one of the suggested trending topics ----
         suggestions = state.get("suggestions") or []
+        replied_items = parse_replied_list((m.get("reply_to_message") or {}).get("text")) if status != "waiting_media" else {}
         picked = None
-        if status == "choosing" and suggestions:
-            num = low.rstrip(".)")
-            if num.isdigit() and 1 <= int(num) <= len(suggestions):
-                picked = suggestions[int(num) - 1]
-            elif len(suggestions) == 1 and low in ("yes", "y", "ok", "okay"):
-                picked = suggestions[0]
+        num = low.rstrip(".)")
+        if num.isdigit():
+            n_val = int(num)
+            if n_val in replied_items:
+                picked = replied_items[n_val]
+            elif status == "choosing" and 1 <= n_val <= len(suggestions):
+                picked = suggestions[n_val - 1]
+        elif status == "choosing" and len(suggestions) == 1 and low in ("yes", "y", "ok", "okay"):
+            picked = suggestions[0]
         if picked:
             state.update(status="planning", topic=picked["topic"], context=picked.get("context", ""),
                          offset=uid + 1, created=time.time())
             for k in ("scenes", "caption", "suggestions", "candidates", "cover"):
                 state.pop(k, None)
-            save(state)
+            save(state, sync_now=True)
             return out("plan")
 
-        # ---- command: fact ideas (curiosity-driven "why" topics) ----
+        # ---- command: fact ideas ----
         if low in FACT_WORDS:
             if status == "waiting_media":
                 say("⏳ ഒരു റീൽ ഒരുങ്ങുന്നു. അത് പോസ്റ്റ് ചെയ്ത ശേഷം 'fact' അയക്കൂ, അല്ലെങ്കിൽ 'cancel' അയക്കൂ.")
@@ -141,7 +178,7 @@ def main():
                 save(state)
                 continue
             state["offset"] = uid + 1
-            save(state)
+            save(state, sync_now=True)
             return out("factsuggest")
 
         # ---- command: show the latest trending topics right now ----
@@ -153,7 +190,7 @@ def main():
                 save(state)
                 continue
             state["offset"] = uid + 1
-            save(state)
+            save(state, sync_now=True)
             return out("suggest")
 
         # ---- does this message start a new reel? ----
@@ -169,8 +206,15 @@ def main():
             state.update(status="planning", topic=new_topic, context="", offset=uid + 1, created=time.time())
             for k in ("scenes", "caption", "suggestions", "candidates", "cover"):
                 state.pop(k, None)
-            save(state)
+            save(state, sync_now=True)
             return out("plan")
+
+        # ---- if user sends reel/auto while NOT in waiting_media, warn instead of silently ignoring ----
+        if status != "waiting_media" and (low in REEL_WORDS or low in AUTO_WORDS):
+            state["offset"] = uid + 1
+            save(state, sync_now=True)
+            say("⚠️ ഇപ്പോൾ തയ്യാറായ സ്ക്രിപ്റ്റ് ഒന്നുമില്ല (അല്ലെങ്കിൽ റദ്ദാക്കിയിരിക്കുന്നു). ആദ്യം വിഷയത്തിന്റെ നമ്പറോ പുതിയ വിഷയമോ അയക്കൂ.")
+            return out("none")
 
         # ---- reel already planned, waiting for photos ----
         if status == "waiting_media":
@@ -197,10 +241,11 @@ def main():
             elif low in AUTO_WORDS:
                 state["image_mode"] = "ai" if low in ("ai", "/ai") else "scrape"
                 state["handled"] = (state.get("handled", []) + [uid])[-50:]
-                save(state)
+                save(state, sync_now=True)
                 return out("publish")
             elif low in REEL_WORDS:
                 if media_count > 0 or state.get("candidates") or style_of(state) == "slides":
+                    save(state, sync_now=True)
                     return out("publish")
                 state["offset"] = uid + 1
                 save(state)
@@ -212,10 +257,10 @@ def main():
                   and not low.rstrip(".)").isdigit()):
                 media_count += 1
 
-    if status == "planning":          # an earlier plan run did not finish: retry
+    if status == "planning":
         return out("plan")
 
-    if status in IDLE and last_id is not None:   # ignore chatter, don't re-read it every time
+    if status in IDLE and last_id is not None:
         state["offset"] = last_id + 1
         save(state)
     out("none")

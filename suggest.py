@@ -5,6 +5,7 @@ import re
 import sys
 import json
 import time
+import subprocess
 import requests
 import feedparser
 from datetime import datetime, timedelta
@@ -71,13 +72,55 @@ def save_state(state):
         json.dump(state, f, ensure_ascii=False, indent=1)
 
 
+def pull_latest_state():
+    """Fetches latest origin/main so we never overwrite an active reel started seconds ago."""
+    if os.path.isdir(".git"):
+        try:
+            subprocess.run(["git", "fetch", "origin", "main"], check=True, capture_output=True)
+            subprocess.run(["git", "reset", "--hard", "origin/main"], check=True, capture_output=True)
+        except Exception:
+            pass
+    return load_state() or {"status": "idle", "offset": 0}
+
+
+def sync_state_to_git(state, manual=False):
+    """Pushes pending.json to origin/main BEFORE sending the Telegram list."""
+    save_state(state)
+    if not os.path.isdir(".git"):
+        return True
+    try:
+        subprocess.run(["git", "config", "user.name", "reels-bot"], check=True)
+        subprocess.run(["git", "config", "user.email", "reels-bot@users.noreply.github.com"], check=True)
+        for _ in range(3):
+            subprocess.run(["git", "fetch", "origin", "main"], check=True)
+            subprocess.run(["git", "reset", "--hard", "origin/main"], check=True)
+            latest = load_state() or {}
+            if latest.get("status") in BUSY or (not manual and latest.get("status") == "choosing"):
+                print(f"⏸️ ഇതിനിടയിൽ മറ്റൊരു റീൽ തുടങ്ങി ({latest.get('status')}), സജഷൻ നിർത്തുന്നു.")
+                return False
+            latest["status"] = "choosing"
+            latest["suggestions"] = state["suggestions"]
+            latest["suggested_at"] = state["suggested_at"]
+            latest["seen_topics"] = state["seen_topics"]
+            save_state(latest)
+            subprocess.run(["git", "add", STATE_FILE], check=True)
+            if subprocess.run(["git", "diff", "--cached", "--quiet"]).returncode == 0:
+                return True
+            subprocess.run(["git", "commit", "-m", "reels: update state"], check=True)
+            if subprocess.run(["git", "push", "origin", "main"]).returncode == 0:
+                return True
+            time.sleep(2)
+    except Exception as e:
+        print(f"⚠️ Git sync before send: {e}")
+    return False
+
+
 def norm(s):
     return re.sub(r"\s+", " ", (s or "").strip().lower())
 
 
 # ---------------- data sources (no API keys) ----------------
 def fetch_google_trends():
-    """Google Trends 'trending now' for India: what people are searching for right now."""
     urls = ["https://trends.google.com/trending/rss?geo=IN",
             "https://trends.google.com/trends/trendingsearches/daily/rss?geo=IN"]
     for u in urls:
@@ -96,7 +139,6 @@ def fetch_google_trends():
 
 
 def fetch_news():
-    """Top headlines (Malayalam + India English) as extra signals of what is being talked about."""
     feeds = ["https://news.google.com/rss?hl=ml&gl=IN&ceid=IN:ml",
              "https://news.google.com/rss?hl=en-IN&gl=IN&ceid=IN:en"]
     out = []
@@ -141,7 +183,7 @@ def call_gemini(prompt):
                 if use_search:
                     payload["tools"] = [{"google_search": {}}]
                 try:
-                    data = requests.post(url, json=payload, timeout=120).json()
+                    data = requests.post(url, json=payload, timeout=90).json()
                     if "candidates" not in data:
                         err = data.get("error", {}) if isinstance(data, dict) else {}
                         if err.get("code") == 429 or err.get("status") == "RESOURCE_EXHAUSTED":
@@ -192,7 +234,7 @@ Respond ONLY with one valid JSON object, no markdown:
             if t.get("topic"):
                 topics.append({"topic": t["topic"].strip(), "context": (t.get("context") or "").strip(),
                                "where": (t.get("where") or "").strip()})
-    if not topics:   # Gemini failed: fall back to the raw Google Trends list
+    if not topics:
         print("⚠️ Gemini കിട്ടിയില്ല, Google Trends പട്ടിക നേരിട്ട് ഉപയോഗിക്കുന്നു")
         for t in trends:
             title = t.split("  (")[0].strip()
@@ -210,19 +252,25 @@ def main():
     if not TOKEN or not CHAT:
         print("❌ TELEGRAM secrets missing")
         sys.exit(1)
-    manual = len(sys.argv) > 1 and sys.argv[1] == "manual"   # you asked for it on Telegram
-    state = load_state() or {"status": "idle", "offset": 0}
+    manual = len(sys.argv) > 1 and sys.argv[1] == "manual"
+    state = pull_latest_state()
+
     if state.get("status") in BUSY:
         print(f"ഒരു റീൽ പുരോഗമിക്കുന്നു ({state.get('status')}), നിർദ്ദേശങ്ങൾ ഒഴിവാക്കി.")
         if manual:
-            tg_send("⏳ ഒരു റീൽ ഇപ്പോൾ തയ്യാറാകുന്നു. കഴിഞ്ഞ ശേഷം 'trends' വീണ്ടും അയക്കൂ.")
+            tg_send("⏳ ഒരു റീൽ ഇപ്പോൾ തയ്യാറാകുന്നു. കഴിഞ്ഞ ശേഷം 'trends' വീണ്ടും അയക്കൂ, അല്ലെങ്കിൽ 'cancel' അയക്കൂ.")
+        return
+
+    # Automatic hourly runs must NEVER overwrite an open suggestion list you are choosing from
+    if not manual and state.get("status") == "choosing":
+        print("ഉപയോക്താവ് നിലവിലെ ലിസ്റ്റിൽ നിന്ന് തിരഞ്ഞെടുക്കാൻ കാത്തിരിക്കുന്നു, പുതിയ ലിസ്റ്റ് ഒഴിവാക്കി.")
         return
 
     print("📡 ട്രെൻഡിങ് വിവരങ്ങൾ ശേഖരിക്കുന്നു...")
     trends, news = fetch_google_trends(), fetch_news()
     print(f"   trends: {len(trends)} | news: {len(news)}")
     seen = state.get("seen_topics", [])
-    topics = pick_topics(trends, news, [] if manual else seen)   # on request: show everything again
+    topics = pick_topics(trends, news, [] if manual else seen)
     if not topics:
         print("പുതിയ വിഷയങ്ങളൊന്നുമില്ല.")
         if manual:
@@ -244,14 +292,17 @@ def main():
                 lines.append(f"   ↳ {t['context']}")
         lines += ["", "റീൽ വേണ്ട വിഷയത്തിന്റെ നമ്പർ മാത്രം അയക്കൂ (ഉദാ: 3).",
                   "വേറെ വിഷയം വേണമെങ്കിൽ അത് ടൈപ്പ് ചെയ്ത് അയക്കൂ."]
-    if not tg_send("\n".join(lines)):
-        sys.exit(1)
 
     state["status"] = "choosing"
     state["suggestions"] = topics
     state["suggested_at"] = time.time()
     state["seen_topics"] = (seen + [t["topic"] for t in topics])[-MAX_SEEN:]
-    save_state(state)
+    if not sync_state_to_git(state, manual=manual):
+        print("⏹️ സജഷൻ അയക്കുന്നത് ഒഴിവാക്കി.")
+        return
+
+    if not tg_send("\n".join(lines)):
+        sys.exit(1)
     print(f"✅ {len(topics)} വിഷയങ്ങൾ അയച്ചു.")
 
 
