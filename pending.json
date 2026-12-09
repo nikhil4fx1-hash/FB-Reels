@@ -1,7 +1,7 @@
 {
- "status": "waiting_media",
+ "status": "posted",
  "created": 1796799683.0026107,
- "offset": 141182261,
+ "offset": 141182266,
  "topic": "ട്രെയിൻ ടിക്കറ്റ് റദ്ദാക്കൽ: പുതിയ നിയമങ്ങൾ ശ്രദ്ധിക്കുക\n   ↳ ടിക്കറ്റ് റദ്ദാക്കുന്ന രീതിയിൽ വന്ന മാറ്റങ്ങൾ യാത്രക്കാർ അറിഞ്ഞിരിക്കണം",
  "suggested_at": 1796798523.9575067,
  "seen_topics": [
@@ -79,7 +79,8 @@
   141182235,
   141182238,
   141182241,
-  141182253
+  141182253,
+  141182262
  ],
  "hook": {
   "type": "result",
@@ -109,7 +110,7 @@
   }
  ],
  "style": "slides",
- "cover_style_idx": 0,
+ "cover_style_idx": 1,
  "scenes": [
   {
    "narration": "ടിക്കറ്റ് ക്യാൻസൽ ചെയ്യുമ്പോൾ പണം നഷ്ടപ്പെടാതിരിക്കാൻ ഈ നിയമങ്ങൾ അറിഞ്ഞിരിക്കണം. യാത്രയ്ക്ക് നാൽപ്പത്തെട്ട് മണിക്കൂറിന് മുൻപ് ക്യാൻസൽ ചെയ്താൽ അറുപത് രൂപയും ജിഎസ്ടിയും മാത്രം കുറയ്ക്കും.",
@@ -197,5 +198,6 @@
   "highlight": "പണം നഷ്ടപ്പെടും!",
   "teaser": "പുതിയ നിയമങ്ങൾ ശ്രദ്ധിക്കുക...",
   "art_prompt": "A dramatic, cinematic shot of an empty railway track stretching into a foggy horizon at dawn, high contrast, moody atmosphere, no text, no people."
- }
+ },
+ "image_mode": "scrape"
 }
