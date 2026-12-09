@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1796824598.1349525,
+ "status": "waiting_media",
+ "created": 1796824945.844358,
  "offset": 141182306,
  "topic": "ശബരിമലയിൽ മുറി ബുക്കിംഗ് ദുരുപയോഗം: നടപടിയുമായി ഹൈക്കോടതി.",
  "suggested_at": 1796821261.4663222,
@@ -90,32 +90,132 @@
  ],
  "hook": {
   "type": "number",
-  "verbal": "നാലുനൂറ്റി എഴുപത് വിമാനങ്ങളുടെ ഓർഡറിൽ ആദ്യ എയർബസ് ഡൽഹിയിലെത്തി!",
-  "text": "ആദ്യ എയർബസ് ഡൽഹിയിൽ!"
+  "verbal": "ഒരൊറ്റ ഐപി അഡ്രസ്സിൽ നിരവധി ബുക്കിംഗുകൾ! ശബരിമലയിൽ ഓൺലൈൻ മുറി ബുക്കിംഗ് തട്ടിപ്പ് തടയാൻ ഹൈക്കോടതി കർശന നിർദ്ദേശം നൽകി.",
+  "text": "ശബരിമലയിൽ മുറി ബുക്കിംഗ് തട്ടിപ്പ്!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "എയർ ഇന്ത്യ പുതിയ വിമാനം വാങ്ങിയെന്നത് സാധാരണ വാർത്തയല്ല!"
+   "text": "ശബരിമലയിൽ മുറികൾ ബുക്ക് ചെയ്യാൻ ഇടനിലക്കാരെ ആശ്രയിക്കുന്നത് വലിയ അബദ്ധമാണ്!"
   },
   {
    "type": "number",
-   "text": "നാലുനൂറ്റി എഴുപത് വിമാനങ്ങളുടെ ഓർഡറിൽ ആദ്യ എയർബസ് ഡൽഹിയിലെത്തി!"
+   "text": "ഒരൊറ്റ ഐപി അഡ്രസ്സിൽ നിരവധി ബുക്കിംഗുകൾ! ശബരിമലയിൽ ഹൈക്കോടതിയുടെ പിടിവീണു."
   },
   {
    "type": "result",
-   "text": "എയർ ഇന്ത്യയുടെ ഏറ്റവും വലിയ വിമാനം ഡൽഹിയിൽ എത്തി!"
+   "text": "ശബരിമല ഓൺലൈൻ മുറി ബുക്കിംഗ് തട്ടിപ്പിൽ ഹൈക്കോടതിയുടെ വൻ നടപടി!"
   },
   {
    "type": "question",
-   "text": "എയർ ഇന്ത്യയുടെ പുതിയ എയർബസ് എവിടേക്ക് പറക്കും?"
+   "text": "ശন্যবাদികളായ ഭക്തരുടെ ശബരിമല മുറികൾ തട്ടിയെടുക്കുന്നത് എങ്ങനെയാണ്?"
   },
   {
    "type": "secret",
-   "text": "ടാറ്റ ഗ്രൂപ്പ് രഹസ്യമായി നടപ്പിലാക്കിയ എയർ ഇന്ത്യയുടെ വലിയ മാറ്റം!"
+   "text": "ഭക്തർക്ക് മുറിയില്ല; ട്രാവൽ ഏജൻസികൾ സന്നിധാനത്ത് മുറികൾ പൂഴ്ത്തിവെക്കുന്നു!"
   }
  ],
  "style": "slides",
  "cover_style_idx": 2,
- "text_mode": "none"
+ "scenes": [
+  {
+   "narration": "ഒരൊറ്റ ഐപി അഡ്രസ്സിൽ നിരവധി ബുക്കിംഗുകൾ! ശബരിമലയിൽ ഓൺലൈൻ മുറി ബുക്കിംഗ് തട്ടിപ്പ് തടയാൻ ഹൈക്കോടതി കർശന നിർദ്ദേശം നൽകി.",
+   "keywords": "Sabarimala temple",
+   "image_prompt": "An artistic rendering of the sacred golden roof of the Sabarimala Sannidhanam temple at twilight, with traditional brass lamps glowing warmly",
+   "wiki_title": "Sabarimala",
+   "search_queries": [
+    "Sabarimala Sannidhanam temple Kerala",
+    "Sabarimala temple Pathanamthitta"
+   ],
+   "title": "തട്ടിപ്പ് തടയാൻ",
+   "points": [
+    "ഓൺലൈൻ മുറി ബുക്കിംഗിൽ തട്ടിപ്പ്",
+    "ഹൈക്കോടതിയുടെ കർശന ഇടപെടൽ"
+   ]
+  },
+  {
+   "narration": "രണ്ടായിരത്തി ഇരുപത്തിയാറ് ഡിസംബർ നാലിനാണ് ഹൈക്കോടതി ഈ വിഷയത്തിൽ സ്വമേധയാ കേസെടുത്ത് കർശന ഉത്തരവുകൾ പുറപ്പെടുവിച്ചത്.",
+   "keywords": "Kerala High Court",
+   "image_prompt": "A majestic modern high court building complex with the Ashoka emblem on top, under a blue sky",
+   "wiki_title": "Kerala High Court",
+   "search_queries": [
+    "Kerala High Court building Ernakulam",
+    "High Court of Kerala"
+   ],
+   "title": "കോടതി ഇടപെടൽ",
+   "points": [
+    "സ്വമേധയാ കേസെടുത്ത് ഹൈക്കോടതി",
+    "ഡിസംബർ 4-ന് നിർണായക ഉത്തരവ്"
+   ]
+  },
+  {
+   "narration": "ട്രാവൽ ഏജൻസികൾ ഒരേ ഫോൺ നമ്പറും ഐപി അഡ്രസ്സും ഉപയോഗിച്ച് കൂട്ടത്തോടെ മുറികൾ ബുക്ക് ചെയ്യുന്നതാണ് തട്ടിപ്പിൻ്റെ രീതി.",
+   "keywords": "online booking fraud",
+   "image_prompt": "A close-up shot of a smartphone displaying an online room booking portal screen, with fingers tapping on it",
+   "wiki_title": "Travancore Devaswom Board",
+   "search_queries": [
+    "travancore devaswom board logo online portal",
+    "mobile online room booking"
+   ],
+   "title": "തട്ടിപ്പിൻ്റെ വഴി",
+   "points": [
+    "ഒരേ ഫോൺ നമ്പറിൽ പല ബുക്കിംഗ്",
+    "വ്യാജ അക്കൗണ്ടുകൾ ഉപയോഗിച്ചുള്ള തട്ടിപ്പ്"
+   ]
+  },
+  {
+   "narration": "ഇത്തരത്തിൽ ബുക്ക് ചെയ്യുന്ന മുറികൾ മറിച്ചു നൽകാനായി ഏജൻസികളുടെ ജീവനക്കാർ വെർച്വൽ ക്യൂ പാസില്ലാതെ സന്നിധാനത്ത് തങ്ങുന്നു.",
+   "keywords": "travel agents fraud",
+   "image_prompt": "An illustration of travel agents holding unauthorized booking receipts outside a guest house complex, vector style",
+   "wiki_title": "",
+   "search_queries": [
+    "Sabarimala Sannidhanam guest houses",
+    "Sabarimala room booking counter"
+   ],
+   "title": "ഇടനിലക്കാരുടെ താവളം",
+   "points": [
+    "സന്നിധാനത്ത് വ്യാജ ഏജൻറുമാർ",
+    "വെർച്വൽ ക്യൂ പാസില്ലാതെ താമസം"
+   ]
+  },
+  {
+   "narration": "സന്നിധാനത്ത് ആരും ഇരുപത്തിനാല് മണിക്കൂറിൽ കൂടുതൽ തങ്ങരുതെന്നും സുരക്ഷ ശക്തമാക്കണമെന്നും ദേവസ്വം ബോർഡിന് കോടതി നിർദ്ദേശം നൽകി.",
+   "keywords": "court order security",
+   "image_prompt": "An illustration of Kerala police officers standing guard at a temple entrance keeping a strict watch",
+   "wiki_title": "Kerala Police",
+   "search_queries": [
+    "Kerala police officers Sabarimala",
+    "Sabarimala security queue management"
+   ],
+   "title": "പുതിയ നിബന്ധനകൾ",
+   "points": [
+    "24 മണിക്കൂർ താമസ പരിധി",
+    "ഐടി സുരക്ഷ കർശനമാക്കാൻ നിർദ്ദേശം"
+   ]
+  },
+  {
+   "narration": "ദിവസവും ഇതുപോലെ അറുപത് സെക്കൻഡിൽ വാർത്തകളുടെ കൃത്യമായ വിവരങ്ങൾ അറിയാൻ കുട്ടേട്ടൻ പേജ് ഇപ്പോൾ തന്നെ ഫോളോ ചെയ്യൂ.",
+   "keywords": "social media follow",
+   "image_prompt": "A graphic design showcasing a social media profile on a mobile screen with a big follow button",
+   "wiki_title": "",
+   "search_queries": [
+    "follow on social media graphic",
+    "kerala social media notification button"
+   ],
+   "title": "ഫോളോ ചെയ്യൂ",
+   "points": [
+    "ദിവസവും 60 സെക്കൻഡിൽ വിവരങ്ങൾ",
+    "കുട്ടേട്ടൻ ഫേസ്ബുക്ക് പേജ് ഫോളോ ചെയ്യൂ"
+   ]
+  }
+ ],
+ "caption": "ഒരൊറ്റ ഐപി അഡ്രസ്സിൽ നിരവധി ബുക്കിംഗുകൾ! ശബരിമലയിൽ ഓൺലൈൻ മുറി ബുക്കിംഗ് തട്ടിപ്പ് തടയാൻ ഹൈക്കോടതി കർശന നിർദ്ദേശം നൽകി. ⚖️\n\nശബരിമല സന്നിധാനത്തെ മുറി ബുക്കിംഗിലും വെർച്വൽ ക്യൂ സംവിധാനത്തിലും നടക്കുന്ന തട്ടിപ്പുകൾക്കെതിരെ കർശന നടപടികളുമായി ഹൈക്കോടതി രംഗത്തെത്തിയിരിക്കുകയാണ്. രണ്ടായിരത്തി ഇരുപത്തിയാറ് ഡിസംബർ നാലിന് ജസ്റ്റിസ് രാജ വിജയരാഘവൻ വി, ജസ്റ്റിസ് കെ. വി. ജയകുമാർ എന്നിവരടങ്ങിയ ഡിവിഷൻ ബെഞ്ചാണ് ഈ നിർണായക ഉത്തരവ് പുറപ്പെടുവിച്ചത്. ശബരിമല സ്പെഷ്യൽ കമ്മീഷണറുടെ റിപ്പോർട്ടും വിജിലൻസിന്റെ അന്വേഷണ കണ്ടെത്തലുകളും മുൻനിർത്തിയാണ് കോടതിയുടെ ഈ അടിയന്തര ഇടപെടൽ.\n\nലക്ഷക്കണക്കിന് തീർത്ഥാടകർ എത്തുന്ന മണ്ഡലകാലത്ത് സന്നിധാനത്തെ പരിമിതമായ താമസസൗകര്യങ്ങൾ ചൂഷണം ചെയ്താണ് ചില ട്രാവൽ ഏജൻസികളും ഇടനിലക്കാരും പണം സമ്പാദിക്കുന്നത്. ഇത്തരക്കാർ അത്യാധുനിക സോഫ്റ്റ്‌വെയറുകളും സ്ക്രിപ്റ്റുകളും ഉപയോഗിച്ച് ഒരേ ഫോൺ നമ്പറും ഐപി അഡ്രസ്സും വഴി കൂട്ടത്തോടെ മുറികൾ ബുക്ക് ചെയ്യുന്നു. ഇങ്ങനെ വ്യാജമായി ബുക്ക് ചെയ്യുന്ന മുറികൾ പിന്നീട് ഉയർന്ന നിരക്കിൽ സാധാരണ ഭക്തർക്ക് മറിച്ച് നൽകുകയാണ് ചെയ്യുന്നത്. കൂടാതെ ഇവരുടെ ജീവനക്കാർ സന്നിധാനത്ത് വെർച്വൽ ക്യൂ പാസുകളോ തിരിച്ചറിയൽ രേഖകളോ ഇല്ലാതെ തങ്ങി ഇടനിലക്കാരായി പ്രവർത്തിക്കുന്നു.\n\nതട്ടിപ്പ് തടയാനായി സന്നിധാനത്ത് വെർച്വൽ ക്യൂ സംവിധാനത്തിൽ ആരും ഇരുപത്തിനാല് മണിക്കൂറിൽ കൂടുതൽ തങ്ങരുതെന്ന് കോടതി നിർദ്ദേശിച്ചു. വ്യാജന്മാരെ ഒഴിവാക്കാൻ ഐടി വിദഗ്ദ്ധരുടെ സഹായത്തോടെ ഓൺലൈൻ പോർട്ടൽ നവീകരിക്കാനും ഒരേ ഐപി അഡ്രസ്സിൽ നിന്നും നമ്പറിൽ നിന്നും ഉള്ള ഒന്നിലധികം ബുക്കിംഗുകൾ തടയാനും നിർദ്ദേശമുണ്ട്. സന്നിധാനത്ത് അനധികൃതമായി തങ്ങുന്ന ഏജൻറുമാരെ വിജിലൻസ് ഉടൻ ഒഴിപ്പിക്കും. നവംബർ പതിനാറ് മുതൽ എട്ട് ലക്ഷത്തി തൊണ്ണൂറ്റൊൻപതിനായിരത്തിലധികം പേർ വെർച്വൽ ക്യൂ ബുക്ക് ചെയ്ത സാഹചര്യത്തിൽ ഇത്തരം സാങ്കേതിക തട്ടിപ്പുകൾ തടയേണ്ടത് അത്യാവശ്യമാണെന്ന് കോടതി വ്യക്തമാക്കി.\n\nസാധാരണക്കാരായ അയ്യപ്പഭക്തർക്ക് ന്യായമായ രീതിയിൽ സന്നിധാനത്ത് താമസസൗകര്യം ഉറപ്പാക്കാൻ ഇത്തരം നടപടികൾ വലിയ സഹായമാകും. ഈ ഓൺലൈൻ ബുക്കിംഗ് തട്ടിപ്പുകൾ പൂർണ്ണമായി ഇല്ലാതാക്കാൻ കൂടുതൽ കർശനമായ ഐടി സുരക്ഷാ സംവിധാനങ്ങൾ കൊണ്ടുവരുന്നത് മാത്രമാണോ പ്രതിവിധി?\n\n📲 ദിവസവും ഇതുപോലെ വാർത്തകളുടെ കൃത്യമായ വിവരങ്ങൾ 60 സെക്കൻഡിൽ അറിയാൻ കുട്ടേട്ടൻ ഫേസ്ബുക്ക് പേജ് ഇപ്പോൾ തന്നെ ഫോളോ ചെയ്യൂ!\n\n#Sabarimala #KeralaHighCourt #DevaswomBoard #SabarimalaOnlineBooking #KeralaNews #KuttettanNews\n\nഉറവിടം: Onmanorama, LiveLaw, Indian Express, MediaOne Online",
+ "cover": {
+  "tag": "ബ്രേക്കിംഗ്",
+  "top": "ശബരിമലയിൽ തട്ടിപ്പ്!",
+  "big": "ഹൈക്കോടതി",
+  "highlight": "കർശന നടപടി!",
+  "teaser": "മുറി ബുക്കിംഗിലെ വ്യാജന്മാരെ പൂട്ടാൻ പുത",
+  "art_prompt": "A close-up dramatic low-angle shot of a traditional wooden gavel on a polished wooden desk, with soft warm light casting long shadows in a courtroom setting, highly detailed, text-free."
+ }
 }
