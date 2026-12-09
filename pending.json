@@ -84,7 +84,8 @@
   141182267,
   141182274,
   141182277,
-  141182280
+  141182280,
+  141182292
  ],
  "hook": {
   "type": "result",
@@ -221,5 +222,6 @@
   "highlight": "യുഡിഎഫ് ശുപാർശ!",
   "teaser": "ഒന്നാം തീയതികളിലെ നിയന്ത്രണം മാറുന്നു...",
   "art_prompt": "A modern and dramatic abstract background representing Kerala state, with soft gradients of green and gold, depicting the map outline of Kerala in a minimalist digital line-art style, clean, no text, no faces."
- }
+ },
+ "image_mode": "scrape"
 }
