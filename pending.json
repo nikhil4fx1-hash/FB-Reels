@@ -1,5 +1,5 @@
 {
- "status": "waiting_media",
+ "status": "posting",
  "created": 1796789034.5403514,
  "offset": 141182241,
  "topic": "ഗാവസ്കർ vs ഗംഭീർ: ക്രിക്കറ്റ് ലോകത്തെ പുതിയ തർക്കം",
@@ -77,7 +77,8 @@
   141182229,
   141182231,
   141182235,
-  141182238
+  141182238,
+  141182241
  ],
  "hook": {
   "type": "question",
@@ -213,5 +214,6 @@
   "highlight": "",
   "teaser": "",
   "art_prompt": ""
- }
+ },
+ "image_mode": "scrape"
 }
