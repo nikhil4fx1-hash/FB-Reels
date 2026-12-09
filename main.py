@@ -2095,7 +2095,7 @@ async def build_reel(scenes, output="final_reel.mp4", scene_media=None, voice_fi
 
 
 # ======================================================================
-# Facebook upload
+# Facebook upload (with automatic connection-reset & network retries)
 # ======================================================================
 def first_comment_text(topic):
     """One low-friction either/or question about this reel, written by Gemini. Returns None if unavailable."""
@@ -2120,40 +2120,81 @@ def post_first_comment(video_id, text):
 
 def upload_to_facebook(video_path, caption):
     print("\n[6] ഫേസ്ബുക്കിലേക്ക് അപ്‌ലോഡ് ചെയ്യുന്നു...")
+    if not video_path or not os.path.exists(video_path):
+        print("❌ വീഡിയോ ഫയൽ കണ്ടെത്തിയില്ല.")
+        return False
+
     reels_url = f"{FB_API}/me/video_reels"
+    file_size = str(os.path.getsize(video_path))
+    last_err = None
 
-    res1 = requests.post(reels_url, data={'upload_phase': 'start',
-                                          'access_token': FB_PAGE_ACCESS_TOKEN},
-                         timeout=60).json()
-    video_id = res1.get('video_id')
-    if not video_id:
-        print(f"❌ Init Failed: {res1}")
-        return False
+    for attempt in range(1, 5):
+        try:
+            with requests.Session() as sess:
+                res1 = sess.post(
+                    reels_url,
+                    data={"upload_phase": "start", "access_token": FB_PAGE_ACCESS_TOKEN},
+                    timeout=60,
+                ).json()
+                video_id = res1.get("video_id")
+                if not video_id:
+                    print(f"❌ Init Failed (ശ്രമം {attempt}/4): {res1}")
+                    last_err = str(res1)
+                    time.sleep(5 * attempt)
+                    continue
 
-    upload_url = f"https://rupload.facebook.com/video-upload/v18.0/{video_id}"
-    headers = {'Authorization': f'OAuth {FB_PAGE_ACCESS_TOKEN}', 'offset': '0',
-               'file_size': str(os.path.getsize(video_path))}
-    with open(video_path, 'rb') as f:
-        res2 = requests.post(upload_url, headers=headers, data=f, timeout=300)
-    if res2.status_code != 200:
-        print(f"❌ Upload Failed: {res2.status_code} {res2.text}")
-        return False
+                upload_url = f"https://rupload.facebook.com/video-upload/v18.0/{video_id}"
+                headers = {
+                    "Authorization": f"OAuth {FB_PAGE_ACCESS_TOKEN}",
+                    "offset": "0",
+                    "file_size": file_size,
+                    "Content-Type": "application/octet-stream",
+                    "Connection": "close",
+                }
+                with open(video_path, "rb") as f:
+                    res2 = sess.post(upload_url, headers=headers, data=f, timeout=300)
+                if res2.status_code != 200:
+                    print(f"❌ Upload Failed (ശ്രമം {attempt}/4): {res2.status_code} {res2.text[:200]}")
+                    last_err = f"HTTP {res2.status_code}"
+                    time.sleep(5 * attempt)
+                    continue
 
-    payload = {'upload_phase': 'finish', 'video_id': video_id, 'video_state': 'PUBLISHED',
-               'description': caption, 'access_token': FB_PAGE_ACCESS_TOKEN}
-    res3 = requests.post(reels_url, data=payload, timeout=60).json()
-    if res3.get('success'):
-        print("🎉 റീൽസ് വിജയകരമായി പോസ്റ്റ് ചെയ്തു!")
-        if LAST_COVER["path"]:
-            try:
-                r = requests.post(f"{FB_API}/{video_id}/thumbnails",
-                                  data={"is_preferred": "true", "access_token": FB_PAGE_ACCESS_TOKEN},
-                                  files={"source": open(LAST_COVER["path"], "rb")}, timeout=90)
-                print(f"   thumbnail: {r.status_code} {r.text[:120]}")
-            except Exception as e:
-                print(f"   thumbnail: {e}")
-        return video_id
-    print(f"❌ Publish Failed: {res3}")
+                payload = {
+                    "upload_phase": "finish",
+                    "video_id": video_id,
+                    "video_state": "PUBLISHED",
+                    "description": caption,
+                    "access_token": FB_PAGE_ACCESS_TOKEN,
+                }
+                res3 = sess.post(reels_url, data=payload, timeout=60).json()
+                if res3.get("success"):
+                    print("🎉 റീൽസ് വിജയകരമായി പോസ്റ്റ് ചെയ്തു!")
+                    if LAST_COVER["path"] and os.path.exists(LAST_COVER["path"]):
+                        try:
+                            with open(LAST_COVER["path"], "rb") as thumb_f:
+                                r = sess.post(
+                                    f"{FB_API}/{video_id}/thumbnails",
+                                    data={"is_preferred": "true", "access_token": FB_PAGE_ACCESS_TOKEN},
+                                    files={"source": thumb_f},
+                                    timeout=90,
+                                )
+                            print(f"   thumbnail: {r.status_code} {r.text[:120]}")
+                        except Exception as e:
+                            print(f"   thumbnail: {e}")
+                    return video_id
+
+                print(f"❌ Publish Failed (ശ്രമം {attempt}/4): {res3}")
+                last_err = str(res3)
+        except Exception as e:
+            last_err = str(e)
+            print(f"⚠️ ഫേസ്ബുക്ക് അപ്‌ലോഡ് കണക്ഷൻ പിശക് (ശ്രമം {attempt}/4): {last_err[:160]}")
+
+        if attempt < 4:
+            wait_s = 5 * attempt
+            print(f"   ⏳ {wait_s} സെക്കൻഡ് കഴിഞ്ഞ് വീണ്ടും അപ്‌ലോഡ് ശ്രമിക്കുന്നു...")
+            time.sleep(wait_s)
+
+    print(f"❌ 4 ശ്രമങ്ങൾക്ക് ശേഷവും ഫേസ്ബുക്ക് അപ്‌ലോഡ് പരാജയപ്പെട്ടു: {last_err}")
     return False
 
 
@@ -3024,7 +3065,7 @@ async def publish():
                     if ok:
                         post_first_comment(vid, first_comment_text(state.get("topic", "")))
                     tg_send("🎉 റീൽ പോസ്റ്റ് ചെയ്തു!" if ok else
-                            "❌ റീൽ പോസ്റ്റ് ചെയ്യാൻ കഴിഞ്ഞില്ല. GitHub ലോഗ് നോക്കൂ.")
+                            "❌ റീൽ പോസ്റ്റ് ചെയ്യാൻ കഴിഞ്ഞില്ല (Facebook upload/connection error). GitHub ലോഗ് നോക്കൂ.")
     except Exception as e:
         import traceback
         traceback.print_exc()
