@@ -1,7 +1,7 @@
 {
- "status": "waiting_media",
+ "status": "posted",
  "created": 1796792885.0321271,
- "offset": 141182252,
+ "offset": 141182254,
  "topic": "ചുഴലിക്കാറ്റ് 'കാണി': കേരളതീരത്ത് ജാഗ്രത നിർദ്ദേശം",
  "suggested_at": 1796792365.1235812,
  "seen_topics": [
@@ -78,7 +78,8 @@
   141182231,
   141182235,
   141182238,
-  141182241
+  141182241,
+  141182253
  ],
  "hook": {
   "type": "question",
@@ -193,5 +194,7 @@
   "highlight": "വ്യാജ പ്രചാരണം!",
   "teaser": "യഥാർത്ഥ വസ്തുത എന്താണ്...",
   "art_prompt": "Cinematic and dramatic dark sea with stormy waves and overcast skies, no people, no text, realistic photography style"
- }
+ },
+ "image_mode": "scrape",
+ "cover_style_idx": 0
 }
