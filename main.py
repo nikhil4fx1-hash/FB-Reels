@@ -1998,6 +1998,7 @@ async def build_reel(scenes, output="final_reel.mp4", scene_media=None, voice_fi
             cd = min(float(os.environ.get("COVER_SECONDS") or 2.5), durations[0] * 0.6)
     t_starts = [sum(durations[:j]) for j in range(len(durations))]
     total_dur = sum(durations)
+    user_pool = [m for ps in (scene_media or []) for m in (ps or [])]
 
     print("\n[4] ഓരോ സീനിനും ദൃശ്യം തയ്യാറാക്കുന്നു...")
     video_parts = []
@@ -2015,6 +2016,8 @@ async def build_reel(scenes, output="final_reel.mp4", scene_media=None, voice_fi
                                                 lead=cd if i == 0 else 0.0, bg_path=bg_path))
             continue
         chosen = scene_media[i] if (scene_media and i < len(scene_media)) else None
+        if not chosen and user_pool:
+            chosen = [user_pool[i % len(user_pool)]]
         if chosen:
             sub = duration / len(chosen)
             parts = []
@@ -2449,7 +2452,7 @@ def fetch_query_images(query, n, tag, narration="", topic="", use_ai=True):
         if use_ai:
             order = rank_images(pool, v, narration, topic)
             if order is None:
-                order = list(range(len(pool)))
+                order = [idx for idx, c in enumerate(pool) if c["name"] in ("Pexels", "Pixabay")]
             else:
                 print(f"      🤖 AI പരിശോധന: {len(order)}/{min(len(pool), 4)} ചിത്രം യോജിച്ചു ('{v}')")
         else:

@@ -233,7 +233,7 @@ def main():
                 state["text_mode"] = "none"
                 state["handled"] = (state.get("handled", []) + [uid])[-50:]
                 save(state)
-                say("🔇 ടെക്സ്റ്റ് സ്ലൈഡ് ഇല്ലാതെ റീൽ ഉണ്ടാക്കും. ഇനി 'auto' അല്ലെങ്കിൽ 'ai' അയക്കൂ.")
+                say("🔇 ടെക്സ്റ്റ് സ്ലൈഡ് ഇല്ലാതെ റീൽ ഉണ്ടാക്കും. നിങ്ങളുടെ ഫോട്ടോകൾ അയച്ച ശേഷം 'reel' അയക്കൂ (ബോട്ടിന്റെ ചിത്രങ്ങൾ മതിയെങ്കിൽ 'auto' അയക്കൂ).")
             elif low in PREVIEW_WORDS:
                 state["handled"] = (state.get("handled", []) + [uid])[-50:]
                 save(state)
@@ -244,7 +244,7 @@ def main():
                 save(state, sync_now=True)
                 return out("publish")
             elif low in REEL_WORDS:
-                if media_count > 0 or state.get("candidates") or style_of(state) == "slides":
+                if media_count > 0 or state.get("candidates") or style_of(state) == "slides" or state.get("text_mode") == "none":
                     save(state, sync_now=True)
                     return out("publish")
                 state["offset"] = uid + 1
