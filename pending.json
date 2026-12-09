@@ -1,7 +1,7 @@
 {
- "status": "waiting_media",
+ "status": "posted",
  "created": 1796823064.5576422,
- "offset": 141182294,
+ "offset": 141182305,
  "topic": "Air India-യുടെ ആദ്യ എയർബസ് A350-1000 ഡൽഹിയിലെത്തി",
  "suggested_at": 1796821261.4663222,
  "seen_topics": [
@@ -116,7 +116,7 @@
   }
  ],
  "style": "slides",
- "cover_style_idx": 1,
+ "cover_style_idx": 2,
  "scenes": [
   {
    "narration": "നാലുനൂറ്റി എഴുപത് വിമാനങ്ങളുടെ ഓർഡറിൽ ആദ്യ എയർബസ് ഡൽഹിയിലെത്തി! എയർ ഇന്ത്യയുടെ ചരിത്രത്തിലെ വലിയ വഴിത്തിരിവാണിത്.",
