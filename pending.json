@@ -87,7 +87,8 @@
   141182280,
   141182292,
   141182294,
-  141182306
+  141182306,
+  141182308
  ],
  "hook": {
   "type": "result",
@@ -240,5 +241,6 @@
   "highlight": "കോടതി വിലക്കി!",
   "teaser": "കടുവയെ കൊല്ലാൻ ഉത്തരവിട്ട വനംവകുപ്പിന് ക",
   "art_prompt": "A close up of a majestic Bengal tiger emerging from dark foliage under heavy rain, dramatic side lighting, photorealistic, with no text or logos"
- }
+ },
+ "image_mode": "scrape"
 }
