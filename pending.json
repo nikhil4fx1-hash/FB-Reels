@@ -1,7 +1,7 @@
 {
- "status": "waiting_media",
+ "status": "posted",
  "created": 1796781902.9115922,
- "offset": 141182238,
+ "offset": 141182239,
  "topic": "ശബരിമലയിലെ തിരക്ക് നിയന്ത്രിക്കാൻ ഹൈക്കോടതി നിർദ്ദേശം",
  "suggested_at": 1796781401.5733051,
  "seen_topics": [
@@ -76,7 +76,8 @@
   141182227,
   141182229,
   141182231,
-  141182235
+  141182235,
+  141182238
  ],
  "hook": {
   "type": "number",
@@ -221,5 +222,6 @@
   "highlight": "90,000 പേർക്ക് മാത്രം!",
   "teaser": "ബുക്കിംഗ് ഇല്ലാത്തവർക്ക് പ്രവേശനമില്ല...",
   "art_prompt": "A cinematic wide shot of the Sabarimala temple architecture shrouded in mist, dramatic lighting, focus on the temple structure, no people, high contrast, atmospheric."
- }
+ },
+ "image_mode": "ai"
 }
