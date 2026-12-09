@@ -1,7 +1,7 @@
 {
- "status": "waiting_media",
+ "status": "posted",
  "created": 1796802388.5138805,
- "offset": 141182267,
+ "offset": 141182268,
  "topic": "ഗുരുവായൂർ ഫ്ലാറ്റ് സ്ഫോടനം: കമ്പനിയുടെ ഗുരുതരമായ പിഴവുകൾ കണ്ടെത്തി",
  "suggested_at": 1796801539.7637,
  "seen_topics": [
@@ -80,7 +80,8 @@
   141182238,
   141182241,
   141182253,
-  141182262
+  141182262,
+  141182267
  ],
  "hook": {
   "type": "number",
@@ -110,7 +111,7 @@
   }
  ],
  "style": "slides",
- "cover_style_idx": 1,
+ "cover_style_idx": 2,
  "scenes": [
   {
    "narration": "മൂന്ന് ഗുരുതരമായ വീഴ്ചകൾ; ഗുരുവായൂർ ഫ്ലാറ്റ് സ്ഫോടനത്തിന് പിന്നിൽ ഇത്. നിർമ്മാണ കമ്പനിയുടെ അശ്രദ്ധയാണ് ഈ അപകടത്തിന് കാരണമായതെന്ന് അന്വേഷണത്തിൽ കണ്ടെത്തി.",
@@ -211,5 +212,6 @@
   "highlight": "3 ഗുരുതര വീഴ്ചകൾ",
   "teaser": "കമ്പനിയുടെ അശ്രദ്ധ പുറത്ത്...",
   "art_prompt": "Cinematic close-up of a cracked concrete wall with exposed rusty gas pipes and sparks, dramatic lighting, high contrast, no text, no people"
- }
+ },
+ "image_mode": "scrape"
 }
