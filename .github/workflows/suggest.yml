@@ -28,6 +28,11 @@ jobs:
         env:
           PYTHONUNBUFFERED: '1'
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_4U: ${{ secrets.GEMINI_API_KEY_4U }}
+          GEMINI_API_KEY_TG: ${{ secrets.GEMINI_API_KEY_TG }}
+          GEMINI_API_KEY_FX: ${{ secrets.GEMINI_API_KEY_FX }}
+          GEMINI_API_KEY_FX1: ${{ secrets.GEMINI_API_KEY_FX1 }}
+          GEMINI_API_KEY_FX2: ${{ secrets.GEMINI_API_KEY_FX2 }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
