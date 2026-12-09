@@ -1,7 +1,7 @@
 {
- "status": "waiting_media",
+ "status": "posted",
  "created": 1796809467.107216,
- "offset": 141182272,
+ "offset": 141182276,
  "topic": "വ്യാജ CBI ഉദ്യോഗസ്ഥർ; ലക്ഷങ്ങൾ നഷ്ടമായി,ระวัง",
  "suggested_at": 1796808904.0465744,
  "seen_topics": [
@@ -81,7 +81,8 @@
   141182241,
   141182253,
   141182262,
-  141182267
+  141182267,
+  141182274
  ],
  "hook": {
   "type": "number",
@@ -111,7 +112,7 @@
   }
  ],
  "style": "slides",
- "cover_style_idx": 2,
+ "cover_style_idx": 3,
  "scenes": [
   {
    "narration": "ഒരൊറ്റ തട്ടിപ്പിലൂടെ ഒരു ഡോക്ടർക്ക് നഷ്ടമായത് ഒന്നരക്കോടി രൂപയാണ്. കോഴിക്കോട്ടെ എഴുപത്തിനാല് വയസ്സുള്ള ഡോക്ടറെ എട്ടുദിവസം ഡിജിറ്റൽ അറസ്റ്റിലാക്കി തട്ടിപ്പുകാർ പണം തട്ടിയത് ഇങ്ങനെയാണ്.",
@@ -233,5 +234,6 @@
   "highlight": "ഡിജിറ്റൽ അറസ്റ്റ്!",
   "teaser": "നിയമത്തിലില്ലാത്ത ഈ തട്ടിപ്പ് എങ്ങനെ നടന",
   "art_prompt": "A cinematic close-up of a smartphone screen showing a blurred police uniform on a video call, surrounded by scattered Indian currency notes and a dark, moody atmosphere."
- }
+ },
+ "image_mode": "scrape"
 }
