@@ -57,8 +57,8 @@ VOICE_PROVIDER = (os.environ.get("VOICE_PROVIDER") or
 SARVAM_API_KEY = os.environ.get("SARVAM_API_KEY")
 SARVAM_SPEAKER = os.environ.get("SARVAM_SPEAKER") or "anushka"
 SARVAM_MODEL = os.environ.get("SARVAM_MODEL") or "bulbul:v2"
-GEMINI_TTS_API_KEY = os.environ.get("GEMINI_TTS_API_KEY")          # optional 2nd Google AI Studio key just for the narrator
-GEMINI_TTS_MODEL = os.environ.get("GEMINI_TTS_MODEL") or ""             # empty = auto-detect a TTS model
+GEMINI_TTS_API_KEY = os.environ.get("GEMINI_TTS_API_KEY")          # optional legacy 2nd key just for the narrator
+GEMINI_TTS_MODEL = os.environ.get("GEMINI_TTS_MODEL") or ""        # empty = auto-detect & rotate all TTS models
 GEMINI_TTS_VOICE = os.environ.get("GEMINI_TTS_VOICE") or "Kore"
 GEMINI_TTS_STYLE = (os.environ.get("GEMINI_TTS_STYLE") or "promote").strip().lower()   # promote | friendly
 TTS_STYLES = {
@@ -75,6 +75,36 @@ USED_IMG_URLS = set()
 NEWS_LINK = {"url": None}
 WIKI_CACHE = {}
 USE_NEWS_IMAGES = os.environ.get("USE_NEWS_IMAGES") == "1"
+USE_GEMINI_IMAGE = os.environ.get("USE_GEMINI_IMAGE") == "1"
+
+
+def load_gemini_keys():
+    """Collects GEMINI_API_KEY_4U, _TG, _FX, _FX1, _FX2 (and any legacy keys) in priority order."""
+    priority = ["4U", "TG", "FX", "FX1", "FX2"]
+    found = {}
+    for env_name, val in os.environ.items():
+        val = (val or "").strip()
+        if not val:
+            continue
+        if env_name.startswith("GEMINI_API_KEY_"):
+            tag = env_name.split("GEMINI_API_KEY_", 1)[1] or "EXTRA"
+            found[tag] = val
+        elif env_name == "GEMINI_TTS_API_KEY":
+            found["TTS"] = val
+        elif env_name == "GEMINI_API_KEY":
+            found["MAIN"] = val
+
+    ordered = []
+    seen_vals = set()
+    for tag in priority + [t for t in found if t not in priority]:
+        key = found.get(tag)
+        if key and key not in seen_vals:
+            seen_vals.add(key)
+            ordered.append((tag, key))
+    return ordered
+
+
+GEMINI_KEYS = load_gemini_keys()  # list of (tag, api_key), e.g. [("4U", "AIza..."), ("TG", "AIza..."), ...]
 
 
 # ======================================================================
@@ -144,8 +174,17 @@ def get_trending_topic():
 # ======================================================================
 # Gemini: scenes (narration + keywords + image prompt)
 # ======================================================================
-def get_available_models():
-    url = f"https://generativelanguage.googleapis.com/v1beta/models?key={GEMINI_API_KEY}"
+_MODELS_BY_KEY = {}
+_EXHAUSTED_TEXT = set()
+
+
+def get_available_models(api_key=None):
+    key = api_key or (GEMINI_KEYS[0][1] if GEMINI_KEYS else GEMINI_API_KEY)
+    if not key:
+        return []
+    if key in _MODELS_BY_KEY:
+        return _MODELS_BY_KEY[key]
+    url = f"https://generativelanguage.googleapis.com/v1beta/models?key={key}"
     out = []
     try:
         for m in requests.get(url, timeout=30).json().get('models', []):
@@ -153,7 +192,14 @@ def get_available_models():
                 out.append(m['name'].split('/')[-1])
     except Exception:
         pass
+    _MODELS_BY_KEY[key] = out
     return out
+
+
+def _ordered_text_models(api_key):
+    available = get_available_models(api_key)
+    prefs = ['gemini-3.8-flash', 'gemini-3.1-pro-preview', 'gemma-4-31b-it', 'gemma-4-26b-a4b-it']
+    return [m for m in prefs if m in available] + [m for m in available if m not in prefs]
 
 
 def as_text(v):
@@ -163,7 +209,7 @@ def as_text(v):
     return str(v or "")
 
 
-def research_dossier(topic, models):
+def research_dossier(topic, models=None):
     """Pass 1: a long, detailed fact sheet about the topic (uses Google Search several times)."""
     prompt = f"""
 Research this news topic thoroughly with Google Search (several searches, several different recent sources):
@@ -180,31 +226,36 @@ understand the story completely:
 - at the end: "SOURCES:" followed by the names of the publications/sites you used
 Use only facts you actually found. Mark anything unconfirmed as "unconfirmed". Never invent anything.
 """
-    for model in models:
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={GEMINI_API_KEY}"
-        payload = {"contents": [{"parts": [{"text": prompt}]}], "tools": [{"google_search": {}}],
-                   "generationConfig": {"temperature": 0.3, "maxOutputTokens": 8192}}
-        try:
-            data = requests.post(url, json=payload, timeout=180).json()
-            parts = data["candidates"][0]["content"]["parts"]
-            text = "".join(p.get("text", "") for p in parts).strip()
-            if len(text) > 400:
-                print(f"   📚 ഗവേഷണ കുറിപ്പ് തയ്യാർ ({len(text)} അക്ഷരം)")
-                return text
-        except Exception as e:
-            print(f"   ⚠️ research {model}: {str(e)[:100]}")
+    for tag, api_key in GEMINI_KEYS:
+        for model in _ordered_text_models(api_key):
+            if (tag, model) in _EXHAUSTED_TEXT:
+                continue
+            url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
+            payload = {"contents": [{"parts": [{"text": prompt}]}], "tools": [{"google_search": {}}],
+                       "generationConfig": {"temperature": 0.3, "maxOutputTokens": 8192}}
+            try:
+                data = requests.post(url, json=payload, timeout=180).json()
+                if "candidates" not in data:
+                    err = data.get("error", {}) if isinstance(data, dict) else {}
+                    if err.get("code") == 429 or err.get("status") == "RESOURCE_EXHAUSTED":
+                        _EXHAUSTED_TEXT.add((tag, model))
+                    print(f"   ⚠️ research ({tag}, {model}): {str(err.get('message', data))[:100]}")
+                    continue
+                parts = data["candidates"][0]["content"]["parts"]
+                text = "".join(p.get("text", "") for p in parts).strip()
+                if len(text) > 400:
+                    print(f"   📚 ഗവേഷണ കുറിപ്പ് തയ്യാർ ({tag}, {len(text)} അക്ഷരം)")
+                    return text
+            except Exception as e:
+                print(f"   ⚠️ research ({tag}, {model}): {str(e)[:100]}")
     return None
 
 
 def get_gemini_scenes(topic):
     """Returns (scenes, caption, cover, extra). Two passes: (1) deep research dossier with Google Search,
     (2) script + long caption written strictly from that dossier."""
-    available = get_available_models()
-    prefs = ['gemini-3.8-flash', 'gemini-3.1-pro-preview', 'gemma-4-31b-it', 'gemma-4-26b-a4b-it']
-    models = [m for m in prefs if m in available] + [m for m in available if m not in prefs]
-
     print("\n[1/2] വിഷയത്തെക്കുറിച്ച് ആഴത്തിൽ ഗവേഷണം ചെയ്യുന്നു...")
-    dossier = research_dossier(topic, models)
+    dossier = research_dossier(topic)
     research_part = (f"RESEARCH DOSSIER (use ONLY these facts):\n{dossier}\n" if dossier else
                      "Use Google Search several times first and collect the complete story.\n")
 
@@ -323,55 +374,62 @@ Exact structure:
   "sources": ["..."]}}
 """
     print("[2/2] സ്ക്രിപ്റ്റും ക്യാപ്ഷനും എഴുതുന്നു...")
-    for model in models:
-        print(f"\n{model} ഉപയോഗിച്ച് എഴുതുന്നു...")
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={GEMINI_API_KEY}"
-        for use_search in ((False,) if dossier else (True, False)):
-            payload = {"contents": [{"parts": [{"text": prompt}]}],
-                       "generationConfig": {"temperature": 0.5, "maxOutputTokens": 8192}}
-            if use_search:
-                payload["tools"] = [{"google_search": {}}]
-            try:
-                data = requests.post(url, json=payload, timeout=180).json()
-                if 'candidates' not in data:
-                    print(f"   ⚠️ {'search' if use_search else 'plain'}: {str(data)[:150]}")
-                    continue
-                parts = data['candidates'][0]['content']['parts']
-                text = "".join(p.get("text", "") for p in parts).strip()
-                a, b = text.find("{"), text.rfind("}")
-                if a < 0 or b < 0:
-                    continue
-                parsed = json.loads(text[a:b + 1], strict=False)
-                scenes = [s for s in parsed.get("scenes", []) if s.get("narration")]
-                for s in scenes:
-                    for key in ("narration", "keywords", "image_prompt", "wiki_title"):
-                        s[key] = as_text(s.get(key)).strip()
-                    sq = s.get("search_queries")
-                    sq = [sq] if isinstance(sq, str) else (sq or [])
-                    s["search_queries"] = [as_text(x).strip() for x in sq if as_text(x).strip()][:3]
-                    s["title"] = as_text(s.get("title")).strip()[:30]
-                    pts = s.get("points")
-                    pts = [pts] if isinstance(pts, str) else (pts or [])
-                    s["points"] = [as_text(x).strip()[:60] for x in pts if as_text(x).strip()][:3]
-                raw_cover = parsed.get("cover") if isinstance(parsed.get("cover"), dict) else {}
-                cover = {k: as_text(raw_cover.get(k)).strip()[:40] for k in ("tag", "top", "big", "highlight", "teaser")}
-                cover["art_prompt"] = as_text(raw_cover.get("art_prompt")).strip()[:400]
-                ch = parsed.get("chosen_hook") if isinstance(parsed.get("chosen_hook"), dict) else {}
-                extra = {"chosen_hook": {k: as_text(ch.get(k)).strip() for k in ("type", "verbal", "text")},
-                         "hooks": [{"type": as_text(h.get("type")).strip(), "text": as_text(h.get("text")).strip()}
-                                   for h in (parsed.get("hooks") or []) if isinstance(h, dict)][:5],
-                         "goal": REEL_GOAL}
-                caption = (parsed.get("caption") or "").strip()
-                sources = [x for x in parsed.get("sources", []) if isinstance(x, str) and x.strip()]
-                if sources:
-                    src_line = "\n\nഉറവിടം: " + ", ".join(sources[:4])
-                    if len(caption) + len(src_line) <= 2200:
-                        caption += src_line
-                if len(scenes) >= 3 and caption:
-                    print(f"✅ {len(scenes)} സീനുകൾ ലഭിച്ചു! (ക്യാപ്ഷൻ {len(caption)} അക്ഷരം)")
-                    return scenes, caption, cover, extra
-            except Exception as e:
-                print(f"   ⚠️ {e}")
+    for tag, api_key in GEMINI_KEYS:
+        for model in _ordered_text_models(api_key):
+            if (tag, model) in _EXHAUSTED_TEXT:
+                continue
+            print(f"\n[{tag}] {model} ഉപയോഗിച്ച് എഴുതുന്നു...")
+            url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
+            for use_search in ((False,) if dossier else (True, False)):
+                payload = {"contents": [{"parts": [{"text": prompt}]}],
+                           "generationConfig": {"temperature": 0.5, "maxOutputTokens": 8192}}
+                if use_search:
+                    payload["tools"] = [{"google_search": {}}]
+                try:
+                    data = requests.post(url, json=payload, timeout=180).json()
+                    if 'candidates' not in data:
+                        err = data.get("error", {}) if isinstance(data, dict) else {}
+                        print(f"   ⚠️ {'search' if use_search else 'plain'}: {str(err.get('message', data))[:150]}")
+                        if err.get("code") == 429 or err.get("status") == "RESOURCE_EXHAUSTED":
+                            _EXHAUSTED_TEXT.add((tag, model))
+                            break
+                        continue
+                    parts = data['candidates'][0]['content']['parts']
+                    text = "".join(p.get("text", "") for p in parts).strip()
+                    a, b = text.find("{"), text.rfind("}")
+                    if a < 0 or b < 0:
+                        continue
+                    parsed = json.loads(text[a:b + 1], strict=False)
+                    scenes = [s for s in parsed.get("scenes", []) if s.get("narration")]
+                    for s in scenes:
+                        for key in ("narration", "keywords", "image_prompt", "wiki_title"):
+                            s[key] = as_text(s.get(key)).strip()
+                        sq = s.get("search_queries")
+                        sq = [sq] if isinstance(sq, str) else (sq or [])
+                        s["search_queries"] = [as_text(x).strip() for x in sq if as_text(x).strip()][:3]
+                        s["title"] = as_text(s.get("title")).strip()[:30]
+                        pts = s.get("points")
+                        pts = [pts] if isinstance(pts, str) else (pts or [])
+                        s["points"] = [as_text(x).strip()[:60] for x in pts if as_text(x).strip()][:3]
+                    raw_cover = parsed.get("cover") if isinstance(parsed.get("cover"), dict) else {}
+                    cover = {k: as_text(raw_cover.get(k)).strip()[:40] for k in ("tag", "top", "big", "highlight", "teaser")}
+                    cover["art_prompt"] = as_text(raw_cover.get("art_prompt")).strip()[:400]
+                    ch = parsed.get("chosen_hook") if isinstance(parsed.get("chosen_hook"), dict) else {}
+                    extra = {"chosen_hook": {k: as_text(ch.get(k)).strip() for k in ("type", "verbal", "text")},
+                             "hooks": [{"type": as_text(h.get("type")).strip(), "text": as_text(h.get("text")).strip()}
+                                       for h in (parsed.get("hooks") or []) if isinstance(h, dict)][:5],
+                             "goal": REEL_GOAL}
+                    caption = (parsed.get("caption") or "").strip()
+                    sources = [x for x in parsed.get("sources", []) if isinstance(x, str) and x.strip()]
+                    if sources:
+                        src_line = "\n\nഉറവിടം: " + ", ".join(sources[:4])
+                        if len(caption) + len(src_line) <= 2200:
+                            caption += src_line
+                    if len(scenes) >= 3 and caption:
+                        print(f"✅ [{tag}] {len(scenes)} സീനുകൾ ലഭിച്ചു! (ക്യാപ്ഷൻ {len(caption)} അക്ഷരം)")
+                        return scenes, caption, cover, extra
+                except Exception as e:
+                    print(f"   ⚠️ {e}")
     return [], None, None, {}
 
 
@@ -517,15 +575,29 @@ def commons_photo(keywords, filename):
     return False
 
 
+POLLINATIONS_API_KEY = os.environ.get("POLLINATIONS_API_KEY")
+_POLLINATIONS_BLOCKED = {"flag": False}
+
+
 def try_pollinations(prompt, filename):
+    if _POLLINATIONS_BLOCKED["flag"]:
+        return False
     q = urllib.parse.quote(f"{prompt}, hyper-realistic, vertical 9:16")
-    url = f"https://image.pollinations.ai/prompt/{q}?width={W}&height={H}&nologo=true&seed={random.randint(1, 99999)}"
+    seed = random.randint(1, 99999)
+    if POLLINATIONS_API_KEY:
+        url = f"https://gen.pollinations.ai/image/{q}?model=flux&width={W}&height={H}&seed={seed}"
+        headers = {"Authorization": f"Bearer {POLLINATIONS_API_KEY}", **UA}
+    else:
+        url = f"https://image.pollinations.ai/prompt/{q}?width={W}&height={H}&nologo=true&seed={seed}"
+        headers = UA
     try:
-        r = requests.get(url, headers=UA, timeout=60)
+        r = requests.get(url, headers=headers, timeout=60)
         if r.status_code == 200 and r.headers.get("content-type", "").startswith("image"):
             save_fitted(r.content, filename)
             return True
         print(f"      Pollinations status {r.status_code}")
+        if r.status_code == 402:
+            _POLLINATIONS_BLOCKED["flag"] = True
     except Exception:
         pass
     return False
@@ -548,26 +620,26 @@ def try_huggingface(prompt, filename):
 
 
 def try_gemini_image(prompt, filename):
-    if not GEMINI_API_KEY:
-        print("      Gemini image: GEMINI_API_KEY missing")
+    """Disabled by default (free-tier API keys have limit: 0 for image generation).
+    Set USE_GEMINI_IMAGE=1 only if you attach a billed key."""
+    if not USE_GEMINI_IMAGE or not GEMINI_KEYS:
         return False
     model = os.environ.get('GEMINI_IMAGE_MODEL') or 'gemini-2.5-flash-image'
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={GEMINI_API_KEY}"
     payload = {"contents": [{"parts": [{"text": f"{prompt}. Vertical 9:16 composition."}]}],
                "generationConfig": {"responseModalities": ["IMAGE"]}}
-    try:
-        r = requests.post(url, json=payload, timeout=90)
-        data = r.json()
-        for c in data.get("candidates", []):
-            for p in c.get("content", {}).get("parts", []):
-                inline = p.get("inlineData") or p.get("inline_data")
-                if inline and inline.get("data"):
-                    save_fitted(base64.b64decode(inline["data"]), filename)
-                    return True
-        err = data.get("error", {}).get("message", str(data)[:200]) if isinstance(data, dict) else str(data)[:200]
-        print(f"      Gemini image {r.status_code} ({model}): {str(err)[:160]}")
-    except Exception as e:
-        print(f"      Gemini image error: {str(e)[:160]}")
+    for tag, api_key in GEMINI_KEYS:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
+        try:
+            r = requests.post(url, json=payload, timeout=90)
+            data = r.json()
+            for c in data.get("candidates", []):
+                for p in c.get("content", {}).get("parts", []):
+                    inline = p.get("inlineData") or p.get("inline_data")
+                    if inline and inline.get("data"):
+                        save_fitted(base64.b64decode(inline["data"]), filename)
+                        return True
+        except Exception:
+            pass
     return False
 
 
@@ -778,6 +850,8 @@ def get_scene_visual(i, scene, mode=None):
 
     if mode == "ai":                               # AI images first; scraping below is the fallback
         for name, fn in (("Gemini", try_gemini_image), ("Pollinations", try_pollinations)):
+            if name == "Gemini" and not USE_GEMINI_IMAGE:
+                continue
             print(f"   -> AI ചിത്രം: {name}...")
             if fn(prompt, ipath):
                 return done(name)
@@ -835,6 +909,8 @@ def get_scene_visual(i, scene, mode=None):
 
     # ---- AI images ----
     for name, fn in (() if mode else (("Gemini", try_gemini_image), ("Pollinations", try_pollinations))):
+        if name == "Gemini" and not USE_GEMINI_IMAGE:
+            continue
         print(f"   -> {name}...")
         if fn(prompt, ipath):
             return done(name)
@@ -853,7 +929,7 @@ def get_scene_visual(i, scene, mode=None):
 
 
 # ======================================================================
-# Voice (ElevenLabs first, edge-tts fallback; one voice for the whole reel)
+# Voice (Gemini multi-model/multi-key, Sarvam, ElevenLabs, edge-tts fallback)
 # ======================================================================
 def eleven_tts(text, filename):
     payload = {"text": text, "model_id": ELEVENLABS_MODEL}
@@ -900,25 +976,40 @@ def sarvam_tts(text, filename):
     return False
 
 
-_TTS_MODEL_CACHE = {}
+_TTS_MODELS_CACHE = {}
+_EXHAUSTED_TTS = set()
 
 
-def pick_tts_model(key):
-    """GEMINI_TTS_MODEL if set, otherwise the first 'tts' model that this key can use (names change over time)."""
+def get_tts_models(api_key):
+    """Returns all TTS models available on this API key, prioritizing flash/3.8 models first."""
     if GEMINI_TTS_MODEL:
-        return GEMINI_TTS_MODEL
-    if key in _TTS_MODEL_CACHE:
-        return _TTS_MODEL_CACHE[key]
-    model = "gemini-2.5-flash-preview-tts"
+        return [GEMINI_TTS_MODEL]
+    if api_key in _TTS_MODELS_CACHE:
+        return _TTS_MODELS_CACHE[api_key]
+    prefs = [
+        "gemini-3.8-flash-tts",
+        "gemini-3.8-flash-lite-tts",
+        "gemini-2.5-flash-preview-tts",
+        "gemini-2.5-pro-preview-tts",
+    ]
     try:
-        data = requests.get("https://generativelanguage.googleapis.com/v1beta/models",
-                            params={"key": key, "pageSize": 200}, timeout=30).json()
-        names = [x["name"].split("/")[-1] for x in data.get("models", []) if "tts" in x.get("name", "").lower()]
-        model = ([n for n in names if "flash" in n] or names or [model])[0]
+        data = requests.get(
+            "https://generativelanguage.googleapis.com/v1beta/models",
+            params={"key": api_key, "pageSize": 200},
+            timeout=30,
+        ).json()
+        names = [
+            x["name"].split("/")[-1]
+            for x in data.get("models", [])
+            if "tts" in x.get("name", "").lower()
+            and "generateContent" in x.get("supportedGenerationMethods", [])
+        ]
+        models = [m for m in prefs if m in names] + [m for m in names if m not in prefs] or prefs
     except Exception as e:
         print(f"   ⚠️ TTS മോഡൽ പട്ടിക: {e}")
-    _TTS_MODEL_CACHE[key] = model
-    return model
+        models = prefs
+    _TTS_MODELS_CACHE[api_key] = models
+    return models
 
 
 def gemini_tts(text, filename):
@@ -931,43 +1022,62 @@ def gemini_tts(text, filename):
 
 
 def _gemini_tts_once(text, filename, prefix):
-    """Google AI Studio (Gemini) text-to-speech. Uses GEMINI_TTS_API_KEY first, then GEMINI_API_KEY, and waits
-    and retries when the free-tier per-minute limit is hit."""
-    keys = list(dict.fromkeys(k for k in (GEMINI_TTS_API_KEY, GEMINI_API_KEY) if k))
-    if not keys:
+    """Tries every available TTS model across 4U -> TG -> FX -> FX1 -> FX2 before sleeping on rate limits."""
+    if not GEMINI_KEYS:
         return False
-    payload = {"contents": [{"parts": [{"text": prefix + text}]}],
-               "generationConfig": {"responseModalities": ["AUDIO"],
-                                    "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": GEMINI_TTS_VOICE}}}}}
+    payload = {
+        "contents": [{"parts": [{"text": prefix + text}]}],
+        "generationConfig": {
+            "responseModalities": ["AUDIO"],
+            "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": GEMINI_TTS_VOICE}}},
+        },
+    }
     for attempt in range(3):
         limited = False
-        for ki, key in enumerate(keys):
-            model = pick_tts_model(key)
-            try:
-                r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-                                  params={"key": key}, json=payload, timeout=120)
-                data = r.json()
-                if "candidates" not in data:
-                    err = data.get("error", {}) if isinstance(data, dict) else {}
-                    if err.get("code") == 429 or err.get("status") == "RESOURCE_EXHAUSTED":
-                        limited = True
-                    print(f"   ⚠️ Gemini TTS (കീ {ki + 1}, {model}): {str(err.get('message', data))[:140]}")
+        tried_any = False
+        for tag, api_key in GEMINI_KEYS:
+            for model in get_tts_models(api_key):
+                if (tag, model) in _EXHAUSTED_TTS:
                     continue
-                part = data["candidates"][0]["content"]["parts"][0]
-                inline = part.get("inlineData") or part.get("inline_data")
-                pcm = base64.b64decode(inline["data"])
-                mt = re.search(r"rate=(\d+)", inline.get("mimeType") or inline.get("mime_type") or "")
-                with wave.open(filename, "wb") as w:
-                    w.setnchannels(1)
-                    w.setsampwidth(2)
-                    w.setframerate(int(mt.group(1)) if mt else 24000)
-                    w.writeframes(pcm)
-                return True
-            except Exception as e:
-                print(f"   ⚠️ Gemini TTS (കീ {ki + 1}): {str(e)[:120]}")
-        if not limited:
+                tried_any = True
+                try:
+                    r = requests.post(
+                        f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                        params={"key": api_key},
+                        json=payload,
+                        timeout=120,
+                    )
+                    data = r.json()
+                    if "candidates" not in data:
+                        err = data.get("error", {}) if isinstance(data, dict) else {}
+                        msg = str(err.get("message", data))
+                        if err.get("code") == 429 or err.get("status") == "RESOURCE_EXHAUSTED":
+                            if "limit: 0" in msg or "PerDay" in msg:
+                                _EXHAUSTED_TTS.add((tag, model))
+                            else:
+                                limited = True
+                        print(f"   ⚠️ Gemini TTS (കീ {tag}, {model}): {msg[:130]}")
+                        continue
+                    part = data["candidates"][0]["content"]["parts"][0]
+                    inline = part.get("inlineData") or part.get("inline_data")
+                    audio_bytes = base64.b64decode(inline["data"])
+                    if audio_bytes[:4] == b"RIFF":
+                        with open(filename, "wb") as f:
+                            f.write(audio_bytes)
+                    else:
+                        mt = re.search(r"rate=(\d+)", inline.get("mimeType") or inline.get("mime_type") or "")
+                        with wave.open(filename, "wb") as w:
+                            w.setnchannels(1)
+                            w.setsampwidth(2)
+                            w.setframerate(int(mt.group(1)) if mt else 24000)
+                            w.writeframes(audio_bytes)
+                    print(f"   🔊 ഉപയോഗിച്ച കീ: {tag} ({model})")
+                    return True
+                except Exception as e:
+                    print(f"   ⚠️ Gemini TTS (കീ {tag}, {model}): {str(e)[:120]}")
+        if not tried_any or not limited:
             break
-        print("   ⏳ പരിധി എത്തി, 25 സെക്കൻഡ് കാത്തിരിക്കുന്നു...")
+        print("   ⏳ എല്ലാ കീകളും താൽക്കാലിക പരിധിയിലെത്തി, 25 സെക്കൻഡ് കാത്തിരിക്കുന്നു...")
         time.sleep(25)
     return False
 
@@ -988,7 +1098,7 @@ def make_speakable(texts):
     """Text for the narrator: modern chillus, and numbers / years / amounts / abbreviations written the way they
     are SPOKEN in Malayalam (so '2000-ൽ' is read as 'രണ്ടായിരത്തിൽ' and not as nonsense)."""
     texts = [normalize_chillus(t) for t in texts]
-    if not GEMINI_API_KEY or not any(NEEDS_SPEECH_FIX.search(t) for t in texts):
+    if not GEMINI_KEYS or not any(NEEDS_SPEECH_FIX.search(t) for t in texts):
         return texts
     prompt = f"""You prepare Malayalam sentences for a text-to-speech engine. Rewrite each sentence so it is read correctly:
 - write every number, year, date, amount, percentage and symbol as the Malayalam WORDS that are spoken, with the
@@ -1268,7 +1378,7 @@ def add_subtitles(clip, narration, duration):
 
 
 # ======================================================================
-# Text-first reel: animated slides (typed key points) + AI poster
+# Text-first reel: animated slides (typed key points) + multi-theme poster
 # ======================================================================
 REEL_STYLE = (os.environ.get("REEL_STYLE") or "slides").strip().lower()   # slides | photos
 
@@ -1446,42 +1556,277 @@ def build_slide_clip(scene, idx, duration, t_start, total_dur, lead=0.0, bg_path
     return VideoClip(make_frame, duration=duration)
 
 
-def make_poster(cover, art_path=None, out="cover.jpg"):
-    """News-channel style poster: AI artwork (or a coloured background) + the big headline texts."""
+# ======================================================================
+# Multi-theme stylish cover poster (brush strokes, rounded cards, photo inset)
+# ======================================================================
+COVER_THEMES = [
+    # 0: Royal Navy & Gold Paint Brush
+    {"name": "royal_brush", "bg1": (12, 22, 58), "bg2": (6, 10, 28), "style": "brush", "photo_layout": "inset",
+     "tag_bg": (218, 32, 48), "tag_fg": (255, 255, 255),
+     "top_bg": (255, 208, 0), "top_fg": (25, 12, 12),
+     "big_fg": (255, 255, 255), "big_stroke": (10, 15, 40),
+     "hi_bg": (214, 24, 42), "hi_fg": (255, 244, 120),
+     "sub_bg": (245, 248, 255), "sub_fg": (18, 28, 70)},
+    # 1: Editorial Top Photo Card + Frosted Glass
+    {"name": "editorial_glass", "bg1": (28, 16, 44), "bg2": (12, 12, 20), "style": "glass", "photo_layout": "top_hero",
+     "tag_bg": (255, 110, 40), "tag_fg": (255, 255, 255),
+     "top_bg": (255, 224, 102), "top_fg": (30, 15, 5),
+     "big_fg": (255, 255, 255), "big_stroke": (0, 0, 0),
+     "hi_bg": (190, 24, 93), "hi_fg": (255, 255, 255),
+     "sub_bg": (24, 30, 52), "sub_fg": (125, 249, 255)},
+    # 2: Deep Emerald & Amber Paint Brush
+    {"name": "emerald_brush", "bg1": (6, 56, 48), "bg2": (8, 22, 24), "style": "brush", "photo_layout": "none",
+     "tag_bg": (245, 158, 11), "tag_fg": (15, 15, 15),
+     "top_bg": (254, 240, 138), "top_fg": (10, 46, 36),
+     "big_fg": (255, 255, 255), "big_stroke": (4, 32, 26),
+     "hi_bg": (220, 38, 38), "hi_fg": (255, 255, 255),
+     "sub_bg": (15, 42, 46), "sub_fg": (110, 231, 183)},
+    # 3: Crimson Breaking Spotlight + Framed Photo
+    {"name": "crimson_spotlight", "bg1": (68, 10, 22), "bg2": (16, 12, 22), "style": "glass", "photo_layout": "inset",
+     "tag_bg": (250, 204, 21), "tag_fg": (20, 10, 10),
+     "top_bg": (255, 255, 255), "top_fg": (165, 15, 25),
+     "big_fg": (255, 238, 88), "big_stroke": (20, 5, 10),
+     "hi_bg": (225, 29, 72), "hi_fg": (255, 255, 255),
+     "sub_bg": (30, 24, 38), "sub_fg": (253, 224, 71)},
+    # 4: Indigo & Cyan Brush Magazine
+    {"name": "indigo_cyan", "bg1": (36, 20, 88), "bg2": (14, 14, 36), "style": "brush", "photo_layout": "top_hero",
+     "tag_bg": (6, 182, 212), "tag_fg": (10, 15, 30),
+     "top_bg": (253, 224, 71), "top_fg": (24, 16, 64),
+     "big_fg": (255, 255, 255), "big_stroke": (18, 10, 52),
+     "hi_bg": (234, 88, 12), "hi_fg": (255, 255, 255),
+     "sub_bg": (248, 250, 252), "sub_fg": (30, 27, 75)},
+]
+
+
+def _fit_box_text(draw, text, max_w, max_h, start_size, min_size=24, max_lines=2):
+    """Shrinks and wraps Malayalam text into 1-2 lines so it NEVER overflows its box."""
+    text = (text or "").strip()
+    words = text.split()
+    for size in range(start_size, min_size - 1, -2):
+        f = _cover_font(text, size)
+        line_h = int(size * 1.32)
+        if draw.textlength(text, font=f) <= max_w and line_h <= max_h:
+            return f, [text], line_h
+        if max_lines >= 2 and len(words) >= 2 and line_h * 2 <= max_h:
+            best = None
+            for split_i in range(1, len(words)):
+                l1, l2 = " ".join(words[:split_i]), " ".join(words[split_i:])
+                w_max = max(draw.textlength(l1, font=f), draw.textlength(l2, font=f))
+                if w_max <= max_w and (best is None or w_max < best[0]):
+                    best = (w_max, [l1, l2])
+            if best:
+                return f, best[1], line_h
+    f = _cover_font(text, min_size)
+    return f, [text], int(min_size * 1.32)
+
+
+def _rounded_card(canvas, cx, y_top, text, bg_color, fg_color, max_w=840, max_h=150,
+                  start_size=74, min_size=24, angle=0, radius=32, border_alpha=95, stroke=0):
+    """Draws a rounded box with soft drop shadow, glossy border, and guaranteed-fit text."""
+    probe = ImageDraw.Draw(Image.new("RGBA", (10, 10)))
+    pad_x, pad_y = 44, 22
+    f, lines, line_h = _fit_box_text(probe, text, max_w - pad_x * 2, max_h - pad_y * 2, start_size, min_size)
+    tw = max(probe.textlength(ln, font=f) for ln in lines)
+    bw = int(min(max_w, tw + pad_x * 2))
+    bh = int(line_h * len(lines) + pad_y * 2)
+
+    pad = 50
+    layer = Image.new("RGBA", (bw + pad * 2, bh + pad * 2), (0, 0, 0, 0))
+    sh = Image.new("RGBA", layer.size, (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rounded_rectangle([pad, pad + 10, pad + bw, pad + bh + 10], radius, fill=(0, 0, 0, 165))
+    sh = sh.filter(ImageFilter.GaussianBlur(14))
+    layer = Image.alpha_composite(layer, sh)
+
+    d = ImageDraw.Draw(layer)
+    fill_rgba = bg_color + (242,) if len(bg_color) == 3 else bg_color
+    d.rounded_rectangle([pad, pad, pad + bw, pad + bh], radius, fill=fill_rgba,
+                        outline=(255, 255, 255, border_alpha), width=3)
+    for k, ln in enumerate(lines):
+        lw = d.textlength(ln, font=f)
+        bb = f.getbbox(ln)
+        ty = pad + pad_y + k * line_h + (line_h - (bb[3] - bb[1])) / 2 - bb[1]
+        d.text((pad + (bw - lw) / 2, ty), ln, font=f, fill=fg_color,
+               stroke_width=stroke, stroke_fill=(0, 0, 0))
+    if angle:
+        layer = layer.rotate(angle, expand=True, resample=Image.Resampling.BICUBIC)
+    canvas.alpha_composite(layer, (int(cx - layer.width / 2), int(y_top - pad)))
+    return bh
+
+
+def _brush_banner(canvas, cx, y_top, text, bg_color, fg_color, max_w=850, max_h=160,
+                  start_size=76, min_size=24, angle=-1.5, stroke=0):
+    """Draws an organic paint-brush stroke banner with tapered bristle ends and drop shadow."""
+    probe = ImageDraw.Draw(Image.new("RGBA", (10, 10)))
+    pad_x, pad_y = 58, 24
+    f, lines, line_h = _fit_box_text(probe, text, max_w - pad_x * 2, max_h - pad_y * 2, start_size, min_size)
+    tw = max(probe.textlength(ln, font=f) for ln in lines)
+    bw = int(min(max_w, tw + pad_x * 2))
+    bh = int(line_h * len(lines) + pad_y * 2)
+
+    pad = 55
+    mask = Image.new("L", (bw + pad * 2, bh + pad * 2), 0)
+    md = ImageDraw.Draw(mask)
+    md.rounded_rectangle([pad + 18, pad + 6, pad + bw - 18, pad + bh - 6], 24, fill=248)
+    rng = random.Random(len(text) * 31 + bw)
+    strips = 14
+    sh_step = bh / strips
+    for s in range(strips):
+        y0 = int(pad + s * sh_step)
+        y1 = int(pad + (s + 1) * sh_step + 2)
+        inset_l = rng.randint(0, 34)
+        inset_r = rng.randint(0, 34)
+        alpha = rng.randint(195, 255)
+        md.rounded_rectangle([pad + inset_l, y0, pad + bw - inset_r, y1], 8, fill=alpha)
+    mask = mask.filter(ImageFilter.GaussianBlur(0.8))
+
+    layer = Image.new("RGBA", mask.size, (0, 0, 0, 0))
+    shadow = Image.new("RGBA", mask.size, (0, 0, 0, 165))
+    shadow.putalpha(mask.point(lambda v: int(v * 0.65)))
+    shadow = shadow.filter(ImageFilter.GaussianBlur(12))
+    layer.paste(shadow, (0, 10), shadow)
+
+    paint = Image.new("RGBA", mask.size, bg_color[:3] + (255,))
+    paint.putalpha(mask)
+    layer = Image.alpha_composite(layer, paint)
+
+    d = ImageDraw.Draw(layer)
+    for k, ln in enumerate(lines):
+        lw = d.textlength(ln, font=f)
+        bb = f.getbbox(ln)
+        ty = pad + pad_y + k * line_h + (line_h - (bb[3] - bb[1])) / 2 - bb[1]
+        d.text((pad + (bw - lw) / 2, ty), ln, font=f, fill=fg_color,
+               stroke_width=stroke, stroke_fill=(0, 0, 0))
+    if angle:
+        layer = layer.rotate(angle, expand=True, resample=Image.Resampling.BICUBIC)
+    canvas.alpha_composite(layer, (int(cx - layer.width / 2), int(y_top - pad)))
+    return bh
+
+
+def _photo_card(path, size, radius=30, angle=0):
+    """Creates a rounded, white-bordered, drop-shadowed photo card for the cover."""
+    im = ImageOps.fit(Image.open(path).convert("RGB"), size, Image.Resampling.LANCZOS)
+    mask = Image.new("L", size, 0)
+    ImageDraw.Draw(mask).rounded_rectangle([0, 0, size[0] - 1, size[1] - 1], radius, fill=255)
+    card = Image.new("RGBA", (size[0] + 16, size[1] + 16), (0, 0, 0, 0))
+    ImageDraw.Draw(card).rounded_rectangle([0, 0, size[0] + 15, size[1] + 15], radius + 6,
+                                           fill=(255, 255, 255, 235))
+    card.paste(im, (8, 8), mask)
+
+    out = Image.new("RGBA", (card.width + 60, card.height + 60), (0, 0, 0, 0))
+    sh = Image.new("RGBA", out.size, (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rounded_rectangle([30, 38, 30 + card.width, 38 + card.height], radius + 6, fill=(0, 0, 0, 175))
+    sh = sh.filter(ImageFilter.GaussianBlur(16))
+    out = Image.alpha_composite(out, sh)
+    out.paste(card, (30, 26), card)
+    if angle:
+        out = out.rotate(angle, expand=True, resample=Image.Resampling.BICUBIC)
+    return out
+
+
+def fetch_cover_photo(scenes, out="cover_photo.jpg"):
+    """Finds one clean related photo from scene 1 metadata for the cover card."""
+    if not scenes:
+        return None
+    s0 = scenes[0]
+    entity = as_text(s0.get("wiki_title")).strip()
+    if entity and wiki_photo(entity, out):
+        return out
+    for q in scene_search_queries(s0)[:2]:
+        if PEXELS_API_KEY and pexels_photo(q, out):
+            return out
+        if commons_photo(q, out):
+            return out
+    return None
+
+
+def make_poster(cover, art_path=None, out="cover.jpg", photo_path=None, style_idx=None):
+    """Stylish multi-theme cover poster with paint-brush/glass boxes, safe text fit, and optional photo card."""
     cover = cover or {}
     top, big, highlight = cover.get("top", ""), cover.get("big", ""), cover.get("highlight", "")
     if not (top or big or highlight):
         return None
     try:
         _cover_font("ക", 40)
+        idx = (style_idx if style_idx is not None else int(time.time())) % len(COVER_THEMES)
+        th = COVER_THEMES[idx]
+
         if art_path and os.path.exists(art_path):
-            base = ImageOps.fit(Image.open(art_path).convert("RGB"), (W, H), Image.Resampling.LANCZOS)
-            canvas = Image.blend(base, Image.new("RGB", (W, H), (10, 10, 20)), 0.38)
+            raw = Image.open(art_path).convert("RGB")
+            # Crop bottom 7% so any AI service watermark (e.g. pollinations.ai) is removed
+            raw = raw.crop((0, 0, raw.width, int(raw.height * 0.93)))
+            base = ImageOps.fit(raw, (W, H), Image.Resampling.LANCZOS)
+            tint = Image.new("RGB", (W, H), th["bg1"])
+            canvas = Image.blend(base, tint, 0.48)
+        elif photo_path and os.path.exists(photo_path) and th["photo_layout"] == "none":
+            raw = ImageOps.fit(Image.open(photo_path).convert("RGB"), (W, H), Image.Resampling.LANCZOS)
+            canvas = Image.blend(raw, Image.new("RGB", (W, H), th["bg1"]), 0.58)
         else:
-            canvas = make_slide_bg(PALETTES[0])
+            canvas = make_slide_bg({"bg1": th["bg1"], "bg2": th["bg2"]})
+
+        # Subtle radial highlight glow in the middle
         canvas = canvas.convert("RGBA")
-        d = ImageDraw.Draw(canvas)
+        glow = _glow_sprite(950, th["top_bg"], 42)
+        canvas.alpha_composite(glow, ((W - glow.width) // 2, 420))
+
+        # Keep everything inside Facebook's safe zone (x=50..930, y=265..1330)
+        cx = 490
+        max_w = 840
+        has_photo = bool(photo_path and os.path.exists(photo_path))
+        y = 265
+
+        # Top pill badge ("ബ്രേക്കിംഗ്" etc.)
         tag = cover.get("tag") or "ബ്രേക്കിംഗ്"
-        tag_f = _cover_font(tag, 50)
-        d.rounded_rectangle([40, 330, 420, 420], 16, fill=(214, 20, 20))
-        d.text((40 + (380 - d.textlength(tag, font=tag_f)) / 2, 340), tag, font=tag_f, fill="white")
-        maxw = W - 100
+        d = ImageDraw.Draw(canvas)
+        tag_f = _cover_font(tag, 44)
+        tw = int(d.textlength(tag, font=tag_f)) + 76
+        d.rounded_rectangle([64, y, 64 + tw, y + 78], 39, fill=th["tag_bg"] + (255,))
+        bb = tag_f.getbbox(tag)
+        d.text((64 + (tw - d.textlength(tag, font=tag_f)) / 2, y + (78 - (bb[3] - bb[1])) / 2 - bb[1]),
+               tag, font=tag_f, fill=th["tag_fg"])
+        y += 102
+
+        # Optional related photo card on top
+        if has_photo and th["photo_layout"] == "top_hero":
+            pcard = _photo_card(photo_path, (760, 340), radius=32, angle=-1)
+            canvas.alpha_composite(pcard, (int(cx - pcard.width / 2), y - 16))
+            y += 350
+
+        draw_box = _brush_banner if th["style"] == "brush" else _rounded_card
+
         if top:
-            _banner(canvas, (40, 560, W - 40, 730), (255, 222, 0, 255), -3, top,
-                    _fit_font(d, top, maxw - 60, 104), (150, 10, 10))
+            bh = draw_box(canvas, cx, y, top, th["top_bg"], th["top_fg"],
+                          max_w=max_w, max_h=145, start_size=72, min_size=26, angle=-1.5)
+            y += bh + 24
+
         if big:
-            f = _fit_font(d, big, maxw, 240, 90)
-            bb = f.getbbox(big)
-            d.text(((W - d.textlength(big, font=f)) / 2, 780 - bb[1]), big, font=f, fill="white",
-                   stroke_width=10, stroke_fill=(0, 0, 0))
+            d = ImageDraw.Draw(canvas)
+            f, lines, line_h = _fit_box_text(d, big, max_w, 280, 175, min_size=56, max_lines=2)
+            for ln in lines:
+                lw = d.textlength(ln, font=f)
+                bb = f.getbbox(ln)
+                d.text((cx - lw / 2, y - bb[1]), ln, font=f, fill=th["big_fg"],
+                       stroke_width=10, stroke_fill=th["big_stroke"])
+                y += line_h
+            y += 22
+
         if highlight:
-            _banner(canvas, (60, 1120, W - 60, 1340), (200, 0, 0, 255), -2, highlight,
-                    _fit_font(d, highlight, maxw - 80, 200, 80), (255, 240, 0), stroke=6)
+            bh = draw_box(canvas, cx, y, highlight, th["hi_bg"], th["hi_fg"],
+                          max_w=max_w, max_h=160, start_size=82, min_size=28, angle=1.2, stroke=3)
+            y += bh + 24
+
         teaser = cover.get("teaser", "")
-        if teaser:
-            _banner(canvas, (40, 1410, 700, 1520), (250, 250, 250, 255), 2, teaser,
-                    _fit_font(d, teaser, 600, 66, 36), (200, 0, 0))
+        if teaser and y < 1210:
+            _rounded_card(canvas, cx, y, teaser, th["sub_bg"], th["sub_fg"],
+                          max_w=max_w, max_h=120, start_size=52, min_size=22, angle=0, radius=26)
+            y += 125
+
+        # Floating bottom-left photo card if room remains above Facebook caption zone
+        if has_photo and th["photo_layout"] == "inset" and y < 1140:
+            pcard = _photo_card(photo_path, (420, 240), radius=26, angle=-3)
+            canvas.alpha_composite(pcard, (58, min(y - 10, 1110)))
+
         canvas.convert("RGB").save(out, quality=92)
+        print(f"   🎨 പോസ്റ്റർ തീം: {th['name']}")
         return out
     except Exception as e:
         print(f"   ⚠️ പോസ്റ്റർ ഉണ്ടാക്കാൻ കഴിഞ്ഞില്ല: {e}")
@@ -1495,6 +1840,8 @@ def generate_poster_art(art_prompt, out="poster_art.jpg"):
     prompt = (f"{art_prompt}. Cinematic, dramatic lighting, vertical 9:16 poster background, no text, no letters, "
               "no logos, no real people or faces, no blood or gore.")
     for name, fn in (("Gemini", try_gemini_image), ("Pollinations", try_pollinations), ("HuggingFace", try_huggingface)):
+        if name == "Gemini" and not USE_GEMINI_IMAGE:
+            continue
         try:
             if fn(prompt, out):
                 print(f"   🎨 AI പോസ്റ്റർ ആർട്ട്: {name}")
@@ -1629,7 +1976,7 @@ def points_overlay_clips(scene, duration):
 
 
 async def build_reel(scenes, output="final_reel.mp4", scene_media=None, voice_files=None, cover=None, style=None,
-                     image_mode=None, text_free=False):
+                     image_mode=None, text_free=False, cover_style_idx=None):
     if voice_files:
         print("\n[3] നിങ്ങളുടെ ശബ്ദം ഉപയോഗിക്കുന്നു...")
         keep, durations, voice = plan_custom_voice(voice_files, scenes)
@@ -1662,7 +2009,9 @@ async def build_reel(scenes, output="final_reel.mp4", scene_media=None, voice_fi
     LAST_COVER["path"] = None
     if slides and cover and os.environ.get("USE_COVER", "1") != "0":
         art = generate_poster_art(as_text(cover.get("art_prompt"))) if os.environ.get("AI_POSTER", "1") != "0" else None
-        cover_path = make_poster(cover, art)
+        own_first = next((p for ps in (scene_media or []) for (p, k) in (ps or []) if k == "image"), None)
+        rel_photo = own_first or fetch_cover_photo(scenes)
+        cover_path = make_poster(cover, art, photo_path=rel_photo, style_idx=cover_style_idx)
         if cover_path:
             cd = min(float(os.environ.get("COVER_SECONDS") or 2.5), durations[0] * 0.6)
     t_starts = [sum(durations[:j]) for j in range(len(durations))]
@@ -1825,23 +2174,28 @@ def upload_to_facebook(video_path, caption):
 
 
 # ======================================================================
-# ======================================================================
 # Keyword mode: you send search keywords, the bot finds the pictures
 # ======================================================================
 def gemini_json(prompt):
-    """Small helper: ask Gemini (no search) and return the parsed JSON object, or None."""
-    prefs = ['gemini-3.8-flash', 'gemini-3.1-pro-preview', 'gemma-4-31b-it', 'gemma-4-26b-a4b-it']
-    available = get_available_models()
-    for model in [m for m in prefs if m in available] + [m for m in available if m not in prefs]:
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={GEMINI_API_KEY}"
-        try:
-            data = requests.post(url, json={"contents": [{"parts": [{"text": prompt}]}]}, timeout=90).json()
-            text = "".join(p.get("text", "") for p in data["candidates"][0]["content"]["parts"])
-            a, b = text.find("{"), text.rfind("}")
-            if a >= 0 and b > a:
-                return json.loads(text[a:b + 1], strict=False)
-        except Exception:
-            continue
+    """Small helper: ask Gemini (no search) across all keys/models and return the parsed JSON object, or None."""
+    for tag, api_key in GEMINI_KEYS:
+        for model in _ordered_text_models(api_key):
+            if (tag, model) in _EXHAUSTED_TEXT:
+                continue
+            url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
+            try:
+                data = requests.post(url, json={"contents": [{"parts": [{"text": prompt}]}]}, timeout=90).json()
+                if "candidates" not in data:
+                    err = data.get("error", {}) if isinstance(data, dict) else {}
+                    if err.get("code") == 429 or err.get("status") == "RESOURCE_EXHAUSTED":
+                        _EXHAUSTED_TEXT.add((tag, model))
+                    continue
+                text = "".join(p.get("text", "") for p in data["candidates"][0]["content"]["parts"])
+                a, b = text.find("{"), text.rfind("}")
+                if a >= 0 and b > a:
+                    return json.loads(text[a:b + 1], strict=False)
+            except Exception:
+                continue
     return None
 
 
@@ -1965,24 +2319,33 @@ def gemini_model_order():
 
 
 def gemini_vision_json(prompt, images):
-    """Ask Gemini a question about several JPEG images; returns the parsed JSON answer or None."""
+    """Ask Gemini a question about several JPEG images across all keys/models; returns the parsed JSON answer or None."""
     parts = [{"text": prompt}]
     for i, b in enumerate(images):
         parts.append({"text": f"Image {i}:"})
         parts.append({"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(b).decode()}})
-    for model in gemini_model_order()[:3]:
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={GEMINI_API_KEY}"
-        for attempt in range(2):
-            try:
-                data = requests.post(url, json={"contents": [{"parts": parts}],
-                                                "generationConfig": {"temperature": 0}}, timeout=120).json()
-                text = "".join(p.get("text", "") for p in data["candidates"][0]["content"]["parts"])
-                a, b = text.find("{"), text.rfind("}")
-                if a >= 0 and b > a:
-                    return json.loads(text[a:b + 1], strict=False)
-            except Exception:
-                if attempt == 0:
-                    time.sleep(4)
+    for tag, api_key in GEMINI_KEYS:
+        for model in _ordered_text_models(api_key)[:3]:
+            if (tag, model) in _EXHAUSTED_TEXT:
+                continue
+            url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
+            for attempt in range(2):
+                try:
+                    data = requests.post(url, json={"contents": [{"parts": parts}],
+                                                    "generationConfig": {"temperature": 0}}, timeout=120).json()
+                    if "candidates" not in data:
+                        err = data.get("error", {}) if isinstance(data, dict) else {}
+                        if err.get("code") == 429 or err.get("status") == "RESOURCE_EXHAUSTED":
+                            _EXHAUSTED_TEXT.add((tag, model))
+                            break
+                        continue
+                    text = "".join(p.get("text", "") for p in data["candidates"][0]["content"]["parts"])
+                    a, b = text.find("{"), text.rfind("}")
+                    if a >= 0 and b > a:
+                        return json.loads(text[a:b + 1], strict=False)
+                except Exception:
+                    if attempt == 0:
+                        time.sleep(4)
     return None
 
 
@@ -1990,7 +2353,7 @@ def refine_queries(topic, entries):
     """Short keywords like 'icc' or 'Bcci' are ambiguous. Gemini rewrites each one using the story and the
     scene narration (e.g. 'icc' in a cricket story -> 'International Cricket Council').
     entries = [(scene_no, narration, [keywords])]  ->  {keyword: refined phrase}"""
-    if not GEMINI_API_KEY or not entries:
+    if not GEMINI_KEYS or not entries:
         return {}
     lines = [f'Scene {no}: narration: "{narr}" | keywords typed: {json.dumps(qs, ensure_ascii=False)}'
              for no, narr, qs in entries]
@@ -2067,7 +2430,7 @@ def download_candidates(cands):
 def rank_images(cands, query, narration, topic):
     """Gemini looks at the pictures and returns the numbers of the ones that really fit, best first.
     Returns None when the check is not available (then the normal order is used)."""
-    if not GEMINI_API_KEY or not cands:
+    if not GEMINI_KEYS or not cands:
         return None
     thumbs = []
     for c in cands:
@@ -2657,10 +3020,12 @@ async def publish():
                     scene_media = None
             tg_send("⚙️ റീൽ ഉണ്ടാക്കുന്നു, കുറച്ച് മിനിറ്റ് എടുക്കും...")
             CONTEXT["topic"] = state.get("topic", "")
+            style_idx = (state.get("cover_style_idx", -1) + 1) % len(COVER_THEMES)
+            state["cover_style_idx"] = style_idx
             video_path = await build_reel(scenes, scene_media=scene_media, voice_files=voice_files,
                                           cover=None if text_free else state.get("cover"), style=style,
                                           image_mode=state.get("image_mode") or ("scrape" if text_free else None),
-                                          text_free=text_free)
+                                          text_free=text_free, cover_style_idx=style_idx)
             vid = upload_to_facebook(video_path, state["caption"][:2200]) if video_path else None
             ok = bool(vid)
             if ok:
@@ -2689,8 +3054,8 @@ async def publish():
 
 async def main():
     print("🚀 Auto Facebook Reels Bot ആരംഭിക്കുന്നു...\n")
-    print(f"Keys -> Pexels: {bool(PEXELS_API_KEY)} | Pixabay: {bool(PIXABAY_API_KEY)} | "
-          f"ElevenLabs: {bool(ELEVENLABS_API_KEY)} | HF: {bool(HF_API_KEY)}")
+    print(f"Keys -> Gemini: {[t for t, _ in GEMINI_KEYS]} | Pexels: {bool(PEXELS_API_KEY)} | "
+          f"Pixabay: {bool(PIXABAY_API_KEY)} | ElevenLabs: {bool(ELEVENLABS_API_KEY)} | HF: {bool(HF_API_KEY)}")
     if not check_facebook_permissions():
         sys.exit(1)
 
