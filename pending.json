@@ -1,7 +1,7 @@
 {
- "status": "waiting_media",
+ "status": "cancelled",
  "created": 1796902498.8535023,
- "offset": 141182338,
+ "offset": 141182341,
  "topic": "ശബരിമലയിലെ തിരക്ക്: 'റെഡ് സോൺ' മുന്നറിയിപ്പ്, തീർത്ഥാടകർ ശ്രദ്ധിക്കുക",
  "suggested_at": 1796902218.716224,
  "seen_topics": [
@@ -234,6 +234,5 @@
   "highlight": "പ്രതിദിന പരിധി 90,000",
   "teaser": "ഹൈക്കോടതി നൽകിയ മുന്നറിയിപ്പ്...",
   "art_prompt": "A misty, dense, towering mountain forest landscape in South India, with glowing traditional oil lamps creating a golden pathway, long shadows, highly dramatic and realistic atmosphere, no people."
- },
- "image_mode": "scrape"
+ }
 }
