@@ -91,7 +91,8 @@
   141182308,
   141182314,
   141182321,
-  141182324
+  141182324,
+  141182326
  ],
  "hook": {
   "type": "result",
@@ -222,5 +223,6 @@
   "highlight": "നിർബന്ധമല്ല!",
   "teaser": "വലിയ മാറ്റവുമായി ഐആർസിടിസി...",
   "art_prompt": "A modern silver and blue high speed train on a railway track at sunset, text-free, highly atmospheric and cinematic"
- }
+ },
+ "image_mode": "scrape"
 }
