@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1796865056.4594789,
+ "status": "waiting_media",
+ "created": 1796865348.5521698,
  "offset": 141182324,
  "topic": "പെട്രോളിൽ അമിത എഥനോൾ ഇല്ല; പരിശോധന പൂർത്തിയായി",
  "suggested_at": 1796864995.6243143,
@@ -94,32 +94,147 @@
  ],
  "hook": {
   "type": "result",
-  "verbal": "ശബരിമല പതിനെട്ടാംപടിയിലെ ജോലി പോലീസ് ആക്ടിന്റെ പരിധിയിൽ വരില്ലെന്ന് എഡിജിപി പി വിജയൻ വ്യക്തമാക്കി.",
-  "text": "പതിനെട്ടാംപടിയിലെ ജോലി പോലീസ് ആക്ടിന് പുറത്ത്!"
+  "verbal": "കേരളത്തിലെ പെട്രോളിൽ അമിത എഥനോൾ ഇല്ലെന്ന് ഔദ്യോഗിക പരിശോധനാ ഫലം!",
+  "text": "അമിത എഥനോൾ ഇല്ല!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "പതിനെട്ടാംപടിയിലെ ജോലി പോലീസിന്റെ കീഴിലാണെന്ന് കരുതുന്നുവോ?"
+   "text": "കേരളത്തിലെ പെട്രോളിൽ അമിത എഥനോൾ ഉണ്ടെന്നത് വെറും ഭീതിയായിരുന്നോ?"
   },
   {
    "type": "number",
-   "text": "പതിനെട്ടാംപടിയിലെ ജോലി പോലീസ് ആക്ടിന്റെ പരിധിയിലോ അല്ലയോ?"
+   "text": "പതിനേഴ് പമ്പുകൾ: കേരളത്തിൽ നടന്ന പെട്രോൾ പരിശോധനാ ഫലം പുറത്ത്!"
   },
   {
    "type": "result",
-   "text": "ശബരിമല പതിനെട്ടാംപടിയിലെ ജോലി പോലീസ് ആക്ടിന്റെ പരിധിയിൽ വരില്ലെന്ന് പ്രഖ്യാപനം!"
+   "text": "കേരളത്തിലെ പെട്രോളിൽ അമിത എഥനോൾ ഇല്ലെന്ന് ഔദ്യോഗിക പരിശോധനാ ഫലം!"
   },
   {
    "type": "question",
-   "text": "ശബരിമല പതിനെട്ടാംപടിയിലെ ജോലിയും പോലീസ് ആക്ടും തമ്മിൽ എന്താണ് ബന്ധം?"
+   "text": "കേരളത്തിലെ പെട്രോളിൽ അമിതമായി എഥനോൾ ചേർക്കുന്നുണ്ടോ? യഥാർത്ഥ വിവരങ്ങൾ ഇതാ!"
   },
   {
    "type": "secret",
-   "text": "പതിനെട്ടാംപടിയിലെ ജോലിയെക്കുറിച്ച് അധികപേരും അറിയാത്ത ആ നിയമവ്യക്തത"
+   "text": "പരിശോധിക്കാൻ ശുദ്ധ പെട്രോൾ നൽകാതെ എണ്ണക്കമ്പനികൾ സംസ്ഥാനത്തെ തടഞ്ഞോ?"
   }
  ],
  "style": "slides",
  "cover_style_idx": 1,
- "image_mode": "scrape"
+ "scenes": [
+  {
+   "narration": "കേരളത്തിലെ പെട്രോളിൽ അമിത എഥനോൾ ഇല്ലെന്ന് ഔദ്യോഗിക പരിശോധനാ ഫലം വ്യക്തമാക്കുന്നു! സംസ്ഥാനത്ത് ശേഖരിച്ച പെട്രോൾ സാമ്പിളുകളിൽ എഥനോളിന്റെ അളവ് ഇരുപത് ശതമാന പരിധിക്കുള്ളിൽ ആണെന്ന് കണ്ടെത്തി.",
+   "keywords": "petrol pump fuel",
+   "image_prompt": "A close-up shot of a gasoline nozzle pouring fuel into a car tank at a petrol station in Kerala, professional lighting, cinematic, 4k.",
+   "wiki_title": "Kerala",
+   "search_queries": [
+    "petrol pump Kerala",
+    "fuel nozzle pouring petrol"
+   ],
+   "title": "പരിശോധനാ ഫലം",
+   "points": [
+    "പെട്രോളിൽ അമിത എഥനോൾ ഇല്ല",
+    "പരിധി 20% താഴെയാണ്"
+   ]
+  },
+  {
+   "narration": "രണ്ടായിരത്തി ഇരുപത്തിയാറ് ഒക്ടോബറിൽ കർണാടകയിലെ പമ്പുകളിൽ മുപ്പത്തിയൊന്ന് ശതമാനത്തിലധികം എഥനോൾ കണ്ടെത്തിയതിനെ തുടർന്നാണ് കേരളത്തിലും വലിയ രീതിയിൽ ആശങ്ക ഉയർന്നത്.",
+   "keywords": "karnataka fuel controversy",
+   "image_prompt": "A busy city street with traffic and a petrol pump sign in Karnataka, showing a modern tech city landscape, dusk light.",
+   "wiki_title": "Karnataka",
+   "search_queries": [
+    "Bengaluru petrol pump traffic",
+    "Karnataka food and civil supplies"
+   ],
+   "title": "തുടക്കം",
+   "points": [
+    "കർണാടകയിലെ വലിയ വിവാദം",
+    "31% എഥനോൾ കണ്ടെത്തിയിരുന്നു"
+   ]
+  },
+  {
+   "narration": "ഭക്ഷ്യ സിവിൽ സപ്ലൈസ് മന്ത്രി അനൂപ് ജേക്കബിന്റെ നിർദേശപ്രകാരം എട്ട് ജില്ലകളിലെ പതിനേഴ് പമ്പുകളിൽ നിന്ന് മുപ്പത്തിനാല് സാമ്പിളുകൾ ശേഖരിച്ചു പരിശോധിച്ചു.",
+   "keywords": "fuel sample testing",
+   "image_prompt": "A Civil Supplies officer in uniform collecting fuel samples in steel cans at a petrol station in Kerala.",
+   "wiki_title": "Anoop Jacob",
+   "search_queries": [
+    "Kerala food and civil supplies minister",
+    "fuel quality inspection Kerala"
+   ],
+   "title": "കേരളത്തിലെ പരിശോധന",
+   "points": [
+    "8 ജില്ലകളിൽ പരിശോധന നടന്നു",
+    "17 പമ്പുകളിൽ സാമ്പിളുകൾ ശേഖരിച്ചു"
+   ]
+  },
+  {
+   "narration": "തിരുവനന്തപുരത്തെ പമ്പിൽ ഏറ്റവും കുറഞ്ഞ പതിനേഴ് ശതമാനവും കോഴിക്കോട്ടും വയനാട്ടിലും പരമാവധി ഇരുപത് ശതമാനവും എഥനോളാണ് പരിശോധനയിൽ കണ്ടെത്തിയത്.",
+   "keywords": "laboratory chemical test",
+   "image_prompt": "A modern laboratory scientist performing chemical analysis on liquid fuel samples in test tubes, professional setting.",
+   "wiki_title": "Thiruvananthapuram",
+   "search_queries": [
+    "chemical laboratory Kochi Kozhikode",
+    "fuel testing in laboratory"
+   ],
+   "title": "ഫലം ഇങ്ങനെ",
+   "points": [
+    "എഥനോൾ തോത് 17% - 20%",
+    "ഏറ്റവും കുറവ് തിരുവനന്തപുരത്ത്"
+   ]
+  },
+  {
+   "narration": "ശരിയായ പരിശോധനയ്ക്ക് ആവശ്യമായ ശുദ്ധമായ പെട്രോൾ നൽകാൻ എണ്ണ കമ്പനികൾ തയ്യാറാകാതിരുന്നതിനാൽ പരമ്പരാഗത കെമിക്കൽ രീതി ഉപയോഗിച്ചാണ് പരിശോധന നടത്തിയത്.",
+   "keywords": "oil company refinery",
+   "image_prompt": "An industrial petroleum refinery with large pipelines and steel structures under a blue sky, high detail.",
+   "wiki_title": "",
+   "search_queries": [
+    "petroleum refinery OMCs India",
+    "oil marketing company fuel terminal"
+   ],
+   "title": "പ്രതിസന്ധി",
+   "points": [
+    "പ്യുവർ പെട്രോൾ നൽകിയില്ല",
+    "ലാബുകളിൽ പരിശോധന വൈകി"
+   ]
+  },
+  {
+   "narration": "കേന്ദ്ര സർക്കാർ ശുദ്ധ പെട്രോൾ നൽകുന്നതോടെ കൂടുതൽ വ്യക്തമായ പരിശോധനകൾ നടത്തുമെന്നും ക്രമക്കേട് കണ്ടാൽ കടുത്ത നടപടി ഉണ്ടാകുമെന്നും മന്ത്രി അറിയിച്ചു.",
+   "keywords": "government inspection team",
+   "image_prompt": "A formal government press conference room with microphones on a wooden table, flags and official setup in Thiruvananthapuram.",
+   "wiki_title": "Hardeep Singh Puri",
+   "search_queries": [
+    "minister press conference Thiruvananthapuram",
+    "government official briefing media"
+   ],
+   "title": "അടുത്ത ഘട്ടം",
+   "points": [
+    "തുടർ പരിശോധനകൾ ഉണ്ടാകും",
+    "ക്രമക്കേട് കണ്ടാൽ കടുത്ത നടപടി"
+   ]
+  },
+  {
+   "narration": "ദിവസവും ഇതുപോലെ അറുപത് സെക്കൻഡിൽ കൃത്യമായ വാർത്താ വിശകലനം ലഭിക്കാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.",
+   "keywords": "follow social media",
+   "image_prompt": "A stylized graphics banner depicting a follow button for a news and explanation channel, modern creative design.",
+   "wiki_title": "",
+   "search_queries": [
+    "social media interface mobile follow",
+    "news channel screen mockup"
+   ],
+   "title": "കുട്ടേട്ടൻ",
+   "points": [
+    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
+    "ദിവസവും 60 സെക്കൻഡ് വിശകലനം"
+   ]
+  }
+ ],
+ "caption": "കേരളത്തിലെ പെട്രോളിൽ അമിതമായി എഥനോൾ ചേർക്കുന്നില്ലെന്ന് ഔദ്യോഗിക പരിശോധനാ ഫലം! ⛽\n\nകേരളത്തിലെ വിവിധ ജില്ലകളിൽ നിന്നും ശേഖരിച്ച പെട്രോൾ സാമ്പിളുകളിൽ അമിതമായി എഥനോൾ ചേർത്തിട്ടില്ലെന്ന് ഭക്ഷ്യ സിവിൽ സപ്ലൈസ് മന്ത്രി അനൂപ് ജേക്കബ് തിരുവനന്തപുരത്ത് അറിയിച്ചു. ശേഖരിച്ച സാമ്പിളുകളിലെ എഥനോൾ തോത് 17% മുതൽ 20% വരെയാണ്. ഇത് കേന്ദ്ര സർക്കാർ നിശ്ചയിച്ച പരമാവധി പരിധിയായ 20 ശതമാനത്തിനുള്ളിൽ തന്നെയാണ്. അതുകൊണ്ട് തന്നെ നിലവിൽ സംസ്ഥാനത്തെ പെട്രോളിൽ അമിത എഥനോൾ സാന്നിധ്യമില്ലെന്ന പ്രാഥമിക ഫലമാണ് പുറത്തുവന്നിരിക്കുന്നത്.\n\nഅടുത്തിടെ അയൽ സംസ്ഥാനമായ കർണാടകയിൽ ചില പെട്രോൾ പമ്പുകളിൽ 31% വരെ എഥനോൾ അമിതമായി കണ്ടെത്തിയത് വലിയ വിവാദമായിരുന്നു. ഇതോടെ കേരളത്തിലെ വാഹന ഉപഭോക്താക്കൾക്കിടയിലും ആശങ്ക പടർന്നു. മൈലേജ് കുറയുന്നു, എഞ്ചിൻ കേടാകുന്നു തുടങ്ങിയ പരാതികൾ ഉയർന്നതോടെ നവംബർ 9 മുതൽ കേരളത്തിൽ സംസ്ഥാന വ്യാപകമായി പെട്രോൾ പരിശോധിക്കാൻ മുഖ്യമന്ത്രിയും സിവിൽ സപ്ലൈസ് മന്ത്രിയും നിർദേശിക്കുകയായിരുന്നു. ഇതേതുടർന്ന് 8 ജില്ലകളിലെ 17 പെട്രോൾ പമ്പുകളിൽ നിന്നായി 34 സാമ്പിളുകൾ ശേഖരിച്ചു.\n\nപരിശോധനയ്ക്കിടെ വലിയ പ്രതിസന്ധിയും നേരിടേണ്ടി വന്നു. എഥനോളിന്റെ കൃത്യമായ അളവ് നിർണ്ണയിക്കാൻ 100% ശുദ്ധമായ പെട്രോൾ റെഫറൻസ് സാമ്പിൾ ആയി ആവശ്യമാണ്. എന്നാൽ എണ്ണക്കമ്പനികൾ ഇത് നൽകാൻ വിസമ്മതിച്ചു. ഇതേതുടർന്ന് കേന്ദ്ര പെട്രോളിയം മന്ത്രി ഹർദീപ് സിങ് പുരിക്കും സഹമന്ത്രി സുരേഷ് ഗോപിക്കും സംസ്ഥാന സർക്കാർ കത്തയച്ചിരുന്നു. തൽക്കാലം പരമ്പരാഗത രാസ പരിശോധനാ രീതി ഉപയോഗിച്ചാണ് ഇപ്പോൾ ഹോം ഡിപ്പാർട്ട്മെന്റിന് കീഴിലെ ലാബുകളിൽ ടെസ്റ്റ് പൂർത്തിയാക്കിയത്.\n\nഏറ്റവും കുറഞ്ഞ അളവായ 17% തിരുവനന്തപുരത്തെ സാമ്പിളിലും ഏറ്റവും കൂടിയ തോതായ 20% കോഴിക്കോട്, വയനാട് ജില്ലകളിലെ സാമ്പിളുകളിലുമാണ് രേഖപ്പെടുത്തിയത്. കേന്ദ്രം ശുദ്ധമായ പെട്രോൾ ഉടൻ തരുമെന്ന് അറിയിച്ചിട്ടുണ്ട്. അത് ലഭിച്ചാലുടൻ കൂടുതൽ കൃത്യതയുള്ള പരിശോധനകൾ നടത്തുമെന്നും എന്തെങ്കിലും ക്രമക്കേടുകൾ കണ്ടെത്തിയാൽ കടുത്ത നിയമ നടപടികൾ സ്വീകരിക്കുമെന്നും മന്ത്രി മുന്നറിയിപ്പ് നൽകിയിട്ടുണ്ട്. പമ്പുകളിലെ പരിശോധന തുടർച്ചയായി മുന്നോട്ട് കൊണ്ടുപോകാനാണ് സിവിൽ സപ്ലൈസ് വകുപ്പിന്റെ തീരുമാനം.\n\nനിങ്ങളുടെ വാഹനങ്ങളുടെ മൈലേജിലും എഞ്ചിൻ പ്രകടനത്തിലും അടുത്ത കാലത്തായി എന്തെങ്കിലും മാറ്റം ശ്രദ്ധയിൽ പെട്ടിട്ടുണ്ടോ? നിങ്ങളുടെ അഭിപ്രായങ്ങൾ താഴെ പങ്കുവെക്കൂ.\n\n📲 ദിവസവും ഇതുപോലെ കൃത്യവും വിശ്വസനീയവുമായ വാർത്താ വിശകലനങ്ങൾ വെറും 60 സെക്കൻഡിൽ ലഭിക്കാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ!\n\n#KeralaNews #PetrolControversy #EthanolBlending #AnoopJacob #KeralaGovernment #KuttettanExplained #FuelQuality",
+ "cover": {
+  "tag": "ബ്രേക്കിംഗ്",
+  "top": "കേരളത്തിലെ പെട്രോൾ",
+  "big": "പരിശോധനാ ഫലം",
+  "highlight": "അമിത എഥനോൾ ഇല്ല!",
+  "teaser": "യഥാർത്ഥ അളവ് എത്രയെന്ന് അറിയാം...",
+  "art_prompt": "A close-up of a fuel dispensing nozzle at a modern petrol station at dusk, with warm and blue ambient lighting, dramatic cinematic atmosphere, high detail, text-free."
+ }
 }
