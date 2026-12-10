@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1796883755.9255345,
+ "status": "waiting_media",
+ "created": 1796883963.093659,
  "offset": 141182332,
  "topic": "ശബരീമല പ്രസാദം വീട്ടിലെത്തും; ഓൺലൈൻ ബുക്കിംഗ് വിവരങ്ങൾ",
  "suggested_at": 1796880736.635826,
@@ -97,33 +97,118 @@
   141182330
  ],
  "hook": {
-  "type": "question",
-  "verbal": "ശബരിമല വെർച്വൽ ക്യൂ കിട്ടിയില്ലേ? നിലയ്ക്കൽ എത്തുംമുമ്പ് പന്തളത്ത് ബുക്ക് ചെയ്യാം!",
-  "text": "പന്തളത്ത് പുതിയ സ്പോട്ട് ബുക്കിംഗ്!"
+  "type": "result",
+  "verbal": "ശബരിമല പ്രസാദം ഇനി നേരിട്ട് പോകാതെ നിങ്ങളുടെ വീട്ടുപടിയെത്തും.",
+  "text": "പ്രസാദം വീട്ടിലെത്തും"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "നിലയ്ക്കലിൽ പോയി മണിക്കൂറുകൾ വരി നിൽക്കല്ലേ, പന്തളത്ത് പുതിയ കൗണ്ടർ തുടങ്ങി!"
+   "text": "ശബരിമല പ്രസാദം ലഭിക്കാൻ നേരിട്ട് പോകേണ്ടതില്ലെന്ന് പലർക്കുമറിയില്ല."
   },
   {
    "type": "number",
-   "text": "പ്രതിദിനം ഒരു ലക്ഷം തീർഥാടകർ; ആശ്വാസമായി പന്തളത്ത് പുതിയ സ്പോട്ട് ബുക്കിംഗ്!"
+   "text": "ശബരിമല പ്രസാദം വീട്ടിലെത്തിക്കാൻ പുതിയ ഒരുക്കവുമായി ദേവസ്വം ബോർഡ്."
   },
   {
    "type": "result",
-   "text": "മണിക്കൂറുകൾ നീളുന്ന ക്യൂവിന് പരിഹാരം; പന്തളത്ത് സ്പോട്ട് ബുക്കിംഗ് പ്രവർത്തനം തുടങ്ങി!"
+   "text": "ശബരിമല പ്രസാദം ഇനി നിങ്ങളുടെ വീട്ടുപടിയെത്തും."
   },
   {
    "type": "question",
-   "text": "ശബരിമല വെർച്വൽ ക്യൂ കിട്ടിയില്ലേ? നിലയ്ക്കൽ എത്തുംമുമ്പ് പന്തളത്ത് ബുക്ക് ചെയ്യാം!"
+   "text": "ശബരിമല പ്രസാദം എങ്ങനെ വീട്ടിലിരുന്ന് ഓൺലൈനായി ഓർഡർ ചെയ്യാം?"
   },
   {
    "type": "secret",
-   "text": "കുടുംബത്തിലെ ഒരാൾ നിന്നാൽ അഞ്ചുപേർക്ക് സ്പോട്ട് ബുക്കിംഗ്; പന്തളത്ത് പുതിയ സൗകര്യം!"
+   "text": "ശബരിമല പ്രസാദം ഓൺലൈൻ ബുക്കിംഗിന് പിന്നിലെ എളുപ്പവഴി."
   }
  ],
  "style": "slides",
  "cover_style_idx": 0,
- "image_mode": "scrape"
+ "scenes": [
+  {
+   "narration": "ശബരിമല പ്രസാദം ഇനി നേരിട്ട് പോകാതെ നിങ്ങളുടെ വീട്ടുപടിയെത്തും.",
+   "keywords": "Sabarimala prasadam online booking",
+   "image_prompt": "Digital tablet showing temple website with sacred ash and sandalwood paste, warm lighting, cinematic, 8k",
+   "wiki_title": "Sabarimala",
+   "search_queries": [
+    "Sabarimala temple prasadam",
+    "Travancore Devaswom Board online services"
+   ],
+   "title": "പ്രസാദം ഹോം ഡെലിവറി",
+   "points": [
+    "ശബരിമല പ്രസാദം വീട്ടിൽ",
+    "ഓൺലൈൻ ബുക്കിംഗ് തുടങ്ങി"
+   ]
+  },
+  {
+   "narration": "ചന്ദനം, ഭസ്മം തുടങ്ങിയ പ്രധാന പ്രസാദങ്ങൾ ഔദ്യോഗിക വെബ്സൈറ്റ് വഴി ബുക്ക് ചെയ്യാം.",
+   "keywords": "Sabarimala chandanam bhasmam online",
+   "image_prompt": "Close up of sacred ash and sandalwood paste in traditional containers, South India, spiritual atmosphere",
+   "wiki_title": "Vibhuti",
+   "search_queries": [
+    "Sabarimala Chandanam Bhasmam",
+    "TDB online prasadam items"
+   ],
+   "title": "ലഭ്യമായവ",
+   "points": [
+    "ചന്ദനവും ഭസ്മവും",
+    "വെബ്സൈറ്റ് വഴി"
+   ]
+  },
+  {
+   "narration": "ഓൺലൈൻ വഴി തുക അടച്ച് വിലാസം നൽകിയാൽ തപാൽ വഴി പ്രസാദം വീട്ടിലെത്തും.",
+   "keywords": "postal delivery online payment",
+   "image_prompt": "Indian postal service delivery package with temple prasadam, home delivery concept, bright daylight",
+   "wiki_title": "India Post",
+   "search_queries": [
+    "India Post delivery service",
+    "online shopping package delivery"
+   ],
+   "title": "ലഭിക്കുന്ന വഴി",
+   "points": [
+    "തപാൽ വഴി",
+    "നേരെ വീട്ടിലേക്ക്"
+   ]
+  },
+  {
+   "narration": "പ്രായമായവർക്കും ദൂരസ്ഥലങ്ങളിൽ ഉള്ളവർക്കും ഈ സൗകര്യം വലിയ ആശ്വാസമാണ്.",
+   "keywords": "elderly devotees convenience",
+   "image_prompt": "Elderly Indian devotee receiving a parcel at home with a happy expression, warm indoor lighting",
+   "wiki_title": "",
+   "search_queries": [
+    "elderly devotees India",
+    "happy devotee receiving parcel"
+   ],
+   "title": "ആർക്കൊക്കെ?",
+   "points": [
+    "പ്രായമായവർക്ക് ആശ്വാസം",
+    "ദൂരസ്ഥലങ്ങളിൽ ഉള്ളവർക്ക്"
+   ]
+  },
+  {
+   "narration": "தினവും ഇതുപോലെ പ്രധാനപ്പെട്ട വാർത്തകൾ അപ്ഡേറ്റായി അറിയാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.",
+   "keywords": "Kuttettan page follow us",
+   "image_prompt": "Smartphone screen showing a social media follow button with a friendly notification icon, digital background",
+   "wiki_title": "",
+   "search_queries": [
+    "social media follow icon",
+    "smartphone notification screen"
+   ],
+   "title": "കുട്ടേട്ടൻ",
+   "points": [
+    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
+    "അപ്ഡേറ്റുകൾ അറിയാൻ"
+   ]
+  }
+ ],
+ "caption": "ശബരിമല പ്രസാദം ഇനി നേരിട്ട് പോകാതെ നിങ്ങളുടെ വീട്ടുപടിയെത്തും! 🛕\n\nതിരുവിതാംകൂർ ദേവസ്വം ബോർഡിന്റെ നേതൃത്വത്തിൽ ശബരിമല പ്രസാദങ്ങൾ ഓൺലൈനായി ഓർഡർ ചെയ്ത് വീട്ടിലെത്തിക്കാനുള്ള സൗകര്യം നിലവിൽ വന്നു. ചന്ദനം, ഭസ്മം തുടങ്ങിയ പ്രധാന പ്രസാദങ്ങളാണ് ഈ സംവിധാനത്തിലൂടെ ഭക്തർക്ക് ലഭ്യമാകുന്നത്. ശബരിമലയിലെ തിരക്കുകളിൽ പെടാതെയും നേരിട്ട് യാത്ര ചെയ്യാൻ ബുദ്ധിമുട്ടുന്നവർക്കും ഈ സേവനം വലിയൊരു അനുഗ്രഹമാണ്.\n\nഈ ഓൺലൈൻ സംവിധാനം വഴി പ്രസാദം ഓർഡർ ചെയ്യുന്നത് വളരെ ലളിതമാണ്. ഭക്തർക്ക് തിരുവിതാംകൂർ ദേവസ്വം ബോർഡിന്റെ ഔദ്യോഗിക വെബ്സൈറ്റ് സന്ദർശിച്ചുകൊണ്ട് പ്രസാദങ്ങൾ തിരഞ്ഞെടുക്കാം. തുടർന്ന് ആവശ്യമായ വിലാസം നൽകി, ഡിജിറ്റൽ പേയ്മെന്റ് രീതികൾ ഉപയോഗിച്ച് തുക അടയ്ക്കാവുന്നതാണ്. ഓർഡർ വിജയകരമായി പൂർത്തിയായാൽ, ദേവസ്വം ബോർഡ് അധികൃതർ തപാൽ അല്ലെങ്കിൽ കൊറിയർ മാർഗ്ഗം പ്രസാദം കൃത്യമായി ഭക്തരുടെ വീട്ടിലെത്തിക്കും.\n\nശബരിമല ദർശനത്തിന് പോകാൻ സാധിക്കാത്ത പ്രായമായവർക്കും, കേരളത്തിന് പുറത്തും വിദേശത്തുമുള്ള ലക്ഷക്കണക്കിന് ഭക്തർക്കും ഈ പദ്ധതി വലിയ ആശ്വാസമാണ്. ദൂരസ്ഥലങ്ങളിൽ കഴിയുന്നവർക്ക് സ്വന്തം വീട്ടിലിരുന്ന് തന്നെ അയ്യപ്പന്റെ പ്രസാദം സ്വീകരിക്കാൻ ഇതിലൂടെ സാധിക്കുന്നു. ഡിജിറ്റൽവൽക്കരണത്തിന്റെ ഭാഗമായി ദേവസ്വം ബോർഡ് നടപ്പിലാക്കിയ ഈ സത്പ്രവൃത്തിക്ക് വലിയ സ്വീകാര്യതയാണ് ഭക്തരുടെ ഭാഗത്തുനിന്നും ലഭിക്കുന്നത്.\n\nഇത്തരം സേവനങ്ങൾ ദൂരദേശങ്ങളിൽ കഴിയുന്ന മലയാളി ഭക്തർക്ക് ശബരിമലയുമായുള്ള ആത്മബന്ധം കൂടുതൽ ദൃഢമാക്കുന്നു. ഭക്തരുടെ സൗകര്യാർത്ഥം കൂടുതൽ പ്രസാദങ്ങളും പൂജാസാധനങ്ങളും ഓൺലൈൻ വഴി ലഭ്യമാക്കാനുള്ള നടപടികൾ വരും ദിവസങ്ങളിൽ ഉണ്ടാകുമെന്നാണ് പ്രതീക്ഷിക്കുന്നത്.\n\nശബരിമല പ്രസാദം ഓൺലൈനായി ഓർഡർ ചെയ്യുന്ന ഈ പുതിയ സൗകര്യത്തെക്കുറിച്ച് നിങ്ങളുടെ അഭിപ്രായമെന്താണ്?\n\n📲 ദിവസവും ഇതുപോലെ പ്രധാനപ്പെട്ട വാർത്തകളും വിശേഷങ്ങളും 60 സെക്കൻഡിൽ അറിയാൻ 'കുട്ടേട്ടൻ' ഫോളോ ചെയ്യൂ.\n\n#Sabarimala #TDB #SabarimalaPrasadam #TravancoreDevaswomBoard #KeralaNews #Devotees #Kuttettan\n\nഉറവിടം: Travancore Devaswom Board, Manorama Online, Mathrubhumi News",
+ "cover": {
+  "tag": "അപ്ഡേറ്റ്",
+  "top": "ശബരിമല പ്രസാദം",
+  "big": "വീട്ടിലെത്തും",
+  "highlight": "ഓൺലൈൻ ബുക്കിംഗ്",
+  "teaser": "നേരിട്ട് പോകാതെ ഓർഡർ ചെയ്യാം...",
+  "art_prompt": "Cinematic view of Sabarimala temple surrounded by dense forest at dusk with warm glowing lights, highly detailed, no people, 8k"
+ }
 }
