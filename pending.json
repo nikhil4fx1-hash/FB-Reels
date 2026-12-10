@@ -94,7 +94,8 @@
   141182324,
   141182326,
   141182328,
-  141182330
+  141182330,
+  141182332
  ],
  "hook": {
   "type": "result",
@@ -210,5 +211,6 @@
   "highlight": "ഓൺലൈൻ ബുക്കിംഗ്",
   "teaser": "നേരിട്ട് പോകാതെ ഓർഡർ ചെയ്യാം...",
   "art_prompt": "Cinematic view of Sabarimala temple surrounded by dense forest at dusk with warm glowing lights, highly detailed, no people, 8k"
- }
+ },
+ "image_mode": "scrape"
 }
