@@ -97,7 +97,8 @@
   141182330,
   141182332,
   141182334,
-  141182338
+  141182338,
+  141182342
  ],
  "hook": {
   "type": "result",
@@ -243,5 +244,6 @@
   "highlight": "90,000 പേർ മാത്രം!",
   "teaser": "തിരക്ക് നിയന്ത്രിക്കാൻ കർശന നടപടി...",
   "art_prompt": "A dramatic, cinematic wide shot of a misty mountain temple at dawn, intense atmosphere, golden light piercing through clouds, no people, no text, high quality."
- }
+ },
+ "image_mode": "scrape"
 }
