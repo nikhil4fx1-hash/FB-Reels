@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1796888528.0179694,
+ "status": "waiting_media",
+ "created": 1796888695.6073365,
  "offset": 141182334,
  "topic": "ജനപ്രിയ മദ്യം ‘ജവാൻ’ വിപണിയിൽ കുറഞ്ഞു; കുപ്പികൾ കിട്ടാനില്ലാത്തത് തിരിച്ചടിയായി",
  "suggested_at": 1796888224.4064841,
@@ -98,33 +98,154 @@
   141182332
  ],
  "hook": {
-  "type": "result",
-  "verbal": "ശബരിമല പ്രസാദം ഇനി നേരിട്ട് പോകാതെ നിങ്ങളുടെ വീട്ടുപടിയെത്തും.",
-  "text": "പ്രസാദം വീട്ടിലെത്തും"
+  "type": "number",
+  "verbal": "ഒൻപത് കോടി തൊണ്ണൂറ് ലക്ഷം രൂപയുടെ വലിയ നഷ്ടമാണ് നമ്മുടെ സ്വന്തം ജവാൻ റമ്മിന് ഈ വർഷം ഉണ്ടായിരിക്കുന്നത്!",
+  "text": "₹9.9 കോടിയുടെ വൻ നഷ്ടം!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "ശബരിമല പ്രസാദം ലഭിക്കാൻ നേരിട്ട് പോകേണ്ടതില്ലെന്ന് പലർക്കുമറിയില്ല."
+   "text": "ഒരു ടെൻഡർ വൈകിയപ്പോൾ സർക്കാരിന് നഷ്ടമായത് ഒൻപത് കോടിയലധികം രൂപയാണ്!"
   },
   {
    "type": "number",
-   "text": "ശബരിമല പ്രസാദം വീട്ടിലെത്തിക്കാൻ പുതിയ ഒരുക്കവുമായി ദേവസ്വം ബോർഡ്."
+   "text": "ഒൻപത് കോടി തൊണ്ണൂറ് ലക്ഷം രൂപയുടെ വൻ നഷ്ടത്തിൽ നമ്മുടെ ജവാൻ റം!"
   },
   {
    "type": "result",
-   "text": "ശബരിമല പ്രസാദം ഇനി നിങ്ങളുടെ വീട്ടുപടിയെത്തും."
+   "text": "ജവാൻ റമ്മിന്റെ കുപ്പികൾക്ക് കടുത്ത ക്ഷാമം നേരിടാൻ കാരണം ഇതാണ്!"
   },
   {
    "type": "question",
-   "text": "ശബരിമല പ്രസാദം എങ്ങനെ വീട്ടിലിരുന്ന് ഓൺലൈനായി ഓർഡർ ചെയ്യാം?"
+   "text": "ബെവ്കോയിലെ ഏറ്റവും ജനപ്രിയ മദ്യം പെട്ടെന്ന് വിപണിയിൽ നിന്ന് അപ്രത്യക്ഷമായത് എന്തുകൊണ്ട്?"
   },
   {
    "type": "secret",
-   "text": "ശബരിമല പ്രസാദം ഓൺലൈൻ ബുക്കിംഗിന് പിന്നിലെ എളുപ്പവഴി."
+   "text": "ജവാൻ കുപ്പി ക്ഷാമത്തിന് പിന്നിൽ വൻകിട കമ്പനികളുടെ അട്ടിമറിയോ?"
   }
  ],
  "style": "slides",
  "cover_style_idx": 1,
- "image_mode": "scrape"
+ "scenes": [
+  {
+   "narration": "ഒൻപത് കോടി തൊണ്ണൂറ് ലക്ഷം രൂപയുടെ വലിയ നഷ്ടമാണ് നമ്മുടെ സ്വന്തം ജവാൻ റമ്മിന് ഈ വർഷം ഉണ്ടായിരിക്കുന്നത്!",
+   "keywords": "liquor bottle production",
+   "image_prompt": "A close up photo of glass liquor bottles lined up on a modern industrial automated distillery conveyor belt, dramatic lightning, photorealistic",
+   "wiki_title": "Kerala State Beverages Corporation",
+   "search_queries": [
+    "Kerala State Beverages Corporation",
+    "liquor bottle manufacturing"
+   ],
+   "title": "വൻ പ്രതിസന്ധി",
+   "points": [
+    "₹9.90 കോടി രൂപയുടെ വൻ നഷ്ടം",
+    "ജവാന്റെ ഉൽപ്പാദനം കുത്തനെ കുറഞ്ഞു",
+    "വിതരണത്തിൽ വലിയ പ്രതിസന്ധി"
+   ]
+  },
+  {
+   "narration": "രണ്ടായിരത്തി ഇരുപത്തിയാറ് ഫെബ്രുവരിയിൽ കുപ്പികളുടെ കരാർ കഴിഞ്ഞിട്ടും പുതിയ ടെൻഡർ നടപടികൾ വൈകിയതാണ് ഈ ദുരവസ്ഥക്ക് കാരണം.",
+   "keywords": "office files bureaucracy",
+   "image_prompt": "A high-angle photo of stacked government files on a wooden table, with dust particles visible in the warm sunlight streaming through a window",
+   "wiki_title": "Kerala State Beverages Corporation",
+   "search_queries": [
+    "government files office table",
+    "official paperwork file stack"
+   ],
+   "title": "കാരണം 1",
+   "points": [
+    "ഫെബ്രുവരിയിൽ കരാർ തീർന്നു",
+    "ടെൻഡർ വിളിക്കാൻ വലിയ കാലതാമസം",
+    "കുപ്പികളും അടപ്പുകളും കിട്ടാനില്ല"
+   ]
+  },
+  {
+   "narration": "അന്ന് ബെവ്കോ എംഡിയായിരുന്ന എം ആർ അജിത് കുമാർ കൊണ്ടുവന്ന അനാവശ്യമായ കടുത്ത നിബന്ധനകൾ കുപ്പികളുടെ സംഭരണം വീണ്ടും സങ്കീർണ്ണമാക്കി.",
+   "keywords": "official signature meeting",
+   "image_prompt": "An executive desk in a government department with a pen resting on top of a legal contract document, soft ambient lighting, high realism",
+   "wiki_title": "Kerala State Beverages Corporation",
+   "search_queries": [
+    "government official desk",
+    "official documents signed"
+   ],
+   "title": "കാരണം 2",
+   "points": [
+    "കടുത്ത ടെൻഡർ നിബന്ധനകൾ",
+    "കുപ്പികൾ ലഭിക്കാൻ വിതരണക്കാർ മടിച്ചു",
+    "എംഡിയുടെ നടപടി തടസ്സമായി"
+   ]
+  },
+  {
+   "narration": "ഇതോടൊപ്പം പ്ലാസ്റ്റിക് അടപ്പുകളുടെയും അലുമിനിയത്തിന്റെയും ആഗോള വില കൂടിയപ്പോൾ വിതരണക്കാർ പഴയ നിരക്കിൽ വിതരണം ചെയ്യാൻ വിസമ്മതിക്കുകയും ചെയ്തു.",
+   "keywords": "plastic bottle caps aluminum",
+   "image_prompt": "Colorful plastic raw material pellets and aluminum sheets together in an industrial design, macro shot, photorealistic",
+   "wiki_title": "",
+   "search_queries": [
+    "industrial raw materials plastic aluminum",
+    "raw material global supply"
+   ],
+   "title": "വിലവർദ്ധനവ്",
+   "points": [
+    "അസംസ്കൃത വസ്തുക്കളുടെ വിലക്കയറ്റം",
+    "പഴയ വിലയിൽ വിൽക്കാൻ തയ്യാറായില്ല",
+    "കുപ്പികളുടെ നിർമ്മാണം പാതിവഴിയിൽ"
+   ]
+  },
+  {
+   "narration": "എന്നാൽ ജനപ്രിയ ബ്രാൻഡായ ജവാൻ അപ്രത്യക്ഷമായത് വൻകിട വിദേശ മദ്യ ലോബിയെ സഹായിക്കാൻ വേണ്ടിയുള്ള ബോധപൂർവമായ അട്ടിമറിയാണെന്ന് ആക്ഷേപം ഉയർന്നു.",
+   "keywords": "angry protesters crowd",
+   "image_prompt": "A crowd of people in Kerala discussing on a street, animated and worried, local ambiance, editorial style",
+   "wiki_title": "Excise Department (Kerala)",
+   "search_queries": [
+    "protest crowd Kerala",
+    "people discussion street Kerala"
+   ],
+   "title": "വലിയ ആരോപണം",
+   "points": [
+    "മദ്യക്കമ്പനികളുടെ അട്ടിമറി ആരോപണം",
+    "എക്സൈസ് വകുപ്പ് അന്വേഷണം തുടങ്ങി",
+    "മന്ത്രി എം ലിജു അന്വേഷണത്തിന് ഉത്തരവിട്ടു"
+   ]
+  },
+  {
+   "narration": "എക്സൈസ് വകുപ്പിന്റെ അന്തിമ റിപ്പോർട്ട് ഉടൻ വരാനിരിക്കെ ഇപ്പോൾ പുതിയ ഐഎസ്ഒ കുപ്പികളിൽ ഉൽപ്പാദനം വീണ്ടും ആരംഭിക്കാനാണ് സർക്കാരിന്റെ നീക്കം.",
+   "keywords": "distillery production restart",
+   "image_prompt": "A modern well-lit distillery floor with workers in protective suits monitoring automated systems, hyperrealistic",
+   "wiki_title": "Kerala State Beverages Corporation",
+   "search_queries": [
+    "beverage manufacturing plant",
+    "modern distillery factory"
+   ],
+   "title": "പരിഹാരം",
+   "points": [
+    "അന്വേഷണം അവസാന ഘട്ടത്തിൽ",
+    "ഐഎസ്ഒ നിലവാരമുള്ള പുതിയ കുപ്പികൾ",
+    "ടെൻഡർ പ്രക്രിയ പുനഃക്രമീകരിക്കുന്നു"
+   ]
+  },
+  {
+   "narration": "ദിവസവും ഇതുപോലെ കേരളത്തിലെ സമകാലിക വാർത്തകൾ വെറും അറുപത് സെക്കൻഡിൽ ലളിതമായി അറിയാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ!",
+   "keywords": "follow social media",
+   "image_prompt": "Minimalist digital design of a mobile phone displaying a news feed with a clear and elegant round profile picture, vector style",
+   "wiki_title": "",
+   "search_queries": [
+    "social media follow button concept",
+    "mobile phone screen news app"
+   ],
+   "title": "കുട്ടേട്ടൻ",
+   "points": [
+    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
+    "ദിവസവും 60 സെക്കൻഡിൽ വിശദീകരണം"
+   ]
+  }
+ ],
+ "caption": "ജവാൻ കുപ്പികൾക്ക് ക്ഷാമം; ഉൽപ്പാദനം പകുതിയായി കുറഞ്ഞു! 🥃\n\nകേരളത്തിലെ സാധാരണക്കാരുടെ ജനപ്രിയ മദ്യമായ ജവാൻ ഡീലക്സ് റമ്മിന് വിപണിയിൽ വൻ ക്ഷാമമാണ് ഈയിടെയായി നേരിടുന്നത്. തിരുവല്ലയിലെ സംസ്ഥാന പൊതുമേഖലാ സ്ഥാപനമായ ട്രാവൻകൂർ ഷുഗേഴ്സ് ആൻഡ് കെമിക്കൽസ് ലിമിറ്റഡ് ഉൽപ്പാദിപ്പിക്കുന്ന ജവാന്റെ കുപ്പികൾക്ക് ക്ഷാമം നേരിട്ടതോടെ ഉൽപ്പാദനം കുത്തനെ കുറഞ്ഞതായി പ്രത്യേക സമിതിയുടെ അന്വേഷണ റിപ്പോർട്ട് വ്യക്തമാക്കുന്നു. 2026 ഏപ്രിൽ മുതൽ ജൂൺ വരെയുള്ള ചുരുങ്ങിയ മാസങ്ങളിൽ മാത്രം നിർമ്മാണ കമ്പനിക്ക് 9.90 കോടി രൂപയുടെ വലിയ നഷ്ടമാണ് ഇത് വഴിയുണ്ടായത്.\n\nയഥാർത്ഥത്തിൽ എന്താണ് സംഭവിച്ചത്? 2026 ഫെബ്രുവരിയിൽ കുപ്പികളുടെ മുൻ കരാർ അവസാനിച്ചിരുന്നു. എന്നാൽ നിയമസഭാ തിരഞ്ഞെടുപ്പും ഉദ്യോഗസ്ഥരുടെ അനാസ്ഥയും കാരണം പുതിയ ടെൻഡർ നടപടികൾ യഥാസമയം പൂർത്തിയായില്ല. കൂടാതെ ബെവ്കോ മുൻ എംഡിയായിരുന്ന എം.ആർ. അജിത് കുമാർ കൊണ്ടുവന്ന കടുത്ത നിയന്ത്രണങ്ങൾ പുതിയ ടെൻഡർ പ്രക്രിയ വളരെ സങ്കീർണ്ണമാക്കി.\n\nകുപ്പികളുടെയും അടപ്പുകളുടെയും അസംസ്കൃത വസ്തുക്കളുടെ വില വർദ്ധിച്ചതും പ്രതിസന്ധി രൂക്ഷമാക്കി. നിർമ്മാണ കമ്പനിയായ ടിഎസ്സിഎൽ കരാറിലെ മുൻ നിശ്ചയിച്ച തുകയിൽ കൂടുതൽ നൽകാൻ വിസമ്മതിച്ചതോടെ വിതരണക്കാർ പൂർണ്ണമായും വിതരണം നിർത്തിവെച്ചു. ഇതോടെ സാധാരണ ദിവസവും 1 ലക്ഷം ലിറ്റർ ജവാൻ ഉൽപ്പാദിപ്പിച്ചിരുന്ന ഫാക്ടറി ദിവസങ്ങളോളം അടച്ചിടേണ്ടി വന്നു.\n\nജവാൻ വിപണിയിൽ നിന്ന് അപ്രത്യക്ഷമായത് വൻകിട സ്വകാര്യ മദ്യക്കമ്പനികൾക്ക് വിപണി പിടിച്ചെടുക്കാൻ മനപ്പൂർവ്വം വഴിമരുന്നിട്ടതാണെന്ന് വലിയ രീതിയിലുള്ള ആരോപണങ്ങൾ ഉയരുന്നുണ്ട്. എക്സൈസ് മന്ത്രി എം. ലിജുവിന്റെ നിർദ്ദേശപ്രകാരം ഇതിന്മേൽ പ്രത്യേക അന്വേഷണം നടക്കുകയാണ്. കരാർ നടപടികൾ ലളിതമാക്കാനും ഐഎസ്ഒ നിലവാരമുള്ള പുതിയ സുരക്ഷിതമായ കുപ്പികളിൽ ഉൽപ്പാദനം പുനരാരംഭിക്കാനുമുള്ള ശ്രമത്തിലാണ് ഇപ്പോൾ അധികൃതർ.\n\nജവാന്റെ ക്ഷാമം വൻകിട കമ്പനികളുടെ കച്ചവടം കൂട്ടാനുള്ള ആസൂത്രിത അട്ടിമറിയാണെന്ന് കരുതുന്നുണ്ടോ? ഈ വിഷയത്തിൽ നിങ്ങളുടെ നിരീക്ഷണം എന്താണ്? ചർച്ചയിൽ പങ്കുചേരൂ.\n\n📲 ദിവസവും ഇതുപോലെ സമകാലിക പ്രാധാന്യമുള്ള വാർത്തകൾ വെറും 60 സെക്കൻഡിൽ ലളിതമായി വിശദീകരിച്ചു തരാൻ 'കുട്ടേട്ടൻ' പേജ് ഫോളോ ചെയ്യൂ!\n\n#JawanRum #KeralaNews #Kuttettan #Bevco #KeralaGovt #NewsExplainer #MalayalamReels #LiquorShortage\n\nഉറവിടം: Manorama News, The New Indian Express, Samakalika Malayalam",
+ "cover": {
+  "tag": "ബ്രേക്കിംഗ്",
+  "top": "കേരളത്തിലെ പ്രതിസന്ധി",
+  "big": "ജവാന് പൂട്ട്!",
+  "highlight": "₹9.90 കോടി നഷ്ടം",
+  "teaser": "കുപ്പികളില്ല; ജവാൻ ഉൽപ്പാദനം പകുതിയായി ക",
+  "art_prompt": "An empty transparent glass bottle on a dark, wet surface with dramatic cinematic side lighting, moody background, high contrast, clean of any text or labels"
+ }
 }
