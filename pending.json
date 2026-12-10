@@ -95,7 +95,8 @@
   141182326,
   141182328,
   141182330,
-  141182332
+  141182332,
+  141182334
  ],
  "hook": {
   "type": "number",
@@ -247,5 +248,6 @@
   "highlight": "₹9.90 കോടി നഷ്ടം",
   "teaser": "കുപ്പികളില്ല; ജവാൻ ഉൽപ്പാദനം പകുതിയായി ക",
   "art_prompt": "An empty transparent glass bottle on a dark, wet surface with dramatic cinematic side lighting, moody background, high contrast, clean of any text or labels"
- }
+ },
+ "image_mode": "scrape"
 }
