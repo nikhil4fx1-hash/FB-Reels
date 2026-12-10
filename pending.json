@@ -1,8 +1,8 @@
 {
- "status": "choosing",
- "created": 1796836898.3071878,
- "offset": 141182323,
- "topic": "ശബരിമല പതിനെട്ടാംപടിയിലെ ജോലി",
+ "status": "planning",
+ "created": 1796865056.4594789,
+ "offset": 141182324,
+ "topic": "പെട്രോളിൽ അമിത എഥനോൾ ഇല്ല; പരിശോധന പൂർത്തിയായി",
  "suggested_at": 1796864995.6243143,
  "seen_topics": [
   "സ്വകാര്യ സർവകലാശാല ബിൽ: നിയമസഭയിൽ ചൂടേറിയ തർക്കം",
@@ -66,7 +66,7 @@
   "റോഡിലൂടെ പാഞ്ഞ കടുവ; വണ്ടലൂരിൽ ജനങ്ങൾ ഭീതിയിൽ",
   "ആഗോള ഉച്ചകോടിയിൽ വൻ നിക്ഷേപം; ഇന്ത്യയ്ക്ക് നേട്ടം"
  ],
- "context": "പതിനെട്ടാംപടിയിലെ ജോലി പോലീസ് ആക്ടിന്റെ പരിധിയിൽ വരുന്നില്ലെന്ന് എഡിജിപി പി. വിജയൻ വ്യക്തമാക്കി.",
+ "context": "കേരളത്തിലെ പെട്രോൾ സാമ്പിളുകളിൽ അമിത എഥനോൾ കണ്ടെത്തിയില്ലെന്ന് റിപ്പോർട്ട്.",
  "handled": [
   141182112,
   141182112,
@@ -121,148 +121,5 @@
  ],
  "style": "slides",
  "cover_style_idx": 1,
- "scenes": [
-  {
-   "narration": "ശബരിമല പതിനെട്ടാംപടിയിലെ ജോലി പോലീസ് ആക്ടിന്റെ പരിധിയിൽ വരില്ലെന്ന് എഡിജിപി പി വിജയൻ വ്യക്തമാക്കി.",
-   "keywords": "Sabarimala steps ADGP P Vijayan police act",
-   "image_prompt": "Cinematic wide shot of Sabarimala Pathinettampadi golden steps under strict police security, realistic lighting, highly detailed",
-   "wiki_title": "Sabarimala",
-   "search_queries": [
-    "Sabarimala Pathinettampadi temple steps",
-    "ADGP P Vijayan Kerala police"
-   ],
-   "title": "നിയമ വ്യക്തത",
-   "points": [
-    "പതിനെട്ടാംപടിയിലെ ജോലി",
-    "പോലീസ് ആക്ടിന് പുറത്ത്"
-   ]
-  },
-  {
-   "narration": "കേരള പോലീസിന്റെ ഔദ്യോഗിക നിയമമായ പോലീസ് ആക്ട് ക്രമസമാധാന പാലനത്തിനും പൊതു സുരക്ഷയ്ക്കും മാത്രമുള്ളതാണ്.",
-   "keywords": "Kerala police act law and order security duties",
-   "image_prompt": "Kerala police officers on duty maintaining law and order at a sacred temple premises, professional photography",
-   "wiki_title": "Kerala Police",
-   "search_queries": [
-    "Kerala Police officers on duty",
-    "Police Act Kerala"
-   ],
-   "title": "പോലീസ് ചുമതല",
-   "points": [
-    "പോലീസ് ആക്ട്",
-    "ക്രമസമാധാന പാലനത്തിന് മാത്രം"
-   ]
-  },
-  {
-   "narration": "എന്നാൽ ശബരിമലയിലെ പതിനെട്ടാംപടിയിലെ ശുചീകരണവും മറ്റ് അനുബന്ധ ജോലികളും അഡ്മിനിസ്ട്രേറ്റീവ് കാര്യങ്ങളുടെ ഭാഗമാണ്.",
-   "keywords": "temple maintenance cleaning steps devaswom board",
-   "image_prompt": "Workers maintaining temple steps carefully, traditional setting, soft morning light, editorial style",
-   "wiki_title": "Travancore Devaswom Board",
-   "search_queries": [
-    "Sabarimala temple cleaning workers",
-    "Travancore Devaswom Board administration"
-   ],
-   "title": "അടിസ്ഥാന ജോലി",
-   "points": [
-    "ശുചീകരണ ജോലികൾ",
-    "അഡ്മിനിസ്ട്രേറ്റീവ് ചുമതലകൾ"
-   ]
-  },
-  {
-   "narration": "ഈ ജോലികൾ പോലീസ് നിയമത്തിന്റെ പരിധിയിൽ വരാത്തതിനാൽ, പോലീസിന്റെ അധികാര പരിധി സംബന്ധിച്ച ആശയക്കുഴപ്പം ഇവിടെ അവസാനിക്കുന്നു.",
-   "keywords": "jurisdiction limits police powers legal clarity",
-   "image_prompt": "Legal document background with police badge, professional institutional aesthetic, focused lighting",
-   "wiki_title": "",
-   "search_queries": [
-    "police jurisdiction Kerala",
-    "legal framework India"
-   ],
-   "title": "പരിധി വ്യക്തത",
-   "points": [
-    "അധികാര പരിധി",
-    "ആശയക്കുഴപ്പം നീങ്ങി"
-   ]
-  },
-  {
-   "narration": "ശബരിമലയിലെ സുരക്ഷാ ചുമതലകളും ഭരണപരമായ കാര്യങ്ങളും രണ്ടായി തിരിക്കുന്നതാണ് ഈ പുതിയ ഔദ്യോഗിക നിലപാട്.",
-   "keywords": "temple security administrative division official stance",
-   "image_prompt": "Sabarimala temple complex overview showing crowd management and security separation, clear day photography",
-   "wiki_title": "Sabarimala",
-   "search_queries": [
-    "Sabarimala security arrangements",
-    "temple administration Kerala"
-   ],
-   "title": "പുതിയ നിലപാട്",
-   "points": [
-    "സുരക്ഷയും ഭരണവും",
-    "പ്രത്യേക വിഭാഗങ്ങൾ"
-   ]
-  },
-  {
-   "narration": "ദിവസവും ഇതുപോലെ അറുപത് സെക്കൻഡിൽ പ്രധാനപ്പെട്ട വാർത്താ വിശദീകരണങ്ങൾ കിട്ടാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.",
-   "keywords": "news explainer follow page daily updates",
-   "image_prompt": "A modern smartphone displaying news updates with a welcoming social media layout, clean background",
-   "wiki_title": "",
-   "search_queries": [
-    "social media news updates",
-    "smartphone notification background"
-   ],
-   "title": "തുടർന്നും അറിയാൻ",
-   "points": [
-    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
-    "പ്രധാന വാർത്തകൾ അറിയാം"
-   ]
-  }
- ],
- "caption": "⚖️ ശബരിമല പതിനെട്ടാംപടിയിലെ ജോലി പോലീസ് ആക്ടിന്റെ പരിധിയിൽ വരില്ലെന്ന് എഡിജിപി പി വിജയൻ വ്യക്തമാക്കി!\n\nശബരിമല സന്നിധാനത്തെ പതിനെട്ടാംപടിയുമായി ബന്ധപ്പെട്ട ജോലികളും അഡ്മിനിസ്ട്രേറ്റീവ് കാര്യങ്ങളും സംബന്ധിച്ച് ഔദ്യോഗിക നിയമവ്യക്തത പുറത്തുവന്നു. പതിനെട്ടാംപടിയിലെ ശുചീകരണവും മറ്റ് അനുബന്ധ ജോലികളും കേരള പോലീസ് ആക്ടിന്റെ പരിധിയിൽ വരുന്നതല്ലെന്നാണ് എഡിജിപി പി വിജയൻ വ്യക്തമാക്കിയത്. ശബരിമലയിലെ സുരക്ഷാ ചുമതലകളും ഭരണപരമായ കാര്യങ്ങളും തമ്മിലുള്ള അതിരുകൾ വ്യക്തമാക്കുന്നതാണ് ഈ പ്രസ്താവന.\n\nകേരള പോലീസ് ആക്ട് പ്രധാനമായും ക്രമസമാധാന പാലനം, പൊതു സുരക്ഷ, കുറ്റകൃത്യങ്ങളുടെ തടയൽ എന്നിവയ്ക്കായി രൂപകൽപ്പന ചെയ്തിട്ടുള്ളതാണ്. എന്നാൽ ശബരിമലയിലെ പതിനെട്ടാംപടിയിലെ ജോലികളും ശുചീകരണ പ്രവർത്തനങ്ങളും തിരുവിതാംകൂർ ദേവസ്വം ബോർഡിന്റെയും ഭരണവിഭാഗത്തിന്റെയും കീഴിൽ വരുന്ന അഡ്മിനിസ്ട്രേറ്റീവ് അഥവാ ഭക്തിപരമായ കാര്യങ്ങളുടെ ഭാഗമാണ്. ഈ ജോലികളുടെ സ്വഭാവം പോലീസ് നിയമത്തിന്റെ നിയമപരമായ നിയന്ത്രണങ്ങൾക്ക് കീഴിൽ വരുന്നതല്ല.\n\nപതിനെട്ടാംപടിയിലെ ജോലികളെയും അവിടത്തെ തൊഴിലാളികളുടെ പ്രവർത്തനങ്ങളെയും കുറിച്ച് മുൻകാലങ്ങളിൽ ചില ആശയക്കുഴപ്പങ്ങളും ചോദ്യങ്ങളും ഉയർന്നിരുന്നു. പോലീസിന് ഈ കാര്യങ്ങളിൽ നേരിട്ട് ഇടപെടാൻ അധികാരമുണ്ടോ എന്ന തരത്തിലുള്ള ചർച്ചകൾക്ക് വിരാമമിട്ടുകൊണ്ടാണ് ഈ ഔദ്യോഗിക വിശദീകരണം വന്നിരിക്കുന്നത്. പോലീസിന്റെ ചുമതല ശബരിമലയിലെ വൻ ജനത്തിരക്ക് നിയന്ത്രിക്കുക, ക്രമസമാധാനം പാലിക്കുക എന്നിവയാണെന്നും, അഡ്മിനിസ്ട്രേറ്റീവ് കാര്യങ്ങളിൽ പോലീസ് നിയമം ബാധകമല്ലെന്നും ഇത് വ്യക്തമാക്കുന്നു.\n\nഈ പ്രസ്താവനയിലൂടെ ശബരിമലയുടെ ഭരണനിർവ്വഹണ ചുമതലകളും പോലീസിന്റെ സുരക്ഷാ ചുമതലകളും തമ്മിലുള്ള അന്തരം വ്യക്തമാക്കപ്പെടുകയാണ്. സാധാരണക്കാർക്കും ഭക്തർക്കും ഇത് സംബന്ധിച്ച ഔദ്യോഗിക ബോധ്യം നൽകാൻ ഈ വിശദീകരണത്തിന് സാധിക്കും.\n\n📲 ദിവസവും ഇതുപോലെ അറുപത് സെക്കൻഡിൽ പ്രധാനപ്പെട്ട വാർത്തകളുടെ യഥാർത്ഥ വിവരങ്ങൾ അറിയാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.\n\n#Sabarimala #ADGPVijayan #Pathinettampadi #KeralaPolice #DevaswomBoard #KeralaNews #Kuttettan\n\nഉറവിടം: Kerala News Outlets, Official Press Briefings on Sabarimala Security",
- "cover": {
-  "tag": "ബ്രേക്കിംഗ്",
-  "top": "ശബരിമല പതിനെട്ടാംപടി",
-  "big": "പോലീസ് ആക്ട്",
-  "highlight": "പരിധിയിൽ വരില്ല!",
-  "teaser": "എഡിജിപി പി വിജയന്റെ വ്യക്തമാക്കൽ...",
-  "art_prompt": "Cinematic dramatic lighting of Sabarimala sacred steps at night, golden lights, professional editorial photography, no text, no people"
- },
- "image_mode": "scrape",
- "suggestions": [
-  {
-   "topic": "കേരളത്തിൽ എയിംസ് വേണം; കേന്ദ്രത്തോട് ഹൈക്കോടതി",
-   "context": "കേരളത്തിലെ ചികിത്സാ സൗകര്യങ്ങൾ മെച്ചപ്പെടുത്താൻ എയിംസ് വേണമെന്ന് ഹൈക്കോടതി ആവശ്യപ്പെടുന്നു.",
-   "where": "news"
-  },
-  {
-   "topic": "പെട്രോളിൽ അമിത എഥനോൾ ഇല്ല; പരിശോധന പൂർത്തിയായി",
-   "context": "കേരളത്തിലെ പെട്രോൾ സാമ്പിളുകളിൽ അമിത എഥനോൾ കണ്ടെത്തിയില്ലെന്ന് റിപ്പോർട്ട്.",
-   "where": "news"
-  },
-  {
-   "topic": "തിലക് വർമ്മയുടെ പ്രകടനം; ക്രിക്കറ്റ് ലോകം ഉറ്റുനോക്കുന്നു",
-   "context": "പാകിസ്ഥാനെതിരായ മത്സരത്തിലെ തിലക് വർമ്മയുടെ പ്രകടനം വലിയ ചർച്ചയാകുന്നു.",
-   "where": "Google Trends"
-  },
-  {
-   "topic": "ഇന്ത്യയുടെ 'ബേബി റാഫേൽ' വരുന്നു; വ്യോമസേനയ്ക്ക് കരുത്ത്",
-   "context": "പുതിയ വ്യോമയാന സാങ്കേതികവിദ്യ ഇന്ത്യയുടെ പ്രതിരോധം ശക്തിപ്പെടുത്തുന്നു.",
-   "where": "news"
-  },
-  {
-   "topic": "ട്രംപ് വരുന്നു; ഇന്ത്യയുടെ വ്യാപാര നയങ്ങൾ മാറുമോ?",
-   "context": "അമേരിക്കയിലെ രാഷ്ട്രീയ മാറ്റങ്ങൾ ഇന്ത്യയുടെ വ്യാപാര ബന്ധങ്ങളെ എങ്ങനെ ബാധിക്കുമെന്ന് ചർച്ചയാകുന്നു.",
-   "where": "news"
-  },
-  {
-   "topic": "സഗർമാല 2.0; തീരദേശ വികസനത്തിന് പുതിയ പദ്ധതി",
-   "context": "കേന്ദ്ര സർക്കാർ സഗർമാല പദ്ധതിക്കായി വൻതുക അനുവദിച്ചു.",
-   "where": "news"
-  },
-  {
-   "topic": "റോഡിലൂടെ പാഞ്ഞ കടുവ; വണ്ടലൂരിൽ ജനങ്ങൾ ഭീതിയിൽ",
-   "context": "വണ്ടലൂരിൽ റോഡിലിറങ്ങിയ കടുവയുടെ വീഡിയോ സോഷ്യൽ മീഡിയയിൽ വൈറലായി.",
-   "where": "news"
-  },
-  {
-   "topic": "ആഗോള ഉച്ചകോടിയിൽ വൻ നിക്ഷേപം; ഇന്ത്യയ്ക്ക് നേട്ടം",
-   "context": "ആഗോള ഉച്ചകോടിയിലൂടെ ഇന്ത്യയിലേക്ക് വൻതോതിൽ നിക്ഷേപം എത്തുന്നു.",
-   "where": "news"
-  }
- ]
+ "image_mode": "scrape"
 }
