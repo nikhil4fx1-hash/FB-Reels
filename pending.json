@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1796913275.2147686,
+ "status": "waiting_media",
+ "created": 1796913579.8376844,
  "offset": 141182356,
  "topic": "രജനീകാന്ത് രാഷ്ട്രപതിയാകുമോ? താരത്തിന്റെ പ്രതികരണം",
  "suggested_at": 1796909744.936379,
@@ -104,32 +104,138 @@
  ],
  "hook": {
   "type": "question",
-  "verbal": "രജനീകാന്ത് ശരിക്കും രാഷ്ട്രപതിയാകാൻ പോകുകയാണോ?",
+  "verbal": "സൂപ്പർസ്റ്റാർ രജനീകാന്ത് ഇന്ത്യയുടെ അടുത്ത രാഷ്ട്രപതിയാകുമോ? താരത്തിന്റെ ഔദ്യോഗിക മറുപടി ഇതാണ്.",
   "text": "രജനീകാന്ത് രാഷ്ട്രപതിയാകുമോ?"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "രജനീകാന്ത് രാഷ്ട്രപതിയാകുന്നുവെന്ന വാർത്ത തെറ്റാണ്!"
+   "text": "രജനീകാന്ത് രാഷ്ട്രപതിയാകുമെന്ന പ്രചാരണത്തിന് പിന്നിലെ വലിയ അബദ്ധം ഇതാണ്."
   },
   {
    "type": "number",
-   "text": "രജനീകാന്ത് രാഷ്ട്രപതിയാകുമോ? അറിയേണ്ട 3 കാര്യങ്ങൾ"
+   "text": "മൂന്ന് വലിയ കാരണങ്ങളാൽ തുടങ്ങിയ രാഷ്ട്രപതി പ്രചാരണത്തിന് രജനീകാന്ത് നൽകിയ മറുപടി."
   },
   {
    "type": "result",
-   "text": "രജനീകാന്തിന്റെ രാഷ്ട്രപതി സ്ഥാനാർത്ഥിത്വം വ്യാജമെന്ന് സ്ഥിരീകരണം!"
+   "text": "രജനീകാന്ത് രാഷ്ട്രപതിയാകുമെന്ന വാർത്തകൾക്ക് താരം തന്നെ നൽകിയ വമ്പൻ ട്വിസ്റ്റ്."
   },
   {
    "type": "question",
-   "text": "രജനീകാന്ത് ശരിക്കും രാഷ്ട്രപതിയാകാൻ പോകുകയാണോ?"
+   "text": "സൂപ്പർസ്റ്റാർ രജനീകാന്ത് ഇന്ത്യയുടെ അടുത്ത രാഷ്ട്രപതിയാകുമോ? താരത്തിന്റെ ഔദ്യോഗിക പ്രതികരണം."
   },
   {
    "type": "secret",
-   "text": "രജനീകാന്തിന്റെ രാഷ്ട്രീയ നീക്കങ്ങൾക്ക് പിന്നിലെ ആ സത്യം!"
+   "text": "ഒരു മാധ്യമപ്രവർത്തകന്റെ പോസ്റ്റിൽ തുടങ്ങിയ രജനീകാന്തിന്റെ രാഷ്ട്രപതി ചർച്ചയുടെ പിന്നിലെ രഹസ്യം."
   }
  ],
  "style": "slides",
  "cover_style_idx": 4,
- "text_mode": "none"
+ "scenes": [
+  {
+   "narration": "സൂപ്പർസ്റ്റാർ രജനീകാന്ത് ഇന്ത്യയുടെ അടുത്ത രാഷ്ട്രപതിയാകുമോ എന്ന ചർച്ചകൾക്ക് ഡിസംബർ പത്തിന് താരം തന്നെ വ്യക്തമായ മറുപടി നൽകിയിരിക്കുകയാണ്.",
+   "keywords": "rajinikanth official statement",
+   "image_prompt": "A modern digital screen showing a social media statement in Tamil with a stylized, cinematic silhouette of actor Rajinikanth in the background.",
+   "wiki_title": "Rajinikanth",
+   "search_queries": [
+    "Rajinikanth press meet",
+    "Rajinikanth close up portrait"
+   ],
+   "title": "ചർച്ചകൾക്ക് ഒടുവിൽ",
+   "points": [
+    "രാഷ്ട്രപതി ചർച്ചകൾക്ക് അറുതി",
+    "ഡിസംബർ 10-ന് മറുപടി",
+    "അടിസ്ഥാനരഹിതമെന്ന് താരം"
+   ]
+  },
+  {
+   "narration": "രണ്ടായിരത്തി ഇരുപത്തിയേഴിലെ രാഷ്ട്രപതി തിരഞ്ഞെടുപ്പിൽ ബിജെപിയും ഡിഎംകെയും എഐഎഡിഎംകെയും രജനീകാന്തിനെ പിന്തുണയ്ക്കുമെന്ന റിപ്പോർട്ടുകളാണ് അഭ്യൂഹങ്ങൾക്ക് തുടക്കമിട്ടത്.",
+   "keywords": "indian parliament politics",
+   "image_prompt": "An artistic representation of the Parliament House of India with abstract political flags in the background, in a clean, graphic style.",
+   "wiki_title": "President of India",
+   "search_queries": [
+    "Parliament House New Delhi",
+    "Indian political leaders meeting"
+   ],
+   "title": "തുടക്കം എവിടെ നിന്ന്?",
+   "points": [
+    "2027-ൽ അടുത്ത തിരഞ്ഞെടുപ്പ്",
+    "പ്രധാന പാർട്ടികളുടെ പിന്തുണ?",
+    "സോഷ്യൽ മീഡിയയിൽ ചർച്ച"
+   ]
+  },
+  {
+   "narration": "രണ്ടായിരത്തി ഇരുപത്തിയാറ് മേയിൽ നടൻ വിജയ് തമിഴ്‌നാട് മുഖ്യമന്ത്രിയായതും രജനീകാന്തിന്റെ എഴുപത്തിയാറാം ജന്മദിനാഘോഷങ്ങളും ഈ പ്രചാരണങ്ങളുടെ ആക്കം കൂട്ടിയിരുന്നു.",
+   "keywords": "actor vijay politician",
+   "image_prompt": "A grand public gathering with Tamil Nadu political elements, celebratory confetti and dynamic stage lighting, vector art.",
+   "wiki_title": "Vijay (actor)",
+   "search_queries": [
+    "Vijay actor Tamil Nadu Chief Minister",
+    "Rajinikanth birthday celebrations fans"
+   ],
+   "title": "പ്രചാരണത്തിന് കാരണം",
+   "points": [
+    "നടൻ വിജയ്‌യുടെ വിജയം",
+    "76-ാം ജന്മദിനാഘോഷങ്ങൾ",
+    "രാഷ്ട്രീയ ചർച്ചകൾ ശക്തമായി"
+   ]
+  },
+  {
+   "narration": "എന്നാൽ ഈ വാർത്തകളെല്ലാം പൂർണ്ണമായും തെറ്റാണെന്നും ഭാവിയിലും താൻ ഇത്തരം ഭരണഘടനാ പദവികൾ ഏറ്റെടുക്കില്ലെന്നും രജനീകാന്ത് ഔദ്യോഗികമായി വ്യക്തമാക്കി.",
+   "keywords": "official denial statement",
+   "image_prompt": "A stylized graphic of an official document with a large red denied stamp, next to an artistic profile of a mature gentleman with glasses.",
+   "wiki_title": "Rajinikanth",
+   "search_queries": [
+    "Rajinikanth posing with smile",
+    "official press release paper mockup"
+   ],
+   "title": "താരത്തിന്റെ വാക്ക്",
+   "points": [
+    "വാർത്തകൾ തികച്ചും വ്യാജം",
+    "ഭാവിയും തള്ളിക്കളഞ്ഞു",
+    "അഭിനയത്തിൽ മാത്രം ശ്രദ്ധ"
+   ]
+  },
+  {
+   "narration": "തലൈവരുടെ ഈ വ്യക്തമായ മറുപടിയോടെ രാഷ്ട്രീയ അഭ്യൂഹങ്ങൾ അവസാനിച്ചു. ജനുവരിയിൽ റിലീസ് ചെയ്യുന്ന ധർമ്മൻ എന്ന ചിത്രവും ജയിലർ രണ്ടുമാണ് അദ്ദേഹത്തിന്റെ പുതിയ സിനിമകൾ.",
+   "keywords": "jailer movie cinema",
+   "image_prompt": "A dramatic cinema projector lighting up a dark theater hall with a movie poster theme, in a cinematic concept art style.",
+   "wiki_title": "Jailer (2023 film)",
+   "search_queries": [
+    "Tamil cinema theatre screen",
+    "Rajinikanth movie shooting scene"
+   ],
+   "title": "ഇനി സിനിമ മാത്രം",
+   "points": [
+    "'ധർമ്മൻ' ജനുവരിയിൽ",
+    "'ജയിലർ രണ്ട്' ഒരുങ്ങുന്നു",
+    "കരിയറിൽ സജീവമായി താരം"
+   ]
+  },
+  {
+   "narration": "സിനിമയിലെയും രാഷ്ട്രീയത്തിലെയും ഇത്തരം പ്രധാന സംഭവങ്ങളുടെ കൃത്യവും ലളിതവുമായ വിശദീകരണങ്ങൾ ദിവസവും അറുപത് സെക്കൻഡിൽ ലഭിക്കാൻ കുട്ടേട്ടൻ പേജ് ഇപ്പോൾ തന്നെ ഫോളോ ചെയ്യൂ.",
+   "keywords": "follow social media",
+   "image_prompt": "A friendly social media page mockup with a follow button glowing in vibrant colors, neat aesthetic design.",
+   "wiki_title": "",
+   "search_queries": [
+    "smart phone showing social media follow button",
+    "hand holding smartphone graphic"
+   ],
+   "title": "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
+   "points": [
+    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
+    "ദിവസവും 60 സെക്കൻഡ്",
+    "കൃത്യമായ വിശദീകരണം"
+   ]
+  }
+ ],
+ "caption": "രജനീകാന്ത് രാഷ്ട്രപതിയാകുമോ? അഭ്യൂഹങ്ങൾക്കൊടുവിൽ താരം തന്നെ പ്രതികരിക്കുന്നു! 🤫\n\nസൂപ്പർസ്റ്റാർ രജനീകാന്ത് ഇന്ത്യയുടെ അടുത്ത രാഷ്ട്രപതിയാകാൻ പോകുന്നു എന്ന തരത്തിൽ സോഷ്യൽ മീഡിയയിൽ പരന്ന അഭ്യൂഹങ്ങൾക്ക് വിരാമമായി. 2026 ഡിസംബർ 10-നാണ് തനിക്ക് രാഷ്ട്രപതിയാകാൻ യാതൊരു താല്പര്യവുമില്ലെന്ന് വ്യക്തമാക്കി അദ്ദേഹം ഔദ്യോഗിക പ്രതികരണം നടത്തിയത്. എക്സ് (X) പ്ലാറ്റ്‌ഫോമിൽ പങ്കുവെച്ച തമിഴിലുള്ള കുറിപ്പിലൂടെയാണ് ഇത് തികച്ചും അടിസ്ഥാനരഹിതമായ പ്രചാരണമാണെന്ന് അദ്ദേഹം വ്യക്തമാക്കിയത്. ഭാവിയലിലും താൻ ഈ പദവിയിലേക്ക് ഉണ്ടാകില്ലെന്ന് അദ്ദേഹം കൂട്ടിച്ചേർത്തു.\n\n2027-ൽ നിലവിലെ രാഷ്ട്രപതി ദ്രൗപതി മുർമുവിന്റെ കാലാവധി അവസാനിക്കാനിരിക്കെ, ബിജെപി, ഡിഎംകെ, എഐഎഡിഎംകെ എന്നീ പാർട്ടികൾ രജനീകാന്തിനെ സമവായ സ്ഥാനാർത്ഥിയായി പിന്തുണയ്ക്കുന്നു എന്നതായിരുന്നു റിപ്പോർട്ടുകൾ. എന്നാൽ ഇത്തരം പ്രചാരണങ്ങളെല്ലാം ഒറ്റ പോസ്റ്റിലൂടെ രജനീകാന്ത് തള്ളിക്കളഞ്ഞു. അദ്ദേഹത്തിന്റെ അടുത്ത സഹായിയും നടനുമായ രാഘവ ലാരൻസ് താരത്തിന്റെ ലളിതമായ ജീവിതരീതിയെയും പദവികളോടുള്ള വിമുഖതയെയും പ്രശംസിച്ചു. മുൻപ് 2017-ൽ രാഷ്ട്രീയ പ്രവേശനം പ്രഖ്യാപിച്ച രജനീകാന്ത്, പിന്നീട് ആരോഗ്യപ്രശ്നങ്ങൾ കാരണം 2020-ൽ പിന്മാറുകയും 2021-ൽ തന്റെ രാഷ്ട്രീയ ഫോറം പിരിച്ചുവിടുകയും ചെയ്തിരുന്നു. എന്നാൽ 2026 മേയ് മാസത്തിൽ നടൻ വിജയ് മുഖ്യമന്ത്രിയായതോടെയാണ് സിനിമ താരങ്ങളുടെ രാഷ്ട്രീയ പ്രവേശനം വീണ്ടും ചർച്ചയായതും രജനീകാന്തിനെ ചുറ്റിപ്പറ്റിയുള്ള കഥകൾക്ക് വഴിമരുന്നിട്ടതും.\n\nനിലവിൽ സിനിമകളിൽ സജീവമായി തുടരാൻ തന്നെയാണ് രജനീകാന്തിന്റെ തീരുമാനം. ജയിലർ സിനിമയുടെ വൻ വിജയത്തിന് ശേഷം ജയിലർ 2 വിനുള്ള തയ്യാറെടുപ്പിലാണ് താരം. 2027 ജനുവരിയിൽ പൊങ്കൽ റിലീസായി അദ്ദേഹത്തിന്റെ 'ധർമ്മൻ' തീയേറ്ററുകളിൽ എത്തും. 2028-ൽ കമലഹാസനൊപ്പമുള്ള ഒരു വലിയ പ്രോജക്റ്റും അണിയറയിൽ പ്ലാൻ ചെയ്യുന്നുണ്ട്.\n\nസിനിമ താരങ്ങൾ സജീവ രാഷ്ട്രീയ പദവികളിലേക്ക് കടന്നുവരുന്നതിനെക്കുറിച്ച് നിങ്ങളുടെ കാഴ്ചപ്പാട് എന്താണ്? നിങ്ങളുടെ അഭിപ്രായം താഴെ രേഖപ്പെടുത്തൂ! 👇\n\n📲 ദിവസവും ഇതുപോലെ വാർത്തകളുടെ കൃത്യമായ 60 സെക്കൻഡ് വിശദീകരണങ്ങൾക്കായി കുട്ടേട്ടൻ പേജ് ഇപ്പോൾ തന്നെ ഫോളോ ചെയ്യൂ!\n\n#Rajinikanth #PresidentElection #KollywoodNews #TamilNaduPolitics #Kuttettan #MalayalamNews #RajiniMakkalMandram #Dharman #Jailer2\n\nഉറവിടം: Business Today, The Times of India, The Indian Express, Times Now",
+ "cover": {
+  "tag": "ബ്രേക്കിംഗ്",
+  "top": "പ്രചാരണം ശക്തം",
+  "big": "രാഷ്ട്രപതി?",
+  "highlight": "രജനീകാന്ത് പ്രതികരിച്ചു!",
+  "teaser": "അഭ്യൂഹങ്ങൾക്ക് ഒടുവിൽ വ്യക്തത വരുത്തി താ",
+  "art_prompt": "A majestic and empty assembly hall inspired by Rashtrapati Bhavan, dramatic golden light beams through high arch windows, illustrating high constitutional status and power, no people, no text."
+ }
 }
