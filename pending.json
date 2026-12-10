@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1796921185.4637527,
+ "status": "waiting_media",
+ "created": 1796921662.956498,
  "offset": 141182369,
  "topic": "സെപ്റ്റോ, ബിഗ്ബാസ്‌ക്കറ്റ് എന്നിവയ്ക്ക് വിലക്ക്; ഉപഭോക്താക്കൾ ശ്രദ്ധിക്കുക",
  "suggested_at": 1796920347.4769764,
@@ -106,32 +106,147 @@
  ],
  "hook": {
   "type": "result",
-  "verbal": "ഭരണഘടനാ ഭേദഗതി ബിൽ തള്ളുന്ന രാജ്യത്തെ ആദ്യ സംസ്ഥാനമായി കേരളം മാറിയിരിക്കുന്നു.",
-  "text": "ബില്ല് തള്ളി കേരളം!"
+  "verbal": "സെപ്റ്റോയുടെയും ബിഗ്ബാസ്‌ക്കറ്റിന്റെയും ലൈസൻസ് മഹാരാഷ്ട്രയിൽ റദ്ദാക്കി.",
+  "text": "സെപ്റ്റോ, ബിഗ്ബാസ്‌ക്കറ്റ് ലൈസൻസ് റദ്ദാക്കി"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "ഭരണഘടനാ ഭേദഗതി തള്ളാൻ സംസ്ഥാനങ്ങൾക്ക് കഴിയില്ലെന്ന് കരുതുന്നവർക്ക് തെറ്റി!"
+   "text": "വേഗത്തിൽ ഡെലിവറി നടത്തുന്ന ആപ്പുകളിൽ നിങ്ങൾ ഈ അബദ്ധം പറ്റുന്നുണ്ടോ?"
   },
   {
    "type": "number",
-   "text": "രാജ്യത്തെ ഇരുപത്തിയെട്ട് സംസ്ഥാനങ്ങളിൽ ഈ ചരിത്ര നീക്കം നടത്തിയ ആദ്യ സംസ്ഥാനം!"
+   "text": "പതിനെട്ട് ലൈസൻസുകൾ മഹാരാഷ്ട്രയിൽ ഒറ്റയടിക്ക് റദ്ദാക്കി!"
   },
   {
    "type": "result",
-   "text": "ഭരണഘടനാ ഭേദഗതി ബിൽ തള്ളുന്ന രാജ്യത്തെ ആദ്യ സംസ്ഥാനമായി കേരളം മാറിയിരിക്കുന്നു!"
+   "text": "സെപ്റ്റോയുടെയും ബിഗ്ബാസ്‌ക്കറ്റിന്റെയും ലൈസൻസ് റദ്ദാക്കി"
   },
   {
    "type": "question",
-   "text": "മണ്ഡല പുനർനിർണ്ണയ ബിൽ കേരളം ഒന്നടങ്കം തള്ളിക്കളഞ്ഞത് എന്തുകൊണ്ട്?"
+   "text": "നിങ്ങൾ ഓർഡർ ചെയ്യുന്ന ഓൺലൈൻ ഭക്ഷണം സുരക്ഷിതമാണോ?"
   },
   {
    "type": "secret",
-   "text": "അഞ്ഞൂറ്റി നാൽപ്പത്തിമൂന്ന് സീറ്റുകൾ എണ്ണൂറ്റി അൻപതായാൽ കേരളത്തിന് എന്ത് സംഭവിക്കും?"
+   "text": "ഡെലിവറി വേഗതയ്ക്ക് പിന്നിൽ ഒളിഞ്ഞിരിക്കുന്ന ഞെട്ടിക്കുന്ന സത്യം"
   }
  ],
  "style": "slides",
  "cover_style_idx": 1,
- "image_mode": "scrape"
+ "scenes": [
+  {
+   "narration": "സെപ്റ്റോയുടെയും ബിഗ്ബാസ്‌ക്കറ്റിന്റെയും ലൈസൻസ് മഹാരാഷ്ട്രയിൽ റദ്ദാക്കി.",
+   "keywords": "Zepto warehouse BigBasket grocery Maharashtra FDA crackdown",
+   "image_prompt": "A modern e-commerce dark store warehouse with shelves and grocery items, professional editorial photo",
+   "wiki_title": "Zepto (company)",
+   "search_queries": [
+    "Zepto dark store warehouse India",
+    "BigBasket warehouse delivery"
+   ],
+   "title": "ബ്രേക്കിംഗ് ന്യൂസ്",
+   "points": [
+    "സെപ്റ്റോ ലൈസൻസ് റദ്ദാക്കി",
+    "മഹാരാഷ്ട്ര എഫ്ഡിഎ നടപടി"
+   ]
+  },
+  {
+   "narration": "സുരക്ഷിത ഭക്ഷ്യ കാമ്പയിന്റെ ഭാഗമായി നവംബർ ഇരുപത്തിയഞ്ചിനും ഡിസംബർ എട്ടിനുമിടയിലായിരുന്നു എഫ്ഡിഎയുടെ മിന്നൽ പരിശോധന.",
+   "keywords": "Food inspection FDA officers warehouse audit",
+   "image_prompt": "Food safety inspectors in uniform inspecting a warehouse with clipboards, realistic photo",
+   "wiki_title": "Food Safety and Standards Authority of India",
+   "search_queries": [
+    "Food safety inspection warehouse India",
+    "FDA officers checking grocery store"
+   ],
+   "title": "പരിശോധന",
+   "points": [
+    "സുരക്ഷിത ഭക്ഷ്യ കാമ്പയിൻ",
+    "മിന്നൽ പരിശോധനകൾ"
+   ]
+  },
+  {
+   "narration": "മുംബൈ ഘട്കോപറിലെ സെപ്റ്റോ സ്റ്റോറിൽ നടത്തിയ പരിശോധനയിൽ ഭക്ഷ്യ വസ്തുക്കൾ സൂക്ഷിച്ചിരിക്കുന്ന സ്ഥലത്ത് പാറ്റകളെ കണ്ടെത്തി.",
+   "keywords": "Pest violation warehouse hygiene cockroaches food storage",
+   "image_prompt": "A dark store warehouse shelf with poor hygiene conditions, macro photo",
+   "wiki_title": "Food safety",
+   "search_queries": [
+    "Warehouse hygiene violation India",
+    "poor food storage warehouse"
+   ],
+   "title": "ഞെട്ടിക്കുന്ന കാരണം",
+   "points": [
+    "പാറ്റകളെ കണ്ടെത്തി",
+    "വലിയ ശുചിത്വക്കുറവ്"
+   ]
+  },
+  {
+   "narration": "കൃത്യമായ തണുപ്പ് സൂക്ഷിക്കുന്നതിൽ വീഴ്ചയും, കാലഹരണപ്പെട്ട ഭക്ഷ്യവസ്തുക്കൾ സജീവമായ സ്റ്റോക്കിനൊപ്പം വെച്ചതും കണ്ടെത്തി.",
+   "keywords": "Expired food cold chain failure grocery warehouse",
+   "image_prompt": "Boxes of grocery items stacked randomly in a warehouse, editorial style",
+   "wiki_title": "Cold chain",
+   "search_queries": [
+    "Expired food products warehouse",
+    "cold chain failure food storage"
+   ],
+   "title": "പ്രധാന വീഴ്ചകൾ",
+   "points": [
+    "കാലഹരണപ്പെട്ട സാധനങ്ങൾ",
+    "ശീതീകരണ സംവിധാനം പരാജയം"
+   ]
+  },
+  {
+   "narration": "ഭക്ഷ്യവസ്തുക്കളും രാസവസ്തുക്കളും ഒരേ സ്ഥലത്ത് സൂക്ഷിച്ചതും, ജീവനക്കാർക്ക് വൈദ്യപരിശോധനാ സർട്ടിഫിക്കറ്റ് ഇല്ലാത്തതും കണ്ടെത്തി.",
+   "keywords": "Chemical storage warehouse safety food handling",
+   "image_prompt": "Industrial warehouse interior with mixed goods, realistic photography",
+   "wiki_title": "Food Safety and Standards Act, 2006",
+   "search_queries": [
+    "Warehouse safety violation India",
+    "food handling violation"
+   ],
+   "title": "ചട്ടലംഘനം",
+   "points": [
+    "രാസവസ്തുക്കളും ഭക്ഷണവും ഒപ്പം",
+    "മെഡിക്കൽ സർട്ടിഫിക്കറ്റ് ഇല്ല"
+   ]
+  },
+  {
+   "narration": "ഡെലിവറി വേഗതയ്ക്ക് പ്രാധാന്യം നൽകുമ്പോൾ സുരക്ഷാ മാനദണ്ഡങ്ങൾ പാലിക്കണമെന്ന് എഫ്ഡിഎ വ്യക്തമാക്കുന്നു.",
+   "keywords": "Quick commerce delivery app India food safety warning",
+   "image_prompt": "Quick commerce delivery bags and boxes stacked neatly, modern photography",
+   "wiki_title": "Quick commerce",
+   "search_queries": [
+    "Quick commerce India delivery",
+    "dark store delivery India"
+   ],
+   "title": "മുന്നറിയിപ്പ്",
+   "points": [
+    "വേഗതയേക്കാൾ സുരക്ഷ",
+    "കർശന നടപടി തുടരും"
+   ]
+  },
+  {
+   "narration": "ഇതുപോലുള്ള പ്രധാന വാർത്തകളും വിശദീകരണങ്ങളും ദിവസവും ലഭിക്കാൻ കുട്ടേട്ടൻ പേജ് ഇപ്പോൾ തന്നെ ഫോളോ ചെയ്യൂ.",
+   "keywords": "Follow page news updates social media growth",
+   "image_prompt": "A smartphone showing a news updates page with a follow button, clean minimalist background",
+   "wiki_title": "",
+   "search_queries": [
+    "smartphone news feed social media",
+    "follow button mobile screen"
+   ],
+   "title": "കുട്ടേട്ടൻ",
+   "points": [
+    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
+    "ദിവസവും അപ്ഡേറ്റുകൾ കിട്ടാൻ"
+   ]
+  }
+ ],
+ "caption": "⚠️ സെപ്റ്റോ, ബിഗ്ബാസ്‌ക്കറ്റ് എന്നിവയ്ക്ക് വിലക്ക്; ഉപഭോക്താക്കൾ ശ്രദ്ധിക്കുക\n\nഗുണനിലവാരമില്ലാത്ത ഭക്ഷണപദാർത്ഥങ്ങൾ വിറ്റതിനും കടുത്ത സുരക്ഷാ വീഴ്ചകൾ കണ്ടെത്തിയതിനും മഹാരാഷ്ട്ര ഫുഡ് ആൻഡ് ഡ്രഗ് അഡ്മിനിസ്ട്രേഷൻ പ്രമുഖ ഇ-കൊമേഴ്‌സ്, ക്വിക്ക്-കോമേഴ്‌സ് പ്ലാറ്റ്‌ഫോമുകളായ സെപ്റ്റോ, ബിഗ്ബാസ്‌ക്കറ്റ് എന്നിവയുടെ ഫുഡ് ലൈസൻസുകൾ റദ്ദാക്കി. നവംബർ അവസാനം മുതൽ ഡിസംബർ വരെ മഹാരാഷ്ട്രയിൽ ഉടനീളം നടന്ന 'സേഫ് ഫുഡ്, സേഫ് മഹാരാഷ്ട്ര' കാമ്പയിന്റെ ഭാഗമായാണ് ഈ നടപടികൾ ഉണ്ടായത്.\n\nഎഫ്ഡിഎ കമ്മീഷണർ തുക്കാറാം മുണ്ടെയുടെ നേതൃത്വത്തിൽ നടന്ന ഈ വ്യാപക പരിശോധനയിലാണ് ഡെലിവറി ആപ്പുകളുടെ ഡാർക്ക് സ്റ്റോറുകളിലെയും വെയർഹൗസുകളിലെയും ഞെട്ടിക്കുന്ന വിവരങ്ങൾ പുറത്തുവന്നത്. മുംബൈ ഘട്കോപറിലെ സെപ്റ്റോയുടെ ഫെസിലിറ്റിയിൽ നടത്തിയ പരിശോധനയിൽ ഫുഡ് സ്റ്റോറേജ് ഏരിയയിലും ചില്ലർ യൂണിറ്റുകളിലും ജീവനുള്ള പാറ്റകൾ ഇഴഞ്ഞുനടക്കുന്നത് കണ്ടെത്തി. കൂടാതെ പെരിഷബിൾ സാധനങ്ങൾ സൂക്ഷിക്കേണ്ട കോൾഡ് ചെയിൻ സംവിധാനങ്ങൾ പാലിച്ചില്ല, ഭക്ഷണാവശിഷ്ടങ്ങൾ തറയിൽ കിടന്നു, ജീവനക്കാർക്ക് മെഡിക്കൽ ഫിറ്റ്നസ് സർട്ടിഫിക്കറ്റുകളും പ്രൊട്ടക്ടീവ് ഗിയറുകളും ഉണ്ടായിരുന്നില്ല.\n\nപുണെയിലെ തലെഗോൺ ദാഭഡെയിലുള്ള ബിഗ്ബാസ്‌ക്കറ്റിന്റെ വെയർഹൗസിൽ നടത്തിയ പരിശോധനയിൽ കാലഹരണപ്പെട്ടതും കേടായതുമായ ഭക്ഷ്യവസ്തുക്കൾ സജീവമായ സ്റ്റോക്കിനൊപ്പം വെച്ചതായി കണ്ടെത്തി. ചോർന്നതും കേടായതുമായ പാക്കറ്റുകളും തുരുമ്പെടുത്ത റാക്കുകളും ഭക്ഷണവസ്തുക്കൾ നേരിട്ട് തറയിൽ വെച്ചതും കണ്ടെത്തി. ഏറ്റവും ഗുരുതരമായ കാര്യം, ഭക്ഷ്യവസ്തുക്കളും നോൺ-ഫുഡ് വ്യാവസായിക കെമിക്കൽ വസ്തുക്കളും ഒരേ പരിധിയിൽ സൂക്ഷിച്ചു എന്നതാണ്.\n\nഇതുപോലുള്ള ഓൺലൈൻ പ്ലാറ്റ്‌ഫോമുകൾ ഡെലിവറി വേഗതയ്ക്ക് നൽകുന്ന പ്രാധാന്യം അടിസ്ഥാനപരമായ ഭക്ഷ്യ സുരക്ഷാ മാനദണ്ഡങ്ങൾക്ക് നൽകുന്നില്ലെന്ന് എഫ്ഡിഎ ചൂണ്ടിക്കാണിക്കുന്നു. കുറ്റക്കാർക്കെതിരെ കർശന നടപടികൾ തുടരുമെന്നും വരും ദിവസങ്ങളിൽ കൂടുതൽ ബോധവൽക്കരണ കാമ്പയിനുകൾ നടത്തുമെന്നും അധികൃതർ അറിയിച്ചു.\n\n📲 ഇതുപോലെ ദിവസവും അപ്ഡേറ്റുകൾ അറിയാൻ കുട്ടേട്ടൻ പേജ് ഫോളോ ചെയ്യൂ.\n\n#Zepto #BigBasket #FoodSafety #MaharashtraFDA #QuickCommerce #NewsUpdates #Kuttettan\n\nഉറവിടം: The Hindu, Livemint, Punekar News",
+ "cover": {
+  "tag": "ബ്രേക്കിംഗ്",
+  "top": "സെപ്റ്റോ, ബിഗ്ബാസ്‌ക്കറ്റ്",
+  "big": "ലൈസൻസ് റദ്ദാക്കി",
+  "highlight": "ഗുരുതര വീഴ്ച!",
+  "teaser": "ഭക്ഷണത്തിൽ പാറ്റകളും...",
+  "art_prompt": "A dramatic cinematic illustration of a grocery warehouse with safety inspection warning signs, no text, realistic lighting"
+ }
 }
