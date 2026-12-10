@@ -1,7 +1,7 @@
 {
- "status": "posting",
- "created": 1796910316.3275318,
- "offset": 141182355,
+ "status": "planning",
+ "created": 1796913275.2147686,
+ "offset": 141182356,
  "topic": "രജനീകാന്ത് രാഷ്ട്രപതിയാകുമോ? താരത്തിന്റെ പ്രതികരണം",
  "suggested_at": 1796909744.936379,
  "seen_topics": [
@@ -66,7 +66,7 @@
   "കരുണ പ്ലസ് ലോട്ടറി ഫലം; ഒന്നാം സമ്മാനം ആർക്ക്?",
   "ഡിസംബർ 28 മുതൽ വൻ പ്രക്ഷോഭം; രാഹുൽ ഗാന്ധിയുടെ നീക്കം"
  ],
- "context": "രാഷ്ട്രപതി സ്ഥാനത്തേക്ക് രജനീകാന്തിന്റെ പേര് ചർച്ചയാകുന്നതിലെ പ്രതികരണം",
+ "context": "",
  "handled": [
   141182112,
   141182112,
@@ -131,121 +131,5 @@
  ],
  "style": "slides",
  "cover_style_idx": 4,
- "scenes": [
-  {
-   "narration": "രജനീകാന്ത് ശരിക്കും രാഷ്ട്രപതിയാകാൻ പോകുകയാണോ? ഈ വാർത്തയ്ക്ക് പിന്നിലെ സത്യം എന്താണ് എന്ന് നോക്കാം.",
-   "keywords": "Rajinikanth news President rumor",
-   "image_prompt": "Cinematic portrait of Indian superstar Rajinikanth with a thoughtful expression, dramatic lighting, high quality",
-   "wiki_title": "Rajinikanth",
-   "search_queries": [
-    "Rajinikanth actor portrait",
-    "Rajinikanth recent photo"
-   ],
-   "title": "പ്രചാരണം",
-   "points": [
-    "രാഷ്ട്രപതി സ്ഥാനത്തേക്ക് ചർച്ച",
-    "സമൂഹമാധ്യമങ്ങളിൽ വലിയ പ്രചാരണം"
-   ]
-  },
-  {
-   "narration": "രജനീകാന്ത് രാഷ്ട്രപതിയാകുമെന്ന തരത്തിൽ വലിയ ചർച്ചകളാണ് സമൂഹമാധ്യമങ്ങളിലും ചില മാധ്യമങ്ങളിലും നടക്കുന്നത്.",
-   "keywords": "social media news discussion",
-   "image_prompt": "Digital tablet and smartphone showing viral news headlines about Indian politics, modern background",
-   "wiki_title": "",
-   "search_queries": [
-    "social media viral news screen",
-    "Indian politics news media"
-   ],
-   "title": "വാർത്ത",
-   "points": [
-    "വ്യാജമായ അഭ്യൂഹങ്ങൾ",
-    "ഔദ്യോഗിക സ്ഥിരീകരണമില്ല"
-   ]
-  },
-  {
-   "narration": "എന്നാൽ കേന്ദ്ര സർക്കാരോ പ്രധാന രാഷ്ട്രീയ പാർട്ടികളോ ആരും ഇത്തരത്തിലുള്ള ഒരു ഔദ്യോഗിക പ്രഖ്യാപനവും നടത്തിയിട്ടില്ല.",
-   "keywords": "official statement government Delhi",
-   "image_prompt": "Parliament House of India in New Delhi under a clear blue sky, architectural grandeur",
-   "wiki_title": "Parliament of India",
-   "search_queries": [
-    "Parliament House New Delhi",
-    "Indian government official building"
-   ],
-   "title": "യാഥാർത്ഥ്യം",
-   "points": [
-    "പാർട്ടികളുടെ നാമനിർദേശമില്ല",
-    "തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ മൗനം"
-   ]
-  },
-  {
-   "narration": "രണ്ടായിരത്തി ഇരുപതിൽ രാഷ്ട്രീയ പ്രവേശനം പ്രഖ്യാപിച്ച താരം പിന്നീട് ആരോഗ്യപ്രശ്നങ്ങളും വ്യക്തിപരമായ കാരണങ്ങളും കൊണ്ട് അതിൽ നിന്നും പിന്മാറിയിരുന്നു.",
-   "keywords": "political entry announcement",
-   "image_prompt": "Rajinikanth addressing a large gathering of fans with a microphone, dramatic atmosphere",
-   "wiki_title": "Rajinikanth",
-   "search_queries": [
-    "Rajinikanth political announcement press meet",
-    "Rajinikanth speech fans"
-   ],
-   "title": "പശ്ചാത്തലം",
-   "points": [
-    "പഴയ രാഷ്ട്രീയ പ്രഖ്യാപനം",
-    "പിന്നീടുണ്ടായ പിന്മാറ്റം"
-   ]
-  },
-  {
-   "narration": "ഇത്തരം വാർത്തകൾ താരത്തിന്റെ ആരാധകരെ ആവേശത്തിലാഴ്ത്താറുണ്ടെങ്കിലും, ഇതിന് പിന്നിൽ യാതൊരുവിധ ഔദ്യോഗിക അടിത്തറയുമില്ല.",
-   "keywords": "fans excitement cinema crowd",
-   "image_prompt": "Massive crowd of excited fans celebrating outside a cinema theater in Tamil Nadu, festive mood",
-   "wiki_title": "",
-   "search_queries": [
-    "Rajinikanth fans celebration crowd",
-    "Tamil Nadu cinema fans"
-   ],
-   "title": "വസ്തുത",
-   "points": [
-    "ആരാധകരുടെ പ്രതീക്ഷകൾ",
-    "യാതൊരു അടിത്തറയുമില്ല"
-   ]
-  },
-  {
-   "narration": "സിനിമാതാരങ്ങൾ രാഷ്ട്രീയത്തിലേക്ക് വരുന്നത് പുതിയ കാര്യമല്ലെങ്കിലും, രജനീകാന്തിന്റെ കാര്യത്തിൽ പ്രചരിക്കുന്ന ഈ വാർത്ത തികച്ചും വ്യാജമാണ്.",
-   "keywords": "fake news fact check",
-   "image_prompt": "A conceptual image showing a magnifying glass over a fake news digital screen, investigative journalism",
-   "wiki_title": "",
-   "search_queries": [
-    "fake news conceptual image",
-    "fact check news media"
-   ],
-   "title": "വിലയിരുത്തൽ",
-   "points": [
-    "പ്രചാരണം വ്യാജം",
-    "രാഷ്ട്രീയ ചർച്ചകൾ അസംഭ്യം"
-   ]
-  },
-  {
-   "narration": "ഇതുപോലുള്ള പ്രധാനപ്പെട്ട വാർത്തകളുടെ വസ്തുതകൾ ദിവസവും അറുപത് സെക്കൻഡിൽ അറിയാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.",
-   "keywords": "social media follow news updates",
-   "image_prompt": "A modern smartphone displaying a social media follow button with vibrant notifications, clean background",
-   "wiki_title": "",
-   "search_queries": [
-    "social media follow button screen",
-    "smartphone notification display"
-   ],
-   "title": "കുട്ടേട്ടൻ",
-   "points": [
-    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
-    "ദിവസവും അറുപത് സെക്കൻഡ് വിശദീകരണം"
-   ]
-  }
- ],
- "caption": "ചെറിയൊരു അഭ്യൂഹത്തിൽ തുടങ്ങി പിന്നീട് വലിയ ചർച്ചയായി മാറിയ ഒരു വാർത്തയെക്കുറിച്ചാണ് നമ്മൾ ഇന്ന് സംസാരിക്കുന്നത്. രജനീകാന്ത് രാഷ്ട്രപതിയാകുമോ എന്ന തരത്തിൽ സമൂഹമാധ്യമങ്ങളിൽ പ്രചരിക്കുന്ന വാർത്തകളിലെ വസ്തുത എന്താണെന്ന് പരിശോധിക്കാം.\n\nരാഷ്ട്രപതി സ്ഥാനത്തേക്ക് സൂപ്പർതാരം രജനീകാന്തിന്റെ പേര് പരിഗണിക്കുന്നുണ്ടെന്ന തരത്തിൽ ചില ഡിജിറ്റൽ മാധ്യമങ്ങളിലും സമൂഹമാധ്യമങ്ങളിലും വലിയ തോതിൽ ചർച്ചകൾ നടന്നിരുന്നു. എന്നാൽ ഇതിന് പിന്നിൽ യാതൊരുവിധ ഔദ്യോഗിക സ്ഥിരീകരണവുമില്ല എന്നതാണ് വസ്തുത. കേന്ദ്ര സർക്കാരോ രാജ്യത്തെ പ്രമുഖ രാഷ്ട്രീയ പാർട്ടികളോ ആരും ഇത്തരത്തിലുള്ള ഒരു നിർദ്ദേശവും മുന്നോട്ടു വെച്ചിട്ടില്ല.\n\nഇന്ത്യൻ രാഷ്ട്രീയ പശ്ചാത്തലത്തിൽ സിനിമാതാരങ്ങൾക്ക് ലഭിക്കുന്ന സ്വാധീനവും, ദക്ഷിണേന്ത്യയിലെ രാഷ്ട്രീയ പാരമ്പര്യവുമാണ് ഇത്തരം ഊഹാപോഹങ്ങൾക്ക് ആക്കം കൂട്ടുന്നത്. വൻ ആരാധകവൃന്ദമുള്ള താരങ്ങളുടെ പേരുകൾ ചർച്ചകളിൽ ഉൾപ്പെടുത്തുന്നത് സമൂഹമാധ്യമങ്ങളിൽ കൂടുതൽ റീച്ച് ലഭിക്കാൻ സഹായിക്കും എന്നതും ഇത്തരം വ്യാജ വാർത്തകൾ പ്രചരിക്കുന്നതിന് പിന്നിലെ പ്രധാന കാരണമാണ്.\n\nരണ്ടായിരത്തി ഇരുപതിൽ താരം താൻ രാഷ്ട്രീയത്തിലേക്ക് പ്രവേശിക്കുന്നുവെന്ന് പ്രഖ്യാപിച്ചിരുന്നുവെങ്കിലും പിന്നീട് ആരോഗ്യപ്രശ്നങ്ങളും മറ്റ് വ്യക്തിപരമായ കാരണങ്ങളും ചൂണ്ടിക്കാണിച്ചുകൊണ്ട് ആ തീരുമാനത്തിൽ നിന്ന് അദ്ദേഹം പൂർണ്ണമായും പിന്മാറുകയായിരുന്നു. അതിനുശേഷം സിനിമകളിൽ മാത്രം ശ്രദ്ധ കേന്ദ്രീകരിക്കുന്ന താരം യാതൊരുവിധ സജീവ രാഷ്ട്രീയ പ്രവർത്തനങ്ങളിലും ഇടപെടാറില്ല.\n\nഇത്തരം വാർത്തകൾ വരുമ്പോൾ ആരാധകർക്കിടയിൽ വലിയ ചർച്ചകളും പ്രതീക്ഷകളും ഉണ്ടാകാറുണ്ടെങ്കിലും, നിലവിലെ രാഷ്ട്രീയ സാഹചര്യത്തിൽ ഇതിന് യാതൊരു അടിസ്ഥാനവുമില്ല. അടുത്ത രാഷ്ട്രപതി തിരഞ്ഞെടുപ്പ് നടക്കാനിരിക്കുന്നത് രണ്ടായിരത്തി ഇരുപത്തിയേഴിലാണ്.\n\nസിനിമാതാരങ്ങൾ ഭരണതലത്തിലെ ഉയർന്ന പദവികളിൽ എത്തുന്നതിനെക്കുറിച്ചുള്ള നിങ്ങളുടെ അഭിപ്രായം എന്താണ്? കമന്റ് ബോക്സിൽ പങ്കുവെക്കൂ.\n\n📲 ഇതുപോലുള്ള വാർത്തകളുടെ യാഥാർത്ഥ്യം ദിവസവും അറിയാൻ കുട്ടേട്ടൻ പേജ് ഫോളോ ചെയ്യൂ.\n\n#Rajinikanth #PresidentRumors #IndianPolitics #MalayalamNews #Kuttettan #SuperstarRajinikanth #TrendingNews #PoliticalNews\n\nഉറവിടം: The Hindu, Times of India, India Today, Election Commission of India",
- "cover": {
-  "tag": "ബ്രേക്കിംഗ്",
-  "top": "രജനീകാന്ത് രാഷ്ട്രപതിയാകുമോ?",
-  "big": "വ്യാജ പ്രചാരണം",
-  "highlight": "സത്യം എന്ത്?",
-  "teaser": "അഭ്യൂഹങ്ങൾക്ക് പിന്നിലെ യഥാർത്ഥ കാരണം...",
-  "art_prompt": "Abstract conceptual background representing Indian political news, majestic parliament building silhouette, dramatic red and blue lighting, digital interface elements, text-free, cinematic quality"
- },
  "text_mode": "none"
 }
