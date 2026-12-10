@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1796917185.4240947,
+ "status": "waiting_media",
+ "created": 1796917372.693701,
  "offset": 141182367,
  "topic": "ഡിലിമിറ്റേഷൻ ബിൽ തള്ളി കേരള നിയമസഭ; ചരിത്രപരമായ നീക്കം",
  "suggested_at": 1796916773.4946444,
@@ -104,33 +104,139 @@
   141182356
  ],
  "hook": {
-  "type": "question",
-  "verbal": "സൂപ്പർസ്റ്റാർ രജനീകാന്ത് ഇന്ത്യയുടെ അടുത്ത രാഷ്ട്രപതിയാകുമോ? താരത്തിന്റെ ഔദ്യോഗിക മറുപടി ഇതാണ്.",
-  "text": "രജനീകാന്ത് രാഷ്ട്രപതിയാകുമോ?"
+  "type": "result",
+  "verbal": "ഭരണഘടനാ ഭേദഗതി ബിൽ തള്ളുന്ന രാജ്യത്തെ ആദ്യ സംസ്ഥാനമായി കേരളം മാറിയിരിക്കുന്നു.",
+  "text": "ബില്ല് തള്ളി കേരളം!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "രജനീകാന്ത് രാഷ്ട്രപതിയാകുമെന്ന പ്രചാരണത്തിന് പിന്നിലെ വലിയ അബദ്ധം ഇതാണ്."
+   "text": "ഭരണഘടനാ ഭേദഗതി തള്ളാൻ സംസ്ഥാനങ്ങൾക്ക് കഴിയില്ലെന്ന് കരുതുന്നവർക്ക് തെറ്റി!"
   },
   {
    "type": "number",
-   "text": "മൂന്ന് വലിയ കാരണങ്ങളാൽ തുടങ്ങിയ രാഷ്ട്രപതി പ്രചാരണത്തിന് രജനീകാന്ത് നൽകിയ മറുപടി."
+   "text": "രാജ്യത്തെ ഇരുപത്തിയെട്ട് സംസ്ഥാനങ്ങളിൽ ഈ ചരിത്ര നീക്കം നടത്തിയ ആദ്യ സംസ്ഥാനം!"
   },
   {
    "type": "result",
-   "text": "രജനീകാന്ത് രാഷ്ട്രപതിയാകുമെന്ന വാർത്തകൾക്ക് താരം തന്നെ നൽകിയ വമ്പൻ ട്വിസ്റ്റ്."
+   "text": "ഭരണഘടനാ ഭേദഗതി ബിൽ തള്ളുന്ന രാജ്യത്തെ ആദ്യ സംസ്ഥാനമായി കേരളം മാറിയിരിക്കുന്നു!"
   },
   {
    "type": "question",
-   "text": "സൂപ്പർസ്റ്റാർ രജനീകാന്ത് ഇന്ത്യയുടെ അടുത്ത രാഷ്ട്രപതിയാകുമോ? താരത്തിന്റെ ഔദ്യോഗിക പ്രതികരണം."
+   "text": "മണ്ഡല പുനർനിർണ്ണയ ബിൽ കേരളം ഒന്നടങ്കം തള്ളിക്കളഞ്ഞത് എന്തുകൊണ്ട്?"
   },
   {
    "type": "secret",
-   "text": "ഒരു മാധ്യമപ്രവർത്തകന്റെ പോസ്റ്റിൽ തുടങ്ങിയ രജനീകാന്തിന്റെ രാഷ്ട്രപതി ചർച്ചയുടെ പിന്നിലെ രഹസ്യം."
+   "text": "അഞ്ഞൂറ്റി നാൽപ്പത്തിമൂന്ന് സീറ്റുകൾ എണ്ണൂറ്റി അൻപതായാൽ കേരളത്തിന് എന്ത് സംഭവിക്കും?"
   }
  ],
  "style": "slides",
  "cover_style_idx": 0,
- "text_mode": "none"
+ "scenes": [
+  {
+   "narration": "ഭരണഘടനാ ഭേദഗതി ബിൽ തള്ളുന്ന രാജ്യത്തെ ആദ്യ സംസ്ഥാനമായി കേരളം മാറിയിരിക്കുന്നു. രണ്ടായിരത്തി ഇരുപത്തിയാറ് ഡിസംബർ പത്തിന് കേരള നിയമസഭ ഈ ചരിത്രപരമായ വോട്ടെടുപ്പ് നടത്തി.",
+   "keywords": "kerala assembly legislative",
+   "image_prompt": "An empty grand legislative assembly hall with wooden desks and modern microphone setups, dramatic lighting.",
+   "wiki_title": "Kerala Legislative Assembly",
+   "search_queries": [
+    "Kerala Legislative Assembly building Trivandrum",
+    "Kerala Assembly inside"
+   ],
+   "title": "ചരിത്ര നീക്കം",
+   "points": [
+    "ഭേദഗതി ബിൽ തള്ളി",
+    "ആദ്യ സംസ്ഥാനമായി കേരളം",
+    "ഡിസംബർ 10ന് വോട്ടെടുപ്പ്"
+   ]
+  },
+  {
+   "narration": "കേന്ദ്ര സർക്കാരിന്റെ നൂറ്റി മുപ്പത്തിരണ്ടാം ഭരണഘടനാ ഭേദഗതി ബിൽ ലോക്സഭാ സീറ്റുകൾ എണ്ണൂറ്റി അൻപതായും സംസ്ഥാന അസംബ്ലി സീറ്റുകൾ അറൂറ്റി അൻപതായും ഉയർത്താൻ ലക്ഷ്യമിടുന്നു.",
+   "keywords": "indian parliament building",
+   "image_prompt": "Modern architectural rendering of the grand Indian Parliament building exterior under a dramatic blue sky.",
+   "wiki_title": "Delimitation Commission of India",
+   "search_queries": [
+    "New Parliament building Lok Sabha chamber Delhi",
+    "Indian Parliament House New Delhi"
+   ],
+   "title": "ബില്ലിലെ വ്യവസ്ഥകൾ",
+   "points": [
+    "ലോക്സഭയിൽ 850 സീറ്റ്",
+    "അസംബ്ലിയിൽ 650 സീറ്റ്",
+    "132-ാം ഭേദഗതി ബിൽ"
+   ]
+  },
+  {
+   "narration": "എന്നാൽ ഈ സീറ്റ് വർദ്ധനവ് ഉത്തരേന്ത്യൻ സംസ്ഥാനങ്ങൾക്ക് കൂടുതൽ സ്വാധീനം നൽകുമെന്നും ദക്ഷിണേന്ത്യയുടെ പ്രാതിനിധ്യം വലിയ തോതിൽ ഇല്ലാതാക്കുമെന്നും കേരളം വ്യക്തമാക്കുന്നു.",
+   "keywords": "south india map",
+   "image_prompt": "A glowing digital map of South India highlighted on a dark screen with networking lines connecting regions.",
+   "wiki_title": "V. D. Satheesan",
+   "search_queries": [
+    "V D Satheesan Congress leader Kerala",
+    "Kerala political map high tech style"
+   ],
+   "title": "എന്തുകൊണ്ട് എതിർത്തു?",
+   "points": [
+    "ദക്ഷിണേന്ത്യൻ പ്രാതിനിധ്യം",
+    "ഫെഡറലിസത്തിന് ഭീഷണി",
+    "സീറ്റ് വിഹിതത്തിൽ കുറവ്"
+   ]
+  },
+  {
+   "narration": "മുഖ്യമന്ത്രി വി ഡി സതീശനും പ്രതിപക്ഷ നേതാവ് പിണറായി വിജയനും ഒന്നിച്ചാണ് ബില്ലിനെതിരെ വോട്ട് ചെയ്തത് എന്നാൽ മൂന്ന് ബിജെപി എംഎൽഎമാർ ഇതിനെ അനുകൂലിച്ചു.",
+   "keywords": "pinarayi vijayan leader",
+   "image_prompt": "A close up photo of politicians sitting in chairs debating in a formal conference room with state emblems.",
+   "wiki_title": "Pinarayi Vijayan",
+   "search_queries": [
+    "Pinarayi Vijayan Chief Minister Kerala",
+    "V D Satheesan political speech"
+   ],
+   "title": "ഐക്യത്തോടെ സഭ",
+   "points": [
+    "ഭരണ-പ്രതിപക്ഷ ഐക്യം",
+    "3 ബിജെപി വോട്ടുകൾ",
+    "ശബ്ദവോട്ടോടെ തള്ളി"
+   ]
+  },
+  {
+   "narration": "ഭേദഗതി നടപ്പിലാക്കാൻ പതിനാല് സംസ്ഥാനങ്ങളുടെ അംഗീകാരം മാത്രം മതിയെന്നിരിക്കെ കേന്ദ്രത്തിന് ഈ ബിൽ പാസാക്കിയെടുക്കാൻ വലിയ ബുദ്ധിമുട്ടുണ്ടാകില്ല.",
+   "keywords": "states map india",
+   "image_prompt": "Stylized map of India with some states highlighted in green representing legislative approval and ratification.",
+   "wiki_title": "Constitution of India",
+   "search_queries": [
+    "Supreme Court of India structure",
+    "Government of India emblem digital art"
+   ],
+   "title": "ഇനി എന്ത്?",
+   "points": [
+    "14 സംസ്ഥാനങ്ങൾ മതി",
+    "കേന്ദ്രം പാസാക്കിയേക്കും",
+    "കേരളത്തിന്റെ പ്രതിഷേധം"
+   ]
+  },
+  {
+   "narration": "ദിവസവും ഇതുപോലെ സങ്കീർണ്ണമായ വാർത്തകൾ വളരെ ലളിതമായി അറുപത് സെക്കൻഡിൽ മനസ്സിലാക്കാൻ കുട്ടേട്ടൻ പേജ് ഇപ്പോൾ തന്നെ ഫോളോ ചെയ്യൂ.",
+   "keywords": "smartphone social follow",
+   "image_prompt": "A young Malayali man holding a smartphone showing a follow screen with a clean friendly background.",
+   "wiki_title": "",
+   "search_queries": [
+    "smart phone screen showing social media follow",
+    "holding smartphone showing app screen"
+   ],
+   "title": "ഫോളോ ചെയ്യൂ",
+   "points": [
+    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
+    "ദിവസവും വാർത്തകൾ",
+    "60 സെക്കൻഡിൽ വിശദീകരണം"
+   ]
+  }
+ ],
+ "caption": "🚨 ചരിത്ര നീക്കം: ഭരണഘടനാ ഭേദഗതി ബിൽ തള്ളുന്ന രാജ്യത്തെ ആദ്യ സംസ്ഥാനമായി കേരളം!\n\n2026 ഡിസംബർ 10 വ്യാഴാഴ്ച തിരുവനന്തപുരത്തെ കേരള നിയമസഭയിൽ ചരിത്രപരമായ ഒരു വോട്ടെടുപ്പ് നടന്നു. കേന്ദ്ര സർക്കാരിന്റെ വിവാദപരമായ 132-ാം ഭരണഘടനാ ഭേദഗതി ബിൽ അംഗീകരിക്കുന്നതിനുള്ള പ്രമേയം കേരള നിയമസഭ ശബ്ദവോട്ടോടെ തള്ളി. കേരളം രൂപീകൃതമായതിനു ശേഷം പാർലമെന്റ് പാസാക്കിയ ഒരു ഭരണഘടനാ ഭേദഗതി ബിൽ സംസ്ഥാന നിയമസഭ വോട്ട് ചെയ്ത് തള്ളുന്നത് ഇതാദ്യമായാണ്.\n\n2026 നവംബർ 30-നാണ് ലോക്സഭയിൽ ഈ ബിൽ അവതരിപ്പിച്ചത്. തുടർന്ന് ഡിസംബർ 1-ന് ലോക്സഭയും (363 വോട്ടുകൾ അനുകൂലം, 166 പ്രതികൂലം), ഡിസംബർ 3-ന് രാജ്യസഭയും (177 വോട്ടുകൾ അനുകൂലം, 65 പ്രതികൂലം) ഈ ബിൽ പാസാക്കി. ശേഷം സംസ്ഥാനങ്ങളുടെ അംഗീകാരത്തിനായി അയച്ച ബില്ലാണ് കേരളം തള്ളിയത്. ഭരണഘടനയുടെ ആർട്ടിക്കിൾ 368(2) പ്രകാരം, ഫെഡറൽ ഘടനയെ ബാധിക്കുന്ന ഇത്തരം ഭേദഗതികൾ നിലവിൽ വരണമെങ്കിൽ രാജ്യത്തെ 28 സംസ്ഥാനങ്ങളിൽ പകുതിയെങ്കിലും (14 സംസ്ഥാനങ്ങൾ) ഇത് അംഗീകരിക്കണം.\n\nഈ ഭേദഗതിയിലൂടെ ലോക്സഭയിലെ സീറ്റുകൾ 543-ൽ നിന്നും 850 ആയും സംസ്ഥാന അസംബ്ലികളിലെ സീറ്റുകൾ പരമാവധി 500-ൽ നിന്നും 650 ആയും ഉയർത്താനാണ് ലക്ഷ്യമിടുന്നത്. എന്നാൽ ഈ മണ്ഡല പുനർനിർണ്ണയം ഉത്തരേന്ത്യൻ സംസ്ഥാനങ്ങൾക്ക് കൂടുതൽ ലോക്സഭാ സീറ്റുകൾ നൽകുമെന്നും ജനസംഖ്യ വിജയകരമായി നിയന്ത്രിച്ച ദക്ഷിണേന്ത്യൻ സംസ്ഥാനങ്ങളുടെ പ്രാതിനിധ്യം വലിയ തോതിൽ ഇല്ലാതാക്കുമെന്നുമാണ് മുഖ്യമന്ത്രി വി.ഡി. സതീശനും പ്രതിപക്ഷ നേതാവ് പിണറായി വിജയനും ആരോപിക്കുന്നത്. ഇത് ഫെഡറൽ വ്യവസ്ഥയെ തകർക്കും. അതേസമയം ബിജെപി എംഎൽഎമാരായ മൂന്ന് പേർ ബില്ലിന് അനുകൂലമായി വോട്ട് ചെയ്തു.\n\nകേരളം തള്ളിയെങ്കിലും ബിജെപി ഭരിക്കുന്ന സംസ്ഥാനങ്ങൾ കൂടുതലുള്ളതിനാൽ 14 സംസ്ഥാനങ്ങളുടെ അനുമതിയോടെ ഈ ബിൽ കേന്ദ്രത്തിന് നടപ്പാക്കാൻ കഴിഞ്ഞേക്കും. എങ്കിലും കേരളത്തിന്റെ ഈ നിലപാട് മറ്റ് സംസ്ഥാനങ്ങൾക്കും വലിയൊരു ഉത്തേജനമാകും എന്നതിൽ സംശയമില്ല.\n\nമണ്ഡല പുനർനിർണ്ണയം ദക്ഷിണേന്ത്യയുടെ രാഷ്ട്രീയ സ്വാധീനത്തെ ദോഷകരമായി ബാധിക്കുമെന്ന ആരോപണത്തിൽ നിങ്ങളുടെ നിലപാട് എന്താണ്?\n\n📲 ദിവസവും ഇതുപോലെയുള്ള വാർത്താ വിശദീകരണങ്ങൾ കൃത്യമായി അറിയാൻ 'കുട്ടേട്ടൻ' ഫോളോ ചെയ്യൂ!\n\n#KeralaAssembly #DelimitationBill #KeralaPolitics #Loksabha #PinarayiVijayan #VDSatheesan #Keralam #Kuttettan\n\nഉറവിടം: The Hindu, ETV Bharat, Mathrubhumi, The Indian Express",
+ "cover": {
+  "tag": "ബ്രേക്കിംഗ്",
+  "top": "ചരിത്ര സംഭവം!",
+  "big": "ബില്ല് തള്ളി",
+  "highlight": "ആദ്യ സംസ്ഥാനം!",
+  "teaser": "കേന്ദ്രത്തിന്റെ ഭേദഗതിക്കെതിരെ കേരളം...",
+  "art_prompt": "A modern and dramatic visual of a dark wooden gavel sitting on top of a constitution book on a shiny wooden desk with warm cinematic lighting and high contrast, text free."
+ }
 }
