@@ -98,7 +98,8 @@
   141182332,
   141182334,
   141182338,
-  141182342
+  141182342,
+  141182344
  ],
  "hook": {
   "type": "number",
@@ -235,5 +236,6 @@
   "highlight": "8 പുതിയ ചിത്രങ്ങൾ!",
   "teaser": "കാത്തിരുന്ന വമ്പൻ ചിത്രങ്ങൾ എത്തുന്നു...",
   "art_prompt": "A modern home theater room with dark cozy atmosphere, a massive glowing TV screen displaying vibrant lights, cinematic photography, no people, no text"
- }
+ },
+ "image_mode": "scrape"
 }
