@@ -92,7 +92,8 @@
   141182314,
   141182321,
   141182324,
-  141182326
+  141182326,
+  141182328
  ],
  "hook": {
   "type": "number",
@@ -245,5 +246,6 @@
   "highlight": "6 പേർ പിടിയിൽ",
   "teaser": "അനാസ്ഥയുടെ ഞെട്ടിക്കുന്ന വിവരങ്ങൾ പുറത്ത",
   "art_prompt": "A dramatic vector illustration showing broken apartment glass with orange emergency lights glowing behind dark silhouettes of apartment columns, text-free background."
- }
+ },
+ "image_mode": "scrape"
 }
