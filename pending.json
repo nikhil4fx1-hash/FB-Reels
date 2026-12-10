@@ -99,7 +99,8 @@
   141182334,
   141182338,
   141182342,
-  141182344
+  141182344,
+  141182346
  ],
  "hook": {
   "type": "question",
@@ -245,5 +246,6 @@
   "highlight": "സത്യം എന്ത്?",
   "teaser": "അഭ്യൂഹങ്ങൾക്ക് പിന്നിലെ യഥാർത്ഥ കാരണം...",
   "art_prompt": "Abstract conceptual background representing Indian political news, majestic parliament building silhouette, dramatic red and blue lighting, digital interface elements, text-free, cinematic quality"
- }
+ },
+ "text_mode": "none"
 }
