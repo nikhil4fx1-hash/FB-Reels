@@ -93,7 +93,8 @@
   141182321,
   141182324,
   141182326,
-  141182328
+  141182328,
+  141182330
  ],
  "hook": {
   "type": "question",
@@ -246,5 +247,6 @@
   "highlight": "പ്രതിദിനം 500 പേർക്ക്",
   "teaser": "നിലയ്ക്കലിലെ നീണ്ട ക്യൂ ഇനി ഒഴിവാക്കാം..",
   "art_prompt": "Cinematic, atmospheric twilight view of a traditional Kerala temple architecture with glowing brass oil lamps, mist, spiritual golden lighting, wide angle, hyper-realistic, 8k, text-free, peaceful holy atmosphere."
- }
+ },
+ "image_mode": "scrape"
 }
