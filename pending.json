@@ -1,7 +1,7 @@
 {
- "status": "waiting_media",
+ "status": "posted",
  "created": 1796883963.093659,
- "offset": 141182332,
+ "offset": 141182333,
  "topic": "ശബരീമല പ്രസാദം വീട്ടിലെത്തും; ഓൺലൈൻ ബുക്കിംഗ് വിവരങ്ങൾ",
  "suggested_at": 1796880736.635826,
  "seen_topics": [
@@ -125,7 +125,7 @@
   }
  ],
  "style": "slides",
- "cover_style_idx": 0,
+ "cover_style_idx": 1,
  "scenes": [
   {
    "narration": "ശബരിമല പ്രസാദം ഇനി നേരിട്ട് പോകാതെ നിങ്ങളുടെ വീട്ടുപടിയെത്തും.",
