@@ -101,7 +101,8 @@
   141182342,
   141182344,
   141182346,
-  141182356
+  141182356,
+  141182367
  ],
  "hook": {
   "type": "result",
@@ -238,5 +239,6 @@
   "highlight": "ആദ്യ സംസ്ഥാനം!",
   "teaser": "കേന്ദ്രത്തിന്റെ ഭേദഗതിക്കെതിരെ കേരളം...",
   "art_prompt": "A modern and dramatic visual of a dark wooden gavel sitting on top of a constitution book on a shiny wooden desk with warm cinematic lighting and high contrast, text free."
- }
+ },
+ "image_mode": "scrape"
 }
