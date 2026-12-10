@@ -100,7 +100,8 @@
   141182338,
   141182342,
   141182344,
-  141182346
+  141182346,
+  141182356
  ],
  "hook": {
   "type": "question",
@@ -237,5 +238,6 @@
   "highlight": "രജനീകാന്ത് പ്രതികരിച്ചു!",
   "teaser": "അഭ്യൂഹങ്ങൾക്ക് ഒടുവിൽ വ്യക്തത വരുത്തി താ",
   "art_prompt": "A majestic and empty assembly hall inspired by Rashtrapati Bhavan, dramatic golden light beams through high arch windows, illustrating high constitutional status and power, no people, no text."
- }
+ },
+ "text_mode": "none"
 }
