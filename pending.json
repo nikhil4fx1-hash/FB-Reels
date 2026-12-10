@@ -1,8 +1,8 @@
 {
- "status": "choosing",
- "created": 1796904240.4665194,
- "offset": 141182343,
- "topic": "ശബരിമലയിലെ തിരക്ക്: 'റെഡ് സോൺ' മുന്നറിയിപ്പ്, തീർത്ഥാടകർ ശ്രദ്ധിക്കുക",
+ "status": "planning",
+ "created": 1796907318.1336098,
+ "offset": 141182344,
+ "topic": "വാച്ച് ലിസ്റ്റിൽ ഇവ ചേർക്കാം; നെറ്റ്ഫ്ലിക്സ് ഹിറ്റുകൾ!",
  "suggested_at": 1796906139.9875593,
  "seen_topics": [
   "ഗുരുവായൂർ ഫ്ലാറ്റ് പൊട്ടിത്തെറി: ആറുപേർ കസ്റ്റഡിയിൽ",
@@ -66,7 +66,7 @@
   "സങ്ക്രാന്തി അവധി; ആഘോഷങ്ങൾ ഉടൻ തുടങ്ങുന്നു",
   "സൂപ്പർനോവ സ്റ്റണ്ട് വീഡിയോ; സത്യം ഇതാണോ?"
  ],
- "context": "",
+ "context": "ഒറ്റ ദിവസം കൊണ്ട് നിരവധി സിനിമകളും വെബ് സീരീസുകളും നെറ്റ്ഫ്ലിക്സിൽ എത്തുന്നു.",
  "handled": [
   141182112,
   141182112,
@@ -129,163 +129,5 @@
  ],
  "style": "slides",
  "cover_style_idx": 3,
- "scenes": [
-  {
-   "narration": "ശബരിമല റെഡ് സോൺ ആയിരിക്കുന്നു; തീർത്ഥാടകർക്ക് വലിയ നിയന്ത്രണങ്ങൾ ഏർപ്പെടുത്തിയിരിക്കുന്നു. ഹൈക്കോടതിയുടെ കർശന നിർദ്ദേശമാണ് ഇപ്പോൾ പുറത്തുവന്നിരിക്കുന്നത്.",
-   "keywords": "Sabarimala temple crowd",
-   "image_prompt": "Cinematic wide shot of Sabarimala temple hills during twilight, misty atmosphere, crowded trekking paths, high tension mood, no text.",
-   "wiki_title": "Sabarimala",
-   "search_queries": [
-    "Sabarimala temple shrine",
-    "crowded trekking path Sabarimala"
-   ],
-   "title": "ബ്രേക്കിംഗ്",
-   "points": [
-    "ശബരിമല റെഡ് സോൺ!",
-    "കർശന നിയന്ത്രണങ്ങൾ ഏർപ്പെടുത്തി"
-   ]
-  },
-  {
-   "narration": "കഴിഞ്ഞ ആറ് ദിവസത്തിനുള്ളിൽ അറുപത്തിമൂന്ന് ലക്ഷത്തിലധികം ഭക്തർ ദർശനം പൂർത്തിയാക്കി. ഇത് വലിയ തിരക്കിന് കാരണമായി.",
-   "keywords": "huge crowd devotees",
-   "image_prompt": "Aerial view of a massive crowd of pilgrims walking on a narrow path in a forest, overwhelming numbers, cinematic lighting, no text.",
-   "wiki_title": "",
-   "search_queries": [
-    "pilgrims crowd Kerala",
-    "massive crowd in forest path"
-   ],
-   "title": "തിരക്ക് കണക്കുകൾ",
-   "points": [
-    "ആറ് ദിവസം: 63 ലക്ഷം ഭക്തർ",
-    "അമിതമായ തിരക്ക്"
-   ]
-  },
-  {
-   "narration": "ബുക്കിംഗ് ഇല്ലാതെ ദിവസവും നാലായിരം മുതൽ ആറായിരം വരെ ആളുകൾ എത്തിച്ചേരുന്നു എന്നതാണ് പ്രധാന പ്രശ്നം.",
-   "keywords": "unregistered pilgrims",
-   "image_prompt": "Close up of pilgrims holding ID cards, looking tired, waiting in a queue, realistic documentary style, no text.",
-   "wiki_title": "",
-   "search_queries": [
-    "pilgrims waiting in queue",
-    "crowd management issues"
-   ],
-   "title": "പ്രധാന കാരണം",
-   "points": [
-    "ദിവസേന 6,000 പേർ",
-    "ബുക്കിംഗ് ഇല്ലാതെ എത്തുന്നു"
-   ]
-  },
-  {
-   "narration": "ഹൈക്കോടതി നിർദ്ദേശപ്രകാരം ഒരു ദിവസം തൊണ്ണൂറായിരം പേർക്ക് മാത്രമേ ഇനി ദർശനം അനുവദിക്കൂ.",
-   "keywords": "court order regulation",
-   "image_prompt": "A gavel on a wooden table with a blurred background of a temple, symbolic of legal intervention, cinematic, no text.",
-   "wiki_title": "Kerala High Court",
-   "search_queries": [
-    "court gavel wooden table",
-    "legal judgment concept"
-   ],
-   "title": "കോടതി വിധി",
-   "points": [
-    "ദിവസേന 90,000 പേർ മാത്രം",
-    "കർശന പരിധി"
-   ]
-  },
-  {
-   "narration": "പമ്പയിലും നിലയ്ക്കലിലും ഇപ്പോൾ കർശനമായ നിയന്ത്രണങ്ങൾ തുടരുകയാണ്. യാത്രക്കാർ ശ്രദ്ധിക്കുക.",
-   "keywords": "Pamba river crowd",
-   "image_prompt": "A crowded riverbank at Pamba with many pilgrims, police officers managing the crowd, realistic news style, no text.",
-   "wiki_title": "Pamba",
-   "search_queries": [
-    "Pamba river pilgrims",
-    "Nilakkal temple entrance"
-   ],
-   "title": "ഇനി എന്ത്?",
-   "points": [
-    "പമ്പയിൽ നിയന്ത്രണം",
-    "നിലയ്ക്കലിൽ പരിശോധന"
-   ]
-  },
-  {
-   "narration": "വിർച്വൽ ക്യൂ വിവരങ്ങൾ കൃത്യമായി പാലിച്ചാൽ മാത്രമേ നിങ്ങളുടെ യാത്ര സുഗമമാകൂ. പാണ്ഡം സ്പോട്ട് ബുക്കിംഗ് കേന്ദ്രങ്ങളും തുറന്നു.",
-   "keywords": "digital booking mobile",
-   "image_prompt": "A hand holding a smartphone showing a temple booking app, blurred temple background, modern lifestyle, no text.",
-   "wiki_title": "",
-   "search_queries": [
-    "mobile app booking",
-    "pilgrim registration process"
-   ],
-   "title": "ശ്രദ്ധിക്കുക",
-   "points": [
-    "വിർച്വൽ ക്യൂ പാലിക്കുക",
-    "സ്പോട്ട് ബുക്കിംഗ് ലഭ്യമാണ്"
-   ]
-  },
-  {
-   "narration": "ദിവസവും ഇതുപോലെ വാർത്തകൾ ലളിതമായി അറിയാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.",
-   "keywords": "follow button",
-   "image_prompt": "A friendly, minimalist graphic background with a subtle 'follow' icon, warm colors, no text.",
-   "wiki_title": "",
-   "search_queries": [
-    "follow us icon",
-    "social media engagement"
-   ],
-   "title": "ഫോളോ ചെയ്യൂ",
-   "points": [
-    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
-    "ലളിതമായ വിശദീകരണം"
-   ]
-  }
- ],
- "caption": "ശബരിമല റെഡ് സോൺ! 🚨\n\nശബരിമലയിൽ ഭക്തജനത്തിരക്ക് നിയന്ത്രണാതീതമാകുന്ന സാഹചര്യത്തിൽ തീർത്ഥാടകർക്ക് വലിയ നിയന്ത്രണങ്ങൾ ഏർപ്പെടുത്തിയിരിക്കുന്നു. ഹൈക്കോടതിയുടെ കർശന നിർദ്ദേശപ്രകാരം ശബരിമല ഇപ്പോൾ ഒരു 'റെഡ് സോൺ' ആയി പ്രഖ്യാപിക്കപ്പെട്ടു.\n\nകഴിഞ്ഞ ആറ് ദിവസത്തിനുള്ളിൽ അറുപത്തിമൂന്ന് ലക്ഷത്തിലധികം ഭക്തരാണ് ശബരിമലയിൽ ദർശനം പൂർത്തിയാക്കിയത്. എന്നാൽ ബുക്കിംഗ് ഇല്ലാതെ ദിവസേന നാലായിരം മുതൽ ആറായിരം വരെ ഭക്തർ എത്തിച്ചേരുന്നത് വലിയ പ്രതിസന്ധിയാണ് സൃഷ്ടിക്കുന്നത്. വിർച്വൽ ക്യൂ ബുക്കിംഗ് ഇല്ലാതെയും, അനുവദിച്ച തീയതികളിൽ അല്ലാതെയും ആളുകൾ എത്തുന്നതാണ് തിരക്ക് വർദ്ധിപ്പിക്കാൻ പ്രധാന കാരണം.\n\nനിലവിൽ ഒരു ദിവസം തൊണ്ണൂറായിരം പേർക്ക് മാത്രമേ ദർശനം അനുവദിക്കൂ എന്ന് കോടതി ഉത്തരവിട്ടിട്ടുണ്ട്. പമ്പ, നിലയ്ക്കൽ എന്നിവിടങ്ങളിൽ തീർത്ഥാടകരുടെ നീക്കം കർശനമായി നിയന്ത്രിക്കുകയാണ്. യാത്രക്കാർക്ക് ബുദ്ധിമുട്ട് ഒഴിവാക്കാൻ പാണ്ഡം ഉൾപ്പെടെയുള്ള സ്ഥലങ്ങളിൽ സ്പോട്ട് ബുക്കിംഗ് കേന്ദ്രങ്ങളും തുറന്നു നൽകിയിട്ടുണ്ട്.\n\nഭക്തജനത്തിരക്ക് കുറയ്ക്കുന്നതിനായി നന്ദഗോവിന്ദം ഭജന പോലുള്ള പരിപാടികൾക്ക് കോടതി നിയന്ത്രണം ഏർപ്പെടുത്തിയിട്ടുണ്ട്. തിരക്ക് നിയന്ത്രിക്കാൻ കൂടുതൽ പോലീസ് സന്നാഹങ്ങളും സജ്ജമാക്കിയിട്ടുണ്ട്.\n\nഈ സാഹചര്യത്തിൽ ശബരിമല യാത്ര പ്ലാൻ ചെയ്യുന്നവർ വിർച്വൽ ക്യൂ ബുക്കിംഗ് കൃത്യമായി പാലിക്കേണ്ടത് അത്യാവശ്യമാണ്. otherwise പമ്പയിലും നിലയ്ക്കലിലും മണിക്കൂറുകളോളം കാത്തുനിൽക്കേണ്ടി വരും.\n\nനിങ്ങൾ ശബരിമലയിൽ പോകാൻ പ്ലാൻ ചെയ്യുന്നുണ്ടോ? തിരക്ക് ഒഴിവാക്കാൻ എന്താണ് ചെയ്യേണ്ടതെന്ന് കരുതുന്നു?\n\n📲 ദിവസവും ഇതുപോലെ വാർത്തകൾ ലളിതമായി അറിയാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.\n\n#Sabarimala #SabarimalaNews #KeralaNews #RedZone #Pilgrimage #Pamba #Nilakkal #TDB #KeralaPolice #Kuttettan #MalayalamNews\n\nഉറവിടം: Manorama Online, The Hindu, Asianet News",
- "cover": {
-  "tag": "ബ്രേക്കിംഗ്",
-  "top": "ശബരിമലയിൽ",
-  "big": "റെഡ് സോൺ!",
-  "highlight": "90,000 പേർ മാത്രം!",
-  "teaser": "തിരക്ക് നിയന്ത്രിക്കാൻ കർശന നടപടി...",
-  "art_prompt": "A dramatic, cinematic wide shot of a misty mountain temple at dawn, intense atmosphere, golden light piercing through clouds, no people, no text, high quality."
- },
- "image_mode": "scrape",
- "suggestions": [
-  {
-   "topic": "കേരള ബ്ലാസ്റ്റേഴ്‌സ് ആരാധകർ ശ്രദ്ധിക്കുക!",
-   "context": "ഐഎസ്എൽ മത്സരത്തിനായി കേരള ബ്ലാസ്റ്റേഴ്‌സും എസ്‌സി ഡൽഹിയും നേർക്കുനേർ വരുന്നു.",
-   "where": "Google Trends"
-  },
-  {
-   "topic": "വാച്ച് ലിസ്റ്റിൽ ഇവ ചേർക്കാം; നെറ്റ്ഫ്ലിക്സ് ഹിറ്റുകൾ!",
-   "context": "ഒറ്റ ദിവസം കൊണ്ട് നിരവധി സിനിമകളും വെബ് സീരീസുകളും നെറ്റ്ഫ്ലിക്സിൽ എത്തുന്നു.",
-   "where": "Google Trends"
-  },
-  {
-   "topic": "നെസ്‌ലെ ഡാറ്റാ ബ്രീച്ച്; നിക്ഷേപകർ ശ്രദ്ധിക്കാൻ",
-   "context": "നെസ്‌ലെ ഹാക്കിംഗിനെത്തുടർന്ന് ഇടിമുഴങ്ങുന്ന സാമ്പത്തിക പ്രത്യാഘാതങ്ങൾ.",
-   "where": "Google Trends"
-  },
-  {
-   "topic": "ലക്ഷ്യ സെൻ്റെ പോരാട്ടം; ബാഡ്മിൻ്റൺ ലോകം ഉറ്റുനോക്കുന്നു",
-   "context": "ബിഡബ്ല്യുഎഫ് വേൾഡ് ടൂർ ഫൈനൽസിലെ മത്സര വിശേഷങ്ങൾ.",
-   "where": "Google Trends"
-  },
-  {
-   "topic": "ട്രംപ് പ്രഭാവം; മോദിയുടെ യൂറോപ്പ്-കാനഡ സന്ദർശനം",
-   "context": "പുതിയ വ്യാപാര കരാറുകൾ ലക്ഷ്യമിട്ട് പ്രധാനമന്ത്രിയുടെ വിദേശ സന്ദർശനം.",
-   "where": "news"
-  },
-  {
-   "topic": "ഇന്ത്യയുടെ അടുത്ത ഫോറിൻ സെക്രട്ടറി പവൻ കപൂർ",
-   "context": "ഇന്ത്യയുടെ വിദേശകാര്യ വകുപ്പിന് പുതിയ നേതൃത്വം ലഭിക്കുന്നു.",
-   "where": "news"
-  },
-  {
-   "topic": "സങ്ക്രാന്തി അവധി; ആഘോഷങ്ങൾ ഉടൻ തുടങ്ങുന്നു",
-   "context": "ജനുവരി 13 മുതൽ സങ്ക്രാന്തി അവധി പ്രഖ്യാപിച്ചു.",
-   "where": "Google Trends"
-  },
-  {
-   "topic": "സൂപ്പർനോവ സ്റ്റണ്ട് വീഡിയോ; സത്യം ഇതാണോ?",
-   "context": "വൈറൽ സ്റ്റണ്ട് വീഡിയോ തൻ്റേതല്ലെന്ന് വീഡിയോ ഉടമ അവകാശപ്പെടുന്നു.",
-   "where": "news"
-  }
- ]
+ "image_mode": "scrape"
 }
