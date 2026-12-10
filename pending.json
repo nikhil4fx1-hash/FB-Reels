@@ -96,7 +96,8 @@
   141182328,
   141182330,
   141182332,
-  141182334
+  141182334,
+  141182338
  ],
  "hook": {
   "type": "number",
@@ -233,5 +234,6 @@
   "highlight": "പ്രതിദിന പരിധി 90,000",
   "teaser": "ഹൈക്കോടതി നൽകിയ മുന്നറിയിപ്പ്...",
   "art_prompt": "A misty, dense, towering mountain forest landscape in South India, with glowing traditional oil lamps creating a golden pathway, long shadows, highly dramatic and realistic atmosphere, no people."
- }
+ },
+ "image_mode": "scrape"
 }
