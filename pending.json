@@ -90,7 +90,8 @@
   141182306,
   141182308,
   141182314,
-  141182321
+  141182321,
+  141182324
  ],
  "hook": {
   "type": "result",
@@ -236,5 +237,6 @@
   "highlight": "അമിത എഥനോൾ ഇല്ല!",
   "teaser": "യഥാർത്ഥ അളവ് എത്രയെന്ന് അറിയാം...",
   "art_prompt": "A close-up of a fuel dispensing nozzle at a modern petrol station at dusk, with warm and blue ambient lighting, dramatic cinematic atmosphere, high detail, text-free."
- }
+ },
+ "image_mode": "scrape"
 }
