@@ -1,7 +1,7 @@
 {
- "status": "waiting_media",
+ "status": "posted",
  "created": 1796991425.842823,
- "offset": 141182387,
+ "offset": 141182388,
  "topic": "പ്രതിഷേധങ്ങൾക്കിടെ കർണാടകയിൽ പുതിയ ഗോസംരക്ഷണ ബില്ല് പാസാക്കി",
  "suggested_at": 1796985312.8558729,
  "seen_topics": [
@@ -141,7 +141,7 @@
   }
  ],
  "style": "slides",
- "cover_style_idx": 4,
+ "cover_style_idx": 0,
  "scenes": [
   {
    "narration": "പശുവിനെ കൊന്നാൽ ഏഴ് വർഷം വരെ തടവ്; കർണാടകയിൽ പുതിയ ഗോസംരക്ഷണ ബില്ല് പാസാക്കി!",
