@@ -103,7 +103,8 @@
   141182346,
   141182356,
   141182367,
-  141182369
+  141182369,
+  141182372
  ],
  "hook": {
   "type": "number",
@@ -256,5 +257,6 @@
   "highlight": "കേരളം മാത്രം!",
   "teaser": "14 സംസ്ഥാനങ്ങൾ പാസാക്കിയ വനിതാ സംവരണ ബില",
   "art_prompt": "A modern and sleek vector map of India with the state of Kerala glowing in a stark contrasting orange light, with a dark blue cyber-style background, clean composition, text-free."
- }
+ },
+ "image_mode": "scrape"
 }
