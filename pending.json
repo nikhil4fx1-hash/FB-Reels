@@ -104,7 +104,8 @@
   141182356,
   141182367,
   141182369,
-  141182372
+  141182372,
+  141182374
  ],
  "hook": {
   "type": "number",
@@ -257,5 +258,6 @@
   "highlight": "പുറത്തായി!",
   "teaser": "പുതിയ പ്രധാനമന്ത്രി ഗാദി ഐസൻകോട്ട് അധികാ",
   "art_prompt": "A modern grand parliamentary hall interior in soft golden light, empty, cinematic atmosphere, no people, photorealistic"
- }
+ },
+ "image_mode": "scrape"
 }
