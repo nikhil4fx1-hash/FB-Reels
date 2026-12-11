@@ -109,7 +109,8 @@
   141182376,
   141182378,
   141182380,
-  141182383
+  141182383,
+  141182385
  ],
  "hook": {
   "type": "number",
@@ -240,5 +241,6 @@
   "highlight": "25,000 ടൺ അരിക്ക്!",
   "teaser": "റേഷൻ കടകളിൽ മോദിയുടെ ചിത്രം വെക്കാൻ...",
   "art_prompt": "A close-up dramatic image of golden rice grains slowly pouring down from a rustic jute sack, sharp focus, dark background, cinematic lighting, 8k resolution"
- }
+ },
+ "image_mode": "scrape"
 }
