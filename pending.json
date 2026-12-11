@@ -107,7 +107,8 @@
   141182372,
   141182374,
   141182376,
-  141182378
+  141182378,
+  141182380
  ],
  "hook": {
   "type": "result",
@@ -245,5 +246,6 @@
   "highlight": "പോലീസ് റിപ്പോർട്ട്!",
   "teaser": "പ്രായപരിശോധനയിൽ നിന്ന് പോലീസ് പിൻവാങ്ങാൻ",
   "art_prompt": "A wide angle cinematic shot of the misty mountains of Sabarimala, with distant warm lights of the temple visible from far away, without text or people."
- }
+ },
+ "image_mode": "scrape"
 }
