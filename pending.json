@@ -111,7 +111,8 @@
   141182380,
   141182383,
   141182385,
-  141182387
+  141182387,
+  141182389
  ],
  "hook": {
   "type": "number",
@@ -248,5 +249,6 @@
   "highlight": "5 പുതിയ സുരക്ഷ!",
   "teaser": "കാനനപാതയിൽ എഐ ഡ്രോൺ സുരക്ഷ...",
   "art_prompt": "Cinematic dramatic aerial view of a misty tropical dense forest trail with a glowing digital network overlay line running through it, ultra photorealistic, no text, no people"
- }
+ },
+ "image_mode": "scrape"
 }
