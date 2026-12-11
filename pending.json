@@ -110,7 +110,8 @@
   141182378,
   141182380,
   141182383,
-  141182385
+  141182385,
+  141182387
  ],
  "hook": {
   "type": "number",
@@ -256,5 +257,6 @@
   "highlight": "ഏഴ് വർഷം തടവ്!",
   "teaser": "പ്രതിഷേധങ്ങൾക്കിടയിൽ ബില്ല് പാസാക്കി...",
   "art_prompt": "A cinematic dramatic view of an Indian legislative building exterior during winter evening, moody clouds, realistic digital illustration, no text"
- }
+ },
+ "image_mode": "scrape"
 }
