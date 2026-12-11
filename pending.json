@@ -108,7 +108,8 @@
   141182374,
   141182376,
   141182378,
-  141182380
+  141182380,
+  141182383
  ],
  "hook": {
   "type": "number",
@@ -239,5 +240,6 @@
   "highlight": "4 രാശിക്കാർക്ക്!",
   "teaser": "വർഷാവസാനം പണം വരുന്നു...",
   "art_prompt": "Cinematic, dramatic golden light hitting an ancient astrological chart or a cosmic scene with Saturn, no people, no text, no logos, no gore"
- }
+ },
+ "image_mode": "scrape"
 }
