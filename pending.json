@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1796958043.637194,
+ "status": "waiting_media",
+ "created": 1796958204.4159236,
  "offset": 141182374,
  "topic": "ഇസ്രയേലിൽ ഭരണമാറ്റം; നെതന്യാഹുവിന് വിട, പുതിയ പ്രധാനമന്ത്രി ഗാദി ഐസൻകോട്ട്",
  "suggested_at": 1796956322.6268861,
@@ -108,32 +108,154 @@
  ],
  "hook": {
   "type": "number",
-  "verbal": "പതിനാല് സംസ്ഥാനങ്ങൾ പാസാക്കിയ ബിൽ കേരളം മാത്രം തള്ളിയത് എന്തുകൊണ്ട്?",
-  "text": "കേരളം മാത്രം എതിർത്തു!"
+  "verbal": "അൻപത്തിയെട്ട് വോട്ടുകൾ! ഇസ്രയേലിൽ നെതന്യാഹു പുറത്ത്, പുതിയ പ്രധാനമന്ത്രിയായി ഗാദി ഐസൻകോട്ട് അധികാരമേറ്റു.",
+  "text": "നെതന്യാഹു പുറത്ത്! പുതിയ പ്രധാനമന്ത്രി ഗാദി ഐസൻകോട്ട്"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "വനിതാ സംവരണ ബില്ലിൽ കേരളത്തിന് തെറ്റുപറ്റിയെന്ന് പറയുന്നവർ ഇത് കാണുക!"
+   "text": "നെതന്യാഹുവിന്റെ പതനത്തിന് കാരണമായ ആ വലിയ തെറ്റ് ഇതായിരുന്നു."
   },
   {
    "type": "number",
-   "text": "പതിനാല് സംസ്ഥാനങ്ങൾ പാസാക്കിയ ബിൽ കേരളം മാത്രം തള്ളിയത് എന്തുകൊണ്ട്?"
+   "text": "അൻപത്തിയെട്ട് വോട്ടുകൾ! ഇസ്രയേലിൽ നെതന്യാഹു പുറത്ത്, ഗാദി ഐസൻകോട്ട് പുതിയ പ്രധാനമന്ത്രി."
   },
   {
    "type": "result",
-   "text": "ചരിത്രത്തിലാദ്യമായി ഒരു സംസ്ഥാനം വനിതാ സംവരണ ഭേദഗതി ബിൽ തള്ളിക്കളഞ്ഞു!"
+   "text": "ഇസ്രയേലിൽ നെതന്യാഹു യുഗം അവസാനിച്ചു; പുതിയ പ്രധാനമന്ത്രിയായി ഗാദി ഐസൻകോട്ട്."
   },
   {
    "type": "question",
-   "text": "വനിതാ സംവരണ ബിൽ വരുമ്പോൾ കേരളത്തിന്റെ ലോക്സഭാ സ്വാധീനം ഇല്ലാതാകുമോ?"
+   "text": "ആരാണ് ബെഞ്ചമിൻ നെതന്യാഹുവിനെ അട്ടിമറിച്ച് ഇസ്രയേലിൽ പുതിയ പ്രധാനമന്ത്രിയായത്?"
   },
   {
    "type": "secret",
-   "text": "വനിതാ സംവരണത്തിന്റെ മറവിൽ ഒളിച്ചിരിക്കുന്ന ഡിലിമിറ്റേഷൻ രഹസ്യം ഇതാണ്!"
+   "text": "ഗാസ യുദ്ധത്തിൽ മകൻ നഷ്ടപ്പെട്ട മുൻ ജനറൽ ഇസ്രയേലിന്റെ പ്രധാനമന്ത്രിയാകുന്നു."
   }
  ],
  "style": "slides",
  "cover_style_idx": 3,
- "image_mode": "scrape"
+ "scenes": [
+  {
+   "narration": "അൻപത്തിയെട്ട് വോട്ടുകൾ! ഇസ്രയേലിൽ ബെഞ്ചമിൻ നെതന്യാഹു പുറത്തായി, പുതിയ പ്രധാനമന്ത്രിയായി ഗാദി ഐസൻകോട്ട് അധികാരമേറ്റു.",
+   "keywords": "Gadi Eisenkot Israel Knesset",
+   "image_prompt": "A wide historic master shot of a parliamentary chamber with politicians gathered, dramatic lighting, highly detailed",
+   "wiki_title": "Gadi Eisenkot",
+   "search_queries": [
+    "Gadi Eisenkot Prime Minister Israel Knesset",
+    "Knesset parliament session Jerusalem"
+   ],
+   "title": "അധികാരമാറ്റം",
+   "points": [
+    "58 വോട്ടുകൾക്ക് വിജയം",
+    "നെതന്യാഹു പ്രതിപക്ഷത്തേക്ക്",
+    "ഗാദി ഐസൻകോട്ട് പ്രധാനമന്ത്രി"
+   ]
+  },
+  {
+   "narration": "രണ്ടായിരത്തി ഇരുപത്തിമൂന്നിലെ ആക്രമണങ്ങളിൽ ഉണ്ടായ സുരക്ഷാ വീഴ്ചകളെക്കുറിച്ചുള്ള ജനരോഷമാണ് നെതന്യാഹുവിന്റെ ഭരണം തകർത്തത്.",
+   "keywords": "Benjamin Netanyahu Knesset speech",
+   "image_prompt": "A close up cinematic shot of a determined senior leader in a formal suit speaking at a wooden podium",
+   "wiki_title": "Benjamin Netanyahu",
+   "search_queries": [
+    "Benjamin Netanyahu speaking Knesset parliament",
+    "protest in Jerusalem Israel"
+   ],
+   "title": "പതനത്തിന് കാരണം",
+   "points": [
+    "സുരക്ഷാ വീഴ്ചകളിൽ പ്രതിഷേധം",
+    "അന്വേഷണത്തിന് വിസമ്മതിച്ചു",
+    "പൊതുജനരോഷം ശക്തമായി"
+   ]
+  },
+  {
+   "narration": "മുൻ സൈനിക മേധാവിയായ ഐസൻകോട്ടിന് സ്വന്തം മകൻ ഗാലിനെ ഗാസയിലെ യുദ്ധത്തിൽ നഷ്ടപ്പെട്ടിരുന്നു.",
+   "keywords": "Gadi Eisenkot portrait IDF",
+   "image_prompt": "An intense, close-up photo of a mature man with short hair wearing a dark formal suit, looking thoughtful",
+   "wiki_title": "Gadi Eisenkot",
+   "search_queries": [
+    "Gadi Eisenkot Israel general portrait",
+    "IDF Chief of Staff Gadi Eisenkot"
+   ],
+   "title": "പുതിയ പ്രധാനമന്ത്രി",
+   "points": [
+    "മുൻ സൈനിക മേധാവി",
+    "യുദ്ധത്തിൽ മകൻ നഷ്ടപ്പെട്ടു",
+    "ആദ്യ മൊറോക്കൻ വംശജൻ"
+   ]
+  },
+  {
+   "narration": "അറബ് പാർട്ടിയുടെ അടക്കം പിന്തുണയുള്ള ഈ സഖ്യം വെറും അൻപത്തിയെട്ട് വോട്ടുകളുടെ നേരിയ ഭൂരിപക്ഷത്തിലാണ് വിജയിച്ചത്.",
+   "keywords": "Knesset voting assembly",
+   "image_prompt": "A wide angle view of an assembly hall with people sitting at curved desks, voting screens displaying results",
+   "wiki_title": "Knesset",
+   "search_queries": [
+    "Knesset assembly voting session Israel",
+    "Mansour Abbas Raam leader Israel"
+   ],
+   "title": "വിശ്വാസവോട്ട്",
+   "points": [
+    "നേരിയ ഭൂരിപക്ഷത്തിൽ വിജയം",
+    "അറബ് പാർട്ടിയുടെ പിന്തുണ",
+    "വളരെ അപൂർവമായ സഖ്യം"
+   ]
+  },
+  {
+   "narration": "അവിഗ്ദോർ ലിബർമാൻ പ്രതിരോധ മന്ത്രിയായും, ലിറാൻ അവിസാർ ധനമന്ത്രിയായും ചുമതലയേറ്റു; ഡൊണാൾഡ് ട്രംപ് പുതിയ മാറ്റത്തെ സ്വാഗതം ചെയ്തു.",
+   "keywords": "Yair Lapid Avigdor Liberman",
+   "image_prompt": "Two high-ranking politicians in formal suits shaking hands in an office, flags of Israel and USA background",
+   "wiki_title": "Avigdor Lieberman",
+   "search_queries": [
+    "Avigdor Liberman Israel politician",
+    "Liran Avisar Ben-Horin finance minister"
+   ],
+   "title": "പുതിയ മന്ത്രിസഭ",
+   "points": [
+    "ലിബർമാൻ പ്രതിരോധ മന്ത്രി",
+    "ലിറാൻ ആദ്യ വനിതാ ധനമന്ത്രി",
+    "അമേരിക്കൻ പിന്തുണയോടെ"
+   ]
+  },
+  {
+   "narration": "സുരക്ഷാ വീഴ്ചകളെക്കുറിച്ചുള്ള വലിയ അന്വേഷണം ഉടൻ നടക്കും; എങ്കിലും ഈ പുതിയ സഖ്യം കനത്ത വെല്ലുവിളികൾ നേരിടുന്നുണ്ട്.",
+   "keywords": "Jerusalem official building dome",
+   "image_prompt": "A dramatic wide view of the city of Jerusalem, golden hour light, beautiful architecture",
+   "wiki_title": "Knesset",
+   "search_queries": [
+    "Knesset building Jerusalem exterior",
+    "Jerusalem government complex Israel"
+   ],
+   "title": "ഇനി എന്ത്?",
+   "points": [
+    "വലിയ അന്വേഷണം വരുന്നു",
+    "വെല്ലുവിളികൾ നിറഞ്ഞ സഖ്യം",
+    "അടുത്ത ഘട്ടം നിർണായകം"
+   ]
+  },
+  {
+   "narration": "ലോകകാര്യങ്ങളും പ്രധാന വാർത്തകളും ദിവസവും അറുപത് സെക്കൻഡിൽ ലളിതമായി അറിയാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ!",
+   "keywords": "phone screen profile follow",
+   "image_prompt": "A friendly illustration of a modern smartphone showing an empty follow button, clean and soft lighting",
+   "wiki_title": "",
+   "search_queries": [
+    "smartphone screen social media profile",
+    "press play button screen finger"
+   ],
+   "title": "ഫോളോ ചെയ്യൂ",
+   "points": [
+    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
+    "ദിവസവും 60 സെക്കൻഡിൽ വിവരങ്ങൾ",
+    "ലളിതമായി വാർത്തകൾ അറിയാം"
+   ]
+  }
+ ],
+ "caption": "ഇസ്രയേലിൽ നെതന്യാഹു പുറത്ത്! പുതിയ പ്രധാനമന്ത്രി ഗാദി ഐസൻകോട്ട് 🇮🇱\n\nഇസ്രയേലിൽ വർഷങ്ങൾ നീണ്ട ബെഞ്ചമിൻ നെതന്യാഹുവിന്റെ ഭരണം അവസാനിച്ചിരിക്കുന്നു. ഒടുവിൽ നടന്ന നിർണായകമായ വിശ്വാസവോട്ടെടുപ്പിൽ വിജയിച്ച് റിട്ടയേർഡ് ജനറലും മുൻ സൈനിക മേധാവിയുമായ ഗാദി ഐസൻകോട്ട് ഇസ്രയേലിന്റെ പതിനഞ്ചാമത് പ്രധാനമന്ത്രിയായി സത്യപ്രതിജ്ഞ ചെയ്ത് അധികാരമേറ്റു. ഇതോടെ നെതന്യാഹു പ്രതിപക്ഷ നിരയിലേക്ക് മാറി.\n\nരണ്ടായിരത്തി ഇരുപത്തിയാറ് ഡിസംബർ പത്തിന് നടന്ന വോട്ടെടുപ്പിൽ 58 വോട്ടുകൾ നേടിയാണ് പുതിയ സഖ്യം ഭൂരിപക്ഷം തെളിയിച്ചത്. പ്രതിപക്ഷത്ത് നിന്നുള്ള 50 പേർ ഇതിനെതിരെ വോട്ട് ചെയ്തു. ഒക്ടോബർ ഏഴിനുണ്ടായ ആക്രമണങ്ങളിലെ വലിയ സുരക്ഷാ വീഴ്ചകളെക്കുറിച്ച് സ്വതന്ത്രമായ അന്വേഷണം നടത്താൻ നെതന്യാഹു വിസമ്മതിച്ചതാണ് അദ്ദേഹത്തിന്റെ സർക്കാരിന്റെ പതനത്തിലേക്ക് നയിച്ച ഏറ്റവും പ്രധാനപ്പെട്ട ഘടകം. ഇതിനൊപ്പം തുടർച്ചയായ ആഭ്യന്തര പ്രതിസന്ധികളും ജനങ്ങൾക്കിടയിൽ പ്രതിഷേധം വർദ്ധിപ്പിച്ചു.\n\nപുതിയ പ്രധാനമന്ത്രി ഗാദി ഐസൻകോട്ടിന്റെ വ്യക്തിജീവിതവും ഏറെ ശ്രദ്ധേയമാണ്. ഇസ്രയേലിന്റെ ചരിത്രത്തിൽ ആദ്യമായി മൊറോക്കൻ വംശജനായ ഒരാളാണ് പ്രധാനമന്ത്രി പദത്തിലെത്തുന്നത്. ഗാസ യുദ്ധത്തിനിടെ സ്വന്തം മകൻ ഗാലിനെ നഷ്ടപ്പെട്ട വ്യക്തിയാണ് ഐസൻകോട്ട്. മുൻപ് നെതന്യാഹുവിന്റെ യുദ്ധമന്ത്രിസഭയിൽ അംഗമായിരുന്ന അദ്ദേഹം, ബന്ദിമോചനത്തിന് പ്രാധാന്യം നൽകാത്തതിൽ പ്രതിഷേധിച്ച് രാജിവച്ചിരുന്നു.\n\nഅവിഗ്ദോർ ലിബർമാൻ പ്രതിരോധ മന്ത്രിയായും, യെയർ ലാപിഡ് വിദേശകാര്യ മന്ത്രിയായും നിയമിതരായി. ഇസ്രയേലിന്റെ ചരിത്രത്തിലാദ്യമായി ലിറാൻ അവിസാർ ധനമന്ത്രിയായി ചുമതലയേറ്റ ആദ്യ വനിതയായി മാറി. അറബ് പാർട്ടിയായ റാം പിന്തുണയ്ക്കുന്ന ഈ പുതിയ സർക്കാരിനെ അമേരിക്കൻ പ്രസിഡന്റ് ഡൊണാൾഡ് ട്രംപ് ഉൾപ്പെടെയുള്ള ലോക നേതാക്കൾ അഭിനന്ദിച്ചു.\n\nഒക്ടോബർ ഏഴിലെ സുരക്ഷാ വീഴ്ചകളെക്കുറിച്ച് വിശദമായ പുതിയ അന്വേഷണം ഈ സർക്കാർ പ്രഖ്യാപിച്ചിട്ടുണ്ട്. എന്നാൽ അറബ് പാർട്ടികളുടെ പിന്തുണയോടെ നിലനിൽക്കുന്ന ഈ സഖ്യത്തിന് മുന്നോട്ടുള്ള പ്രയാണം അത്ര എളുപ്പമാകില്ലെന്നാണ് രാഷ്ട്രീയ നിരീക്ഷകർ വിലയിരുത്തുന്നത്.\n\nഇത്രയും നാൾ നീണ്ട നെതന്യാഹു യുഗം ഇസ്രയേലിൽ അവസാനിച്ചതോടെ പശ്ചിമേഷ്യൻ രാഷ്ട്രീയത്തിൽ എന്ത് മാറ്റങ്ങളാണ് ഇനി വരാൻ പോകുന്നത്? നിങ്ങളുടെ വിലപ്പെട്ട അഭിപ്രായങ്ങൾ പങ്കുവയ്ക്കൂ.\n\n📲 ദിവസവും ഇതുപോലെ അന്താരാഷ്ട്ര വാർത്തകളുടെ ലളിതമായ വിശദീകരണങ്ങൾ 60 സെക്കൻഡിൽ അറിയാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ!\n\n#Israel #GadiEisenkot #Netanyahu #WorldNews #MiddleEast #Kuttettan #MalayalamNews #IsraelPolitics",
+ "cover": {
+  "tag": "ബ്രേക്കിംഗ്",
+  "top": "ഇസ്രയേലിൽ ഭരണം മാറി!",
+  "big": "നെതന്യാഹു",
+  "highlight": "പുറത്തായി!",
+  "teaser": "പുതിയ പ്രധാനമന്ത്രി ഗാദി ഐസൻകോട്ട് അധികാ",
+  "art_prompt": "A modern grand parliamentary hall interior in soft golden light, empty, cinematic atmosphere, no people, photorealistic"
+ }
 }
