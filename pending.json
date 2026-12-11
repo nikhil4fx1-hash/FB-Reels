@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1796978835.9198532,
+ "status": "waiting_media",
+ "created": 1796979122.7893705,
  "offset": 141182382,
  "topic": "ശനിദേവന്റെ അനുഗ്രഹം; ഈ 4 രാശിക്കാർക്ക് ധനലാഭ യോഗം",
  "suggested_at": 1796974333.9945629,
@@ -111,33 +111,133 @@
   141182380
  ],
  "hook": {
-  "type": "result",
-  "verbal": "ശബരിമലയിലെ പ്രായപരിശോധനയിൽ നിന്ന് വനിതാ പോലീസിനെ മാറ്റാൻ പോലീസ് ഹൈക്കോടതിയിൽ റിപ്പോർട്ട് നൽകി.",
-  "text": "പ്രായപരിശോധന മാറ്റാൻ പോലീസ്!"
+  "type": "number",
+  "verbal": "ഈ നാല് രാശിക്കാർക്ക് വർഷാവസാനം വലിയ ധനലാഭ യോഗം വരുന്നു.",
+  "text": "4 രാശിക്കാർക്ക്\nധനലാഭ യോഗം"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "ശബരിമല പ്രായപരിശോധനയിൽ നിന്ന് പോലീസ് പിൻവാങ്ങുന്നു; പകരം പുതിയ നീക്കം!"
+   "text": "ശനിദോഷം വരുമെന്ന് കരുതി പേടിക്കുന്നതാണ് തെറ്റ്."
   },
   {
    "type": "number",
-   "text": "ഒരു ലക്ഷത്തിലധികം പേരെത്തിയതോടെ ശബരിമലയിൽ പുതിയ നിയന്ത്രണങ്ങളുമായി പോലീസ്!"
+   "text": "ഈ നാല് രാശിക്കാർക്ക് വലിയ ധനലാഭ സാധ്യത."
   },
   {
    "type": "result",
-   "text": "പോലീസുകാർ തളർന്നു; ശബരിമലയിലെ പ്രായപരിശോധന ദേവസ്വം ജീവനക്കാർക്ക് നൽകാൻ നിർദ്ദേശം!"
+   "text": "വർഷാവസാനം ഈ നാല് രാശിക്കാർക്ക് പണം വരുന്നു."
   },
   {
    "type": "question",
-   "text": "ശബരിമലയിലെ പ്രായപരിശോധന ഇനി വനിതാ പോലീസല്ല, വനിതാ ദേവസ്വം ജീവനക്കാരോ?"
+   "text": "ശനിദേവന്റെ അനുഗ്രഹം ഈ നാല് രാശിക്കാർക്ക് ലഭിക്കുമോ?"
   },
   {
    "type": "secret",
-   "text": "പതിനെട്ടാംപടിയിൽ മിനിറ്റിൽ 75 പേരെ കയറ്റി പോലീസ് അനുഭവിക്കുന്ന കടുത്ത ബുദ്ധിമുട്ട്!"
+   "text": "ശനിദോഷം മാറുന്നതിന്റെ രഹസ്യം ഇതാ."
   }
  ],
  "style": "slides",
  "cover_style_idx": 2,
- "image_mode": "scrape"
+ "scenes": [
+  {
+   "narration": "ഈ നാല് രാശിക്കാർക്ക് വർഷാവസാനം വലിയ ധനലാഭ യോഗം വരുന്നു. ജ്യോതിഷ പ്രവചനങ്ങൾ പ്രകാരം ശനിദേവന്റെ അനുഗ്രഹം ഇവരെ തേടിയെത്തും.",
+   "keywords": "astrology wealth",
+   "image_prompt": "Cinematic close up of a golden zodiac wheel spinning slowly in space with cosmic dust.",
+   "wiki_title": "Astrology",
+   "search_queries": [
+    "Zodiac signs golden wheel",
+    "Cosmic astrology background"
+   ],
+   "title": "പ്രവചനം",
+   "points": [
+    "വർഷാവസാനം വലിയ നേട്ടം",
+    "ശനിദേവന്റെ അനുഗ്രഹം"
+   ]
+  },
+  {
+   "narration": "ഇടവം, ചിങ്ങം, തുലാം, കുംഭം എന്നീ രാശിക്കാർക്കാണ് ഈ സാമ്പത്തിക നേട്ടം ഉണ്ടാകുന്നത്. ഇവരുടെ ഭാഗ്യ सितാരങ്ങൾ ഉദിച്ചുയരുന്നു.",
+   "keywords": "zodiac signs",
+   "image_prompt": "Four distinct glowing zodiac symbols floating in a dark mystical atmosphere.",
+   "wiki_title": "",
+   "search_queries": [
+    "Zodiac signs symbols glowing",
+    "Astrology signs background"
+   ],
+   "title": "ആരാണവർ?",
+   "points": [
+    "ഇടവം, ചിങ്ങം",
+    "തുലാം, കുംഭം"
+   ]
+  },
+  {
+   "narration": "ശനിയുടെ ഗോചരഫലവും അനുകൂലമായ ഗ്രഹസ്ഥാനങ്ങളും കാരണമാണ് ഈ ധനലാഭ യോഗം ഉണ്ടാകുന്നത്. ശനി അനുകൂല ഭാവങ്ങളിൽ എത്തുമ്പോൾ ഇത് സംഭവിക്കുന്നു.",
+   "keywords": "Saturn planet",
+   "image_prompt": "A realistic depiction of the planet Saturn with its rings in deep space with golden light rays.",
+   "wiki_title": "Saturn",
+   "search_queries": [
+    "Planet Saturn in space",
+    "Saturn rings cinematic"
+   ],
+   "title": "കാരണം",
+   "points": [
+    "ശനിയുടെ ഗോചരഫലം",
+    "അനുകൂല ഗ്രഹസ്ഥാനം"
+   ]
+  },
+  {
+   "narration": "കർമ്മഫലങ്ങൾ നൽകുന്ന ശനി, അനുകൂലമായ ഭാവങ്ങളിൽ വരുമ്പോൾ സാമ്പത്തിക തടസ്സങ്ങൾ നീങ്ങുകയും പണം ലഭിക്കുകയും ചെയ്യുന്നു.",
+   "keywords": "money success",
+   "image_prompt": "Abstract representation of wealth, gold coins and glowing light flowing through a cosmic portal.",
+   "wiki_title": "",
+   "search_queries": [
+    "Gold coins flowing light",
+    "Financial success abstract"
+   ],
+   "title": "എങ്ങനെ?",
+   "points": [
+    "തടസ്സങ്ങൾ നീങ്ങുന്നു",
+    "ധനലാഭ യോഗം"
+   ]
+  },
+  {
+   "narration": "ചില രാശിക്കാർക്ക് ശനിദോഷത്തിന്റെ കഠിനമായ കാലഘട്ടം അവസാനിക്കുന്നതും ഈ നേട്ടത്തിന് കാരണമാകുന്നുണ്ട്. ഇത് വലിയൊരു ആശ്വാസമാണ്.",
+   "keywords": "relief hope",
+   "image_prompt": "A dark stormy sky transitioning into a bright sunrise with golden rays.",
+   "wiki_title": "",
+   "search_queries": [
+    "Stormy sky to sunrise",
+    "Light breaking through darkness"
+   ],
+   "title": "ആശ്വാസം",
+   "points": [
+    "ശനിദോഷം അവസാനിക്കുന്നു",
+    "സാമ്പത്തിക പുരോഗതി"
+   ]
+  },
+  {
+   "narration": "ദിവസവും ഇതുപോലെ വാർത്തകളും വിശകലനങ്ങളും അറുപത് സെക്കൻഡിൽ അറിയാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.",
+   "keywords": "follow button",
+   "image_prompt": "A stylish 3D follow button icon on a clean professional background.",
+   "wiki_title": "",
+   "search_queries": [
+    "Follow button animation",
+    "Social media follow icon"
+   ],
+   "title": "ഫോളോ ചെയ്യൂ",
+   "points": [
+    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
+    "60 സെക്കൻഡ് വിശകലനം"
+   ]
+  }
+ ],
+ "caption": "ശനിദേവന്റെ അനുഗ്രഹം; ഈ 4 രാശിക്കാർക്ക് ധനലാഭ യോഗം! 💰\n\nവർഷാവസാനത്തിൽ ചില രാശിക്കാർക്ക് വലിയ സാമ്പത്തിക നേട്ടമുണ്ടാകുമെന്ന് ജ്യോതിഷ പ്രവചനങ്ങൾ ഇപ്പോൾ സോഷ്യൽ മീഡിയയിൽ ട്രെൻഡിംഗ് ആണ്. ശനിദേവന്റെ സ്വാധീനം മൂലം നാല് പ്രത്യേക രാശിക്കാർക്ക് വലിയ രീതിയിലുള്ള ധനലാഭ യോഗം ഉണ്ടാകുമെന്നാണ് റിപ്പോർട്ടുകൾ.\n\nഇടവം, ചിങ്ങം, തുലാം, കുംഭം എന്നീ രാശിക്കാർക്കാണ് ഈ ഭാഗ്യം ലഭിക്കുന്നത്. ശനിയുടെ ഗോചരഫലവും അനുകൂലമായ ഗ്രഹസ്ഥാനങ്ങളും കാരണമാണ് ഈ മാറ്റം സംഭവിക്കുന്നത് എന്നാണ് ജ്യോതിഷ വിദഗ്ധർ പറയുന്നത്. കർമ്മഫലങ്ങൾ നൽകുന്ന ശനി, അനുകൂലമായ ഭാവങ്ങളിൽ എത്തുമ്പോൾ സാമ്പത്തിക തടസ്സങ്ങൾ നീങ്ങുകയും പണം ലഭിക്കുകയും ചെയ്യുന്നു.\n\nചില രാശിക്കാർക്ക് ശനിദോഷത്തിന്റെ കഠിനമായ കാലഘട്ടം അവസാനിക്കുന്നതും ഈ സാമ്പത്തിക പുരോഗതിക്ക് കാരണമാകുന്നുണ്ട്. ഇത് പ്രവചിക്കപ്പെടുന്ന രാശിക്കാർക്ക് വലിയൊരു ആശ്വാസമായിരിക്കും.\n\nജ്യോതിഷ വിശ്വാസികൾ ഇതിനെ വലിയ പ്രതീക്ഷയോടെയാണ് കാണുന്നത് എങ്കിലും, യുക്തിവാദികൾ ഇത്തരം പ്രവചനങ്ങളെ വെറും വിശ്വാസങ്ങൾ മാത്രമായി കാണുന്നു. ഗ്രഹങ്ങളുടെ ചലനം മനുഷ്യന്റെ സാമ്പത്തികാവസ്ഥയെ എങ്ങനെ ബാധിക്കും എന്നതിനെക്കുറിച്ച് സമൂഹത്തിൽ വലിയ ചർച്ചകൾ നടക്കുന്നുണ്ട്.\n\nഈ വർഷാവസാനം നിങ്ങളുടെ രാശിയിൽ സാമ്പത്തികമായ മാറ്റങ്ങൾ പ്രതീക്ഷിക്കുന്നുണ്ടോ? അതോ ഇത്തരം പ്രവചനങ്ങൾ വെറും വിശ്വാസങ്ങൾ മാത്രമാണോ നിങ്ങളുടെ അഭിപ്രായം?\n\n📲 ദിവസവും ഇതുപോലെ വാർത്തകളും വിശകലനങ്ങളും 60 സെക്കൻഡിൽ അറിയാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.\n\n#Astrology #MalayalamNews #ShaniDev #ZodiacSigns #Kerala #Finance #Kuttettan #TrendingNews #WealthYoga\n\nഉറവിടം: Malayalam Astrology Portals, Digital News Trends",
+ "cover": {
+  "tag": "ട്രെൻഡിംഗ്",
+  "top": "ശനിദേവന്റെ അനുഗ്രഹം",
+  "big": "ധനലാഭ യോഗം",
+  "highlight": "4 രാശിക്കാർക്ക്!",
+  "teaser": "വർഷാവസാനം പണം വരുന്നു...",
+  "art_prompt": "Cinematic, dramatic golden light hitting an ancient astrological chart or a cosmic scene with Saturn, no people, no text, no logos, no gore"
+ }
 }
