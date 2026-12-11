@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1796963718.3736286,
+ "status": "waiting_media",
+ "created": 1796964319.795702,
  "offset": 141182378,
  "topic": "സ്വിഗ്ഗിയിൽ വൻ പിരിച്ചുവിടൽ; 10 നഗരങ്ങളിൽ പ്രവർത്തനം നിർത്തുന്നു",
  "suggested_at": 1796963534.3082979,
@@ -109,33 +109,133 @@
   141182376
  ],
  "hook": {
-  "type": "number",
-  "verbal": "ഏഴേ ദശാംശം ഏഴ് അഞ്ച് ശതമാനം പലിശ. രാജ്യത്തെ ആറ് പ്രമുഖ ബാങ്കുകൾ സ്ഥിരനിക്ഷേപങ്ങളുടെ പലിശ നിരക്ക് കുത്തനെ വർദ്ധിപ്പിച്ചു.",
-  "text": "7.75% പലിശ! ബാങ്കുകൾ നിരക്ക് കൂട്ടി"
+  "type": "result",
+  "verbal": "സ്വിഗ്ഗി പത്ത് നഗരങ്ങളിൽ നിന്ന് പിന്മാറുന്നു, മുന്നൂറ്റി നാൽപ്പത് പേർക്കും ജോലി നഷ്ടപ്പെട്ടു",
+  "text": "സ്വിഗ്ഗി പിന്മാറുന്നു!\n340 പേർക്ക് ജോലിയില്ല"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "നിങ്ങളുടെ പണം വെറുതെ സേവിങ്സ് അക്കൗണ്ടിൽ ഇടുന്നത് വലിയൊരു നഷ്ടമാണ്."
+   "text": "സ്വിഗ്ഗി ലാഭത്തിലാണെന്ന് കരുതുന്നവർക്ക് തെറ്റി"
   },
   {
    "type": "number",
-   "text": "ഏഴേ ദശാംശം ഏഴ് അഞ്ച് ശതമാനം പലിശ; പ്രമുഖ ബാങ്കുകൾ നിരക്ക് കൂട്ടി."
+   "text": "മുന്നൂറ്റി നാൽപ്പത് പേർക്ക് ജോലി നഷ്ടപ്പെട്ടു"
   },
   {
    "type": "result",
-   "text": "ലക്ഷങ്ങൾ നിക്ഷേപിക്കുന്നവർക്ക് ഇനി വൻ ലാഭം; ആറ് ബാങ്കുകൾ പലിശ കൂട്ടി."
+   "text": "സ്വിഗ്ഗി പത്ത് നഗരങ്ങളിൽ നിന്ന് പിന്മാറുന്നു"
   },
   {
    "type": "question",
-   "text": "നിങ്ങളുടെ സ്ഥിരനിക്ഷേപത്തിന് ഇനി എത്ര പലിശ കിട്ടുമെന്ന് അറിയാമോ?"
+   "text": "എന്തുകൊണ്ടാണ് സ്വിഗ്ഗി പത്ത് നഗരങ്ങളിൽ നിന്ന് പിന്മാറുന്നത്?"
   },
   {
    "type": "secret",
-   "text": "ആർ ബി ഐ റിപ്പോ നിരക്ക് കൂട്ടിയതോടെ നിങ്ങളുടെ എഫ് ഡി ലാഭകരമാകും."
+   "text": "സ്വിഗ്ഗിയുടെ ഈ മാറ്റത്തിന് പിന്നിൽ എഐ ആണ്"
   }
  ],
  "style": "slides",
  "cover_style_idx": 0,
- "image_mode": "scrape"
+ "scenes": [
+  {
+   "narration": "സ്വിഗ്ഗി പത്ത് നഗരങ്ങളിൽ നിന്ന് പിന്മാറുന്നു, മുന്നൂറ്റി നാൽപ്പത് പേർക്കും ജോലി നഷ്ടപ്പെട്ടു. ഇൻസ്റ്റാമാർട്ടിന്റെ പ്രവർത്തനങ്ങളിൽ വലിയ മാറ്റങ്ങളാണ് കമ്പനി വരുത്തുന്നത്.",
+   "keywords": "Swiggy Instamart delivery",
+   "image_prompt": "A cinematic close-up of a Swiggy delivery bag on a scooter in a busy Indian street, slightly blurred background, dramatic lighting.",
+   "wiki_title": "Swiggy",
+   "search_queries": [
+    "Swiggy delivery person",
+    "Swiggy Instamart logo"
+   ],
+   "title": "വൻ മാറ്റം",
+   "points": [
+    "340 പേർക്ക് ജോലി നഷ്ടം",
+    "10 നഗരങ്ങളിൽ നിന്ന് പിന്മാറ്റം"
+   ]
+  },
+  {
+   "narration": "ഇൻസ്റ്റാമാർട്ടിന്റെ നഷ്ടം എണ്ണൂറ്റി തൊണ്ണൂറ്റഞ്ച് കോടി രൂപയായി ഉയർന്നു. ലാഭമുണ്ടാക്കാൻ വേണ്ടി കമ്പനി ഇപ്പോൾ ചിലവ് കുറയ്ക്കാൻ ശ്രമിക്കുകയാണ്.",
+   "keywords": "financial loss graph",
+   "image_prompt": "A digital financial chart showing a red declining line, representing business losses, professional and clean aesthetic.",
+   "wiki_title": "",
+   "search_queries": [
+    "stock market red graph",
+    "financial loss concept"
+   ],
+   "title": "കാരണം 1",
+   "points": [
+    "നഷ്ടം 895 കോടി രൂപ",
+    "ലാഭത്തിലേക്ക് ശ്രദ്ധിക്കുന്നു"
+   ]
+  },
+  {
+   "narration": "ചെറിയ നഗരങ്ങളിൽ ഓരോ വർഷവും നാല് മുതൽ അഞ്ച് കോടി രൂപ വരെയാണ് നഷ്ടമാകുന്നത്. അതുകൊണ്ട് വലിയ നഗരങ്ങളിൽ മാത്രം ശ്രദ്ധ കേന്ദ്രീകരിക്കാൻ കമ്പനി തീരുമാനിച്ചു.",
+   "keywords": "small town India",
+   "image_prompt": "A wide shot of a typical Tier-2 Indian town street with small shops and local activity, sunlight filtering through.",
+   "wiki_title": "India",
+   "search_queries": [
+    "Indian small town street",
+    "Tier 2 city India"
+   ],
+   "title": "കാരണം 2",
+   "points": [
+    "ചെറിയ നഗരങ്ങളിൽ വലിയ നഷ്ടം",
+    "വലിയ നഗരങ്ങളിൽ ശ്രദ്ധ"
+   ]
+  },
+  {
+   "narration": "ജനറേറ്റീവ് എഐ ഉപയോഗിച്ച് ജോലികൾ ഓട്ടോമേറ്റ് ചെയ്യുന്നതാണ് ഈ പിരിച്ചുവിടലിന് പ്രധാന കാരണം. കമ്പനി കൂടുതൽ കാര്യക്ഷമത ആഗ്രഹിക്കുന്നു.",
+   "keywords": "Artificial Intelligence concept",
+   "image_prompt": "A futuristic glowing brain made of digital circuits and data points, representing generative AI technology.",
+   "wiki_title": "Artificial intelligence",
+   "search_queries": [
+    "Generative AI concept",
+    "automation technology"
+   ],
+   "title": "എന്തുകൊണ്ട്?",
+   "points": [
+    "എഐ ഉപയോഗിക്കുന്നു",
+    "ജോലികൾ ഓട്ടോമേറ്റ് ചെയ്യുന്നു"
+   ]
+  },
+  {
+   "narration": "ബ്ലിങ്കിറ്റ്, സെപ്റ്റോ തുടങ്ങിയ കമ്പനികളുമായുള്ള കടുത്ത മത്സരം നേരിടാൻ സ്വിഗ്ഗിക്ക് ഈ മാറ്റം അത്യാവശ്യമാണ്. വലിയ നഗരങ്ങളിൽ കൂടുതൽ നിക്ഷേപം നടത്താനാണ് കമ്പനിയുടെ പ്ലാൻ.",
+   "keywords": "business competition",
+   "image_prompt": "Two delivery riders from different companies racing through a city street, motion blur, high energy.",
+   "wiki_title": "Zomato",
+   "search_queries": [
+    "delivery riders competition",
+    "quick commerce market"
+   ],
+   "title": "ഇനി എന്ത്?",
+   "points": [
+    "കടുത്ത മത്സരം",
+    "വലിയ നഗരങ്ങളിൽ നിക്ഷേപം"
+   ]
+  },
+  {
+   "narration": "ദിവസവും ഇതുപോലെ വാർത്തകൾ അറിഞ്ഞ് മുന്നേറാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.",
+   "keywords": "follow button",
+   "image_prompt": "A friendly and professional social media 'Follow' animation on a clean background.",
+   "wiki_title": "",
+   "search_queries": [
+    "Follow button animation",
+    "social media growth"
+   ],
+   "title": "ഫോളോ ചെയ്യൂ",
+   "points": [
+    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
+    "ദിവസവും 60 സെക്കൻഡ് വിശദീകരണം"
+   ]
+  }
+ ],
+ "caption": "സ്വിഗ്ഗിയിൽ വൻ പിരിച്ചുവിടൽ; 10 നഗരങ്ങളിൽ പ്രവർത്തനം നിർത്തുന്നു 🚨\n\nസ്വിഗ്ഗിയുടെ ക്വിക്ക് കൊമേഴ്‌സ് വിഭാഗമായ ഇൻസ്റ്റാമാർട്ട് വലിയൊരു മാറ്റത്തിന് തയ്യാറെടുക്കുകയാണ്. കമ്പനി മുന്നൂറ്റി നാൽപ്പത് ജീവനക്കാരെ പിരിച്ചുവിടുകയും പത്ത് ചെറിയ നഗരങ്ങളിൽ നിന്നുള്ള പ്രവർത്തനം നിർത്താൻ തീരുമാനിക്കുകയും ചെയ്തു. ഇൻസ്റ്റാമാർട്ടിന്റെ നഷ്ടം കഴിഞ്ഞ പാദത്തിൽ എണ്ണൂറ്റി തൊണ്ണൂറ്റഞ്ച് കോടി രൂപയായി ഉയർന്നു എന്നത് ഈ തീരുമാനത്തിന് പിന്നിലെ പ്രധാന കാരണമാണ്.\n\nഎന്തുകൊണ്ടാണ് സ്വിഗ്ഗി ഇങ്ങനെ ചെയ്യുന്നത്? പ്രധാനമായും മൂന്ന് കാരണങ്ങളാണ് ഇതിന് പിന്നിൽ. ഒന്ന്, ചെറിയ നഗരങ്ങളിൽ (Tier-2, Tier-3) ഇൻസ്റ്റാമാർട്ടിന് വലിയ ലാഭമില്ല. ഓരോ നഗരത്തിലും വർഷം തോറും നാല് മുതൽ അഞ്ച് കോടി രൂപ വരെയാണ് കമ്പനിക്ക് നഷ്ടമാകുന്നത്. രണ്ട്, ജനറേറ്റീവ് എഐ (Generative AI) സാങ്കേതികവിദ്യ ഉപയോഗിച്ച് പല ജോലികളും ഓട്ടോമേറ്റ് ചെയ്യാൻ സാധിക്കുന്നത് മൂലം കോർപ്പറേറ്റ് വിഭാഗത്തിലെ ജീവനക്കാരെ കുറയ്ക്കാൻ കമ്പനി തീരുമാനിച്ചു. മൂന്ന്, ബ്ലിങ്കിറ്റ്, സെപ്റ്റോ തുടങ്ങിയ കമ്പനികളുമായുള്ള കടുത്ത മത്സരത്തിൽ നിന്ന് രക്ഷപ്പെടാൻ ലാഭമുണ്ടാക്കുന്ന വലിയ നഗരങ്ങളിൽ മാത്രം ശ്രദ്ധ കേന്ദ്രീകരിക്കാനാണ് സ്വിഗ്ഗി ലക്ഷ്യമിടുന്നത്.\n\nകമ്പനിയുടെ സിഇഒ നന്ദിത സിൻഹയുടെ നേതൃത്വത്തിലാണ് ഈ പുനഃക്രമീകരണം നടക്കുന്നത്. പിരിച്ചുവിടപ്പെട്ട ജീവനക്കാർക്ക് കമ്പനി സാമ്പത്തിക സഹായവും ഇൻഷുറൻസ് പരിരക്ഷയും നൽകുന്നുണ്ടെന്നും ഇത് ബിസിനസ്സ് മെച്ചപ്പെടുത്താനുള്ള സാധാരണ നടപടിയാണെന്നും സ്വിഗ്ഗി അറിയിച്ചു.\n\nവലിയ നഗരങ്ങളിൽ കൂടുതൽ സേവനങ്ങളും ഉൽപ്പന്നങ്ങളും എത്തിക്കാൻ ഈ ലാഭവിഹിതം ഉപയോഗിക്കാനാണ് കമ്പനിയുടെ പദ്ധതി. വരും കാലങ്ങളിൽ ക്വിക്ക് കൊമേഴ്‌സ് മേഖലയിൽ വലിയ മാറ്റങ്ങൾ ഉണ്ടാകാൻ ഇത് കാരണമാകും.\n\nസ്വിഗ്ഗിയുടെ ഈ നീക്കം ശരിയാണോ അതോ ചെറിയ നഗരങ്ങളിലെ ഉപഭോക്താക്കളെ അവഗണിക്കുകയാണോ? നിങ്ങളുടെ അഭിപ്രായം താഴെ കമന്റ് ചെയ്യൂ.\n\n📲 ദിവസവും ഇതുപോലെ വാർത്തകൾ അറിഞ്ഞ് മുന്നേറാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.\n\n#Swiggy #Instamart #Layoffs #BusinessNews #MalayalamNews #TechNews #Kerala #Kutettan #Economy #QuickCommerce\n\nഉറവിടം: The Economic Times, Livemint, Fortune India",
+ "cover": {
+  "tag": "ബ്രേക്കിംഗ്",
+  "top": "സ്വിഗ്ഗിയിൽ വൻ മാറ്റം",
+  "big": "പിരിച്ചുവിടൽ!",
+  "highlight": "340 പേർക്ക് ജോലിയില്ല",
+  "teaser": "10 നഗരങ്ങളിൽ നിന്ന് പിന്മാറുന്നു...",
+  "art_prompt": "A dramatic, cinematic illustration of a delivery scooter parked alone under a single street lamp in a dark, empty city street, symbolizing withdrawal and silence, no text, no logos."
+ }
 }
