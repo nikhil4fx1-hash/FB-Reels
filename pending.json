@@ -1,8 +1,8 @@
 {
- "status": "posted",
- "created": 1796991425.842823,
- "offset": 141182388,
- "topic": "പ്രതിഷേധങ്ങൾക്കിടെ കർണാടകയിൽ പുതിയ ഗോസംരക്ഷണ ബില്ല് പാസാക്കി",
+ "status": "planning",
+ "created": 1796992240.8374898,
+ "offset": 141182389,
+ "topic": "അയ്യൻ ആപ്പും ഡിജിറ്റൽ സൗകര്യങ്ങളും: കാനനപാതയിലെ സഹായങ്ങൾക്കായി പെരിയാർ ടൈഗർ റിസർവ് വെസ്റ്റ് ഡിവിഷൻ പരിഷ്കരിച്ച അയ്യൻ (Ayyan) മൊബൈൽ ആപ്പ് പുറത്തിറക്കി. ഇതിനൊപ്പം എ.ഐ നിരീക്ഷണം, ഡ്രോൺ സുരക്ഷ, തത്സമയ തിരക്ക് വിവരങ്ങൾ, ഓട്ടോമേറ്റഡ് പ്രസാദ കൗണ്ടറുകൾ, ക്യാഷ്‌ലെസ് പെയ്മെന്റ് സൗകര്യങ്ങൾ എന്നിവയും സജ്ജമാക്കിയിട്ടുണ്ട്.",
  "suggested_at": 1796985312.8558729,
  "seen_topics": [
   "സുകന്യ സമൃദ്ധി, PPF അക്കൗണ്ടുകൾക്ക് ഐടി വകുപ്പിന്റെ നിരീക്ഷണം",
@@ -66,7 +66,7 @@
   "പ്രതിഷേധങ്ങൾക്കിടെ കർണാടകയിൽ പുതിയ ഗോസംരക്ഷണ ബില്ല് പാസാക്കി",
   "വെസ്റ്റ് ഇൻഡീസിനെ മൂന്ന് റൺസിന് തകർത്ത് പരമ്പര സമനിലയിലാക്കി പാക് വനിതകൾ"
  ],
- "context": "ബിജെപിയുടെ എതിർപ്പുകൾക്കിടയിലും ഗോരക്ഷയുടെ പേരിലുള്ള അക്രമങ്ങൾ തടയുന്ന കർണാടക പ്രൊട്ടക്ഷൻ ഓഫ് കൗ ബിൽ കോൺഗ്രസ് സർക്കാർ പാസാക്കി.",
+ "context": "",
  "handled": [
   141182112,
   141182112,
@@ -142,121 +142,5 @@
  ],
  "style": "slides",
  "cover_style_idx": 0,
- "scenes": [
-  {
-   "narration": "പശുവിനെ കൊന്നാൽ ഏഴ് വർഷം വരെ തടവ്; കർണാടകയിൽ പുതിയ ഗോസംരക്ഷണ ബില്ല് പാസാക്കി!",
-   "keywords": "Karnataka assembly session",
-   "image_prompt": "A modern Indian legislative assembly hall with politicians debating, cinematic lighting, realistic news photography",
-   "wiki_title": "Karnataka Legislative Assembly",
-   "search_queries": [
-    "Karnataka Legislative Assembly building",
-    "Belagavi Suvarna Soudha assembly"
-   ],
-   "title": "പ്രധാന വിവരം",
-   "points": [
-    "പുതിയ ഗോസംരക്ഷണ ബില്ല്",
-    "കർണാടകയിൽ പാസാക്കി"
-   ]
-  },
-  {
-   "narration": "രണ്ടായിരത്തി ഇരുപത്തിയാറ് ഡിസംബർ പതിനൊന്നിന് ബെലഗാവിയിൽ നടന്ന ശീതകാല സമ്മേളനത്തിലാണ് കോൺഗ്രസ് സർക്കാർ ഈ നിയമം പാസാക്കിയത്.",
-   "keywords": "Belagavi winter session",
-   "image_prompt": "Suvarna Soudha Belagavi exterior during winter session, realistic photography",
-   "wiki_title": "Suvarna Soudha",
-   "search_queries": [
-    "Suvarna Soudha Belagavi building",
-    "Karnataka winter session Belagavi"
-   ],
-   "title": "നടന്നത് എപ്പോൾ",
-   "points": [
-    "ഡിസംബർ പതിനൊന്നിന്",
-    "ബെലഗാവിയിൽ പാസാക്കി"
-   ]
-  },
-  {
-   "narration": "പശുക്കളെയും കിടാക്കളെയും കൊല്ലുന്നവർക്ക് മൂന്ന് മുതൽ ഏഴ് വർഷം വരെ തടവും കുറഞ്ഞത് രണ്ട് ലക്ഷം രൂപ പിഴയുമാണ് ശിക്ഷ.",
-   "keywords": "cattle protection law court",
-   "image_prompt": "Indian law scales and gavel with legal documents, professional studio lighting",
-   "wiki_title": "",
-   "search_queries": [
-    "Indian court gavel law documents",
-    "legal justice scales India"
-   ],
-   "title": "ശിക്ഷാവിവരങ്ങൾ",
-   "points": [
-    "മൂന്ന് മുതൽ ഏഴ് വർഷം തടവ്",
-    "രണ്ട് ലക്ഷം രൂപ പിഴ"
-   ]
-  },
-  {
-   "narration": "ഗോരക്ഷയുടെ പേരിൽ സ്വകാര്യ വ്യക്തികൾക്കോ സംഘടനകൾക്കോ വാഹനങ്ങളും ആളുകളെയും തടയുന്നത് പുതിയ നിയമപ്രകാരം കർശനമായി നിരോധിച്ചിട്ടുണ്ട്.",
-   "keywords": "police security check india",
-   "image_prompt": "Indian police officers conducting checking on a highway, realistic photography",
-   "wiki_title": "Law enforcement in India",
-   "search_queries": [
-    "Indian police checking vehicles highway",
-    "police patrol India road"
-   ],
-   "title": "പ്രധാന മാറ്റം",
-   "points": [
-    "സ്വകാര്യ പരിശോധന നിരോധിച്ചു",
-    "ഉദ്യോഗസ്ഥർക്ക് മാത്രം അധികാരം"
-   ]
-  },
-  {
-   "narration": "ഈ നിയമം വഴി കർഷകരെ ഉപദ്രവിക്കുന്നതും മോറൽ പൊലീസ് ചമയുന്നതും തടയാൻ കഴിയുമെന്നാണ് കോൺഗ്രസ് സർക്കാരിന്റെ വാദം.",
-   "keywords": "indian farmers talking",
-   "image_prompt": "Indian farmers in a village field discussing, warm sunlight, realistic photography",
-   "wiki_title": "Agriculture in Karnataka",
-   "search_queries": [
-    "Indian farmers in field Karnataka",
-    "rural farmers village India"
-   ],
-   "title": "സർക്കാർ വാദം",
-   "points": [
-    "കർഷകരെ സംരക്ഷിക്കാൻ",
-    "മോറൽ പൊലീസ് തടയാൻ"
-   ]
-  },
-  {
-   "narration": "എന്നാൽ ഇത് കന്നുകാലി കച്ചവടത്തെയും കർഷകരെയും ബാധിക്കുമെന്നും നിയമം ദുർബലപ്പെടുത്തിയെന്നും കാണിച്ച് ബിജെപി ശക്തമായ പ്രതിഷേധം ഉയർത്തി.",
-   "keywords": "bjp protest karnataka",
-   "image_prompt": "Political protest in India with banners and crowds, realistic news photography",
-   "wiki_title": "Bharatiya Janata Party, Karnataka",
-   "search_queries": [
-    "BJP protest Karnataka assembly",
-    "opposition party protest India"
-   ],
-   "title": "എതിർപ്പ്",
-   "points": [
-    "ബിജെപിയുടെ പ്രതിഷേധം",
-    "നിയമം ദോഷമെന്ന് ആരോപണം"
-   ]
-  },
-  {
-   "narration": "ദിവസവും ഇതുപോലെ നിയമപരമായ വാർത്തകളും വിശദീകരണങ്ങളും അറിഞ്ഞുNകാൻ കുട്ടേട്ടൻ പേജ് ഇപ്പോൾ തന്നെ ഫോളോ ചെയ്യൂ.",
-   "keywords": "following page social media",
-   "image_prompt": "Smartphone showing social media follow button with a friendly community vibe, digital illustration",
-   "wiki_title": "",
-   "search_queries": [
-    "social media follow button smartphone",
-    "digital community connection India"
-   ],
-   "title": "കുട്ടേട്ടൻ",
-   "points": [
-    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
-    "പ്രധാന വാർത്തകൾ ദിവസവും"
-   ]
-  }
- ],
- "caption": "പശുവിനെ കൊന്നാൽ ഏഴ് വർഷം വരെ തടവ്; കർണാടകയിൽ പുതിയ ഗോസംരക്ഷണ ബില്ല് പാസാക്കി! 🐄\n\nകർണാടകയിൽ കടുത്ത രാഷ്ട്രീയ പ്രതിഷേധങ്ങൾക്കും ബഹളങ്ങൾക്കും ഒടുവിൽ പുതിയ ഗോസംരക്ഷണ ബില്ല് പാസാക്കപ്പെട്ടു. രണ്ടായിരത്തി ഇരുപത്തിയാറ് ഡിസംബർ പതിനൊന്നിന് ബെലഗാവിയിൽ നടന്ന നിയമസഭാ ശീതകാല സമ്മേളനത്തിലാണ് കോൺഗ്രസ് സർക്കാർ ഈ നിയമത്തിന് അനുമതി നേടിയത്. ബിജെപിയുടെ ശക്തമായ എതിർപ്പുകളെയും പ്രതിഷേധങ്ങളെയും വകവെക്കാതെയാണ് സഭയിൽ ബില്ല് പാസാക്കിയത്.\n\nമുൻ ബിജെപി സർക്കാരിന്റെ കാലത്തുണ്ടായിരുന്ന നിയമം ഭേദഗതി ചെയ്തുകൊണ്ടാണ് കോൺഗ്രസ് സർക്കാർ പുതിയ 'കർണാടക പ്രൊട്ടക്ഷൻ ഓഫ് കൗ ആൻഡ് പ്രിസർവേഷൻ ഓഫ് കാറ്റിൽ ബില്ല്, രണ്ടായിരത്തി ഇരുപത്തിയാറ്' കൊണ്ടുവന്നത്. പശുക്കളെയും കിടാക്കളെയും കൊല്ലുന്നതോ കച്ചവടത്തിനായി ദ്രോഹിക്കുന്നതോ ആയ കുറ്റങ്ങൾക്ക് മൂന്ന് മുതൽ ഏഴ് വർഷം വരെ തടവും, കുറഞ്ഞത് രണ്ട് ലക്ഷം രൂപ മുതൽ അഞ്ച് ലക്ഷം രൂപ വരെ പിഴയുമാണ് പുതിയ നിയമത്തിൽ വ്യവസ്ഥ ചെയ്തിരിക്കുന്നത്.\n\nഈ നിയമത്തിലെ ഏറ്റവും പ്രധാനപ്പെട്ട ഒരു മാറ്റം ഗോരക്ഷയുടെ പേരിൽ നടക്കുന്ന അതിക്രമങ്ങൾ തടയുക എന്നതാണ്. സ്വകാര്യ വ്യക്തികൾക്കോ സംഘടനകൾക്കോ കൂട്ടങ്ങൾക്കോ ആരെയും വഴിയിൽ തടയാനോ വാഹനങ്ങൾ പരിശോധിക്കാനോ പുതിയ നിയമപ്രകാരം അധികാരമില്ല. ഇത്തരം കാര്യങ്ങൾ പരിശോധിക്കാനുള്ള പൂർണ്ണ അധികാരം പോലീസ് ഉദ്യോഗസ്ഥർക്കും സബ് ഡിവിഷണൽ മജിസ്ട്രേറ്റുമാർക്കും മാത്രമായി പരിമിതപ്പെടുത്തിയിട്ടുണ്ട്.\n\nകർഷകരെയും കന്നുകാലി വളർത്തുന്നവരെയും മോറൽ പൊലീസിംഗിൽ നിന്നും സ്വകാര്യ വ്യക്തികളുടെ ആക്രമണങ്ങളിൽ നിന്നും സംരക്ഷിക്കുക എന്നതാണ് കോൺഗ്രസ് സർക്കാരിന്റെ ലക്ഷ്യമെന്ന് മുഖ്യമന്ത്രി ഡി.കെ. ശിവകുമാർ ഉൾപ്പെടെയുള്ളവർ വ്യക്തമാക്കി. പതിമൂന്ന് വയസ്സിന് മുകളിലുള്ള കാളകളെയും എരുമകളെയും കർഷകർക്ക് വിൽക്കാനുള്ള അനുമതിയും ഈ നിയമം നൽകുന്നുണ്ട്.\n\nഎന്നാൽ, മുൻകാല നിയമങ്ങളെ ദുർബലപ്പെടുത്തുന്നതാണ് ഈ ബില്ലെന്നും, ഇത് ഗോവധം സുഗമമാക്കാൻ ഇടയാക്കുമെന്നും ചൂണ്ടിക്കാട്ടി ബിജെപി രംഗത്ത് വന്നിട്ടുണ്ട്. നിയമസഭയിൽ ബിജെപി അംഗങ്ങൾ കൗ മാസ്ക് ധരിച്ചും ഗാനങ്ങൾ ആലപിച്ചുമാണ് കടുത്ത പ്രതിഷേധം രേഖപ്പെടുത്തിയത്. ഗവർണറുടെ അന്തിമ അംഗീകാരത്തിനായി ബില്ല് ഇപ്പോൾ അയച്ചിരിക്കുകയാണ്.\n\n📲 ഇതുപോലുള്ള വാർത്തകളും വിശകലനങ്ങളും ദിവസവും വേഗത്തിൽ അറിയാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.\n\n#KarnatakaNews #CowProtection #CongressVsBJP #BelagaviSession #Kuttettan #IndianPolitics #KeralaNews #NewsExplainer\n\nഉറവിടം: The Hindu, ThePrint, Rediff.com, Times of India",
- "cover": {
-  "tag": "ബ്രേക്കിംഗ്",
-  "top": "കർണാടക നിയമസഭ",
-  "big": "പുതിയ ഗോസംരക്ഷണ ബില്ല്",
-  "highlight": "ഏഴ് വർഷം തടവ്!",
-  "teaser": "പ്രതിഷേധങ്ങൾക്കിടയിൽ ബില്ല് പാസാക്കി...",
-  "art_prompt": "A cinematic dramatic view of an Indian legislative building exterior during winter evening, moody clouds, realistic digital illustration, no text"
- },
  "image_mode": "scrape"
 }
