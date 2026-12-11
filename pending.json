@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1797007195.6725147,
+ "status": "waiting_media",
+ "created": 1797008105.0363357,
  "offset": 141182400,
  "topic": "വിജയ്‌ക്ക് പനിയെന്ന് ടിവികെ; നോബൽ ചടങ്ങിനിടെ ഉറങ്ങിയെന്ന വിമർശനം",
  "suggested_at": 1797006734.2478588,
@@ -117,33 +117,155 @@
   141182398
  ],
  "hook": {
-  "type": "result",
-  "verbal": "ലോകത്തിന്റെ പ്രിയപ്പെട്ട കുഞ്ഞൻ കുരങ്ങ് പഞ്ച് യാത്രയായി. ജപ്പാനിലെ ഒരു മക്കാക്ക് ആയിരുന്നു പഞ്ച്.",
-  "text": "പഞ്ച് യാത്രയായി"
+  "type": "number",
+  "verbal": "നൂറ്റിയൊന്ന് ദശാംശം രണ്ട് ഡിഗ്രി പനിയുമായി നോബൽ വേദിയിലെത്തിയ വിജയ്‌ക്ക് സംഭവിച്ചത് എന്താണ്?",
+  "text": "വിജയ്‌ക്ക് പനി; വിവാദം!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "പഞ്ച് വെറുമൊരു കുരങ്ങല്ലായിരുന്നു"
+   "text": "നോബൽ വേദിയിൽ വിജയ് ഉറങ്ങിയതിന് പിന്നിലെ യാഥാർത്ഥ്യം ഇതാണ്!"
   },
   {
    "type": "number",
-   "text": "ലക്ഷക്കണക്കിന് ആളുകൾ സ്നേഹിച്ച പഞ്ച് യാത്രയായി"
+   "text": "നൂറ്റിയൊന്ന് ഡിഗ്രി പനിയുമായി നോബൽ വേദിയിലെത്തിയ വിജയ്‌ക്ക് സംഭവിച്ചത്!"
   },
   {
    "type": "result",
-   "text": "ലോകത്തിന്റെ പ്രിയപ്പെട്ട പഞ്ച് മരിച്ചു"
+   "text": "നോബൽ വേദിയിൽ വിജയ് ഉറക്കം തൂങ്ങി; ഒടുവിൽ വിശദീകരണവുമായി ടിവികെ!"
   },
   {
    "type": "question",
-   "text": "എന്തുകൊണ്ടാണ് പഞ്ച് ടെഡി ബെയറിനെ അമ്മയായി കരുതിയത്?"
+   "text": "നോബൽ ചടങ്ങിനിടെ തമിഴ്‌നാട് മുഖ്യമന്ത്രി വിജയ് ഉറങ്ങിയത് എന്തുകൊണ്ട്?"
   },
   {
    "type": "secret",
-   "text": "പഞ്ചിന്റെ ടെഡി ബെയറിന് പിന്നിലെ സങ്കടകരമായ സത്യം"
+   "text": "വിജയ് ഉറങ്ങിയതല്ല; നോബൽ ചടങ്ങിലെ വിവാദത്തിന് പിന്നിൽ!"
   }
  ],
  "style": "slides",
  "cover_style_idx": 3,
- "image_mode": "scrape"
+ "scenes": [
+  {
+   "narration": "നൂറ്റിയൊന്ന് ദശാംശം രണ്ട് ഡിഗ്രി പനിയുമായി നോബൽ വേദിയിലെത്തിയ തമിഴ്‌നാട് മുഖ്യമന്ത്രി വിജയ്‌ക്ക് സംഭവിച്ചത് എന്താണ്?",
+   "keywords": "Vijay Nobel Oslo",
+   "image_prompt": "A highly focused, realistic close-up portrait of a tired man in formal attire sitting in a grand, dimly lit ceremonial hall with warm lighting.",
+   "wiki_title": "Vijay (actor)",
+   "search_queries": [
+    "Vijay actor politician",
+    "Oslo City Hall ceremony"
+   ],
+   "title": "വിവാദത്തിന് പിന്നിൽ",
+   "points": [
+    "നൂറ്റിയൊന്ന് ഡിഗ്രി പനി",
+    "നോബൽ വേദിയിലെത്തിയ വിജയ്",
+    "പ്രചരിക്കുന്ന വിവാദ വീഡിയോ"
+   ]
+  },
+  {
+   "narration": "രണ്ടായിരത്തി ഇരുപത്തിയാറ് ഡിസംബർ പത്തിന് ഓസ്‌ലോയിൽ നടന്ന നോബൽ സമാധാന പുരസ്‌കാര ചടങ്ങിനിടെ വിജയ് ഉറക്കം തൂങ്ങുന്ന ദൃശ്യങ്ങൾ സോഷ്യൽ മീഡിയയിൽ പ്രചരിക്കുകയായിരുന്നു.",
+   "keywords": "Nobel ceremony Oslo",
+   "image_prompt": "An elegant, massive Scandinavian hall with wooden and brick interiors, rows of distinguished guests during a high-profile international ceremony.",
+   "wiki_title": "Oslo City Hall",
+   "search_queries": [
+    "Oslo City Hall",
+    "Nobel Peace Prize ceremony"
+   ],
+   "title": "സംഭവം നടന്നത്",
+   "points": [
+    "ഡിസംബർ പത്തിലെ വീഡിയോ",
+    "നോബൽ പുരസ്‌കാര വേദി",
+    "ഓസ്‌ലോയിൽ നിന്നുള്ള വിവാദം"
+   ]
+  },
+  {
+   "narration": "കടുത്ത യാത്രാക്ഷീണം, ഓസ്‌ലോയിലെ അതിശൈത്യം, നാലര മണിക്കൂറിലെ സമയവ്യത്യാസം എന്നിവ വിജയിനെ അവശനാക്കിയിരുന്നുവെന്ന് ആരോഗ്യ മന്ത്രി കെ ജി അരുൺരാജ് വ്യക്തമാക്കി.",
+   "keywords": "travel exhaustion fever",
+   "image_prompt": "A thermometer displaying a high temperature, with a blurry background of a winter window in Oslo covered in snow and ice.",
+   "wiki_title": "Vijay (actor)",
+   "search_queries": [
+    "High fever thermometer winter",
+    "Oslo winter snow frozen street"
+   ],
+   "title": "യഥാർത്ഥ കാരണങ്ങൾ",
+   "points": [
+    "നാലര മണിക്കൂർ സമയവ്യത്യാസം",
+    "ഓസ്‌ലോയിലെ അതിശൈത്യം",
+    "കടുത്ത യാത്രാക്ഷീണവും പനിയും"
+   ]
+  },
+  {
+   "narration": "തമിഴ് വേരുകളുള്ള നവി പിള്ളയ്ക്ക് നോബൽ സമ്മാനം ലഭിച്ചതുകൊണ്ടാണ് തമിഴകത്തിന്റെ മുഖ്യമന്ത്രി എന്ന നിലയിൽ വിജയ്‌ക്ക് ഈ ചടങ്ങിലേക്ക് ക്ഷണം ലഭിച്ചത്.",
+   "keywords": "Navi Pillay Nobel",
+   "image_prompt": "Dignified portrait of an elderly South African female jurist of Tamil descent, with gold-toned Nobel medals subtly arranged in the background.",
+   "wiki_title": "Navanethem Pillay",
+   "search_queries": [
+    "Navanethem Pillay UN",
+    "Navi Pillay jurist"
+   ],
+   "title": "പശ്ചാത്തലം",
+   "points": [
+    "നവി പിള്ളയ്ക്ക് നോബൽ സമ്മാനം",
+    "തമിഴ്നാടിന്റെ പ്രതിനിധിയായി",
+    "വിജയ്‌ക്ക് ലഭിച്ച ഔദ്യോഗിക ക്ഷണം"
+   ]
+  },
+  {
+   "narration": "ഡെങ്കിപ്പനിയും മൃഗശാലയിൽ നിന്ന് പുലി ചാടിയ സംഭവവും നാട്ടിലുണ്ടാകുമ്പോൾ മുഖ്യമന്ത്രി വിദേശത്ത് ഉറങ്ങുകയാണെന്ന് പ്രതിപക്ഷം പരിഹസിച്ചു.",
+   "keywords": "politics protest tiger",
+   "image_prompt": "Opposition political leaders in white shirts talking to the press with a background of active news reporters and microphones in Chennai.",
+   "wiki_title": "Edappadi K. Palaniswami",
+   "search_queries": [
+    "Edappadi K Palaniswami",
+    "Tamil Nadu political press meet"
+   ],
+   "title": "പ്രതിപക്ഷ പ്രതികരണം",
+   "points": [
+    "നാട്ടിൽ കടുത്ത പ്രതിസന്ധികൾ",
+    "പ്രതിപക്ഷത്തിന്റെ രൂക്ഷ പരിഹാസം",
+    "ടിവികെയുടെ ശക്തമായ പ്രതിരോധം"
+   ]
+  },
+  {
+   "narration": "ആരോഗ്യപ്രശ്നങ്ങളാൽ ഉണ്ടായ സ്വാഭാവിക ക്ഷീണത്തെ പ്രതിപക്ഷം ഇത്തരത്തിൽ വിലകുറഞ്ഞ രീതിയിൽ രാഷ്ട്രീയവൽക്കരിക്കരുതെന്നാണ് അണികൾ ആവശ്യപ്പെടുന്നത്.",
+   "keywords": "debate discussion conflict",
+   "image_prompt": "A split composition illustrating cold digital screens with video play icons on one side and crowds of passionate supporters on the other, high-contrast.",
+   "wiki_title": "Tamilaga Vettri Kazhagam",
+   "search_queries": [
+    "Tamilaga Vettri Kazhagam",
+    "Vijay fans Tamil Nadu"
+   ],
+   "title": "ജനങ്ങളുടെ പ്രതികരണം",
+   "points": [
+    "ക്ഷീണം മനുഷ്യസഹജമെന്ന് മറുപടി",
+    "വിവാദമാക്കുന്ന തമിഴ് രാഷ്ട്രീയം",
+    "ചർച്ചകൾ സജീവമാകുന്നു"
+   ]
+  },
+  {
+   "narration": "ദിവസവും ഇതുപോലെ കൗതുകകരമായ വാർത്തകളുടെ കൃത്യമായ വിശദീകരണങ്ങൾ അറുപത് സെക്കൻഡിൽ അറിയാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.",
+   "keywords": "follow social media",
+   "image_prompt": "An artistic and clean social media graphic featuring a curved hand directing the gaze towards a glowing, elegant follow button on a dark blue tech gradient.",
+   "wiki_title": "",
+   "search_queries": [
+    "Follow button modern icon",
+    "Social media connection design"
+   ],
+   "title": "കുട്ടേട്ടൻ",
+   "points": [
+    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
+    "അറുപത് സെക്കൻഡ് വിശദീകരണം",
+    "നിഷ്പക്ഷമായ വാർത്താ വിശകലനം"
+   ]
+  }
+ ],
+ "caption": "നോബൽ പുരസ്‌കാര ചടങ്ങിനിടെ വിജയ് ഉറങ്ങിയതിന് പിന്നിലെ യാഥാർത്ഥ്യം! 😴\n\nനോബൽ സമാധാന പുരസ്‌കാര ചടങ്ങിനിടെ തമിഴ്‌നാട് മുഖ്യമന്ത്രിയും ടിവികെ നേതാവുമായ വിജയ് ഉറങ്ങുന്ന വീഡിയോ സോഷ്യൽ മീഡിയയിൽ വലിയ ചർച്ചകൾക്ക് വഴിവെച്ചിരിക്കുകയാണ്. 2026 ഡിസംബർ പത്തിന് നോർവേയിലെ ഓസ്‌ലോ സിറ്റി ഹാളിൽ നടന്ന ചടങ്ങിനിടയിലാണ് സംഭവം. തമിഴ് വേരുകളുള്ള ദക്ഷിണാഫ്രിക്കൻ ജൂറിസ്റ്റ് നവി പിള്ളയ്ക്ക് നോബൽ പുരസ്‌കാരം ലഭിച്ച സാഹചര്യത്തിലാണ് തമിഴ് അഭിമാനത്തിന്റെ പ്രതീകമായി വിജയ്‌യെ ചടങ്ങിലേക്ക് ക്ഷണിച്ചത്. ചടങ്ങിനിടയിൽ വിജയ് ഉറക്കം തൂങ്ങുന്ന ദൃശ്യങ്ങൾ പ്രചരിച്ചതോടെ ഡിഎംകെ, എഐഎഡിഎംകെ, ബിജെപി തുടങ്ങിയ പ്രതിപക്ഷ കക്ഷികൾ കടുത്ത വിമർശനവും പരിഹാസവുമായി രംഗത്തെത്തി.\n\nഎന്നാൽ മുഖ്യമന്ത്രി വിജയിയുടെ ഭാഗത്തുനിന്നുണ്ടായ ഈ ക്ഷീണത്തിന് പിന്നിൽ ഗൗരവതരമായ ആരോഗ്യപ്രശ്നങ്ങളുണ്ടായിരുന്നു എന്നാണ് തമിഴക വെട്രി കഴകം (ടിവികെ) വ്യക്തമാക്കുന്നത്. 101.2 ഡിഗ്രി ഫാരൻഹീറ്റ് കടുത്ത പനിയും തലകറക്കവും വിജയിക്ക് ഉണ്ടായിരുന്നു എന്ന് തമിഴ്‌നാട് ആരോഗ്യ മന്ത്രി കെ. ജി. അരുൺരാജ് വ്യക്തമാക്കി. നാലര മണിക്കൂർ സമയവ്യത്യാസമുള്ള ഇന്ത്യയിൽ നിന്നും നോർവേയിലേക്കുള്ള ദീർഘദൂര യാത്രയും, ഓസ്‌ലോയിലെ അതിശൈത്യവുമാണ് വിജയിന്റെ ആരോഗ്യനില മോശമാക്കിയത്. ഇതിനുപുറമെ യാത്രയ്ക്കിടയിലും ചടങ്ങിന് തൊട്ടുമുൻപും നിരന്തരമായി നടന്ന യോഗങ്ങളും ചർച്ചകളും അദ്ദേഹത്തിന് ആവശ്യത്തിന് വിശ്രമം നൽകിയിരുന്നില്ല.\n\nഈ വിവാദങ്ങളെ രാഷ്ട്രീയമായി നേരിടാൻ തന്നെയാണ് പ്രതിപക്ഷത്തിന്റെ തീരുമാനം. തമിഴ്‌നാട്ടിൽ ഡെങ്കിപ്പനിയും ഇലക്ട്രിസിറ്റി പ്രശ്നങ്ങളും വണ്ടലൂർ മൃഗശാലയിൽ നിന്ന് പുലി ചാടിയ സാഹചര്യവും നിലനിൽക്കുമ്പോൾ മുഖ്യമന്ത്രി വിദേശത്ത് സമാധാനത്തോടെ ഉറങ്ങുകയാണെന്ന് എഐഎഡിഎംകെ ജനറൽ സെക്രട്ടറി എടപ്പാടി പളനിസ്വാമി പരിഹസിച്ചു. എന്നാൽ ഇത്തരം ആരോഗ്യപ്രശ്നങ്ങൾ ആർക്കും വരാവുന്നതാണെന്നും ഇതിനെ രാഷ്ട്രീയമായി ഉപയോഗിക്കുന്നത് ശരിയല്ലെന്നും ടിവികെ അനുയായികൾ പറയുന്നു. പ്രധാനമന്ത്രി നരേന്ദ്ര മോദി ഉൾപ്പെടെയുള്ള മറ്റു പ്രമുഖ നേതാക്കൾ മുൻപ് പാർലമെന്റിലും മറ്റും ഉറങ്ങുന്ന ചിത്രങ്ങൾ പങ്കുവെച്ചാണ് അവർ ഇതിനെ പ്രതിരോധിക്കുന്നത്.\n\nനിങ്ങളുടെ അഭിപ്രായത്തിൽ, ഒരു പൊതുപ്രവർത്തകൻ കടുത്ത ആരോഗ്യപ്രശ്നങ്ങളും പനിയും അവഗണിച്ച് ഔദ്യോഗിക ചടങ്ങുകളിൽ പങ്കെടുക്കുമ്പോൾ ഉണ്ടാകുന്ന ഇത്തരം സ്വാഭാവികമായ മനുഷ്യസഹജമായ ക്ഷീണങ്ങളെ പ്രതിപക്ഷം ഇത്തരത്തിൽ രാഷ്ട്രീയമായി ഉപയോഗിക്കുന്നത് ശരിയാണോ?\n\n📲 ദിവസവും ഇതുപോലെ കൗതുകകരമായ വാർത്തകളുടെ കൃത്യമായ വിശകലനങ്ങൾ അറുപത് സെക്കൻഡിൽ അറിയാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ!\n\n#Vijay #TVK #NobelPrize #TamilNaduPolitics #VijayInOslo #Kuttettan #MalayalamNews #TrendingNews",
+ "cover": {
+  "tag": "ബ്രേക്കിംഗ്",
+  "top": "വിജയ് ഉറങ്ങിയോ?",
+  "big": "യഥാർത്ഥ",
+  "highlight": "കാരണം!",
+  "teaser": "നോബൽ വേദിയിലെ ആ വിവാദം...",
+  "art_prompt": "A beautiful cinematic abstract background with a warm golden glow on one side and a cold deep blue frost on the other side, representing high fever in a sub-zero climate, high contrast, clean vector style, textless."
+ }
 }
