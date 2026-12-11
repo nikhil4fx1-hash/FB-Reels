@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1796954270.1169057,
+ "status": "waiting_media",
+ "created": 1796954710.70944,
  "offset": 141182372,
  "topic": "വനിതാ സംവരണം: ഡിലിമിറ്റേഷൻ ബില്ലിന് 14 സംസ്ഥാനങ്ങളുടെ അംഗീകാരം",
  "suggested_at": 1796953824.3725476,
@@ -106,33 +106,155 @@
   141182369
  ],
  "hook": {
-  "type": "result",
-  "verbal": "സെപ്റ്റോയുടെയും ബിഗ്ബാസ്‌ക്കറ്റിന്റെയും ലൈസൻസ് മഹാരാഷ്ട്രയിൽ റദ്ദാക്കി.",
-  "text": "സെപ്റ്റോ, ബിഗ്ബാസ്‌ക്കറ്റ് ലൈസൻസ് റദ്ദാക്കി"
+  "type": "number",
+  "verbal": "പതിനാല് സംസ്ഥാനങ്ങൾ പാസാക്കിയ ബിൽ കേരളം മാത്രം തള്ളിയത് എന്തുകൊണ്ട്?",
+  "text": "കേരളം മാത്രം എതിർത്തു!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "വേഗത്തിൽ ഡെലിവറി നടത്തുന്ന ആപ്പുകളിൽ നിങ്ങൾ ഈ അബദ്ധം പറ്റുന്നുണ്ടോ?"
+   "text": "വനിതാ സംവരണ ബില്ലിൽ കേരളത്തിന് തെറ്റുപറ്റിയെന്ന് പറയുന്നവർ ഇത് കാണുക!"
   },
   {
    "type": "number",
-   "text": "പതിനെട്ട് ലൈസൻസുകൾ മഹാരാഷ്ട്രയിൽ ഒറ്റയടിക്ക് റദ്ദാക്കി!"
+   "text": "പതിനാല് സംസ്ഥാനങ്ങൾ പാസാക്കിയ ബിൽ കേരളം മാത്രം തള്ളിയത് എന്തുകൊണ്ട്?"
   },
   {
    "type": "result",
-   "text": "സെപ്റ്റോയുടെയും ബിഗ്ബാസ്‌ക്കറ്റിന്റെയും ലൈസൻസ് റദ്ദാക്കി"
+   "text": "ചരിത്രത്തിലാദ്യമായി ഒരു സംസ്ഥാനം വനിതാ സംവരണ ഭേദഗതി ബിൽ തള്ളിക്കളഞ്ഞു!"
   },
   {
    "type": "question",
-   "text": "നിങ്ങൾ ഓർഡർ ചെയ്യുന്ന ഓൺലൈൻ ഭക്ഷണം സുരക്ഷിതമാണോ?"
+   "text": "വനിതാ സംവരണ ബിൽ വരുമ്പോൾ കേരളത്തിന്റെ ലോക്സഭാ സ്വാധീനം ഇല്ലാതാകുമോ?"
   },
   {
    "type": "secret",
-   "text": "ഡെലിവറി വേഗതയ്ക്ക് പിന്നിൽ ഒളിഞ്ഞിരിക്കുന്ന ഞെട്ടിക്കുന്ന സത്യം"
+   "text": "വനിതാ സംവരണത്തിന്റെ മറവിൽ ഒളിച്ചിരിക്കുന്ന ഡിലിമിറ്റേഷൻ രഹസ്യം ഇതാണ്!"
   }
  ],
  "style": "slides",
  "cover_style_idx": 2,
- "image_mode": "scrape"
+ "scenes": [
+  {
+   "narration": "പതിനാല് സംസ്ഥാനങ്ങൾ പാസാക്കിയ ബിൽ കേരളം മാത്രം തള്ളിയത് എന്തുകൊണ്ട്? ഭരണഘടനയുടെ നൂറ്റിമുപ്പത്തിരണ്ടാം ഭേദഗതി ബില്ലിനെതിരെ വോട്ട് ചെയ്യുന്ന ആദ്യ സംസ്ഥാനമായി കേരളം മാറി.",
+   "keywords": "kerala assembly vote",
+   "image_prompt": "A modern Kerala Legislative Assembly chamber, beautifully lit, highlighting the wooden interior design.",
+   "wiki_title": "Kerala Legislative Assembly",
+   "search_queries": [
+    "Kerala Legislative Assembly chamber interior",
+    "Kerala Assembly building Trivandrum"
+   ],
+   "title": "ചരിത്രപരമായ തീരുമാനം",
+   "points": [
+    "കേരളം ബിൽ തള്ളി",
+    "ആദ്യത്തെ സംസ്ഥാനം",
+    "14 സംസ്ഥാനങ്ങൾ അനുമതി നൽകി"
+   ]
+  },
+  {
+   "narration": "മുപ്പത്തിമൂന്ന് ശതമാനം വനിതാ സംവരണം ഉറപ്പാക്കുന്ന ഈ ബിൽ ഡിസംബർ ഒന്നിന് ലോക്സഭയും മൂന്നിന് രാജ്യസഭയും വൻ ഭൂരിപക്ഷത്തോടെ പാസാക്കിയിരുന്നു.",
+   "keywords": "parliament of india",
+   "image_prompt": "The iconic circular Indian parliament house building lit up at night under a clear sky.",
+   "wiki_title": "Parliament of India",
+   "search_queries": [
+    "New Parliament building New Delhi India",
+    "Indian Parliament House night illumination"
+   ],
+   "title": "ബില്ലിന്റെ യാത്ര",
+   "points": [
+    "33% വനിതാ സംവരണം",
+    "ലോക്സഭ പാസാക്കി",
+    "രാജ്യസഭ പാസാക്കി"
+   ]
+  },
+  {
+   "narration": "എന്നാൽ ഈ വനിതാ സംവരണം നടപ്പിലാക്കാൻ രാജ്യത്തെ ലോക്സഭാ സീറ്റുകൾ എണ്ണൂറ്റമ്പത് വരെയായി ഉയർത്തുന്ന ഡിലിമിറ്റേഷൻ കൂടി നടത്തേണ്ടതുണ്ട്.",
+   "keywords": "lok sabha parliament",
+   "image_prompt": "Inside view of empty Lok Sabha hall in the new Parliament building with modern lighting.",
+   "wiki_title": "Lok Sabha",
+   "search_queries": [
+    "Lok Sabha hall interior New Parliament",
+    "Lok Sabha seats empty chambers New Delhi"
+   ],
+   "title": "സീറ്റുകൾ വർദ്ധിക്കും",
+   "points": [
+    "850 സീറ്റുകളിലേക്ക് ഉയരും",
+    "50 ശതമാനം സീറ്റ് വർദ്ധനവ്",
+    "ഡിലിമിറ്റേഷനുമായി ബന്ധിപ്പിച്ചു"
+   ]
+  },
+  {
+   "narration": "ജനസംഖ്യ അടിസ്ഥാനമാക്കിയുള്ള ഈ മണ്ഡല പുനർനിർണ്ണയം ജനസംഖ്യാ നിയന്ത്രണം വിജയകരമാക്കിയ കേരളം പോലുള്ള സംസ്ഥാനങ്ങളുടെ ലോക്സഭാ പ്രാതിനിധ്യം വലിയ തോതിൽ കുറയ്ക്കും.",
+   "keywords": "south india political",
+   "image_prompt": "An infographic map of India showing South Indian states highlighted in contrasting warm colors.",
+   "wiki_title": "Delimitation Commission of India",
+   "search_queries": [
+    "India political map highlighting Kerala",
+    "Uttar Pradesh and Kerala on India map"
+   ],
+   "title": "കേരളത്തിന്റെ ആശങ്ക",
+   "points": [
+    "കേരളത്തിന് പ്രാതിനിധ്യം കുറയും",
+    "ജനസംഖ്യാ നിയന്ത്രണത്തിന് തിരിച്ചടി",
+    "സീറ്റുകളുടെ അനുപാതം മാറും"
+   ]
+  },
+  {
+   "narration": "ഉത്തർപ്രദേശും കേരളവും തമ്മിലുള്ള ലോക്സഭാ സീറ്റ് വ്യത്യാസം അറുപതിൽ നിന്ന് തൊണ്ണൂറായി ഉയരുന്നത് വഴി ദക്ഷിണേന്ത്യൻ ശബ്ദം പാർലമെന്റിൽ ദുർബലമാകുമെന്ന് കേരളം മുന്നറിയിപ്പ് നൽകുന്നു.",
+   "keywords": "delhi parliamentary map",
+   "image_prompt": "Graphic representation of Indian states Uttar Pradesh and Kerala side-by-side with symbolic weighing scales.",
+   "wiki_title": "Delimitation Commission of India",
+   "search_queries": [
+    "Uttar Pradesh and Kerala on India map with boundary lines",
+    "Indian parliament seats illustration graphics"
+   ],
+   "title": "വലിയ അസമത്വം",
+   "points": [
+    "വ്യത്യാസം 90 സീറ്റുകളാകും",
+    "ദക്ഷിണേന്ത്യൻ ശബ്ദം കുറയും",
+    "ശക്തമായ രാഷ്ട്രീയ ആശങ്ക"
+   ]
+  },
+  {
+   "narration": "പതിനാല് സംസ്ഥാനങ്ങൾ അംഗീകരിച്ചതോടെ ബിൽ ഉടൻ രാഷ്ട്രപതിയുടെ ഒപ്പിലേക്ക് പോകും. രണ്ടായിരത്തി ഇരുപത്തിയൊൻപത് തിരഞ്ഞെടുപ്പോടെ ഈ മാറ്റങ്ങൾ വരും.",
+   "keywords": "president of india",
+   "image_prompt": "A side profile portrait of President Droupadi Murmu, sitting in an elegant office space.",
+   "wiki_title": "Droupadi Murmu",
+   "search_queries": [
+    "President Droupadi Murmu official portrait",
+    "Rashtrapati Bhavan New Delhi evening"
+   ],
+   "title": "ഇനി എന്ത്?",
+   "points": [
+    "രാഷ്ട്രപതിയുടെ അനുമതി ഉടൻ",
+    "2029 തിരഞ്ഞെടുപ്പിൽ മാറ്റം",
+    "ഡിലിമിറ്റേഷൻ തുടങ്ങും"
+   ]
+  },
+  {
+   "narration": "ദേശീയ തലത്തിലെ പ്രധാന വാർത്തകൾ ഇതുപോലെ വസ്തുതകൾ മാത്രം മുൻനിർത്തി ലളിതമായി മനസ്സിലാക്കാൻ കുട്ടേട്ടൻ പേജ് ഇപ്പോൾത്തന്നെ ഫോളോ ചെയ്യൂ.",
+   "keywords": "smartphone follow click",
+   "image_prompt": "A friendly illustration of a finger clicking the follow button on a Facebook page interface on a mobile phone screen.",
+   "wiki_title": "",
+   "search_queries": [
+    "smartphone screen friendly vector icon style",
+    "holding smartphone look with clean design background"
+   ],
+   "title": "ഫോളോ ചെയ്യൂ",
+   "points": [
+    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
+    "ലളിതമായ വിശദീകരണം ദിവസവും",
+    "കൃത്യമായ വാർത്താ വിശകലനം"
+   ]
+  }
+ ],
+ "caption": "🛑 പതിനാല് സംസ്ഥാനങ്ങൾ പാസാക്കിയ ബിൽ കേരളം മാത്രം തള്ളി!\n\nഭരണഘടനയുടെ നൂറ്റിമുപ്പത്തിരണ്ടാം ഭേദഗതി ബിൽ പതിനാല് സംസ്ഥാനങ്ങളുടെ അംഗീകാരം നേടി ചരിത്രപരമായ ലക്ഷ്യം മറികടന്നിരിക്കുകയാണ്. എന്നാൽ ഈ നിയമനിർമ്മാണത്തിന് അനുമതി നൽകാതെ ആദ്യമായി ഒരു സംസ്ഥാന നിയമസഭ ഇത് തള്ളിക്കളഞ്ഞു. അത് നമ്മുടെ കേരളമാണ്.\n\nമുപ്പത്തിമൂന്ന് ശതമാനം വനിതാ സംവരണം ഉറപ്പാക്കുന്ന ഈ ബിൽ ഡിസംബർ ഒന്നിന് ലോക്സഭയും മൂന്നിന് രാജ്യസഭയും പാസാക്കിയിരുന്നു. പാർലമെന്റ് പാസാക്കിയ ബിൽ സംസ്ഥാനങ്ങളുടെ അംഗീകാരത്തിനായി ഡിസംബർ നാലിനാണ് അയച്ചത്. ഡിസംബർ ആറ് മുതൽ ഒൻപത് വരെയുള്ള ദിവസങ്ങളിൽ ബിഹാർ, അസം, മധ്യപ്രദേശ് എന്നിവയടക്കം പത്ത് സംസ്ഥാനങ്ങൾ ഇതിന് അംഗീകാരം നൽകി. ഡിസംബർ പത്തിന് ഉത്തരാഖണ്ഡ്, ഗുജറാത്ത്, ഒഡീഷ, പശ്ചിമ ബംഗാൾ സംസ്ഥാനങ്ങൾ കൂടി ഒപ്പുവെച്ചതോടെ ഭൂരിപക്ഷം സംസ്ഥാനങ്ങളുടെ അനുമതിയായി. എന്നാൽ അതേ ദിവസം തന്നെ കേരള നിയമസഭ ബില്ലിനെതിരെ വോട്ട് ചെയ്തു.\n\nഈ ബില്ലിലൂടെ ലോക്സഭയിലെയും സംസ്ഥാന നിയമസഭകളിലെയും ആകെ സീറ്റുകളുടെ എണ്ണം അൻപത് ശതമാനം വർദ്ധിക്കും. ലോക്സഭാ സീറ്റുകൾ 543-ൽ നിന്ന് 850 ആയി ഉയരും. ഈ സീറ്റ് വർദ്ധനവ് വരുന്നത് ഡിലിമിറ്റേഷൻ അഥവാ മണ്ഡല പുനർനിർണ്ണയ പ്രക്രിയയിലൂടെയാണ്. ജനസംഖ്യ അടിസ്ഥാനമാക്കിയുള്ള ഈ മണ്ഡല പുനർനിർണ്ണയം കേരളം പോലുള്ള ദക്ഷിണേന്ത്യൻ സംസ്ഥാനങ്ങൾക്ക് വലിയ തിരിച്ചടിയാകുമെന്നാണ് ആക്ഷേപം.\n\nജനസംഖ്യ മികച്ച രീതിയിൽ നിയന്ത്രിച്ച കേരളത്തിന് പാർലമെന്റിലെ രാഷ്ട്രീയ പ്രാതിനിധ്യം വലിയ തോതിൽ നഷ്ടപ്പെടും. ഉദാഹരണത്തിന് ഉത്തർപ്രദേശും കേരളവും തമ്മിലുള്ള ലോക്സഭാ സീറ്റുകളുടെ വ്യത്യാസം 60-ൽ നിന്ന് 90 ആയി ഉയരും. ഇത് രാഷ്ട്രീയ അധികാരം കൂടുതൽ ജനസംഖ്യയുള്ള ഉത്തരേന്ത്യൻ സംസ്ഥാനങ്ങളിലേക്ക് കേന്ദ്രീകരിക്കാൻ കാരണമാകും. ഈ നീക്കത്തെയാണ് ഭരണ-പ്രതിപക്ഷ ഭേദമന്യേ കേരളം ഒറ്റക്കെട്ടായി നിയമസഭയിൽ എതിർത്തത്. എന്നാൽ വനിതാ സംവരണം 2029-ഓടെ നടപ്പിലാക്കാൻ ഡിലിമിറ്റേഷൻ അത്യാവശ്യമാണെന്നാണ് അനുകൂലിക്കുന്നവരുടെ വാദം.\n\nപകുതി സംസ്ഥാനങ്ങളുടെ അനുമതിയായതിനാൽ ഉടൻ തന്നെ ബിൽ രാഷ്ട്രപതി ദ്രൗപതി മുർമുവിന് അയക്കും. ഡിസംബർ പകുതിയോടെ അനുമതി കിട്ടിയാൽ മണ്ഡല പുനർനിർണ്ണയ പ്രക്രിയകൾ ആരംഭിക്കും.\n\nവനിതാ സംവരണത്തോടൊപ്പം ദക്ഷിണേന്ത്യൻ സംസ്ഥാനങ്ങളുടെ സീറ്റ് വിഹിതവും സംരക്ഷിക്കേണ്ടതുണ്ടോ? അതോ ജനസംഖ്യാ അടിസ്ഥാനത്തിൽ മാത്രമായിരിക്കണമോ മണ്ഡലങ്ങൾ തീരുമാനിക്കുന്നത്? നിങ്ങളുടെ അഭിപ്രായങ്ങൾ താഴെ പങ്കുവെക്കൂ!\n\n📲 ഇതുപോലെയുള്ള ദേശീയ വാർത്തകളുടെ യാഥാർത്ഥ്യങ്ങൾ ദിവസവും 60 സെക്കൻഡിൽ അറിയാൻ 'കുട്ടേട്ടൻ' ഇപ്പോൾത്തന്നെ ഫോളോ ചെയ്യൂ!\n\n#WomensReservationBill #DelimitationBill #KeralaAssembly #IndianPolitics #KeralaNews #DroupadiMurmu #Kuttettan",
+ "cover": {
+  "tag": "ബ്രേക്കിംഗ്",
+  "top": "ചരിത്രത്തിലാദ്യമായി!",
+  "big": "ബിൽ തള്ളി",
+  "highlight": "കേരളം മാത്രം!",
+  "teaser": "14 സംസ്ഥാനങ്ങൾ പാസാക്കിയ വനിതാ സംവരണ ബില",
+  "art_prompt": "A modern and sleek vector map of India with the state of Kerala glowing in a stark contrasting orange light, with a dark blue cyber-style background, clean composition, text-free."
+ }
 }
