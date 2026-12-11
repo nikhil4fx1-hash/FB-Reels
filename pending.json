@@ -106,7 +106,8 @@
   141182369,
   141182372,
   141182374,
-  141182376
+  141182376,
+  141182378
  ],
  "hook": {
   "type": "result",
@@ -237,5 +238,6 @@
   "highlight": "340 പേർക്ക് ജോലിയില്ല",
   "teaser": "10 നഗരങ്ങളിൽ നിന്ന് പിന്മാറുന്നു...",
   "art_prompt": "A dramatic, cinematic illustration of a delivery scooter parked alone under a single street lamp in a dark, empty city street, symbolizing withdrawal and silence, no text, no logos."
- }
+ },
+ "image_mode": "scrape"
 }
