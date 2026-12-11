@@ -105,7 +105,8 @@
   141182367,
   141182369,
   141182372,
-  141182374
+  141182374,
+  141182376
  ],
  "hook": {
   "type": "number",
@@ -264,5 +265,6 @@
   "highlight": "7.75% വരെ!",
   "teaser": "നിങ്ങളുടെ എഫ് ഡി ലാഭകരമാകുമോ?...",
   "art_prompt": "A dramatic 3D render of a golden Indian Rupee symbol rising on a staircase made of gold bars, dark blue professional background, cinematic lighting, high contrast, financial growth theme."
- }
+ },
+ "image_mode": "scrape"
 }
