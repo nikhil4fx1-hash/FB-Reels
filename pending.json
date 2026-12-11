@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1797003820.182716,
+ "status": "waiting_media",
+ "created": 1797004194.148615,
  "offset": 141182398,
  "topic": "ലോകത്തിന്റെ പ്രിയപ്പെട്ട കുഞ്ഞൻ കുരങ്ങ് 'പഞ്ച്' യാത്രയായി; വിങ്ങലോടെ സോഷ്യൽ മീഡിയ\n   ↳ അമ്മയുപേക്ഷിച്ചതിനെ തുടർന്ന് ടെഡി ബെയറിനെ അമ്മയായി കരുതി ലോകത്തിന്റെ മനംകവർന്ന ജപ്പാനിലെ പഞ്ച് മക്കാക്ക് ചത്തു.",
  "suggested_at": 1797003146.4113357,
@@ -116,33 +116,148 @@
   141182395
  ],
  "hook": {
-  "type": "number",
-  "verbal": "പമ്പാനദിയിൽ മാലിന്യമിട്ടാൽ അയ്യായിരം രൂപ വരെ തത്സമയ പിഴ ഈടാക്കുന്നുണ്ട്",
-  "text": "പമ്പ മലിനമാക്കിയാൽ 5000 രൂപ പിഴ!"
+  "type": "result",
+  "verbal": "ലോകത്തിന്റെ പ്രിയപ്പെട്ട കുഞ്ഞൻ കുരങ്ങ് പഞ്ച് യാത്രയായി. ജപ്പാനിലെ ഒരു മക്കാക്ക് ആയിരുന്നു പഞ്ച്.",
+  "text": "പഞ്ച് യാത്രയായി"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "പമ്പയിൽ പഴയ വസ്ത്രങ്ങൾ ഇട്ടാൽ കിട്ടും അയ്യായിരം രൂപ പിഴ"
+   "text": "പഞ്ച് വെറുമൊരു കുരങ്ങല്ലായിരുന്നു"
   },
   {
    "type": "number",
-   "text": "പമ്പ മലിനമാക്കിയാൽ അയ്യായിരം രൂപ വരെ തത്സമയ പിഴ"
+   "text": "ലക്ഷക്കണക്കിന് ആളുകൾ സ്നേഹിച്ച പഞ്ച് യാത്രയായി"
   },
   {
    "type": "result",
-   "text": "പമ്പാ നദിയിൽ മാലിന്യമിട്ടാൽ ബി എൻ എസ് എസ് പ്രകാരം പിഴ"
+   "text": "ലോകത്തിന്റെ പ്രിയപ്പെട്ട പഞ്ച് മരിച്ചു"
   },
   {
    "type": "question",
-   "text": "പമ്പയിൽ പ്ലാസ്റ്റിക് വലിച്ചെറിഞ്ഞാൽ എത്ര രൂപ പിഴ കിട്ടും?"
+   "text": "എന്തുകൊണ്ടാണ് പഞ്ച് ടെഡി ബെയറിനെ അമ്മയായി കരുതിയത്?"
   },
   {
    "type": "secret",
-   "text": "പമ്പാ മലിനീകരണം തടയാൻ കർശന നിയമവുമായി ജില്ലാ ഭരണകൂടം"
+   "text": "പഞ്ചിന്റെ ടെഡി ബെയറിന് പിന്നിലെ സങ്കടകരമായ സത്യം"
   }
  ],
  "style": "slides",
  "cover_style_idx": 2,
- "image_mode": "scrape"
+ "scenes": [
+  {
+   "narration": "ലോകത്തിന്റെ പ്രിയപ്പെട്ട കുഞ്ഞൻ കുരങ്ങ് പഞ്ച് യാത്രയായി. ജപ്പാനിലെ ഒരു മക്കാക്ക് ആയിരുന്നു പഞ്ച്.",
+   "keywords": "baby monkey Japan",
+   "image_prompt": "A cinematic, close-up shot of a cute Japanese Macaque monkey looking sadly into the camera, soft natural lighting, high detail, emotional atmosphere",
+   "wiki_title": "Japanese macaque",
+   "search_queries": [
+    "Japanese Macaque monkey",
+    "cute baby macaque Japan"
+   ],
+   "title": "യാത്രയായി പഞ്ച്",
+   "points": [
+    "ജപ്പാനിലെ മക്കാക്ക്",
+    "ലോകത്തിന്റെ പ്രിയപ്പെട്ടവൻ"
+   ]
+  },
+  {
+   "narration": "അമ്മയുടെ കൈവിട്ടുപോയ പഞ്ചിന് ആശ്വാസം നൽകിയത് ഒരു ചെറിയ ടെഡി ബെയറായിരുന്നു.",
+   "keywords": "abandoned monkey teddy bear",
+   "image_prompt": "A small, lonely monkey sitting in a sanctuary, hugging a worn-out teddy bear tightly, soft emotional lighting, cinematic photography",
+   "wiki_title": "",
+   "search_queries": [
+    "monkey hugging teddy bear",
+    "sad monkey in sanctuary"
+   ],
+   "title": "പശ്ചാത്തലം",
+   "points": [
+    "അമ്മയുടെ കൈവിട്ടുപോയി",
+    "ആശ്വാസം ടെഡി ബെയർ"
+   ]
+  },
+  {
+   "narration": "ആ ടെഡി ബെയറിനെ തന്റെ അമ്മയായി കരുതിയാണ് പഞ്ച് വളർന്നത്.",
+   "keywords": "monkey mother teddy bear",
+   "image_prompt": "A heartwarming scene of a small monkey sleeping peacefully while hugging a stuffed teddy bear, warm sunlight filtering through trees",
+   "wiki_title": "",
+   "search_queries": [
+    "monkey sleeping with teddy bear",
+    "monkey treating toy as mother"
+   ],
+   "title": "അമ്മയായി ടെഡി ബെയർ",
+   "points": [
+    "ടെഡി ബെയർ അമ്മയായി",
+    "സങ്കടകരമായ വളർച്ച"
+   ]
+  },
+  {
+   "narration": "ടിക് ടോക്കിലും ഇൻസ്റ്റാഗ്രാമിലും പഞ്ചിന്റെ വീഡിയോകൾ ദശലക്ഷക്കണക്കിന് ആളുകളിലേക്ക് എത്തി.",
+   "keywords": "social media viral monkey",
+   "image_prompt": "A smartphone screen showing a viral video of a cute monkey, glowing interface, social media likes and hearts floating around",
+   "wiki_title": "TikTok",
+   "search_queries": [
+    "viral monkey video social media",
+    "monkey trending on Instagram"
+   ],
+   "title": "സോഷ്യൽ മീഡിയ തരംഗം",
+   "points": [
+    "ദശലക്ഷക്കണക്കിന് ആരാധകർ",
+    "ടിക് ടോക്ക് തരംഗം"
+   ]
+  },
+  {
+   "narration": "ഇപ്പോൾ ആ കുഞ്ഞൻ കുരങ്ങ് നമ്മെ വിട്ടുപിരിഞ്ഞു. സോഷ്യൽ മീഡിയയിൽ വലിയ ദുഃഖമാണ് പഞ്ചിന്റെ മരണം ഉണ്ടാക്കിയത്.",
+   "keywords": "mourning social media",
+   "image_prompt": "A melancholic, artistic shot of a single teddy bear left alone on a wooden bench in a quiet Japanese park, autumn leaves falling, cinematic mood",
+   "wiki_title": "",
+   "search_queries": [
+    "sad teddy bear on bench",
+    "melancholic nature background"
+   ],
+   "title": "ആ വലിയ നഷ്ടം",
+   "points": [
+    "ലോകം കണ്ണീരിലാകുന്നു",
+    "പഞ്ച് വിടവാങ്ങി"
+   ]
+  },
+  {
+   "narration": "സ്നേഹത്തിന് രൂപം ഏതായാലും അത് എത്രത്തോളം വലുതാണെന്ന് പഞ്ച് നമുക്ക് കാണിച്ചുതന്നു.",
+   "keywords": "love and resilience",
+   "image_prompt": "A beautiful, bright sunrise over a Japanese forest, symbolizing hope and the lasting memory of a life, cinematic landscape",
+   "wiki_title": "",
+   "search_queries": [
+    "sunrise in Japanese forest",
+    "peaceful forest landscape"
+   ],
+   "title": "പഞ്ചിന്റെ പാഠം",
+   "points": [
+    "സ്നേഹം വലുതാണ്",
+    "മറക്കില്ല പഞ്ചിനെ"
+   ]
+  },
+  {
+   "narration": "ദിവസവും ഇതുപോലെ അറിവുകൾ ലഭിക്കാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.",
+   "keywords": "follow button animation",
+   "image_prompt": "A clean, minimal background with a friendly 'Follow' button animation, soft colors",
+   "wiki_title": "",
+   "search_queries": [
+    "follow button animation",
+    "minimalist background"
+   ],
+   "title": "ഫോളോ ചെയ്യൂ",
+   "points": [
+    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
+    "ദിവസവും 60 സെക്കൻഡ് അറിവ്"
+   ]
+  }
+ ],
+ "caption": "ലോകത്തിന്റെ പ്രിയപ്പെട്ട കുഞ്ഞൻ കുരങ്ങ് പഞ്ച് യാത്രയായി 💔\n\nജപ്പാനിലെ ഒരു മക്കാക്ക് കുരങ്ങായിരുന്ന പഞ്ച് സോഷ്യൽ മീഡിയയിലെ ഒരു വലിയ തരംഗമായിരുന്നു. പഞ്ചിനെ ലോകമെമ്പാടുമുള്ള ദശലക്ഷക്കണക്കിന് ആളുകൾ സ്നേഹിച്ചു.\n\nപഞ്ചിന്റെ ജീവിതം അത്ര എളുപ്പമായിരുന്നില്ല. വളരെ ചെറിയ പ്രായത്തിൽ തന്നെ പഞ്ചിനെ അമ്മ ഉപേക്ഷിച്ചു പോയി. ആ വലിയ ഏകാന്തതയിൽ പഞ്ചിന് ആശ്വാസം നൽകിയത് ഒരു ചെറിയ ടെഡി ബെയറായിരുന്നു. ആ ടെഡി ബെയറിനെ തന്റെ അമ്മയായി കരുതിയാണ് പഞ്ച് വളർന്നത്.\n\nമൃഗങ്ങളുടെ ലോകത്ത് ഇത്തരം സാഹചര്യങ്ങൾ വളരെ സങ്കടകരമാണ്. പഞ്ച് തന്റെ ടെഡി ബെയറിനെ കെട്ടിപ്പിടിച്ച് ഉറങ്ങുന്നതും അതിനോട് കാണിക്കുന്ന അടുപ്പവും കാണുന്നവർക്ക് വലിയൊരു വൈകാരിക ബന്ധം തോന്നിപ്പിച്ചു. ടിക് ടോക്കിലും ഇൻസ്റ്റാഗ്രാമിലും പഞ്ചിന്റെ വീഡിയോകൾ വൈറലായതും ഈ കാരണത്താലാണ്.\n\nപഞ്ചിന്റെ മരണം സോഷ്യൽ മീഡിയയിൽ വലിയൊരു വിയോഗമായി മാറി. ലോകമെമ്പാടുമുള്ള ആരാധകർ പഞ്ചിന് പ്രണാമം അർപ്പിക്കുകയാണ്.\n\nസ്നേഹത്തിന് രൂപം ഏതായാലും അത് എത്രത്തോളം വലുതാണെന്ന് പഞ്ച് നമുക്ക് കാണിച്ചുതന്നു. പഞ്ചിനെപ്പോലെ നമ്മൾ പ്രതീക്ഷിക്കാത്ത ഇടങ്ങളിൽ നിന്ന് സ്നേഹം ലഭിക്കുന്നത് എത്രത്തോളം അത്ഭുതകരമാണ് അല്ലേ?\n\n📲 ദിവസവും ഇതുപോലെ അറിവുകൾ ലഭിക്കാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.\n\n#Punch #JapaneseMacaque #JapanNews #SocialMediaStar #MonkeyLove #HeartbreakingNews #Kuttettan #MalayalamNews #TrendingNow\n\nഉറവിടം: Japanese News Outlets, Social Media Trending Reports",
+ "cover": {
+  "tag": "ബ്രേക്കിംഗ്",
+  "top": "ജപ്പാനിലെ പഞ്ച്",
+  "big": "യാത്രയായി",
+  "highlight": "ലോകം കരയുന്നു",
+  "teaser": "ടെഡി ബെയറിനെ അമ്മയാക്കിയ കുരങ്ങ്...",
+  "art_prompt": "A dramatic, cinematic, TEXT-FREE poster background illustration of a single, small teddy bear sitting alone on a forest floor under a single beam of light, melancholic atmosphere, high resolution"
+ }
 }
