@@ -113,7 +113,8 @@
   141182385,
   141182387,
   141182389,
-  141182395
+  141182395,
+  141182398
  ],
  "hook": {
   "type": "result",
@@ -259,5 +260,6 @@
   "highlight": "ലോകം കരയുന്നു",
   "teaser": "ടെഡി ബെയറിനെ അമ്മയാക്കിയ കുരങ്ങ്...",
   "art_prompt": "A dramatic, cinematic, TEXT-FREE poster background illustration of a single, small teddy bear sitting alone on a forest floor under a single beam of light, melancholic atmosphere, high resolution"
- }
+ },
+ "image_mode": "scrape"
 }
