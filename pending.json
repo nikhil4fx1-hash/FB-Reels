@@ -112,7 +112,8 @@
   141182383,
   141182385,
   141182387,
-  141182389
+  141182389,
+  141182395
  ],
  "hook": {
   "type": "number",
@@ -228,5 +229,6 @@
   "highlight": "തത്സമയ നടപടി",
   "teaser": "പമ്പാനദിയിൽ മാലിന്യമിട്ടാൽ വൻ തുക പിഴ...",
   "art_prompt": "A scenic view of a sacred river in Kerala with lush green hills and bathing ghats, cinematic and dramatic lighting, no people, no text"
- }
+ },
+ "image_mode": "scrape"
 }
