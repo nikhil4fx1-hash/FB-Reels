@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1797091715.8944552,
+ "status": "waiting_media",
+ "created": 1797091911.436642,
  "offset": 141182440,
  "topic": "മണ്ഡല പുനർനിർണ്ണയം നിയമമായി; ഭരണഘടനാ ഭേദഗതിക്ക് അംഗീകാരം!",
  "suggested_at": 1797085943.9630158,
@@ -120,34 +120,140 @@
   141182438
  ],
  "hook": {
-  "type": "result",
-  "verbal": "സിനിമയെയും ക്രിക്കറ്റിനെയും തോൽപ്പിച്ച് സ്വർണവിലയാണ് രണ്ടായിരത്തി ഇരുപത്തിയാറിൽ ഇന്ത്യക്കാർ ഗൂഗിളിൽ ഏറ്റവും കൂടുതൽ തിരഞ്ഞത്.",
-  "text": "സിനിമയെയല്ല, സ്വർണത്തെയാണ് തിരഞ്ഞത്!"
+  "type": "number",
+  "verbal": "എണ്ണൂറ്റി ഇരുപത്തിനാല് ലോക്സഭാ സീറ്റുകൾ! പുതിയ പാർലമെന്റ് നിയമത്തിന് രാഷ്ട്രപതിയുടെ അംഗീകാരം ലഭിച്ചു കഴിഞ്ഞു.",
+  "text": "824 ലോക്സഭാ സീറ്റുകൾ!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "ക്രിക്കറ്റും സിനിമയുമല്ല കഴിഞ്ഞവർഷം ഇന്ത്യക്കാർ ഗൂഗിളിൽ ഏറ്റവും കൂടുതൽ തിരഞ്ഞത്!"
+   "text": "മണ്ഡല പുനർനിർണ്ണയത്തിൽ കേരളത്തിന് സീറ്റുകൾ നഷ്ടപ്പെടുമെന്ന ഭയം വേണ്ട!"
   },
   {
    "type": "number",
-   "text": "രണ്ടായിരത്തി ഇരുപത്തിയാറിൽ ഇന്ത്യക്കാരുടെ ഒന്നാം നമ്പർ ഗൂഗിൾ സെർച്ച് ഇതായിരുന്നു!"
+   "text": "എണ്ണൂറ്റി ഇരുപത്തിനാല് ലോക്സഭാ സീറ്റുകൾ! പുതിയ പാർലമെന്റ് നിയമം റെഡി!"
   },
   {
    "type": "result",
-   "text": "സിനിമയെയും ക്രിക്കറ്റിനെയും തോൽപ്പിച്ച് സ്വർണം ഗൂഗിളിൽ ഒന്നാമതെത്തി!"
+   "text": "ലോക്സഭാ സീറ്റുകൾ പകുതിയോളം വർദ്ധിക്കും; രാഷ്ട്രപതി ചരിത്ര നിയമ ഒപ്പുവെച്ചു!"
   },
   {
    "type": "question",
-   "text": "കഴിഞ്ഞവർഷം ഇന്ത്യക്കാർ ഗൂഗിളിൽ ഏറ്റവും കൂടുതൽ തിരഞ്ഞത് എന്താണെന്നോ?"
+   "text": "കേരളം എതിർത്തിട്ടും മണ്ഡല പുനർനിർണ്ണയം എങ്ങനെ രാജ്യത്ത് നിയമമായി?"
   },
   {
    "type": "secret",
-   "text": "ആർക്കും അറിയാത്ത ആ വമ്പൻ ഗൂഗിൾ രഹസ്യം പുറത്തുവന്നു!"
+   "text": "പുതിയ സെൻസസ് ഇല്ലാതെ തന്നെ മണ്ഡല പുനർനിർണ്ണയം സാധ്യമാകുന്നതെങ്ങനെ?"
   }
  ],
  "style": "slides",
  "cover_style_idx": 4,
  "last_cover_layout": "classic_spotlight",
- "image_mode": "scrape"
+ "scenes": [
+  {
+   "narration": "എണ്ണൂറ്റി ഇരുപത്തിനാല് ലോക്സഭാ സീറ്റുകൾ! പുതിയ പാർലമെന്റ് നിയമത്തിന് രാഷ്ട്രപതി ദ്രൗപതി മുർമു അംഗീകാരം നൽകി കഴിഞ്ഞു.",
+   "keywords": "parliament president assent",
+   "image_prompt": "Cinematic photo of the Rashtrapati Bhavan in New Delhi under a dramatic sky, official look, architectural focus.",
+   "wiki_title": "Droupadi Murmu",
+   "search_queries": [
+    "Rashtrapati Bhavan New Delhi India",
+    "President Droupadi Murmu official event"
+   ],
+   "title": "ചരിത്ര നിമിഷം",
+   "points": [
+    "രാഷ്ട്രപതിയുടെ അനുമതി",
+    "824 ലോക്സഭാ സീറ്റുകൾ",
+    "ചരിത്രപരമായ മാറ്റം"
+   ]
+  },
+  {
+   "narration": "ഇതോടെ ലോക്സഭാ സീറ്റുകൾ അൻപത് ശതമാനം വർദ്ധിക്കും. മുപ്പത്തിമൂന്ന് ശതമാനം വനിതാ സംവരണം രണ്ടായിരത്തി ഇരുപത്തിയൊൻപത് മുതൽ പ്രാബല്യത്തിൽ വരും.",
+   "keywords": "parliament chamber voting",
+   "image_prompt": "Interior of the Lok Sabha hall with members of parliament seated, modern architecture, wide angle shot.",
+   "wiki_title": "Lok Sabha",
+   "search_queries": [
+    "New Lok Sabha chamber Parliament of India",
+    "Indian Parliament interior members seated"
+   ],
+   "title": "മാറ്റങ്ങൾ",
+   "points": [
+    "50 ശതമാനം സീറ്റ് വർദ്ധനവ്",
+    "33 ശതമാനം വനിതാ സംവരണം",
+    "2029 മുതൽ പ്രാബല്യത്തിൽ"
+   ]
+  },
+  {
+   "narration": "രണ്ടായിരത്തി പതിനൊന്നിലെ സെൻസസ് ഉപയോഗിക്കുന്നതിനാൽ അതിവേഗം ഇത് നടപ്പിലാക്കാം. സംസ്ഥാനങ്ങൾ തമ്മിലുള്ള സീറ്റ് അനുപാതം രണ്ടായിരത്തി അൻപത്തിയൊന്ന് വരെ മരവിപ്പിച്ചിട്ടുണ്ട്.",
+   "keywords": "census document map",
+   "image_prompt": "An abstract digital map of India highlighting federal states, neon blue and gold borders, clean vector design.",
+   "wiki_title": "Delimitation Commission of India",
+   "search_queries": [
+    "Map of India with state boundaries",
+    "India population and census documents"
+   ],
+   "title": "എന്തുകൊണ്ട് ഇപ്പോൾ?",
+   "points": [
+    "2011 സെൻസസ് അടിസ്ഥാനം",
+    "അനുപാതം 2051 വരെ മരവിപ്പിച്ചു",
+    "കേരളത്തിന് സീറ്റ് നഷ്ടപ്പെടില്ല"
+   ]
+  },
+  {
+   "narration": "പതിനെട്ട് സംസ്ഥാനങ്ങൾ ഇത് അംഗീകരിച്ചപ്പോൾ നിയമസഭയിൽ പ്രമേയം പാസാക്കി ആദ്യമായി എതിർത്തത് കേരളമാണ്.",
+   "keywords": "kerala assembly building",
+   "image_prompt": "Exterior shot of the Kerala Legislative Assembly building in Thiruvananthapuram, daytime.",
+   "wiki_title": "Kerala Legislative Assembly",
+   "search_queries": [
+    "Kerala Legislative Assembly building Thiruvananthapuram",
+    "Kerala Niyamasabha exterior"
+   ],
+   "title": "കേരളത്തിന്റെ നിലപാട്",
+   "points": [
+    "18 സംസ്ഥാനങ്ങൾ അംഗീകരിച്ചു",
+    "കേരളം പ്രമേയം പാസാക്കി എതിർത്തു",
+    "ആദ്യമായി എതിർത്ത സംസ്ഥാനം"
+   ]
+  },
+  {
+   "narration": "ഇനി സുപ്രീം കോടതി ജഡ്ജിയുടെ അധ്യക്ഷതയിലുള്ള കമ്മീഷനാണ് മണ്ഡലങ്ങൾ നിർണ്ണയിക്കുക. പൊതുജനങ്ങൾക്ക് ഇതിൽ പരാതി അറിയിക്കാൻ അവസരമുണ്ടാകും.",
+   "keywords": "supreme court judge",
+   "image_prompt": "A wooden gavel and sounding block on a leather-bound law book in a law library, soft warm lighting.",
+   "wiki_title": "Supreme Court of India",
+   "search_queries": [
+    "Gavel on law books in court",
+    "Supreme Court of India courtroom official"
+   ],
+   "title": "ഇനി എന്ത്?",
+   "points": [
+    "പുനർനിർണ്ണയ കമ്മീഷൻ വരുന്നു",
+    "സുപ്രീം കോടതി ജഡ്ജി നയിക്കും",
+    "പൊതുജനങ്ങൾക്ക് പരാതി നൽകാം"
+   ]
+  },
+  {
+   "narration": "സങ്കീർണ്ണമായ ഇത്തരം പ്രധാന വാർത്തകൾ വളരെ ലളിതമായി ദിവസവും അറുപത് സെക്കൻഡിൽ മനസ്സിലാക്കാൻ കുട്ടേട്ടൻ ഫേസ്ബുക്ക് പേജ് ഇപ്പോൾ തന്നെ ഫോളോ ചെയ്യൂ.",
+   "keywords": "mobile screen news",
+   "image_prompt": "A modern smartphone showing a clean news application with a notifications icon lit up, held by a person.",
+   "wiki_title": "Social media",
+   "search_queries": [
+    "Person holding smartphone news application",
+    "Mobile screen with notification icon"
+   ],
+   "title": "ഫോളോ ചെയ്യൂ",
+   "points": [
+    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
+    "ദിവസവും 60 സെക്കൻഡ് വിശദീകരണം",
+    "ലളിതമായ വാർത്തകൾ അറിയാം"
+   ]
+  }
+ ],
+ "caption": "ലോക്സഭാ സീറ്റുകൾ പകുതിയോളം വർദ്ധിക്കും; ചരിത്ര നിയമത്തിന് രാഷ്ട്രപതിയുടെ അംഗീകാരം! 🗳️\n\nഇന്ത്യൻ രാഷ്ട്രീയ ചരിത്രത്തിലെ തന്നെ ഏറ്റവും വലിയ മാറ്റങ്ങളിലൊന്നിനാണ് കഴിഞ്ഞ ദിവസം വഴിതെളിഞ്ഞത്. മണ്ഡല പുനർനിർണ്ണയത്തിനായുള്ള ഭരണഘടനാ ഭേദഗതി ബില്ലിന് രാഷ്ട്രപതി ദ്രൗപതി മുർമു ഔദ്യോഗികമായി അംഗീകാരം നൽകി. ഇതോടെ മണ്ഡല പുനർനിർണ്ണയ നിയമം 2026, ഭരണഘടനയുടെ നൂറ്റി ഏഴാം ഭേദഗതി നിയമം 2026 എന്നിവ ഔദ്യോഗികമായി പ്രാബല്യത്തിൽ വരികയാണ്.\n\nഎന്താണ് ഈ മാറ്റങ്ങൾ? പ്രധാനമായും രണ്ട് കാര്യങ്ങളാണ് ഇതിലുള്ളത്. ഒന്ന്, നിലവിലെ ലോക്സഭാ സീറ്റുകളുടെ എണ്ണം 50 ശതമാനം വർദ്ധിച്ച് 543-ൽ നിന്നും ഏകദേശം 824 ആയി ഉയരും. രണ്ട്, ഇതിലൂടെ 33 ശതമാനം വനിതാ സംവരണം ഉടനടി നടപ്പിലാക്കാൻ സാധിക്കും. വരുന്ന 2029-ലെ പൊതുതിരഞ്ഞെടുപ്പ് മുതൽ ലോക്സഭയിലും നിയമസഭകളിലും ഈ സംവരണം പ്രാബല്യത്തിൽ വരും. മുൻപ് കൊണ്ടുവന്ന നാരീശക്തി വന്ദൻ അധിനിയമം നടപ്പാക്കാൻ പുതിയ സെൻസസിനായി കാത്തിരിക്കേണ്ടിയിരുന്നു എങ്കിൽ, പുതിയ നിയമപ്രകാരം 2011-ലെ സെൻസസ് അടിസ്ഥാനമാക്കി ഉടൻ തന്നെ അതിർത്തി പുനർനിർണ്ണയം ആരംഭിക്കാൻ സാധിക്കും.\n\nകേരളത്തെ ഇത് എങ്ങനെ ബാധിക്കും? ദക്ഷിണേന്ത്യൻ സംസ്ഥാനങ്ങൾ ജനസംഖ്യ വിജയകരമായി നിയന്ത്രിച്ചതിനാൽ പുതിയ മണ്ഡല നിർണ്ണയത്തിൽ സീറ്റുകൾ നഷ്ടപ്പെടുമെന്ന ആശങ്കയുണ്ടായിരുന്നു. എന്നാൽ ഇത് പരിഹരിക്കാൻ ഓരോ സംസ്ഥാനത്തിനുമുള്ള സീറ്റ് അനുപാതം 2051 വരെ മരവിപ്പിച്ചിരിക്കുകയാണ്. സംസ്ഥാനങ്ങൾക്കുള്ളിൽ മാത്രമേ അതിർത്തി പുനർനിർണ്ണയം നടക്കൂ. എങ്കിലും കേന്ദ്ര സർക്കാർ നടപടിക്കെതിരെ കേരള നിയമസഭ പ്രമേയം പാസാക്കി എതിർത്തിരുന്നു. ഇത്തരം നിർണ്ണായക മാറ്റങ്ങൾ ഫെഡറൽ വ്യവസ്ഥയെ ദോഷകരമായി ബാധിക്കുമെന്നാണ് പ്രതിപക്ഷവും ഇടതുപക്ഷവും ആരോപിക്കുന്നത്.\n\nസുപ്രീം കോടതിയിലെ വിരമിച്ചതോ നിലവിലുള്ളതോ ആയ ജഡ്ജിയുടെ നേതൃത്വത്തിലുള്ള കമ്മീഷനാകും ഇനി അതിർത്തി നിർണ്ണയം നടത്തുക. നിയമം യാഥാർത്ഥ്യമായതോടെ വരും വർഷങ്ങളിൽ കൂടുതൽ ജനപ്രതിനിധികളും ചെറിയ മണ്ഡലങ്ങളും നമുക്ക് ചുറ്റുമുണ്ടാകും.\n\n📲 ഇതുപോലുള്ള രാഷ്ട്രീയവും ഭരണഘടനാപരവുമായ നിർണ്ണായക വിവരങ്ങൾ ദിവസവും വളരെ എളുപ്പത്തിൽ 60 സെക്കൻഡിൽ അറിയാൻ 'കുട്ടേട്ടൻ' ഫേസ്ബുക്ക് പേജ് ഇപ്പോൾ തന്നെ ഫോളോ ചെയ്യൂ!\n\n#Delimitation2026 #LokSabhaExpansion #PresidentialAssent #WomenReservation #KeralaPolitics #Kuttettan #IndianParliament #MalayalamNews\n\nഉറവിടം: thehindu.com, onmanorama.com, mathrubhumi.com, prsindia.org",
+ "cover": {
+  "tag": "ബ്രേക്കിംഗ്",
+  "top": "ലോക്സഭാ സീറ്റുകളിൽ",
+  "big": "വൻ വർദ്ധനവ്!",
+  "highlight": "824 സീറ്റുകൾ!",
+  "teaser": "ഭരണഘടനാ ഭേദഗതിക്ക് രാഷ്ട്രപതിയുടെ അംഗീകാ",
+  "art_prompt": "A modern, dramatic digital illustration of the Indian Parliament building lit up under a starry sky, with an artistic overlay of a legal gavel and constitution scroll, very clean and symbolic, no text."
+ }
 }
