@@ -2,10 +2,8 @@ name: Reels Telegram Bot
 
 on:
   schedule:
-    # Safety net every 3 hours. With the Cloudflare Worker the bot reacts instantly.
-    # Without the Worker, change to '*/10 * * * *' to poll Telegram every 10 minutes.
     - cron: '0 */3 * * *'
-  workflow_dispatch:   # press "Run workflow" to react to your Telegram message immediately
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -61,37 +59,40 @@ jobs:
           sudo -E apt-get update
           sudo -E apt-get install -y --no-install-recommends -o Dpkg::Options::="--force-confdef" -o Dpkg::Options::="--force-confold" ffmpeg fonts-noto-core fonts-smc libfribidi0
 
-      - name: Install Python libraries
+      - name: Install Python libraries & Playwright
         if: steps.check.outputs.action == 'plan' || steps.check.outputs.action == 'publish' || steps.check.outputs.action == 'preview' || steps.check.outputs.action == 'factsuggest'
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
+          pip install playwright
+          playwright install chromium --with-deps
 
       - name: Run action (plan or publish)
         if: steps.check.outputs.action == 'plan' || steps.check.outputs.action == 'publish' || steps.check.outputs.action == 'preview' || steps.check.outputs.action == 'factsuggest'
         env:
           PYTHONUNBUFFERED: '1'
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_API_KEY_4U: ${{ secrets.GEMINI_API_KEY_4U }}
           GEMINI_API_KEY_TG: ${{ secrets.GEMINI_API_KEY_TG }}
           GEMINI_API_KEY_FX: ${{ secrets.GEMINI_API_KEY_FX }}
           GEMINI_API_KEY_FX1: ${{ secrets.GEMINI_API_KEY_FX1 }}
           GEMINI_API_KEY_FX2: ${{ secrets.GEMINI_API_KEY_FX2 }}
-          GEMINI_TTS_API_KEY: ${{ secrets.GEMINI_TTS_API_KEY }}   # optional legacy 2nd Google AI Studio key for the narrator
+          GEMINI_TTS_API_KEY: ${{ secrets.GEMINI_TTS_API_KEY }}
           HF_API_KEY: ${{ secrets.HF_API_KEY }}
           POLLINATIONS_API_KEY: ${{ secrets.POLLINATIONS_API_KEY }}
           FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
-          # Reel strategy (GitHub: Settings > Secrets and variables > Actions > Variables). All optional.
           REEL_GOAL: ${{ vars.REEL_GOAL }}
-          REEL_STYLE: ${{ vars.REEL_STYLE }}            # slides (default) | photos
-          VOICE_PROVIDER: ${{ vars.VOICE_PROVIDER }}    # edge (default) | sarvam | gemini | elevenlabs
+          REEL_STYLE: ${{ vars.REEL_STYLE }}
+          VOICE_PROVIDER: ${{ vars.VOICE_PROVIDER }}
           SARVAM_API_KEY: ${{ secrets.SARVAM_API_KEY }}
           SARVAM_SPEAKER: ${{ vars.SARVAM_SPEAKER }}
           SARVAM_MODEL: ${{ vars.SARVAM_MODEL }}
           GEMINI_TTS_MODEL: ${{ vars.GEMINI_TTS_MODEL }}
           GEMINI_TTS_VOICE: ${{ vars.GEMINI_TTS_VOICE }}
-          GEMINI_TTS_STYLE: ${{ vars.GEMINI_TTS_STYLE }}   # promote (default) | friendly
+          GEMINI_TTS_STYLE: ${{ vars.GEMINI_TTS_STYLE }}
           GEMINI_IMAGE_MODEL: ${{ vars.GEMINI_IMAGE_MODEL }}
           USE_GEMINI_IMAGE: ${{ vars.USE_GEMINI_IMAGE }}
           AI_POSTER: ${{ vars.AI_POSTER }}
@@ -99,7 +100,6 @@ jobs:
           PAGE_AUDIENCE: ${{ vars.PAGE_AUDIENCE }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
-          # Cloned voice: add secrets USE_ELEVENLABS = 1 and ELEVENLABS_VOICE_ID = <your cloned voice id>
           USE_ELEVENLABS: ${{ secrets.USE_ELEVENLABS }}
           ELEVENLABS_VOICE_ID: ${{ secrets.ELEVENLABS_VOICE_ID }}
           ELEVENLABS_MODEL: ${{ secrets.ELEVENLABS_MODEL }}
@@ -107,7 +107,6 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           WORKER_URL: ${{ secrets.WORKER_URL }}
           WORKER_API_KEY: ${{ secrets.WORKER_API_KEY }}
-          # EDGE_VOICE: ml-IN-SobhanaNeural
         run: python main.py ${{ steps.check.outputs.action }}
 
       - name: Save state
