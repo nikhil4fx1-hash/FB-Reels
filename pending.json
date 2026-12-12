@@ -1,7 +1,7 @@
 {
- "status": "waiting_media",
+ "status": "cancelled",
  "created": 1797044327.70725,
- "offset": 141182408,
+ "offset": 141182410,
  "topic": "Suggestion",
  "suggested_at": 1797010332.9307344,
  "seen_topics": [
