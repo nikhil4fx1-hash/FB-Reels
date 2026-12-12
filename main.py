@@ -1171,10 +1171,13 @@ def download_bgm(filename="bgm.mp3"):
 # ======================================================================
 # Poster-style cover (shown as the first frames of the reel)
 # ======================================================================
-COVER_FONTS_MAL = ["/usr/share/fonts/truetype/noto/NotoSansMalayalam-Bold.ttf",
+COVER_FONTS_MAL = ["/usr/local/share/fonts/NotoSansMalayalam-Bold.ttf",
+                   "/usr/share/fonts/truetype/noto/NotoSansMalayalam-Bold.ttf",
+                   "/usr/share/fonts/Manjari-Bold.otf",
                    "/usr/share/fonts/opentype/malayalam/Manjari-Bold.otf",
                    "/usr/share/fonts/truetype/malayalam/Manjari-Bold.ttf"]
-COVER_FONTS_LATIN = ["/usr/share/fonts/opentype/malayalam/Manjari-Bold.otf",
+COVER_FONTS_LATIN = ["/usr/local/share/fonts/Manjari-Bold.otf",
+                     "/usr/share/fonts/opentype/malayalam/Manjari-Bold.otf",
                      "/usr/share/fonts/truetype/malayalam/Manjari-Bold.ttf",
                      "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"]
 LAST_COVER = {"path": None}
@@ -1539,54 +1542,58 @@ def build_slide_clip(scene, idx, duration, t_start, total_dur, lead=0.0, bg_path
 
 
 # ======================================================================
-# Multi-theme stylish cover poster (brush strokes, rounded cards, photo inset)
+# 6 Distinct ChatGPT-Style Paint-Brush Cover Poster Templates (Randomized)
 # ======================================================================
+COVER_LAYOUTS = [
+    "classic_spotlight",      # 0: Full-bleed top/bottom visuals + Red/Yellow brush + Hero + White torn-paper brush + Curved arrow
+    "parchment_split",        # 1: Left photo + Right aged parchment scroll + Crimson hero brush + Staggered yellow brush + 3D '?'
+    "sunburst_stamp",         # 2: Radial sunburst rays + Giant 3D top headline + Yellow brush + Red ink rubber stamp + Hanging plaque
+    "editorial_staggered",    # 3: Tilted doc card w/ stamp + Upper yellow brush block + Right tilted red brush + Bottom navy brush
+    "diagonal_triple_brush",  # 4: Split dual top photos w/ center 3D '?' + 3 angled diagonal brushes (Red/Yellow/Black) + Bottom '?'
+    "royal_framed_hero",      # 5: Top pill badge + Framed hero photo card + Gold brush + Giant outlined text + Crimson brush
+]
+
 COVER_THEMES = [
-    # 0: Royal Navy & Gold Paint Brush + Top-Right Photo Card
-    {"name": "royal_brush", "bg1": (12, 22, 58), "bg2": (6, 10, 28), "style": "brush", "photo_layout": "inset",
-     "tag_bg": (218, 32, 48), "tag_fg": (255, 255, 255),
-     "top_bg": (255, 208, 0), "top_fg": (25, 12, 12),
-     "big_fg": (255, 255, 255), "big_stroke": (10, 15, 40),
-     "hi_bg": (214, 24, 42), "hi_fg": (255, 244, 120),
-     "sub_bg": (245, 248, 255), "sub_fg": (18, 28, 70)},
-    # 1: Editorial Top Photo Card + Frosted Glass
-    {"name": "editorial_glass", "bg1": (28, 16, 44), "bg2": (12, 12, 20), "style": "glass", "photo_layout": "top_hero",
-     "tag_bg": (255, 110, 40), "tag_fg": (255, 255, 255),
-     "top_bg": (255, 224, 102), "top_fg": (30, 15, 5),
-     "big_fg": (255, 255, 255), "big_stroke": (0, 0, 0),
-     "hi_bg": (190, 24, 93), "hi_fg": (255, 255, 255),
-     "sub_bg": (24, 30, 52), "sub_fg": (125, 249, 255)},
-    # 2: Deep Emerald & Amber Paint Brush
-    {"name": "emerald_brush", "bg1": (6, 56, 48), "bg2": (8, 22, 24), "style": "brush", "photo_layout": "none",
-     "tag_bg": (245, 158, 11), "tag_fg": (15, 15, 15),
-     "top_bg": (254, 240, 138), "top_fg": (10, 46, 36),
-     "big_fg": (255, 255, 255), "big_stroke": (4, 32, 26),
-     "hi_bg": (220, 38, 38), "hi_fg": (255, 255, 255),
-     "sub_bg": (15, 42, 46), "sub_fg": (110, 231, 183)},
-    # 3: Crimson Breaking Spotlight + Top-Right Photo Card
-    {"name": "crimson_spotlight", "bg1": (68, 10, 22), "bg2": (16, 12, 22), "style": "glass", "photo_layout": "inset",
+    {"name": "chatgpt_classic", "bg1": (10, 14, 26), "bg2": (18, 28, 52), "glow": (255, 190, 0),
+     "tag_bg": (220, 20, 35), "tag_fg": (255, 255, 255),
+     "top_bg": (222, 18, 32), "top_fg": (255, 255, 255),
+     "big_fg": (255, 232, 0), "big_stroke": (8, 8, 12),
+     "hi_bg": (248, 249, 252), "hi_fg": (15, 18, 28), "hi_accent": (218, 16, 32),
+     "badge_bg": (255, 222, 0), "badge_fg": (12, 32, 95)},
+    {"name": "royal_gold_brush", "bg1": (10, 20, 54), "bg2": (6, 10, 26), "glow": (255, 214, 0),
+     "tag_bg": (255, 102, 0), "tag_fg": (255, 255, 255),
+     "top_bg": (255, 212, 0), "top_fg": (20, 12, 12),
+     "big_fg": (255, 255, 255), "big_stroke": (10, 14, 36),
+     "hi_bg": (214, 20, 44), "hi_fg": (255, 255, 255), "hi_accent": (255, 240, 90),
+     "badge_bg": (255, 255, 255), "badge_fg": (180, 15, 30)},
+    {"name": "emerald_brush", "bg1": (6, 46, 40), "bg2": (8, 20, 22), "glow": (16, 185, 129),
+     "tag_bg": (234, 88, 12), "tag_fg": (255, 255, 255),
+     "top_bg": (250, 204, 21), "top_fg": (12, 38, 30),
+     "big_fg": (255, 255, 255), "big_stroke": (4, 26, 20),
+     "hi_bg": (248, 250, 252), "hi_fg": (12, 36, 32), "hi_accent": (215, 24, 42),
+     "badge_bg": (250, 204, 21), "badge_fg": (10, 44, 34)},
+    {"name": "crimson_spotlight", "bg1": (58, 8, 20), "bg2": (14, 10, 20), "glow": (244, 63, 94),
      "tag_bg": (250, 204, 21), "tag_fg": (20, 10, 10),
-     "top_bg": (255, 255, 255), "top_fg": (165, 15, 25),
-     "big_fg": (255, 238, 88), "big_stroke": (20, 5, 10),
-     "hi_bg": (225, 29, 72), "hi_fg": (255, 255, 255),
-     "sub_bg": (30, 24, 38), "sub_fg": (253, 224, 71)},
-    # 4: Indigo & Cyan Brush Magazine
-    {"name": "indigo_cyan", "bg1": (36, 20, 88), "bg2": (14, 14, 36), "style": "brush", "photo_layout": "top_hero",
-     "tag_bg": (6, 182, 212), "tag_fg": (10, 15, 30),
-     "top_bg": (253, 224, 71), "top_fg": (24, 16, 64),
-     "big_fg": (255, 255, 255), "big_stroke": (18, 10, 52),
-     "hi_bg": (234, 88, 12), "hi_fg": (255, 255, 255),
-     "sub_bg": (248, 250, 252), "sub_fg": (30, 27, 75)},
+     "top_bg": (255, 255, 255), "top_fg": (175, 12, 24),
+     "big_fg": (255, 236, 64), "big_stroke": (18, 4, 10),
+     "hi_bg": (220, 24, 54), "hi_fg": (255, 255, 255), "hi_accent": (255, 242, 110),
+     "badge_bg": (255, 224, 0), "badge_fg": (140, 10, 18)},
+    {"name": "indigo_cyan_brush", "bg1": (26, 16, 72), "bg2": (10, 12, 30), "glow": (6, 182, 212),
+     "tag_bg": (225, 29, 72), "tag_fg": (255, 255, 255),
+     "top_bg": (34, 211, 238), "top_fg": (12, 16, 42),
+     "big_fg": (255, 234, 0), "big_stroke": (14, 10, 42),
+     "hi_bg": (248, 250, 252), "hi_fg": (18, 20, 48), "hi_accent": (218, 20, 44),
+     "badge_bg": (253, 224, 71), "badge_fg": (24, 16, 68)},
 ]
 
 
-def _fit_box_text(draw, text, max_w, max_h, start_size, min_size=24, max_lines=2):
-    """Shrinks and wraps Malayalam text into 1-2 lines so it NEVER overflows its box."""
+def _fit_box_text(draw, text, max_w, max_h, start_size, min_size=24, max_lines=3):
+    """Shrinks and wraps Malayalam text into 1-3 balanced lines so it NEVER overflows its brush banner."""
     text = (text or "").strip()
     words = text.split()
     for size in range(start_size, min_size - 1, -2):
         f = _cover_font(text, size)
-        line_h = int(size * 1.32)
+        line_h = int(size * 1.30)
         if draw.textlength(text, font=f) <= max_w and line_h <= max_h:
             return f, [text], line_h
         if max_lines >= 2 and len(words) >= 2 and line_h * 2 <= max_h:
@@ -1598,90 +1605,247 @@ def _fit_box_text(draw, text, max_w, max_h, start_size, min_size=24, max_lines=2
                     best = (w_max, [l1, l2])
             if best:
                 return f, best[1], line_h
+        if max_lines >= 3 and len(words) >= 3 and line_h * 3 <= max_h:
+            best = None
+            for i in range(1, len(words) - 1):
+                for j in range(i + 1, len(words)):
+                    l1 = " ".join(words[:i])
+                    l2 = " ".join(words[i:j])
+                    l3 = " ".join(words[j:])
+                    w_max = max(draw.textlength(l1, font=f), draw.textlength(l2, font=f), draw.textlength(l3, font=f))
+                    if w_max <= max_w and (best is None or w_max < best[0]):
+                        best = (w_max, [l1, l2, l3])
+            if best:
+                return f, best[1], line_h
     f = _cover_font(text, min_size)
-    return f, [text], int(min_size * 1.32)
+    return f, [text], int(min_size * 1.30)
 
 
-def _rounded_card(canvas, cx, y_top, text, bg_color, fg_color, max_w=840, max_h=150,
-                  start_size=74, min_size=24, angle=0, radius=32, border_alpha=95, stroke=0):
-    """Draws a rounded box with soft drop shadow, glossy border, and guaranteed-fit text."""
+def _paint_brush_banner(canvas, cx, y_top, text, bg_color, fg_color, accent_color=None,
+                        max_w=960, max_h=340, start_size=84, min_size=26, angle=-1.8,
+                        stroke=0, max_lines=3, min_width=0, speed_underline=False):
+    """Draws an authentic rough bristle / torn-edge paint-brush banner centered at cx."""
     probe = ImageDraw.Draw(Image.new("RGBA", (10, 10)))
-    pad_x, pad_y = 44, 22
-    f, lines, line_h = _fit_box_text(probe, text, max_w - pad_x * 2, max_h - pad_y * 2, start_size, min_size)
+    pad_x, pad_y = 68, 28
+    f, lines, line_h = _fit_box_text(probe, text, max_w - pad_x * 2, max_h - pad_y * 2,
+                                     start_size, min_size, max_lines=max_lines)
     tw = max(probe.textlength(ln, font=f) for ln in lines)
-    bw = int(min(max_w, tw + pad_x * 2))
+    bw = int(min(max_w, max(min_width, tw + pad_x * 2)))
     bh = int(line_h * len(lines) + pad_y * 2)
 
-    pad = 50
-    layer = Image.new("RGBA", (bw + pad * 2, bh + pad * 2), (0, 0, 0, 0))
-    sh = Image.new("RGBA", layer.size, (0, 0, 0, 0))
-    ImageDraw.Draw(sh).rounded_rectangle([pad, pad + 10, pad + bw, pad + bh + 10], radius, fill=(0, 0, 0, 165))
-    sh = sh.filter(ImageFilter.GaussianBlur(14))
-    layer = Image.alpha_composite(layer, sh)
-
-    d = ImageDraw.Draw(layer)
-    fill_rgba = bg_color + (242,) if len(bg_color) == 3 else bg_color
-    d.rounded_rectangle([pad, pad, pad + bw, pad + bh], radius, fill=fill_rgba,
-                        outline=(255, 255, 255, border_alpha), width=3)
-    for k, ln in enumerate(lines):
-        lw = d.textlength(ln, font=f)
-        bb = f.getbbox(ln)
-        ty = pad + pad_y + k * line_h + (line_h - (bb[3] - bb[1])) / 2 - bb[1]
-        d.text((pad + (bw - lw) / 2, ty), ln, font=f, fill=fg_color,
-               stroke_width=stroke, stroke_fill=(0, 0, 0))
-    if angle:
-        layer = layer.rotate(angle, expand=True, resample=Image.Resampling.BICUBIC)
-    canvas.alpha_composite(layer, (int(cx - layer.width / 2), int(y_top - pad)))
-    return bh
-
-
-def _brush_banner(canvas, cx, y_top, text, bg_color, fg_color, max_w=850, max_h=160,
-                  start_size=76, min_size=24, angle=-1.5, stroke=0):
-    """Draws an organic paint-brush stroke banner with tapered bristle ends and drop shadow."""
-    probe = ImageDraw.Draw(Image.new("RGBA", (10, 10)))
-    pad_x, pad_y = 58, 24
-    f, lines, line_h = _fit_box_text(probe, text, max_w - pad_x * 2, max_h - pad_y * 2, start_size, min_size)
-    tw = max(probe.textlength(ln, font=f) for ln in lines)
-    bw = int(min(max_w, tw + pad_x * 2))
-    bh = int(line_h * len(lines) + pad_y * 2)
-
-    pad = 55
-    mask = Image.new("L", (bw + pad * 2, bh + pad * 2), 0)
+    pad = 70
+    mw, mh = bw + pad * 2, bh + pad * 2
+    mask = Image.new("L", (mw, mh), 0)
     md = ImageDraw.Draw(mask)
-    md.rounded_rectangle([pad + 18, pad + 6, pad + bw - 18, pad + bh - 6], 24, fill=248)
-    rng = random.Random(len(text) * 31 + bw)
-    strips = 14
-    sh_step = bh / strips
+    md.rounded_rectangle([pad + 24, pad + 10, pad + bw - 24, pad + bh - 10], 22, fill=250)
+
+    rng = random.Random(sum(ord(ch) for ch in text) * 17 + bw)
+    strips = max(28, bh // 4)
+    step = bh / strips
     for s in range(strips):
-        y0 = int(pad + s * sh_step)
-        y1 = int(pad + (s + 1) * sh_step + 2)
-        inset_l = rng.randint(0, 34)
-        inset_r = rng.randint(0, 34)
-        alpha = rng.randint(195, 255)
-        md.rounded_rectangle([pad + inset_l, y0, pad + bw - inset_r, y1], 8, fill=alpha)
-    mask = mask.filter(ImageFilter.GaussianBlur(0.8))
+        y0 = int(pad + s * step)
+        y1 = int(pad + (s + 1) * step + 2)
+        inset_l = rng.randint(0, 46)
+        inset_r = rng.randint(0, 46)
+        alpha = rng.randint(185, 255)
+        md.rounded_rectangle([pad + inset_l, y0, pad + bw - inset_r, y1], 6, fill=alpha)
 
-    layer = Image.new("RGBA", mask.size, (0, 0, 0, 0))
-    shadow = Image.new("RGBA", mask.size, (0, 0, 0, 165))
-    shadow.putalpha(mask.point(lambda v: int(v * 0.65)))
-    shadow = shadow.filter(ImageFilter.GaussianBlur(12))
-    layer.paste(shadow, (0, 10), shadow)
+    for _ in range(34):
+        sx = rng.randint(pad + 15, pad + bw - 15)
+        sy = rng.choice([pad + rng.randint(-6, 12), pad + bh - rng.randint(-6, 12)])
+        rw = rng.randint(18, 52)
+        rh = rng.randint(6, 15)
+        md.ellipse([sx - rw, sy - rh, sx + rw, sy + rh], fill=rng.randint(180, 255))
+    for _ in range(26):
+        sy = rng.randint(pad + 8, pad + bh - 8)
+        sx = rng.choice([pad + rng.randint(0, 28), pad + bw - rng.randint(0, 28)])
+        rw = rng.randint(14, 36)
+        rh = rng.randint(2, 6)
+        md.ellipse([sx - rw, sy - rh, sx + rw, sy + rh], fill=rng.randint(160, 255))
 
-    paint = Image.new("RGBA", mask.size, bg_color[:3] + (255,))
+    mask = mask.filter(ImageFilter.GaussianBlur(0.7))
+
+    layer = Image.new("RGBA", (mw, mh), (0, 0, 0, 0))
+    shadow = Image.new("RGBA", (mw, mh), (0, 0, 0, 210))
+    shadow.putalpha(mask.point(lambda v: int(v * 0.78)))
+    shadow = shadow.filter(ImageFilter.GaussianBlur(16))
+    layer.paste(shadow, (0, 14), shadow)
+
+    paint = Image.new("RGBA", (mw, mh), bg_color[:3] + (255,))
     paint.putalpha(mask)
     layer = Image.alpha_composite(layer, paint)
 
     d = ImageDraw.Draw(layer)
+    highlight_line_idx = (len(lines) // 2) if (accent_color and len(lines) >= 2) else -1
     for k, ln in enumerate(lines):
         lw = d.textlength(ln, font=f)
         bb = f.getbbox(ln)
         ty = pad + pad_y + k * line_h + (line_h - (bb[3] - bb[1])) / 2 - bb[1]
-        d.text((pad + (bw - lw) / 2, ty), ln, font=f, fill=fg_color,
+        col = accent_color if k == highlight_line_idx else fg_color
+        if stroke > 0:
+            d.text((pad + (bw - lw) / 2 + 3, ty + 4), ln, font=f, fill=(0, 0, 0, 200))
+        d.text((pad + (bw - lw) / 2, ty), ln, font=f, fill=col,
                stroke_width=stroke, stroke_fill=(0, 0, 0))
+
+    if speed_underline:
+        uy = pad + bh - 12
+        d.rounded_rectangle([pad + int(bw * 0.14), uy, pad + int(bw * 0.86), uy + 9], 4, fill=(225, 20, 35, 245))
+
     if angle:
         layer = layer.rotate(angle, expand=True, resample=Image.Resampling.BICUBIC)
     canvas.alpha_composite(layer, (int(cx - layer.width / 2), int(y_top - pad)))
     return bh
+
+
+def _draw_parchment_card(canvas, cx, y_top, text, max_w=540, max_h=390):
+    """Draws an aged warm-gold parchment scroll card with curled top/bottom rolls (inspired by 92448.png)."""
+    probe = ImageDraw.Draw(Image.new("RGBA", (10, 10)))
+    pad_x, pad_y = 46, 48
+    f, lines, line_h = _fit_box_text(probe, text, max_w - pad_x * 2, max_h - pad_y * 2, 68, min_size=28, max_lines=3)
+    bw = int(max_w)
+    bh = int(max(240, line_h * len(lines) + pad_y * 2))
+
+    pad = 40
+    layer = Image.new("RGBA", (bw + pad * 2, bh + pad * 2), (0, 0, 0, 0))
+    sh = Image.new("RGBA", layer.size, (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rounded_rectangle([pad + 8, pad + 14, pad + bw + 8, pad + bh + 14], 24, fill=(0, 0, 0, 185))
+    sh = sh.filter(ImageFilter.GaussianBlur(14))
+    layer = Image.alpha_composite(layer, sh)
+
+    d = ImageDraw.Draw(layer)
+    # Main parchment sheet
+    d.rounded_rectangle([pad + 12, pad + 16, pad + bw - 12, pad + bh - 16], 18,
+                        fill=(242, 214, 152, 250), outline=(165, 118, 52, 255), width=4)
+    # Top & bottom scroll rolls
+    d.rounded_rectangle([pad, pad + 2, pad + bw, pad + 34], 16,
+                        fill=(224, 186, 112, 255), outline=(145, 98, 38, 255), width=3)
+    d.rounded_rectangle([pad, pad + bh - 34, pad + bw, pad + bh - 2], 16,
+                        fill=(216, 176, 102, 255), outline=(145, 98, 38, 255), width=3)
+
+    for k, ln in enumerate(lines):
+        lw = d.textlength(ln, font=f)
+        bb = f.getbbox(ln)
+        ty = pad + pad_y + k * line_h + (line_h - (bb[3] - bb[1])) / 2 - bb[1]
+        d.text((pad + (bw - lw) / 2, ty), ln, font=f, fill=(75, 22, 8, 255))
+
+    # Red brush underline stroke
+    uy = pad + bh - 54
+    d.rounded_rectangle([pad + 85, uy, pad + bw - 85, uy + 10], 5, fill=(215, 24, 38, 245))
+    canvas.alpha_composite(layer, (int(cx - layer.width / 2), int(y_top - pad)))
+    return bh
+
+
+def _draw_rubber_stamp(canvas, cx, cy, label="BREAKING", angle=-14):
+    """Draws a tilted red ink rubber stamp box (inspired by 92370.png & 92306.png)."""
+    txt = (label or "BREAKING").upper()
+    f = _cover_font(txt, 38)
+    probe = ImageDraw.Draw(Image.new("RGBA", (10, 10)))
+    tw = int(probe.textlength(txt, font=f))
+    bw, bh = max(230, tw + 56), 92
+    pad = 40
+    layer = Image.new("RGBA", (bw + pad * 2, bh + pad * 2), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    d.rounded_rectangle([pad, pad, pad + bw, pad + bh], 12, fill=(255, 255, 255, 232),
+                        outline=(215, 20, 32, 255), width=7)
+    d.rounded_rectangle([pad + 9, pad + 9, pad + bw - 9, pad + bh - 9], 8,
+                        outline=(215, 20, 32, 220), width=2)
+    bb = f.getbbox(txt)
+    d.text((pad + (bw - tw) / 2, pad + (bh - (bb[3] - bb[1])) / 2 - bb[1]),
+           txt, font=f, fill=(215, 20, 32, 255))
+    layer = layer.rotate(angle, expand=True, resample=Image.Resampling.BICUBIC)
+    canvas.alpha_composite(layer, (int(cx - layer.width / 2), int(cy - layer.height / 2)))
+
+
+def _draw_sunburst_top(canvas, h_rays=820, c1=(185, 16, 28), c2=(235, 130, 16)):
+    """Draws radial sunburst rays at top with smooth bottom fade (inspired by 92370.png)."""
+    layer = Image.new("RGBA", (W, h_rays), c1 + (255,))
+    d = ImageDraw.Draw(layer)
+    cx, cy = W // 2, int(h_rays * 0.42)
+    radius = 1200
+    num_rays = 24
+    for i in range(0, num_rays, 2):
+        a0 = math.radians(i * (360 / num_rays))
+        a1 = math.radians((i + 1) * (360 / num_rays))
+        pts = [
+            (cx, cy),
+            (cx + radius * math.cos(a0), cy + radius * math.sin(a0)),
+            (cx + radius * math.cos(a1), cy + radius * math.sin(a1)),
+        ]
+        d.polygon(pts, fill=c2 + (255,))
+    fade = Image.new("L", (W, h_rays), 255)
+    fd = ImageDraw.Draw(fade)
+    for yy in range(int(h_rays * 0.58), h_rays):
+        alpha = int(255 * (1.0 - (yy - h_rays * 0.58) / (h_rays * 0.42)))
+        fd.line([(0, yy), (W, yy)], fill=max(0, alpha))
+    layer.putalpha(fade)
+    canvas.alpha_composite(layer, (0, 0))
+
+
+def _draw_3d_badge_symbol(canvas, cx, cy, symbol="?", size=190, fill=(228, 22, 36), outline=(255, 232, 60)):
+    """Draws a bold glowing 3D '?' or '!' symbol badge (inspired by 92464.png, 92448.png, 92283.png)."""
+    f = _cover_font(symbol, size)
+    probe = ImageDraw.Draw(Image.new("RGBA", (10, 10)))
+    tw = int(probe.textlength(symbol, font=f))
+    bb = f.getbbox(symbol)
+    th = bb[3] - bb[1]
+    pad = 80
+    layer = Image.new("RGBA", (tw + pad * 2, th + pad * 2), (0, 0, 0, 0))
+    glow = _glow_sprite(max(tw, th) + 120, outline, 130)
+    layer.alpha_composite(glow, ((layer.width - glow.width) // 2, (layer.height - glow.height) // 2))
+    d = ImageDraw.Draw(layer)
+    tx, ty = pad, pad - bb[1]
+    # 3D extrusion layers
+    for depth in range(10, 0, -2):
+        d.text((tx + depth, ty + depth), symbol, font=f, fill=(20, 10, 12, 220))
+    d.text((tx, ty), symbol, font=f, fill=fill + (255,), stroke_width=8, stroke_fill=outline + (255,))
+    canvas.alpha_composite(layer, (int(cx - layer.width / 2), int(cy - layer.height / 2)))
+
+
+def _draw_hanging_plaque(canvas, cx, y_top, text, bg_color=(215, 22, 36)):
+    """Draws a hanging red signboard badge with two top cords (inspired by 92370.png bottom-right)."""
+    probe = ImageDraw.Draw(Image.new("RGBA", (10, 10)))
+    f, lines, line_h = _fit_box_text(probe, text, 320, 140, 48, min_size=26, max_lines=2)
+    bw, bh = 370, max(125, line_h * len(lines) + 42)
+    pad = 45
+    layer = Image.new("RGBA", (bw + pad * 2, bh + pad * 2), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    # Hanging cords
+    d.line([(pad + 70, 8), (pad + 70, pad + 6)], fill=(230, 210, 180, 240), width=5)
+    d.line([(pad + bw - 70, 8), (pad + bw - 70, pad + 6)], fill=(230, 210, 180, 240), width=5)
+    d.rounded_rectangle([pad + 6, pad + 10, pad + bw + 6, pad + bh + 10], 24, fill=(0, 0, 0, 170))
+    d.rounded_rectangle([pad, pad, pad + bw, pad + bh], 24, fill=bg_color + (250,),
+                        outline=(255, 232, 160, 255), width=5)
+    for k, ln in enumerate(lines):
+        lw = d.textlength(ln, font=f)
+        bb = f.getbbox(ln)
+        ty = pad + 21 + k * line_h + (line_h - (bb[3] - bb[1])) / 2 - bb[1]
+        d.text((pad + (bw - lw) / 2, ty), ln, font=f, fill=(255, 255, 255, 255))
+    canvas.alpha_composite(layer, (int(cx - layer.width / 2), int(y_top - pad)))
+
+
+def _draw_curved_arrow(canvas, start_xy, end_xy, color=(225, 20, 35)):
+    """Draws a bold white-outlined curved pointer arrow."""
+    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    x0, y0 = start_xy
+    x1, y1 = end_xy
+    pts = []
+    steps = 28
+    for i in range(steps + 1):
+        t = i / steps
+        ctrl_x = max(x0, x1) + 75
+        ctrl_y = (y0 + y1) / 2
+        bx = (1 - t) ** 2 * x0 + 2 * (1 - t) * t * ctrl_x + t ** 2 * x1
+        by = (1 - t) ** 2 * y0 + 2 * (1 - t) * t * ctrl_y + t ** 2 * y1
+        pts.append((bx, by))
+    d.line(pts, fill=(255, 255, 255, 245), width=22, joint="curve")
+    d.line(pts, fill=color + (255,), width=13, joint="curve")
+    hx, hy = x1, y1
+    head_outer = [(hx - 14, hy + 14), (hx + 34, hy + 18), (hx - 4, hy - 32)]
+    head_inner = [(hx - 6, hy + 8), (hx + 24, hy + 11), (hx - 1, hy - 21)]
+    d.polygon(head_outer, fill=(255, 255, 255, 245))
+    d.polygon(head_inner, fill=color + (255,))
+    canvas.alpha_composite(layer)
 
 
 def _photo_card(path, size, radius=30, angle=0):
@@ -1705,110 +1869,331 @@ def _photo_card(path, size, radius=30, angle=0):
     return out
 
 
-def fetch_cover_photo(scenes, out="cover_photo.jpg"):
-    """Finds one AI-verified related photo from scene 1 metadata for the cover card."""
+def fetch_cover_photos(scenes, count=2):
+    """Finds up to 2 AI-verified related photos from the scenes so top and bottom of the cover both have rich visuals."""
+    found = []
     if not scenes:
-        return None
-    s0 = scenes[0]
-    entity = as_text(s0.get("wiki_title")).strip()
-    if entity and wiki_photo(entity, out):
-        return out
-    for q in scene_search_queries(s0)[:2]:
-        got = fetch_query_images(q, 1, "cover", as_text(s0.get("narration")), CONTEXT["topic"], use_ai=True)
-        if got:
-            shutil.copy(got[0][0], out)
-            return out
-    return None
+        return found
+    for si, sc in enumerate(scenes[:3]):
+        if len(found) >= count:
+            break
+        out = f"cover_photo_{si}.jpg"
+        entity = as_text(sc.get("wiki_title")).strip()
+        if entity and wiki_photo(entity, out):
+            found.append(out)
+            continue
+        for q in scene_search_queries(sc)[:2]:
+            got = fetch_query_images(q, 1, f"cov{si}", as_text(sc.get("narration")), CONTEXT["topic"], use_ai=True)
+            if got:
+                shutil.copy(got[0][0], out)
+                found.append(out)
+                break
+    return found
 
 
-def make_poster(cover, art_path=None, out="cover.jpg", photo_path=None, style_idx=None):
-    """Stylish multi-theme cover poster with paint-brush/glass boxes, safe text fit, and non-overlapping photo card."""
+def _blend_top_photo(canvas, path, h_top=800):
+    im = ImageOps.fit(Image.open(path).convert("RGB"), (W, h_top), Image.Resampling.LANCZOS)
+    fade = Image.new("L", (W, h_top), 255)
+    fd = ImageDraw.Draw(fade)
+    fade_start = int(h_top * 0.55)
+    for yy in range(fade_start, h_top):
+        alpha = int(255 * (1.0 - (yy - fade_start) / (h_top - fade_start)))
+        fd.line([(0, yy), (W, yy)], fill=max(0, alpha))
+    rgba = im.convert("RGBA")
+    rgba.putalpha(fade)
+    canvas.alpha_composite(rgba, (0, 0))
+
+
+def _blend_bottom_photo(canvas, path, y_start=1120, darken=0.35):
+    bh = H - y_start
+    im = ImageOps.fit(Image.open(path).convert("RGB"), (W, bh), Image.Resampling.LANCZOS)
+    im = Image.blend(im, Image.new("RGB", (W, bh), (6, 8, 16)), darken)
+    fade = Image.new("L", (W, bh), 255)
+    fd = ImageDraw.Draw(fade)
+    fade_len = int(bh * 0.40)
+    for yy in range(0, fade_len):
+        alpha = int(255 * (yy / fade_len))
+        fd.line([(0, yy), (W, yy)], fill=min(255, alpha))
+    rgba = im.convert("RGBA")
+    rgba.putalpha(fade)
+    canvas.alpha_composite(rgba, (0, y_start))
+
+
+def make_poster(cover, art_path=None, out="cover.jpg", photo_path=None, style_idx=None, extra_photos=None, layout_name=None):
+    """Generates a non-repetitive, randomly chosen ChatGPT-style Malayalam thumbnail poster across 6 distinct layouts."""
     cover = cover or {}
-    top, big, highlight = cover.get("top", ""), cover.get("big", ""), cover.get("highlight", "")
+    top = as_text(cover.get("top")).strip()
+    big = as_text(cover.get("big")).strip()
+    highlight = as_text(cover.get("highlight")).strip()
+    teaser = as_text(cover.get("teaser")).strip()
+    tag = as_text(cover.get("tag")).strip() or "ബ്രേക്കിംഗ്"
     if not (top or big or highlight):
         return None
     try:
         _cover_font("ക", 40)
-        idx = (style_idx if style_idx is not None else int(time.time())) % len(COVER_THEMES)
-        th = COVER_THEMES[idx]
+        rng = random.SystemRandom()
+        th = COVER_THEMES[style_idx % len(COVER_THEMES)] if style_idx is not None else rng.choice(COVER_THEMES)
+        layout = layout_name if layout_name in COVER_LAYOUTS else rng.choice(COVER_LAYOUTS)
 
-        if art_path and os.path.exists(art_path):
-            raw = Image.open(art_path).convert("RGB")
-            # Crop bottom 7% so any AI service watermark (e.g. pollinations.ai) is removed
-            raw = raw.crop((0, 0, raw.width, int(raw.height * 0.93)))
-            base = ImageOps.fit(raw, (W, H), Image.Resampling.LANCZOS)
-            tint = Image.new("RGB", (W, H), th["bg1"])
-            canvas = Image.blend(base, tint, 0.48)
-        elif photo_path and os.path.exists(photo_path) and th["photo_layout"] == "none":
-            raw = ImageOps.fit(Image.open(photo_path).convert("RGB"), (W, H), Image.Resampling.LANCZOS)
-            canvas = Image.blend(raw, Image.new("RGB", (W, H), th["bg1"]), 0.58)
-        else:
-            canvas = make_slide_bg({"bg1": th["bg1"], "bg2": th["bg2"]})
+        photos = [p for p in ([photo_path] + list(extra_photos or [])) if p and os.path.exists(p)]
+        photos = list(dict.fromkeys(photos))
+        p1 = photos[0] if photos else None
+        p2 = photos[1] if len(photos) > 1 else p1
+        is_question = "?" in (top + big + highlight + teaser)
 
-        # Subtle radial highlight glow in the middle
-        canvas = canvas.convert("RGBA")
-        glow = _glow_sprite(950, th["top_bg"], 42)
-        canvas.alpha_composite(glow, ((W - glow.width) // 2, 420))
+        canvas = make_slide_bg({"bg1": th["bg1"], "bg2": th["bg2"]}).convert("RGBA")
+        cx = W // 2
 
-        # Keep everything inside Facebook's safe zone (x=50..930, y=250..1330)
-        cx = 490
-        max_w = 840
-        has_photo = bool(photo_path and os.path.exists(photo_path))
-        y = 265
+        # ---------------- LAYOUT 0: classic_spotlight (95084.png / 92464.png) ----------------
+        if layout == "classic_spotlight":
+            if art_path and os.path.exists(art_path):
+                raw = Image.open(art_path).convert("RGB")
+                raw = raw.crop((0, 0, raw.width, int(raw.height * 0.93)))
+                raw.save("cover_art_clean.jpg")
+                _blend_top_photo(canvas, "cover_art_clean.jpg", 820)
+            elif p1:
+                _blend_top_photo(canvas, p1, 820)
+            if p2:
+                _blend_bottom_photo(canvas, p2, 1120, 0.32)
 
-        # Top-left pill badge ("ബ്രേക്കിംഗ്" etc.)
-        tag = cover.get("tag") or "ബ്രേക്കിംഗ്"
-        d = ImageDraw.Draw(canvas)
-        tag_f = _cover_font(tag, 44)
-        tw = int(d.textlength(tag, font=tag_f)) + 76
-        d.rounded_rectangle([64, y, 64 + tw, y + 78], 39, fill=th["tag_bg"] + (255,))
-        bb = tag_f.getbbox(tag)
-        d.text((64 + (tw - d.textlength(tag, font=tag_f)) / 2, y + (78 - (bb[3] - bb[1])) / 2 - bb[1]),
-               tag, font=tag_f, fill=th["tag_fg"])
-
-        # Photo layout: either top-right inset card beside badge, or wide top hero card
-        if has_photo and th["photo_layout"] == "inset":
-            pcard = _photo_card(photo_path, (370, 220), radius=26, angle=2)
-            canvas.alpha_composite(pcard, (510, y - 35))
-            y += 235
-        elif has_photo and th["photo_layout"] == "top_hero":
-            y += 100
-            pcard = _photo_card(photo_path, (760, 320), radius=32, angle=-1)
-            canvas.alpha_composite(pcard, (int(cx - pcard.width / 2), y - 16))
-            y += 330
-        else:
-            y += 105
-
-        draw_box = _brush_banner if th["style"] == "brush" else _rounded_card
-
-        if top:
-            bh = draw_box(canvas, cx, y, top, th["top_bg"], th["top_fg"],
-                          max_w=max_w, max_h=145, start_size=72, min_size=26, angle=-1.5)
-            y += bh + 22
-
-        if big:
+            canvas.alpha_composite(_glow_sprite(1020, th["glow"], 65), ((W - 1020) // 2, 430))
             d = ImageDraw.Draw(canvas)
-            f, lines, line_h = _fit_box_text(d, big, max_w, 270, 175, min_size=56, max_lines=2)
-            for ln in lines:
-                lw = d.textlength(ln, font=f)
-                bb = f.getbbox(ln)
-                d.text((cx - lw / 2, y - bb[1]), ln, font=f, fill=th["big_fg"],
-                       stroke_width=10, stroke_fill=th["big_stroke"])
-                y += line_h
-            y += 20
+            tag_f = _cover_font(tag, 44)
+            tw = int(d.textlength(tag, font=tag_f)) + 76
+            d.rounded_rectangle([54, 155, 54 + tw, 233], 39, fill=th["tag_bg"] + (255,),
+                                outline=(255, 255, 255, 180), width=3)
+            bb = tag_f.getbbox(tag)
+            d.text((54 + (tw - d.textlength(tag, font=tag_f)) / 2, 155 + (78 - (bb[3] - bb[1])) / 2 - bb[1]),
+                   tag, font=tag_f, fill=th["tag_fg"])
 
-        if highlight:
-            bh = draw_box(canvas, cx, y, highlight, th["hi_bg"], th["hi_fg"],
-                          max_w=max_w, max_h=155, start_size=82, min_size=28, angle=1.2, stroke=3)
-            y += bh + 22
+            y = 475
+            if top:
+                bh = _paint_brush_banner(canvas, cx, y, top, th["top_bg"], th["top_fg"],
+                                         max_w=920, max_h=155, start_size=84, min_size=32, angle=-2.0, max_lines=2)
+                y += bh + 16
+            if big:
+                d = ImageDraw.Draw(canvas)
+                f, lines, line_h = _fit_box_text(d, big, 960, 310, 195, min_size=68, max_lines=2)
+                for ln in lines:
+                    lw = d.textlength(ln, font=f)
+                    bb = f.getbbox(ln)
+                    tx, ty = cx - lw / 2, y - bb[1]
+                    d.text((tx + 6, ty + 10), ln, font=f, fill=(0, 0, 0, 220))
+                    d.text((tx, ty), ln, font=f, fill=th["big_fg"], stroke_width=14, stroke_fill=th["big_stroke"])
+                    y += line_h
+                y += 18
+            sub_text = " ".join(p for p in (highlight, teaser) if p)
+            if sub_text:
+                bh = _paint_brush_banner(canvas, cx, y, sub_text, th["hi_bg"], th["hi_fg"],
+                                         accent_color=th["hi_accent"], max_w=960, max_h=330,
+                                         start_size=76, min_size=30, angle=-1.0, max_lines=3, min_width=760)
+                y += bh + 18
+            badge_y = min(max(y + 18, 1270), 1345)
+            _paint_brush_banner(canvas, 270, badge_y, PAGE_NAME, th["badge_bg"], th["badge_fg"],
+                                max_w=430, max_h=105, start_size=52, min_size=28, angle=-2.5, max_lines=1, min_width=260)
+            if is_question:
+                _draw_3d_badge_symbol(canvas, 830, badge_y + 35, "?", size=175)
+            elif y < 1265:
+                _draw_curved_arrow(canvas, (615, y - 6), (515, badge_y + 42), color=th["tag_bg"])
 
-        teaser = cover.get("teaser", "")
-        if teaser and y < 1210:
-            _rounded_card(canvas, cx, y, teaser, th["sub_bg"], th["sub_fg"],
-                          max_w=max_w, max_h=120, start_size=52, min_size=22, angle=0, radius=26)
+        # ---------------- LAYOUT 1: parchment_split (92448.png) ----------------
+        elif layout == "parchment_split":
+            if p1:
+                left_im = ImageOps.fit(Image.open(p1).convert("RGB"), (520, 680), Image.Resampling.LANCZOS).convert("RGBA")
+                canvas.alpha_composite(left_im, (0, 0))
+            if p2:
+                _blend_bottom_photo(canvas, p2, 1060, 0.36)
+            canvas.alpha_composite(_glow_sprite(950, th["glow"], 55), (60, 520))
 
-        canvas.convert("RGB").save(out, quality=92)
-        print(f"   🎨 പോസ്റ്റർ തീം: {th['name']}")
+            # Top-right parchment scroll card
+            scroll_txt = top or big or PAGE_NAME
+            _draw_parchment_card(canvas, 775, 165, scroll_txt, max_w=510, max_h=390)
+
+            # Center full-width crimson paint-brush banner
+            y = 605
+            hero_banner_txt = " ".join(p for p in (big, highlight) if p) or top
+            bh = _paint_brush_banner(canvas, cx, y, hero_banner_txt, (218, 18, 34), (255, 255, 255),
+                                     accent_color=(255, 232, 0), max_w=980, max_h=280,
+                                     start_size=94, min_size=34, angle=-1.2, stroke=3, max_lines=2, min_width=880)
+            y += bh + 28
+
+            # Staggered middle-right yellow brush banner + left curved arrow
+            if teaser:
+                _paint_brush_banner(canvas, 690, y + 10, teaser, (255, 218, 0), (20, 12, 12),
+                                    accent_color=(200, 15, 25), max_w=640, max_h=220,
+                                    start_size=62, min_size=28, angle=-2.5, max_lines=2, min_width=460)
+                _draw_curved_arrow(canvas, (455, y - 10), (330, y + 95), color=(225, 20, 35))
+                y += 235
+
+            # Bottom-left red brush banner + bottom-right 3D '?' / '!' badge
+            badge_y = min(max(y + 10, 1235), 1335)
+            _paint_brush_banner(canvas, 310, badge_y, PAGE_NAME, (220, 20, 35), (255, 255, 255),
+                                max_w=470, max_h=120, start_size=56, min_size=28, angle=-2.0,
+                                max_lines=1, min_width=300, speed_underline=True)
+            _draw_3d_badge_symbol(canvas, 820, badge_y + 30, "?" if is_question else "!", size=185)
+
+        # ---------------- LAYOUT 2: sunburst_stamp (92370.png) ----------------
+        elif layout == "sunburst_stamp":
+            _draw_sunburst_top(canvas, h_rays=860, c1=(185, 16, 28), c2=(240, 138, 16))
+            if p1:
+                _blend_bottom_photo(canvas, p1, 690, 0.22)
+
+            # Giant 3D top headline
+            y = 165
+            if top:
+                d = ImageDraw.Draw(canvas)
+                f, lines, line_h = _fit_box_text(d, top, 960, 230, 145, min_size=54, max_lines=2)
+                for ln in lines:
+                    lw = d.textlength(ln, font=f)
+                    bb = f.getbbox(ln)
+                    tx, ty = cx - lw / 2, y - bb[1]
+                    for depth in range(10, 0, -2):
+                        d.text((tx + depth, ty + depth), ln, font=f, fill=(15, 8, 8, 230))
+                    d.text((tx, ty), ln, font=f, fill=(255, 232, 0), stroke_width=12, stroke_fill=(12, 10, 14))
+                    y += line_h
+                y += 16
+
+            # Wide yellow brush banner with multi-line hero + highlight
+            main_brush = " ".join(p for p in (big, highlight) if p) or top
+            if main_brush:
+                bh = _paint_brush_banner(canvas, cx, y, main_brush, (255, 224, 0), (18, 20, 28),
+                                         accent_color=(215, 16, 32), max_w=960, max_h=340,
+                                         start_size=88, min_size=32, angle=-1.8, max_lines=3, min_width=820)
+                # Red rubber ink stamp overlapping right edge of yellow brush
+                _draw_rubber_stamp(canvas, 845, y + bh + 28, label=tag, angle=-14)
+                y += bh + 35
+
+            # Bottom-right hanging red signboard plaque + downward arrow
+            plaque_y = min(max(y + 180, 1210), 1310)
+            _draw_curved_arrow(canvas, (450, plaque_y - 30), (635, plaque_y + 65), color=(225, 20, 35))
+            _draw_hanging_plaque(canvas, 835, plaque_y, teaser or PAGE_NAME, bg_color=(215, 22, 36))
+
+        # ---------------- LAYOUT 3: editorial_staggered (92306.png) ----------------
+        elif layout == "editorial_staggered":
+            if p1:
+                _blend_top_photo(canvas, p1, 680)
+            if p2:
+                _blend_bottom_photo(canvas, p2, 860, 0.28)
+
+            # Top-left tilted document stamp card + curved red arrow
+            _draw_rubber_stamp(canvas, 270, 270, label=tag, angle=-9)
+            _draw_curved_arrow(canvas, (475, 240), (610, 415), color=(225, 20, 35))
+
+            # Upper-center huge yellow brush block
+            y = 430
+            yellow_txt = " ".join(p for p in (top, big) if p)
+            if yellow_txt:
+                bh = _paint_brush_banner(canvas, cx, y, yellow_txt, (255, 224, 0), (14, 16, 22),
+                                         accent_color=(205, 16, 28), max_w=960, max_h=340,
+                                         start_size=86, min_size=32, angle=-1.2, max_lines=3, min_width=860)
+                y += bh + 18
+
+            # Middle-right tilted red brush banner
+            if highlight:
+                bh = _paint_brush_banner(canvas, 695, y, highlight, (215, 18, 32), (255, 255, 255),
+                                         max_w=640, max_h=220, start_size=72, min_size=30, angle=-2.2,
+                                         max_lines=2, min_width=460, speed_underline=True)
+                y += bh + 28
+
+            # Bottom full-width dark navy/black paint-brush banner
+            bot_y = min(max(y + 30, 1130), 1240)
+            bot_txt = " ".join(p for p in (teaser, PAGE_NAME) if p)
+            _paint_brush_banner(canvas, cx, bot_y, bot_txt, (12, 22, 52), (255, 255, 255),
+                                accent_color=(255, 226, 0), max_w=960, max_h=240,
+                                start_size=62, min_size=28, angle=-1.0, max_lines=2, min_width=860,
+                                speed_underline=True)
+
+        # ---------------- LAYOUT 4: diagonal_triple_brush (92283.png) ----------------
+        elif layout == "diagonal_triple_brush":
+            # Split top dual-photo (left p1, right p2)
+            if p1:
+                im_l = ImageOps.fit(Image.open(p1).convert("RGB"), (540, 760), Image.Resampling.LANCZOS).convert("RGBA")
+                canvas.alpha_composite(im_l, (0, 0))
+            if p2:
+                im_r = ImageOps.fit(Image.open(p2).convert("RGB"), (540, 760), Image.Resampling.LANCZOS).convert("RGBA")
+                canvas.alpha_composite(im_r, (540, 0))
+            if p1 or p2:
+                # Soft fade at y=600..760
+                fade_bar = Image.new("RGBA", (W, 180), (0, 0, 0, 0))
+                fd = ImageDraw.Draw(fade_bar)
+                for yy in range(180):
+                    fd.line([(0, yy), (W, yy)], fill=th["bg1"] + (int(255 * (yy / 180.0)),))
+                canvas.alpha_composite(fade_bar, (0, 580))
+                _draw_3d_badge_symbol(canvas, cx, 420, "?" if is_question else "!", size=210)
+            if p1:
+                _blend_bottom_photo(canvas, p1, 1180, 0.35)
+
+            # Three stacked diagonal paint-brush banners
+            y = 665
+            if top:
+                bh = _paint_brush_banner(canvas, cx, y, top, (222, 18, 32), (255, 232, 0),
+                                         max_w=960, max_h=190, start_size=92, min_size=34, angle=-3.2,
+                                         stroke=3, max_lines=2, min_width=820)
+                y += bh + 8
+            if big:
+                bh = _paint_brush_banner(canvas, cx, y, big, (255, 224, 0), (14, 16, 22),
+                                         max_w=960, max_h=200, start_size=96, min_size=36, angle=-3.0,
+                                         max_lines=2, min_width=840)
+                y += bh + 8
+            third_txt = " ".join(p for p in (highlight, teaser) if p)
+            if third_txt:
+                bh = _paint_brush_banner(canvas, cx, y, third_txt, (16, 18, 26), (255, 255, 255),
+                                         accent_color=(255, 226, 0), max_w=960, max_h=220,
+                                         start_size=74, min_size=28, angle=-2.8, max_lines=2,
+                                         min_width=840, speed_underline=True)
+                y += bh + 18
+
+            bot_sym_y = min(max(y + 70, 1280), 1350)
+            _draw_3d_badge_symbol(canvas, cx, bot_sym_y, "?" if is_question else "!", size=165,
+                                  fill=(255, 224, 0), outline=(218, 18, 32))
+
+        # ---------------- LAYOUT 5: royal_framed_hero (95085.jpg polished) ----------------
+        else:
+            if p2:
+                _blend_bottom_photo(canvas, p2, 1120, 0.38)
+            canvas.alpha_composite(_glow_sprite(980, th["glow"], 55), ((W - 980) // 2, 420))
+            d = ImageDraw.Draw(canvas)
+            tag_f = _cover_font(tag, 44)
+            tw = int(d.textlength(tag, font=tag_f)) + 76
+            d.rounded_rectangle([64, 155, 64 + tw, 233], 39, fill=th["tag_bg"] + (255,))
+            bb = tag_f.getbbox(tag)
+            d.text((64 + (tw - d.textlength(tag, font=tag_f)) / 2, 155 + (78 - (bb[3] - bb[1])) / 2 - bb[1]),
+                   tag, font=tag_f, fill=th["tag_fg"])
+
+            y = 250
+            if p1:
+                pcard = _photo_card(p1, (820, 340), radius=32, angle=-1)
+                canvas.alpha_composite(pcard, (int(cx - pcard.width / 2), y - 16))
+                y += 355
+            else:
+                y += 120
+
+            if top:
+                bh = _paint_brush_banner(canvas, cx, y, top, th["top_bg"], th["top_fg"],
+                                         max_w=900, max_h=150, start_size=78, min_size=30, angle=-1.5, max_lines=2)
+                y += bh + 18
+            if big:
+                d = ImageDraw.Draw(canvas)
+                f, lines, line_h = _fit_box_text(d, big, 940, 270, 180, min_size=62, max_lines=2)
+                for ln in lines:
+                    lw = d.textlength(ln, font=f)
+                    bb = f.getbbox(ln)
+                    d.text((cx - lw / 2, y - bb[1]), ln, font=f, fill=th["big_fg"],
+                           stroke_width=12, stroke_fill=th["big_stroke"])
+                    y += line_h
+                y += 18
+            sub_text = " ".join(p for p in (highlight, teaser) if p)
+            if sub_text:
+                bh = _paint_brush_banner(canvas, cx, y, sub_text, th["hi_bg"], th["hi_fg"],
+                                         accent_color=th["hi_accent"], max_w=920, max_h=240,
+                                         start_size=70, min_size=28, angle=1.0, max_lines=2, min_width=720)
+                y += bh + 18
+            badge_y = min(max(y + 16, 1275), 1350)
+            _paint_brush_banner(canvas, 270, badge_y, PAGE_NAME, th["badge_bg"], th["badge_fg"],
+                                max_w=430, max_h=105, start_size=50, min_size=26, angle=-2.0, max_lines=1, min_width=250)
+
+        canvas.convert("RGB").save(out, quality=94)
+        print(f"   🎨 പോസ്റ്റർ ലേഔട്ട്: {layout} | തീം: {th['name']}")
         return out
     except Exception as e:
         print(f"   ⚠️ പോസ്റ്റർ ഉണ്ടാക്കാൻ കഴിഞ്ഞില്ല: {e}")
@@ -1958,7 +2343,7 @@ def points_overlay_clips(scene, duration):
 
 
 async def build_reel(scenes, output="final_reel.mp4", scene_media=None, voice_files=None, cover=None, style=None,
-                     image_mode=None, text_free=False, cover_style_idx=None):
+                     image_mode=None, text_free=False, cover_style_idx=None, manual_cover_path=None):
     if voice_files:
         print("\n[3] നിങ്ങളുടെ ശബ്ദം ഉപയോഗിക്കുന്നു...")
         keep, durations, voice = plan_custom_voice(voice_files, scenes)
@@ -1989,11 +2374,19 @@ async def build_reel(scenes, output="final_reel.mp4", scene_media=None, voice_fi
     slides = (style or REEL_STYLE) == "slides"
     cover_path, cd = None, 0.0
     LAST_COVER["path"] = None
-    if slides and cover and os.environ.get("USE_COVER", "1") != "0":
+    if manual_cover_path and os.path.exists(manual_cover_path):
+        cover_path = manual_cover_path
+        cd = min(float(os.environ.get("COVER_SECONDS") or 2.5), durations[0] * 0.6)
+        print(f"   🖼️ നിങ്ങൾ അയച്ച കവർ തംബ്‌നെയിൽ ഉപയോഗിക്കുന്നു ({cd:.1f}s)")
+    elif slides and cover and os.environ.get("USE_COVER", "1") != "0":
         art = generate_poster_art(as_text(cover.get("art_prompt"))) if os.environ.get("AI_POSTER", "1") != "0" else None
-        own_first = next((p for ps in (scene_media or []) for (p, k) in (ps or []) if k == "image"), None)
-        rel_photo = own_first or fetch_cover_photo(scenes)
-        cover_path = make_poster(cover, art, photo_path=rel_photo, style_idx=cover_style_idx)
+        own_imgs = [p for ps in (scene_media or []) for (p, k) in (ps or []) if k == "image"]
+        fetched = fetch_cover_photos(scenes, count=2) if len(own_imgs) < 2 else []
+        all_cov = list(dict.fromkeys(own_imgs + fetched))
+        rel_photo = all_cov[0] if all_cov else None
+        extra_cov = all_cov[1:] if len(all_cov) > 1 else []
+        cover_path = make_poster(cover, art, photo_path=rel_photo, style_idx=cover_style_idx,
+                                 extra_photos=extra_cov, layout_name=LAST_COVER.get("next_layout"))
         if cover_path:
             cd = min(float(os.environ.get("COVER_SECONDS") or 2.5), durations[0] * 0.6)
     t_starts = [sum(durations[:j]) for j in range(len(durations))]
@@ -2051,7 +2444,13 @@ async def build_reel(scenes, output="final_reel.mp4", scene_media=None, voice_fi
     used_images += [f"scene_{i}.jpg" for i in range(len(video_parts)) if os.path.exists(f"scene_{i}.jpg")]
     used_images += [f for f in sorted(os.listdir(".")) if re.match(r"(kw|pick)_.*\.jpg$", f)]
     used_images = list(dict.fromkeys(p for p in used_images if os.path.exists(p)))
-    if slides:
+    if manual_cover_path and cover_path:
+        first = video_parts[0]
+        video_parts[0] = concatenate_videoclips([ImageClip(cover_path).set_duration(cd), first.subclip(cd)],
+                                                method="compose").set_duration(durations[0])
+        LAST_COVER["path"] = cover_path
+        print(f"   🖼️ നിങ്ങളുടെ തംബ്‌നെയിൽ ആദ്യ {cd:.1f} സെക്കൻഡിൽ ചേർത്തു")
+    elif slides:
         if cover_path:
             first = video_parts[0]
             video_parts[0] = concatenate_videoclips([ImageClip(cover_path).set_duration(cd), first.subclip(cd)],
@@ -2059,9 +2458,10 @@ async def build_reel(scenes, output="final_reel.mp4", scene_media=None, voice_fi
             LAST_COVER["path"] = cover_path
             print(f"   🖼️ പോസ്റ്റർ ആദ്യ {cd:.1f} സെക്കൻഡിൽ ചേർത്തു")
     elif cover and os.environ.get("USE_COVER", "1") != "0":
-        cover_path = make_cover(used_images, cover)
+        cover_path = make_poster(cover, photo_path=used_images[0] if used_images else None,
+                                 style_idx=cover_style_idx, extra_photos=used_images[1:2]) or make_cover(used_images, cover)
         if cover_path:
-            cd = min(float(os.environ.get("COVER_SECONDS") or 2.0), durations[0] * 0.6)
+            cd = min(float(os.environ.get("COVER_SECONDS") or 2.2), durations[0] * 0.6)
             first = video_parts[0]
             cover_clip = ImageClip(cover_path).set_duration(cd)
             video_parts[0] = concatenate_videoclips([cover_clip, first.subclip(cd)], method="compose") \
@@ -2605,7 +3005,7 @@ def build_scene_media(items, n, scenes=None, topic="", preset=None):
 
 
 # ======================================================================
-# Telegram control:  you send a topic -> plan -> you send photos + "reel" -> publish
+# Telegram control (with automatic ConnectionResetError(104) retries)
 # ======================================================================
 TG_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN")
 TG_CHAT = os.environ.get("TELEGRAM_CHAT_ID")
@@ -2614,9 +3014,41 @@ WORKER_URL = (os.environ.get("WORKER_URL") or "").rstrip("/")
 WORKER_API_KEY = os.environ.get("WORKER_API_KEY") or ""
 
 
+def _net_post(url, **kwargs):
+    """POST with automatic retries on ConnectionResetError(104) / transient network drops."""
+    last_exc = None
+    for attempt in range(1, 5):
+        try:
+            with requests.Session() as sess:
+                return sess.post(url, **kwargs)
+        except Exception as e:
+            last_exc = e
+            if attempt < 4:
+                time.sleep(2 * attempt)
+    raise last_exc
+
+
+def _net_get(url, **kwargs):
+    """GET with automatic retries on ConnectionResetError(104) / transient network drops."""
+    last_exc = None
+    for attempt in range(1, 5):
+        try:
+            with requests.Session() as sess:
+                return sess.get(url, **kwargs)
+        except Exception as e:
+            last_exc = e
+            if attempt < 4:
+                time.sleep(2 * attempt)
+    raise last_exc
+
+
 def tg(method, **params):
-    r = requests.post(f"https://api.telegram.org/bot{TG_TOKEN}/{method}", data=params, timeout=60)
-    return r.json()
+    try:
+        r = _net_post(f"https://api.telegram.org/bot{TG_TOKEN}/{method}", data=params, timeout=60)
+        return r.json()
+    except Exception as e:
+        print(f"⚠️ Telegram {method} network error: {str(e)[:140]}")
+        return {"ok": False, "description": str(e)}
 
 
 def tg_send(text):
@@ -2651,9 +3083,9 @@ NON_KEYWORD = {"photos", "/photos", "slides", "/slides", "pick", "/pick", "previ
 def collect_media(state):
     """Everything you sent since state['offset'], in order."""
     if WORKER_URL:
-        updates = requests.get(f"{WORKER_URL}/updates", params={"offset": state.get("offset", 0)},
-                               headers={"Authorization": f"Bearer {WORKER_API_KEY}"},
-                               timeout=30).json().get("result", [])
+        updates = _net_get(f"{WORKER_URL}/updates", params={"offset": state.get("offset", 0)},
+                           headers={"Authorization": f"Bearer {WORKER_API_KEY}"},
+                           timeout=30).json().get("result", [])
     else:
         updates = tg("getUpdates", offset=state.get("offset", 0), timeout=0,
                      allowed_updates=json.dumps(["message"])).get("result", [])
@@ -2772,14 +3204,21 @@ def tg_send_album(images, caption):
 
 
 def tg_post_files(method, data, files):
-    try:
-        r = requests.post(f"https://api.telegram.org/bot{TG_TOKEN}/{method}", data=data, files=files, timeout=120).json()
-        if not r.get("ok"):
-            print(f"❌ Telegram {method} failed: {r}")
-        return r.get("ok", False)
-    except Exception as e:
-        print(f"❌ Telegram {method}: {e}")
-        return False
+    for attempt in range(1, 4):
+        try:
+            for fobj in files.values():
+                if hasattr(fobj[1], "seek"):
+                    fobj[1].seek(0)
+            with requests.Session() as sess:
+                r = sess.post(f"https://api.telegram.org/bot{TG_TOKEN}/{method}", data=data, files=files, timeout=120).json()
+            if not r.get("ok"):
+                print(f"❌ Telegram {method} failed: {r}")
+            return r.get("ok", False)
+        except Exception as e:
+            print(f"⚠️ Telegram {method} (attempt {attempt}/3): {e}")
+            if attempt < 3:
+                time.sleep(2 * attempt)
+    return False
 
 
 async def preview():
@@ -2879,6 +3318,7 @@ async def plan():
              "     2 Kerala cricket stadium, cheering fans",
              "📷 ഫോട്ടോ/വീഡിയോ: ചിത്രം കിട്ടാൻ സാധ്യതയില്ലാത്ത സീനിന് നിങ്ങളുടെ ഫോട്ടോ അയക്കൂ, "
              "caption-ൽ സീൻ നമ്പർ എഴുതൂ (ഉദാ: 3).",
+             "🖼️ സ്വന്തമായി തംബ്‌നെയിൽ ഉണ്ടാക്കിയെങ്കിൽ: ആ ഫോട്ടോയ്ക്ക് caption ആയി  cover  എന്ന് എഴുതി അയക്കൂ (അല്ലെങ്കിൽ ആ 1 ഫോട്ടോ മാത്രം അയച്ച് 'auto' അയക്കൂ).",
              "നമ്പർ ഇല്ലാതെ അയച്ചാൽ അവ ബാക്കി സീനുകളിൽ ക്രമത്തിൽ വരും. ഒന്നും നൽകാത്ത സീനിന് ബോട്ടിന്റെ "
              "സ്വന്തം കീവേഡ് ഉപയോഗിക്കും.",
              "🎙️ സ്വന്തം ശബ്ദത്തിൽ വേണമെങ്കിൽ: ഈ സ്ക്രിപ്റ്റ് വായിച്ച് voice message അയക്കൂ. "
@@ -2888,8 +3328,9 @@ async def plan():
              "എല്ലാം അയച്ച ശേഷം  reel  എന്ന് ടൈപ്പ് ചെയ്യൂ. എല്ലാം ബോട്ടിന് വിടാൻ  auto  എന്ന് അയക്കൂ.",
              "വേറെ വിഷയം: /new വിഷയം   |   ഒഴിവാക്കാൻ: cancel", ""]
     instr_slides = [
-        "🖼️ ഈ റീൽ ടെക്സ്റ്റ്-സ്ലൈഡ് ശൈലിയിലാണ്: AI പോസ്റ്റർ + ഓരോ സീനിലും ടൈപ്പ് ചെയ്തുവരുന്ന പ്രധാന പോയിന്റുകൾ (താഴെ 🧾 കാണാം).",
+        "🖼️ ഈ റീൽ ടെക്സ്റ്റ്-സ്ലൈഡ് ശൈലിയിലാണ്: പെയിന്റ്-ബ്രഷ് പോസ്റ്റർ + ഓരോ സീനിലും ടൈപ്പ് ചെയ്തുവരുന്ന പ്രധാന പോയിന്റുകൾ (താഴെ 🧾 കാണാം).",
         "ഇങ്ങനെ മതിയെങ്കിൽ  reel  എന്ന് അയക്കൂ. ഇന്റർനെറ്റ് ചിത്രങ്ങൾ ബാക്ക്ഗ്രൗണ്ടിൽ വേണമെങ്കിൽ  auto  അയക്കൂ.",
+        "🎨 സ്വന്തമായി ChatGPT തംബ്‌നെയിൽ ഉണ്ടാക്കിയെങ്കിൽ: ആ 1 ഫോട്ടോ അയച്ച ശേഷം  auto  അയക്കൂ (അല്ലെങ്കിൽ caption-ൽ cover എന്ന് എഴുതൂ) — അത് കവർ ആക്കി ബാക്കി സീനുകൾ ഓട്ടോയിൽ എടുക്കും!",
         "ഓപ്ഷണൽ: ഏതെങ്കിലും സ്ലൈഡിന്റെ ബാക്ക്ഗ്രൗണ്ടായി നിങ്ങളുടെ ഫോട്ടോ വേണമെങ്കിൽ അയക്കൂ (caption-ൽ സീൻ നമ്പർ).",
         "🎙️ സ്വന്തം ശബ്ദത്തിൽ വേണമെങ്കിൽ: ഈ സ്ക്രിപ്റ്റ് വായിച്ച് voice message അയക്കൂ (സീനുകൾക്കിടയിൽ ഒരു ചെറിയ ഇടവേള വിടൂ).",
         "വേറെ വിഷയം: /new വിഷയം   |   ഒഴിവാക്കാൻ: cancel", ""]
@@ -2905,6 +3346,36 @@ async def plan():
         print("❌ ടെലിഗ്രാമിൽ അയക്കാൻ കഴിഞ്ഞില്ല. സ്റ്റേറ്റ് സേവ് ചെയ്തില്ല.")
         sys.exit(1)
     tg_send("📝 പോസ്റ്റ് ടെക്സ്റ്റ് (ക്യാപ്ഷൻ):\n\n" + caption)
+    if isinstance(cover, dict) and (cover.get("top") or cover.get("big") or cover.get("highlight")):
+        _cgpt_styles = [
+            (
+                f"Top red paint-brush banner text: '{cover.get('top', '')}'\n"
+                f"Huge bold yellow headline text in center: '{cover.get('big', '')}'\n"
+                f"Large torn-paper white paint-brush banner below it with bold black & red text: '{cover.get('highlight', '')} {cover.get('teaser', '')}'\n"
+                f"Bottom-left yellow brush badge: '{PAGE_NAME}' with a curved red arrow pointing to a relevant bottom visual."
+            ),
+            (
+                f"Top-left dramatic photo + Top-right aged parchment scroll card with dark brown text: '{cover.get('top', '')}'\n"
+                f"Center full-width crimson paint-brush banner with huge yellow & white text: '{cover.get('big', '')} {cover.get('highlight', '')}'\n"
+                f"Lower-right tilted yellow paint-brush banner: '{cover.get('teaser', '')}' with a red curved arrow pointing left and a glowing 3D '?' badge at the bottom."
+            ),
+            (
+                f"Vibrant crimson-and-gold radial sunburst rays at top with giant 3D yellow headline: '{cover.get('top', '')}'\n"
+                f"Wide yellow paint-brush banner across center with bold black & red text: '{cover.get('big', '')} {cover.get('highlight', '')}' and a tilted red rubber ink stamp '{cover.get('tag', 'BREAKING')}' on the right edge.\n"
+                f"Dramatic bottom visual + hanging red signboard plaque on bottom-right: '{cover.get('teaser', '') or PAGE_NAME}'."
+            ),
+            (
+                f"Top split dual-photo with a glowing 3D red '?' emblem in the middle.\n"
+                f"Three stacked diagonal paint-brush banners in the lower center: 1) Red brush with huge yellow text '{cover.get('top', '')}', "
+                f"2) Yellow brush with bold black text '{cover.get('big', '')}', 3) Black brush with bold white text '{cover.get('highlight', '')} {cover.get('teaser', '')}' and red speed lines underneath."
+            ),
+        ]
+        cgpt_prompt = (
+            f"Create a high-contrast vertical 9:16 Malayalam YouTube/Facebook Reels news thumbnail poster about: {topic}.\n"
+            + random.SystemRandom().choice(_cgpt_styles) + "\n"
+            "Ensure accurate, crisp, legible Malayalam script, dramatic lighting, no cut-off text."
+        )
+        tg_send("🎨 ChatGPT-ൽ തംബ്‌നെയിൽ ഉണ്ടാക്കാൻ ഈ പ്രോംപ്റ്റ് കോപ്പി ചെയ്യാം (ഉണ്ടാക്കിയ ഫോട്ടോ ഇവിടെ അയച്ച് 'auto' അയച്ചാൽ മതി):\n\n" + cgpt_prompt)
     save_state(state)
     if not check_facebook_permissions():
         tg_send("⚠️ മുന്നറിയിപ്പ്: ഫേസ്ബുക്ക് ടോക്കൺ ഇപ്പോൾ പ്രവർത്തിക്കുന്നില്ല, റീൽ പോസ്റ്റ് ആകില്ല.\n"
@@ -2945,9 +3416,9 @@ def is_cancel_requested(offset):
     """Checks Telegram/Worker mid-run to see if you sent 'cancel' while a reel was building."""
     try:
         if WORKER_URL:
-            updates = requests.get(f"{WORKER_URL}/updates", params={"offset": offset},
-                                   headers={"Authorization": f"Bearer {WORKER_API_KEY}"},
-                                   timeout=15).json().get("result", [])
+            updates = _net_get(f"{WORKER_URL}/updates", params={"offset": offset},
+                               headers={"Authorization": f"Bearer {WORKER_API_KEY}"},
+                               timeout=15).json().get("result", [])
         else:
             updates = tg("getUpdates", offset=offset, timeout=0,
                          allowed_updates=json.dumps(["message"])).get("result", [])
@@ -2992,7 +3463,7 @@ async def publish():
         try:
             info = tg("getFile", file_id=it["file_id"])
             fp = info["result"]["file_path"]
-            data = requests.get(f"https://api.telegram.org/file/bot{TG_TOKEN}/{fp}", timeout=120).content
+            data = _net_get(f"https://api.telegram.org/file/bot{TG_TOKEN}/{fp}", timeout=120).content
             if it["type"] == "voice":
                 path = f"voice_{k}{os.path.splitext(fp)[1] or '.ogg'}"
                 with open(path, "wb") as f:
@@ -3010,6 +3481,25 @@ async def publish():
         except Exception as e:
             print(f"   ⚠️ ഫയൽ {k+1} എടുക്കാൻ കഴിഞ്ഞില്ല (20MB-ൽ കൂടുതലാകാം): {e}")
 
+    # Extract manual cover thumbnail if user sent a photo with caption 'cover'/'thumb' OR 1 uncaptioned photo + 'auto'
+    COVER_CAPS = {"cover", "thumb", "thumbnail", "poster", "കവർ", "തംബ്നെയിൽ", "0"}
+    manual_cover_path = None
+    remaining_items = []
+    img_items = [it for it in items if it["type"] == "media" and it.get("kind") == "image" and it.get("path")]
+    for it in items:
+        if (manual_cover_path is None and it["type"] == "media" and it.get("kind") == "image"
+                and it.get("path") and (it.get("caption") or "").strip().lower() in COVER_CAPS):
+            manual_cover_path = it["path"]
+            continue
+        remaining_items.append(it)
+    if (manual_cover_path is None and state.get("image_mode") in ("scrape", "ai")
+            and len(img_items) == 1 and not (img_items[0].get("caption") or "").strip()):
+        manual_cover_path = img_items[0]["path"]
+        remaining_items = [it for it in remaining_items if it is not img_items[0]]
+    items = remaining_items
+    if manual_cover_path:
+        tg_send("🖼️ നിങ്ങൾ അയച്ച ഫോട്ടോ കവർ തംബ്‌നെയിൽ ആയി സെറ്റ് ചെയ്തു; ബാക്കി സീനുകൾ ഓട്ടോമാറ്റിക്കായി എടുക്കുന്നു...")
+
     ok = False
     cancelled_uid = None
     try:
@@ -3025,7 +3515,7 @@ async def publish():
                 for o in picks.get(i + 1, [1]):
                     if 1 <= o <= len(lst) and i < n:
                         try:
-                            r = requests.get(lst[o - 1]["url"], headers=COMMONS_UA, timeout=40)
+                            r = _net_get(lst[o - 1]["url"], headers=COMMONS_UA, timeout=40)
                             path = f"pick_{i}_{o}.jpg"
                             save_fitted(r.content, path)
                             files.append((path, "image"))
@@ -3050,12 +3540,19 @@ async def publish():
             else:
                 tg_send("⚙️ റീൽ ഉണ്ടാക്കുന്നു, കുറച്ച് മിനിറ്റ് എടുക്കും...")
                 CONTEXT["topic"] = state.get("topic", "")
-                style_idx = (state.get("cover_style_idx", -1) + 1) % len(COVER_THEMES)
+                _rng = random.SystemRandom()
+                style_idx = _rng.randrange(len(COVER_THEMES))
+                _prev_layout = state.get("last_cover_layout")
+                _avail_layouts = [l for l in COVER_LAYOUTS if l != _prev_layout] or COVER_LAYOUTS
+                _chosen_layout = _rng.choice(_avail_layouts)
                 state["cover_style_idx"] = style_idx
+                state["last_cover_layout"] = _chosen_layout
+                LAST_COVER["next_layout"] = _chosen_layout
                 video_path = await build_reel(scenes, scene_media=scene_media, voice_files=voice_files,
                                               cover=None if text_free else state.get("cover"), style=style,
                                               image_mode=state.get("image_mode") or ("scrape" if text_free else None),
-                                              text_free=text_free, cover_style_idx=style_idx)
+                                              text_free=text_free, cover_style_idx=style_idx,
+                                              manual_cover_path=manual_cover_path)
                 cancelled_uid = is_cancel_requested(orig_offset)
                 if cancelled_uid:
                     print("🛑 അപ്‌ലോഡിന് തൊട്ടുമുമ്പ് cancel ലഭിച്ചു, ഫേസ്ബുക്കിൽ പോസ്റ്റ് ചെയ്യുന്നില്ല.")
