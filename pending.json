@@ -116,7 +116,8 @@
   141182395,
   141182398,
   141182408,
-  141182413
+  141182413,
+  141182417
  ],
  "hook": {
   "type": "result",
@@ -269,5 +270,6 @@
   "highlight": "₹771 കോടിയുടെ പദ്ധതി!",
   "teaser": "ഇനി പകൽ സോളാർ രാത്രിയും ഉപയോഗിക്കാം...",
   "art_prompt": "An abstract, futuristic energy grid with glowing battery storage unit icons against a dark background, in a clean minimalist modern vector style."
- }
+ },
+ "image_mode": "scrape"
 }
