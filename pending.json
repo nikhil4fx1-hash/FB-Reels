@@ -68,7 +68,6 @@
  ],
  "context": "ശമ്പളത്തിൽ നിന്ന് പിഎഫ് കുറച്ചെങ്കിലും തൊഴിലുടമ നിക്ഷേപിച്ചോ എന്ന് അറിയാൻ പുതിയ പോർട്ടൽ സഹായിക്കും",
  "handled": [
-  141182112,
   141182113,
   141182134,
   141182147,
@@ -117,7 +116,8 @@
   141182408,
   141182413,
   141182417,
-  141182420
+  141182420,
+  141182423
  ],
  "hook": {
   "type": "question",
@@ -243,5 +243,6 @@
   "highlight": "തുക നിക്ഷേപിച്ചോ?",
   "teaser": "ശമ്പളത്തിൽ നിന്ന് പിടിച്ച തുക...",
   "art_prompt": "A modern minimalist digital graphic depicting a financial audit, computer security lock, and Indian currency symbols with blue and gold professional lighting, no text, highly detailed"
- }
+ },
+ "image_mode": "scrape"
 }
