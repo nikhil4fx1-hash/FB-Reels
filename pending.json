@@ -1,8 +1,8 @@
 {
- "status": "choosing",
- "created": 1797044327.70725,
- "offset": 141182411,
- "topic": "Suggestion",
+ "status": "planning",
+ "created": 1797046397.0858593,
+ "offset": 141182412,
+ "topic": "മണ്ഡലപൂജ തീയതികൾ:\n\n\nഅയ്യപ്പ വിഗ്രഹത്തിൽ ചാർത്താനുള്ള തങ്കഅങ്കി ഘോഷയാത്ര ഡിസംബർ 23-ന് ആറന്മുളയിൽ നിന്ന് പുറപ്പെട്ട് 26-ന് സന്നിധാനത്ത് എത്തും. ഡിസംബർ 27-നാണ് മണ്ഡലപൂജ നടക്കുന്നത്.",
  "suggested_at": 1797046339.047123,
  "seen_topics": [
   "ഗൗതം ഗംഭീറിന് രവി ശാസ്ത്രിയുടെ പരിഹാസം; ബി.സി.സി.ഐയിൽ തർക്കം",
@@ -145,133 +145,5 @@
   }
  ],
  "style": "slides",
- "cover_style_idx": 4,
- "scenes": [
-  {
-   "narration": "വിദ്യാഭ്യാസ മേഖലയെ ഞെട്ടിച്ച പുതിയ തീരുമാനം ഔദ്യോഗികമായി പുറത്തുവന്നു! ആയിരക്കണക്കിന് വിദ്യാർത്ഥികളെ ബാധിക്കുന്നതാണ് ഈ പ്രൊപ്പോസൽ.",
-   "keywords": "education policy meeting",
-   "image_prompt": "A modern classroom with students and a teacher discussing a new policy document, cinematic lighting, realistic.",
-   "wiki_title": "Education policy",
-   "search_queries": [
-    "education policy meeting official",
-    "school classroom modern students"
-   ],
-   "title": "പുതിയ നിർദ്ദേശം",
-   "points": [
-    "വലിയ വിദ്യാഭ്യാസ മാറ്റം",
-    "ആയിരങ്ങളെ ബാധിക്കും"
-   ]
-  },
-  {
-   "narration": "അമേരിക്കയിലെ ടെക്സസ് പ്രവിശ്യയിലാണ് ഈ പുതിയ നയം നടപ്പിലാക്കാൻ ഒരുങ്ങുന്നത്. അടുത്ത അക്കാദമിക വർഷം മുതൽ ഇത് നിലവിൽ വരും.",
-   "keywords": "Texas government building",
-   "image_prompt": "A government administration building in Texas under a clear blue sky, professional photography.",
-   "wiki_title": "Texas",
-   "search_queries": [
-    "Texas government capitol building",
-    "Texas state administration"
-   ],
-   "title": "സ്ഥലം",
-   "points": [
-    "ടെക്സസിൽ പുതിയ നയം",
-    "അടുത്ത വർഷം മുതൽ"
-   ]
-  },
-  {
-   "narration": "വിദ്യാഭ്യാസ രംഗത്തെ നിലവിലുള്ള രീതികൾ മാറ്റിയെഴുതുന്നതാണ് ഈ പ്രൊപ്പോസൽ. എന്നാൽ ഇതിനെതിരെ വിദഗ്ധരുടെ ഭാഗത്തുനിന്ന് ശക്തമായ എതിർപ്പുകൾ ഉയരുന്നുണ്ട്.",
-   "keywords": "education experts debating",
-   "image_prompt": "A panel of educational experts having a serious discussion in a conference room, professional setting.",
-   "wiki_title": "Education",
-   "search_queries": [
-    "education experts meeting discussion",
-    "educational policy debate"
-   ],
-   "title": "എതിർപ്പുകൾ",
-   "points": [
-    "മാറ്റിയെഴുതുന്ന രീതികൾ",
-    "വിദഗ്ധരുടെ ശക്തമായ എതിർപ്പ്"
-   ]
-  },
-  {
-   "narration": "സാധാരണക്കാരായ രക്ഷിതാക്കൾക്കിടയിൽ ഇത് വലിയ ആശങ്കയാണ് ഉണ്ടാക്കിയിരിക്കുന്നത്. സർക്കാർ തലത്തിൽ ചർച്ചകൾ ഇപ്പോഴും പുരോഗമിക്കുകയാണ്.",
-   "keywords": "concerned parents meeting",
-   "image_prompt": "A group of concerned parents listening attentively at a community school board meeting.",
-   "wiki_title": "Parent-teacher association",
-   "search_queries": [
-    "concerned parents school board meeting",
-    "parents discussing education policy"
-   ],
-   "title": "ആശങ്കകൾ",
-   "points": [
-    "രക്ഷിതാക്കളിൽ ആശങ്ക",
-    "സർക്കാർ ചർച്ചകൾ"
-   ]
-  },
-  {
-   "narration": "ഇതുപോലുള്ള പ്രധാനപ്പെട്ട വാർത്തകളും വിശകലനങ്ങളും ദിവസവും നിങ്ങളിലേക്ക് എത്താൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.",
-   "keywords": "news updates follow us",
-   "image_prompt": "A sleek digital news graphic encouraging social media followers, modern minimalist design.",
-   "wiki_title": "",
-   "search_queries": [
-    "social media follow graphic",
-    "news update background"
-   ],
-   "title": "കുട്ടേട്ടൻ",
-   "points": [
-    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
-    "ദിവസവും വാർത്തകൾ അറിയാൻ"
-   ]
-  }
- ],
- "caption": "⚠️ വിദ്യാഭ്യാസ മേഖലയെ ഞെട്ടിച്ച പുതിയ തീരുമാനം ഔദ്യോഗികമായി പുറത്തുവന്നു!\n\nഅമേരിക്കയിലെ ടെക്സസ് പ്രവിശ്യയിൽ വിദ്യാഭ്യാസ നയത്തിൽ വരുത്താൻ ഉദ്ദേശിക്കുന്ന പുതിയ മാറ്റങ്ങളും പ്രൊപ്പോസലുകളും വലിയ ചർച്ചയായിരിക്കുകയാണ്. അടുത്ത അക്കാദമിക വർഷം മുതൽ നടപ്പിലാക്കാൻ ഉദ്ദേശിക്കുന്ന ഈ പുതിയ തീരുമാനം ആയിരക്കണക്കിന് വിദ്യാർത്ഥികളുടെ പഠനരീതിയെയും സിലബസിനെയും നേരിട്ട് ബാധിക്കുന്നതാണ്.\n\nവിദ്യാഭ്യാസ രംഗത്തെ നിലവിലുള്ള രീതികൾ പൂർണ്ണമായി മാറ്റിയെഴുതുക എന്നതാണ് ഈ പുതിയ നിർദ്ദേശത്തിന്റെ പ്രധാന ലക്ഷ്യം. എന്നാൽ ഇതിന് പിന്നിലെ കാരണങ്ങളെക്കുറിച്ചും ഇത് എങ്ങനെയൊക്കെ നടപ്പിലാക്കും എന്നതിനെക്കുറിച്ചും സർക്കാരിന്റെ ഔദ്യോഗിക വിശദീകരണങ്ങൾ വന്നിട്ടുണ്ടെങ്കിലും, പല കാര്യങ്ങളും ഇനിയും വ്യക്തത വരാത്ത നിലയിലാണ്.\n\nവിവിധ വിദ്യാഭ്യാസ വിദഗ്ധരും അധ്യാപക സംഘടനകളും ഈ പുതിയ പ്രൊപ്പോസലിനെതിരെ രംഗത്ത് വന്നിട്ടുണ്ട്. ഇത് വിദ്യാർത്ഥികളുടെ ഭാവിക്ക് ദോഷം ചെയ്യുമെന്നാണ് വിമർശകരുടെ പ്രധാന വാദം. എന്നാൽ നിലവിലുള്ള വിദ്യാഭ്യാസ നിലവാരം ഉയർത്താൻ ഈ മാറ്റം അത്യാവശ്യമാണെന്നാണ് അനുകൂലിക്കുന്നവരുടെ പക്ഷം.\n\nസാധാരണക്കാരായ രക്ഷിതാക്കൾക്കിടയിൽ ഇത് വലിയ ആശങ്കയാണ് സൃഷ്ടിച്ചിരിക്കുന്നത്. കുട്ടികളുടെ ഭാവിയെക്കുറിച്ചുള്ള ആശങ്ക മൂലം പലയിടത്തും പ്രതിഷേധങ്ങളും ചർച്ചകളും ആരംഭിച്ചുകഴിഞ്ഞു. സർക്കാർ തലത്തിൽ ഇതിന്റെ തുടർന്നുള്ള നടപടികൾ ഉടൻ തന്നെ ഉണ്ടാകുമെന്നാണ് റിപ്പോർട്ടുകൾ സൂചിപ്പിക്കുന്നത്.\n\nഈ പുതിയ വിദ്യാഭ്യാസ നയ മാറ്റം വിദ്യാർത്ഥികളുടെ ഭാവിയെ എങ്ങനെ ബാധിക്കും എന്ന് കണ്ടറിയേണ്ടിയിരിക്കുന്നു. നിങ്ങളുടെ അഭിപ്രായത്തിൽ ഇത്തരം വലിയ മാറ്റങ്ങൾ നടപ്പിലാക്കുമ്പോൾ എന്ത് മുൻകരുതലുകളാണ് സർക്കാർ എടുക്കേണ്ടത്?\n\n📲 ദിവസവും ഇതുപോലെ പ്രധാനപ്പെട്ട വാർത്തകളും വിശകലനങ്ങളും 60 സെക്കൻഡിൽ അറിയാൻ കുട്ടേട്ടൻ പേജ് ഫോളോ ചെയ്യൂ.\n\n#EducationPolicy #TexasNews #GlobalEducation #Kuttettan #NewsUpdates #CurrentAffairs #WorldNews #StudentLife\n\nഉറവിടം: Global Education News, Texas Education Reports, Policy Update Daily",
- "cover": {
-  "tag": "ബ്രേക്കിംഗ്",
-  "top": "വിദ്യാഭ്യാസ രംഗത്ത്",
-  "big": "പുതിയ നയം",
-  "highlight": "വലിയ മാറ്റങ്ങൾ!",
-  "teaser": "ആയിരങ്ങളെ ബാധിക്കുന്ന തീരുമാനം...",
-  "art_prompt": "A dramatic and cinematic minimalist poster background showing a school building and graduation cap under moody lighting, no text, no faces."
- },
- "suggestions": [
-  {
-   "topic": "SBI വിവരങ്ങൾ ഡാർക്ക് വെബ്ബിൽ വിറ്റ കേസ്",
-   "context": "ആലുവ സ്വദേശി ഡാർക്ക് വെബ്ബിൽ വിവരങ്ങൾ വിറ്റെന്ന് ആരോപിച്ച് പോലീസ് അറസ്റ്റ് ചെയ്തു.",
-   "where": "news"
-  },
-  {
-   "topic": "ലോകനേതാക്കളുടെ പാസ്‌പോർട്ട് വിവരങ്ങൾ ചോർന്നു",
-   "context": "പ്രധാനമന്ത്രി മോദി ഉൾപ്പെടെയുള്ള പ്രമുഖരുടെ പാസ്‌പോർട്ട് വിവരങ്ങൾ ചോർന്നതായി റിപ്പോർട്ട്.",
-   "where": "Google Trends"
-  },
-  {
-   "topic": "രാഷ്ട്രീയ വിവാദങ്ങളിൽ വിജയ്‌ മൗനം പാലിക്കുന്നു",
-   "context": "തമിഴ്‌നാട് രാഷ്ട്രീയ വിഷയങ്ങളിൽ വിജയ്‌ പ്രതികരിക്കാത്തതിനെതിരെ വിമർശനം ഉയരുന്നു.",
-   "where": "news"
-  },
-  {
-   "topic": "ജെയിംസ് ആൻഡേഴ്സൺ പുതിയ റെക്കോർഡ് സ്വന്തമാക്കി",
-   "context": "ഡബ്ല്യു ടി സിയിൽ ഏറ്റവും കൂടുതൽ വിക്കറ്റ് നേടിയ ആദ്യ ബൗളറായി ആൻഡേഴ്സൺ മാറി.",
-   "where": "Google Trends"
-  },
-  {
-   "topic": "എച്ച്-1ബി വിസ നിയമം മാറുന്നു: പ്രവാസികൾ ശ്രദ്ധിക്കുക",
-   "context": "അമേരിക്കയിലെ പുതിയ വിസ ശമ്പള നിബന്ധനകൾ ഇന്ത്യൻ പ്രൊഫഷണലുകളെ ബാധിച്ചേക്കാം.",
-   "where": "news"
-  },
-  {
-   "topic": "പെൻഷൻ എന്നത് അവകാശമാണ്: സുപ്രീം കോടതി",
-   "context": "വിരമിച്ച ബാങ്ക് ജീവനക്കാരുടെ പെൻഷൻ വർദ്ധിപ്പിച്ചു കൊണ്ട് സുപ്രീം കോടതി വിധി.",
-   "where": "Google Trends"
-  },
-  {
-   "topic": "ജിയോയുടെ പുതിയ പ്ലാനുകൾ വരുന്നു",
-   "context": "ഉപഭോക്താക്കൾക്കായി ആകർഷകമായ ഓഫറുകളുമായി ജിയോ പുതിയ പ്ലാനുകൾ അവതരിപ്പിക്കുന്നു.",
-   "where": "Google Trends"
-  },
-  {
-   "topic": "കാനഡയിൽ പ്രധാനമന്ത്രി മോദി",
-   "context": "കാനഡയിലെ പ്രവാസികളെ അഭിസംബോധന ചെയ്ത് പ്രധാനമന്ത്രി സംസാരിച്ചു.",
-   "where": "news"
-  }
- ]
+ "cover_style_idx": 4
 }
