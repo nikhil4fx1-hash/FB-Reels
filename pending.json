@@ -1,7 +1,7 @@
 {
- "status": "waiting_media",
+ "status": "posted",
  "created": 1797061171.8303006,
- "offset": 141182425,
+ "offset": 141182427,
  "topic": "ക്രിസ്മസ് യാത്രക്കാർക്ക് ആശ്വാസം; പ്രത്യേക ട്രെയിനുകൾ ഓടും",
  "suggested_at": 1797060799.050522,
  "seen_topics": [
@@ -147,8 +147,8 @@
   }
  ],
  "style": "slides",
- "cover_style_idx": 2,
- "last_cover_layout": "royal_framed_hero",
+ "cover_style_idx": 0,
+ "last_cover_layout": "parchment_split",
  "scenes": [
   {
    "narration": "കേരളത്തിലേക്ക് നാനൂറ്റിപ്പതിനാറിലധികം പ്രത്യേക ട്രെയിൻ ട്രിപ്പുകൾ റെയിൽവേ പ്രഖ്യാപിച്ചു! ക്രിസ്മസ് പുതുവത്സര തിരക്കും ശബരിമള തീർത്ഥാടനവും കണക്കിലെടുത്താണ് ഈ വൻ പ്രഖ്യാപനം.",
