@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1797060875.0498939,
+ "status": "waiting_media",
+ "created": 1797061171.8303006,
  "offset": 141182425,
  "topic": "ക്രിസ്മസ് യാത്രക്കാർക്ക് ആശ്വാസം; പ്രത്യേക ട്രെയിനുകൾ ഓടും",
  "suggested_at": 1797060799.050522,
@@ -120,13 +120,150 @@
   141182423
  ],
  "hook": {
-  "type": "question",
-  "verbal": "ശമ്പളത്തിൽ നിന്ന് പിഎഫ് പിടിച്ചെങ്കിലും തൊഴിലുടമ അത് അക്കൗണ്ടിൽ നിക്ഷേപിച്ചോ എന്ന് നിങ്ങൾ പരിശോധിച്ചോ?",
-  "text": "പിഎഫ് തുക നിക്ഷേപിച്ചോ?"
+  "type": "number",
+  "verbal": "കേരളത്തിലേക്ക് നാനൂറ്റിപ്പതിനാറിലധികം പ്രത്യേക ട്രെയിൻ ട്രിപ്പുകൾ റെയിൽവേ പ്രഖ്യാപിച്ചു!",
+  "text": "416 പ്രത്യേക ട്രിപ്പുകൾ!"
  },
- "hooks": [],
+ "hooks": [
+  {
+   "type": "mistake",
+   "text": "ക്രിസ്മസ് യാത്രയ്ക്ക് കൊള്ളവില കൊടുത്ത് ടിക്കറ്റ് എടുക്കും മുൻപ് ഇത് അറിയുക!"
+  },
+  {
+   "type": "number",
+   "text": "കേരളത്തിലേക്ക് നാനൂറ്റിപ്പതിനാറിലധികം പ്രത്യേക ട്രെയിൻ ട്രിപ്പുകൾ റെയിൽവേ പ്രഖ്യാപിച്ചു!"
+  },
+  {
+   "type": "result",
+   "text": "വിമാന ടിക്കറ്റ് നിരക്ക് ഇരട്ടിയായപ്പോൾ ക്രിസ്മസ് യാത്രക്കാർക്ക് റെയിൽവേയുടെ വൻ ആശ്വാസം!"
+  },
+  {
+   "type": "question",
+   "text": "ക്രിസ്മസിന് നാട്ടിലെത്താൻ ടിക്കറ്റ് കിട്ടുന്നില്ലേ? പുതിയ സ്പെഷ്യൽ ട്രെയിനുകളെക്കുറിച്ച് അറിയാമോ?"
+  },
+  {
+   "type": "secret",
+   "text": "അവസാന നിമിഷം റെയിൽവേ അനുവദിച്ച നൂറ്റിനാൽപത്തിയൊൻപത് ക്രിസ്മസ് ട്രെയിനുകൾ!"
+  }
+ ],
  "style": "slides",
  "cover_style_idx": 2,
  "last_cover_layout": "royal_framed_hero",
- "image_mode": "scrape"
+ "scenes": [
+  {
+   "narration": "കേരളത്തിലേക്ക് നാനൂറ്റിപ്പതിനാറിലധികം പ്രത്യേക ട്രെയിൻ ട്രിപ്പുകൾ റെയിൽവേ പ്രഖ്യാപിച്ചു! ക്രിസ്മസ് പുതുവത്സര തിരക്കും ശബരിമള തീർത്ഥാടനവും കണക്കിലെടുത്താണ് ഈ വൻ പ്രഖ്യാപനം.",
+   "keywords": "kerala special trains",
+   "image_prompt": "A wide-angle, cinematic photograph of a clean Indian Railways train arriving at a beautifully lit station in Kerala, filled with festive Christmas decorations and warm evening lights.",
+   "wiki_title": "Sabarimala",
+   "search_queries": [
+    "Indian Railways train Kerala station",
+    "Sabarimala pilgrims train Kerala"
+   ],
+   "title": "പ്രത്യേക ട്രെയിൻ",
+   "points": [
+    "416 സർവീസുകൾ",
+    "ശബരിമല, ക്രിസ്മസ് തിരക്ക്"
+   ]
+  },
+  {
+   "narration": "ഡിസംബർ പത്തിന് റെയിൽവേ മന്ത്രാലയം കേരളത്തിലേക്ക് പത്ത് പ്രത്യേക ട്രെയിനുകൾക്ക് പുറമെ നൂറ്റിനാൽപത്തിയൊൻപത് ക്രിസ്മസ് പ്രത്യേക സർവീസുകളും അനുവദിച്ചു.",
+   "keywords": "railway board delhi",
+   "image_prompt": "A detailed visual of a modern computer screen displaying train schedules for South India, showing routes towards Kerala, with soft office lighting.",
+   "wiki_title": "Ministry of Railways (India)",
+   "search_queries": [
+    "Ministry of Railways India office",
+    "IRCTC booking screen online"
+   ],
+   "title": "റെയിൽവേ അനുമതി",
+   "points": [
+    "10 സ്പെഷ്യൽ ട്രെയിനുകൾ",
+    "149 ക്രിസ്മസ് ട്രിപ്പുകൾ"
+   ]
+  },
+  {
+   "narration": "മംഗളൂരു കൊല്ലം റൂട്ടിലെ പ്രതിവാര സ്പെഷ്യൽ ട്രെയിനും മൈസൂരു ചെങ്കോട്ട അഞ്ച് ജോഡി സർവീസുകളും ഇതിൽ പ്രധാനപ്പെട്ടതാണ്.",
+   "keywords": "train route map south india",
+   "image_prompt": "An abstract digital illustration of a map of South India highlighting train routes connecting Karnataka and Kerala, with glowing blue and red lines.",
+   "wiki_title": "South Western Railway zone",
+   "search_queries": [
+    "Mangaluru Central railway station",
+    "Mysuru junction railway station"
+   ],
+   "title": "പ്രധാന റൂട്ടുകൾ",
+   "points": [
+    "മംഗളൂരു-കൊല്ലം സ്പെഷ്യൽ",
+    "മൈസൂരു-ചെങ്കോട്ട സ്പെഷ്യൽ"
+   ]
+  },
+  {
+   "narration": "സ്വകാര്യ ബസുകൾ ചാർജ് ഇരട്ടിയാക്കുകയും വിമാന ടിക്കറ്റ് കുതിച്ചുയരുകയും ചെയ്യുമ്പോൾ സാധാരണക്കാർക്ക് ഇത് വലിയ സാമ്പത്തിക ആശ്വാസമാകും.",
+   "keywords": "private travel bus flight",
+   "image_prompt": "A dramatic shot of a long highway in Kerala with a private intercity bus driving past under a evening sky, representing holiday travel rush.",
+   "wiki_title": "Kollam",
+   "search_queries": [
+    "private travel bus Kerala",
+    "flight over Kerala airport"
+   ],
+   "title": "വിലക്കയറ്റത്തിന് തടയിടാൻ",
+   "points": [
+    "ബസ് ചാർജ് ഇരട്ടിയായി",
+    "കുറഞ്ഞ ചിലവിൽ യാത്ര"
+   ]
+  },
+  {
+   "narration": "കേന്ദ്രമന്ത്രി ജോർജ് കുര്യന്റെ ഇടപെടലിലാണ് നടപടിയെങ്കിലും സ്പെഷ്യൽ ട്രെയിനുകൾ വൈകി പ്രഖ്യാപിച്ചത് യാത്രക്കാരെ മുൻപ് തന്നെ വൻതുക ചെലവഴിക്കാൻ നിർബന്ധിതരാക്കി എന്ന വിമർശനവുമുണ്ട്.",
+   "keywords": "passenger protest railway station",
+   "image_prompt": "A candid photo of multi-generational Indian families waiting with luggage at a busy but orderly railway platform, talking and checking their phones.",
+   "wiki_title": "George Kurian",
+   "search_queries": [
+    "George Kurian MoS India",
+    "crowded railway platform India passenger"
+   ],
+   "title": "പ്രതികരണങ്ങൾ",
+   "points": [
+    "വൈകിയുള്ള പ്രഖ്യാപനം",
+    "ടിക്കറ്റ് എടുത്തവർക്ക് നിരാശ"
+   ]
+  },
+  {
+   "narration": "യാത്രക്കാർക്ക് ഐആർസിടിസി പ്ലാറ്റ്ഫോം വഴി പുതിയ സ്പെഷ്യൽ ട്രെയിനുകളിലേക്ക് ഇപ്പോൾ തന്നെ ടിക്കറ്റുകൾ ബുക്ക് ചെയ്യാൻ സാധിക്കും.",
+   "keywords": "irctc booking mobile",
+   "image_prompt": "A close-up of a person's hands holding a modern smartphone, with the screen displaying a train ticket booking app showing seats available to Kerala.",
+   "wiki_title": "Indian Railway Catering and Tourism Corporation",
+   "search_queries": [
+    "IRCTC app on mobile screen",
+    "train booking online India"
+   ],
+   "title": "എങ്ങനെ ബുക്ക് ചെയ്യാം",
+   "points": [
+    "IRCTC വഴി ബുക്കിംഗ്",
+    "സീറ്റുകൾ വേഗത്തിൽ തീരും"
+   ]
+  },
+  {
+   "narration": "ദിവസവും ഇതുപോലെ അറുപത് സെക്കൻഡിൽ കേരളത്തിലെ പ്രധാന വാർത്തകളുടെ ലളിതമായ വിശദീകരണം കിട്ടാൻ കുട്ടേട്ടൻ പേജ് ഇപ്പോൾ തന്നെ ഫോളോ ചെയ്യൂ.",
+   "keywords": "follow social media page",
+   "image_prompt": "A beautiful, minimalist, hand-drawn digital graphic of a friendly Kerala news-presenter holding a mobile phone with a 'Follow' button glowing brightly.",
+   "wiki_title": "",
+   "search_queries": [
+    "Kerala style cartoon illustration",
+    "follow icon mobile screen"
+   ],
+   "title": "കുട്ടേട്ടൻ",
+   "points": [
+    "ദിവസവും വാർത്തകൾ",
+    "60 സെക്കൻഡ് വിശദീകരണം",
+    "ഇപ്പോൾ തന്നെ ഫോളോ ചെയ്യൂ"
+   ]
+  }
+ ],
+ "caption": "ക്രിസ്മസ് യാത്രക്കാർക്ക് ആശ്വാസം; പ്രത്യേക ട്രെയിനുകൾ ഓടും! 🚂\n\nകേരളത്തിലെ ക്രിസ്മസ്-പുതുവത്സര തിരക്കും ശബരിമള മണ്ഡല-മകരവിളക്ക് തീർത്ഥാടനവും കണക്കിലെടുത്ത് റെയിൽവേ വിപുലമായ പ്രത്യേക ട്രെയിൻ സർവീസുകൾ പ്രഖ്യാപിച്ചു. 2026 ഡിസംബർ പത്തിന് റെയിൽവേ മന്ത്രാലയം കേരളത്തിലേക്ക് പത്ത് പുതിയ സ്പെഷ്യൽ ട്രെയിനുകൾ അനുവദിച്ചു. ഇതിനു പുറമെ 149 ക്രിസ്മസ് പ്രത്യേക സർവീസുകളും, ശബരിമള തീർത്ഥാടകർക്കായി 416 പ്രത്യേക ട്രിപ്പുകളും പ്രഖ്യാപിച്ചിട്ടുണ്ട്. ബെംഗളൂരു, ഹൈദരാബാദ്, ചെന്നൈ, മംഗളൂരു തുടങ്ങിയ നഗരങ്ങളിൽ നിന്ന് കേരളത്തിലേക്ക് യാത്ര ചെയ്യുന്ന ലക്ഷക്കണക്കിന് മലയാളികൾക്ക് ഇത് വലിയൊരു ആശ്വാസമാകും.\n\nഈ വർഷം ക്രിസ്മസ് അവധിക്കാലവും ശബരിമള തീർത്ഥാടന സീസണും ഒരുമിച്ച് വന്നതോടെയാണ് യാത്രാക്ലേശം അതിരൂക്ഷമായത്. വിമാന ടിക്കറ്റ് നിരക്കുകൾ കുതിച്ചുയരുകയും സ്വകാര്യ ബസുകൾ ചാർജ് ഇരട്ടിയലധികം വർദ്ധിപ്പിക്കുകയും ചെയ്തതോടെ സാധാരണക്കാർ വലഞ്ഞു. ഈ സാഹചര്യത്തിലാണ് ട്രെയിൻ ഓൺ ഡിമാൻഡ് പദ്ധതിയുടെ ഭാഗമായി കൂടുതൽ സ്പെഷ്യൽ സർവീസുകൾ അനുവദിക്കാൻ റെയിൽവേ തീരുമാനിച്ചത്.\n\nപ്രധാന സർവീസുകളിൽ മംഗളൂരു സെൻട്രൽ-കൊല്ലം പ്രതിവാര എക്സ്പ്രസ് സ്പെഷ്യൽ (06231/06232) ഡിസംബർ നാല് മുതൽ ഓടിത്തുടങ്ങി. മൈസൂരു-ചെങ്കോട്ട സ്പെഷ്യൽ (06251/06252) അഞ്ച് ട്രിപ്പുകളായി ഡിസംബർ 21 മുതൽ ജനുവരി 19 വരെ സർവീസ് നടത്തും. കൂടാതെ ചെർലാപ്പള്ളിയിൽ നിന്ന് വേളാങ്കണ്ണിയിലേക്ക് ഡിസംബർ 24, 27 തീയതികളിൽ പ്രത്യേക സർവീസുകളും ഉണ്ട്. ഈ ട്രെയിനുകളിൽ എസി കോച്ചുകൾക്ക് പുറമെ സ്ലീപ്പർ, ജനറൽ കമ്പാർട്ടുമെന്റുകളും ഉണ്ടായിരിക്കും.\n\nകേന്ദ്ര ന്യൂനപക്ഷ കാര്യ സഹമന്ത്രി ജോർജ് കുര്യൻ റെയിൽവേ മന്ത്രി അശ്വിനി വൈഷ്ണവിന് നൽകിയ നിവേദനത്തെ തുടർന്നാണ് ഈ സർവീസുകൾക്ക് അനുമതി ലഭിച്ചത്. എന്നാൽ, ഈ സ്പെഷ്യൽ ട്രെയിനുകൾ വളരെ വൈകിയാണ് റെയിൽവേ പ്രഖ്യാപിച്ചതെന്ന് യാത്രാസംഘടനകൾ ചൂണ്ടിക്കാണിക്കുന്നു. ടിക്കറ്റ് കിട്ടാതെ വലഞ്ഞ പലരും ഇതിനകം തന്നെ കനത്ത തുക നൽകി ബസുകളിലും വിമാനങ്ങളിലും ടിക്കറ്റ് എടുത്തു കഴിഞ്ഞതായും അവർ പറയുന്നു.\n\nഇത്തരം സ്പെഷ്യൽ ട്രെയിനുകളിലേക്കുള്ള ടിക്കറ്റുകൾ ഐആർസിടിസി വെബ്സൈറ്റ് വഴിയോ ആപ്പ് വഴിയോ ബുക്ക് ചെയ്യാവുന്നതാണ്. തിരക്ക് കൂടുന്നതനുസരിച്ച് വരും ദിവസങ്ങളിൽ കൂടുതൽ സിംഗിൾ ട്രിപ്പ് ട്രെയിനുകൾ അനുവദിക്കാനും റെയിൽവേ ആലോചിക്കുന്നുണ്ട്.\n\nഈ വർഷത്തെ ക്രിസ്മസ് യാത്രയ്ക്കായി നിങ്ങൾ മുൻകൂട്ടി ടിക്കറ്റ് ബുക്ക് ചെയ്തിരുന്നോ? ഇത്തരം സ്പെഷ്യൽ ട്രെയിനുകൾ വൈകി പ്രഖ്യാപിക്കുന്നത് സാധാരണക്കാർക്ക് ബുദ്ധിമുട്ടാകുന്നുണ്ടോ? നിങ്ങളുടെ അഭിപ്രായങ്ങൾ താഴെ പങ്കുവെക്കൂ.\n\n📲 ദിവസവും ഇതുപോലെ അറുപത് സെക്കൻഡിൽ ലളിതമായ വാർത്താ വിശദീകരണങ്ങൾ ലഭിക്കാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.\n\n#KeralaNews #ChristmasTravel #SabarimalaSpecial #IndianRailways #Kuttettan #MalayalamNews #TravelKerala",
+ "cover": {
+  "tag": "ബ്രേക്കിംഗ്",
+  "top": "യാത്രക്കാർക്ക് ആശ്വാസം",
+  "big": "സ്പെഷ്യൽ ട്രെയിനുകൾ",
+  "highlight": "416 ട്രിപ്പുകൾ!",
+  "teaser": "ക്രിസ്മസ് യാത്രക്കാർക്ക് റെയിൽവേയുടെ പുത",
+  "art_prompt": "An atmospheric, wide-angle cinematic shot of a glowing blue and silver Indian passenger train speeding through a beautiful, lush green coconut grove in Kerala during a misty golden sunrise, with no people."
+ }
 }
