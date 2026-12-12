@@ -68,7 +68,6 @@
  ],
  "context": "ക്രിസ്മസ് കാലത്തുള്ള തിരക്ക് ഒഴിവാക്കാൻ പ്രത്യേക ട്രെയിൻ സർവീസുകൾ",
  "handled": [
-  141182113,
   141182134,
   141182147,
   141182227,
@@ -117,7 +116,8 @@
   141182413,
   141182417,
   141182420,
-  141182423
+  141182423,
+  141182426
  ],
  "hook": {
   "type": "number",
@@ -265,5 +265,6 @@
   "highlight": "416 ട്രിപ്പുകൾ!",
   "teaser": "ക്രിസ്മസ് യാത്രക്കാർക്ക് റെയിൽവേയുടെ പുത",
   "art_prompt": "An atmospheric, wide-angle cinematic shot of a glowing blue and silver Indian passenger train speeding through a beautiful, lush green coconut grove in Kerala during a misty golden sunrise, with no people."
- }
+ },
+ "image_mode": "scrape"
 }
