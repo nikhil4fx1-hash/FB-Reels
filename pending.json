@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1797046397.0858593,
+ "status": "waiting_media",
+ "created": 1797046749.514748,
  "offset": 141182412,
  "topic": "മണ്ഡലപൂജ തീയതികൾ:\n\n\nഅയ്യപ്പ വിഗ്രഹത്തിൽ ചാർത്താനുള്ള തങ്കഅങ്കി ഘോഷയാത്ര ഡിസംബർ 23-ന് ആറന്മുളയിൽ നിന്ന് പുറപ്പെട്ട് 26-ന് സന്നിധാനത്ത് എത്തും. ഡിസംബർ 27-നാണ് മണ്ഡലപൂജ നടക്കുന്നത്.",
  "suggested_at": 1797046339.047123,
@@ -118,32 +118,139 @@
   141182408
  ],
  "hook": {
-  "type": "result",
-  "verbal": "വിദ്യാഭ്യാസ മേഖലയെ ഞെട്ടിച്ച പുതിയ തീരുമാനം ഔദ്യോഗികമായി പുറത്തുവന്നു!",
-  "text": "പുതിയ വിദ്യാഭ്യാസ നിർദ്ദേശം!"
+  "type": "number",
+  "verbal": "നാലരനൂറ് പവൻ തങ്കഅങ്കി ഘോഷയാത്ര ഡിസംബർ ഇരുപത്തിമൂന്നിന് ആരംഭിക്കും.",
+  "text": "തങ്കഅങ്കി ഘോഷയാത്ര\nഡിസംബർ 23 മുതൽ!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "പലരും തെറ്റിധരിച്ച പുതിയ നിയമം ഇതാണ്!"
+   "text": "മണ്ഡലപൂജ തൊഴാൻ പോകും മുൻപ് ഈ പുതിയ നിയന്ത്രണങ്ങൾ അറിയാതെ പോകരുത്"
   },
   {
    "type": "number",
-   "text": "ആയിരങ്ങളെ ബാധിക്കുന്ന പുതിയ നിർദ്ദേശം!"
+   "text": "നാലരനൂറ് പവൻ തങ്കഅങ്കി ഘോഷയാത്ര ഡിസംബർ ഇരുപത്തിമൂന്നിന് ആരംഭിക്കും"
   },
   {
    "type": "result",
-   "text": "വിദ്യാഭ്യാസ മേഖലയെ ഞെട്ടിച്ച പുതിയ തീരുമാനം!"
+   "text": "ശബരിമലയിൽ തിരക്ക് എൺപതിനായിരം കടന്നു! ഡിസംബർ ഇരുപത്തിയാറ്, ഇരുപത്തിയേഴ് തീയതികളിൽ കർശന നിയന്ത്രണം"
   },
   {
    "type": "question",
-   "text": "എന്താണ് ഈ പുതിയ വിദ്യാഭ്യാസ നയത്തിന്റെ ലക്ഷ്യം?"
+   "text": "ഈ വർഷത്തെ ശബരിമല മണ്ഡലപൂജയുടെ തീയതികളും സമയക്രമവും അറിയാമോ?"
   },
   {
    "type": "secret",
-   "text": "രക്ഷിതാക്കൾ അറിയാത്ത ആ രഹസ്യ നിർദ്ദേശം!"
+   "text": "ആറന്മുളയിലെ തങ്കഅങ്കിയുടെ പിന്നിലെ അരനൂറ്റാണ്ട് പഴക്കമുള്ള രാജകീയ ചരിത്രം അറിയാമോ?"
   }
  ],
  "style": "slides",
- "cover_style_idx": 4
+ "cover_style_idx": 4,
+ "scenes": [
+  {
+   "narration": "നാലരനൂറ് പവൻ തങ്കഅങ്കി ഘോഷയാത്ര ഡിസംബർ ഇരുപത്തിമൂന്നിന് രാവിലെ ഏഴിന് ആറന്മുള ശ്രീ പാർത്ഥസാരഥി ക്ഷേത്രത്തിൽ നിന്ന് പുറപ്പെടും.",
+   "keywords": "temple golden attire chariot",
+   "image_prompt": "A majestic golden attire for a deity placed on a heavily decorated wooden chariot outside a traditional Kerala temple during sunrise.",
+   "wiki_title": "Aranmula Sree Parthasarathy Temple",
+   "search_queries": [
+    "Aranmula Sree Parthasarathy Temple Kerala",
+    "Thanka Anki procession Aranmula chariot"
+   ],
+   "title": "ഘോഷയാത്ര",
+   "points": [
+    "ഡിസംബർ 23-ന് ആരംഭിക്കും",
+    "രാവിലെ 7:00-ന് ആറന്മുളയിൽ നിന്ന്",
+    "450 പവൻ സ്വർണ അങ്കി"
+   ]
+  },
+  {
+   "narration": "നാല് ദിവസത്തെ യാത്രയ്ക്ക് ശേഷം ഡിസംബർ ഇരുപത്തിയാറിന് വൈകിട്ട് അഞ്ചരയോടെ തങ്കഅങ്കി ശബരിമല സന്നിധാനത്ത് എത്തിച്ച് അയ്യപ്പ വിഗ്രഹത്തിൽ ചാർത്തും.",
+   "keywords": "temple ritual deeparadhana",
+   "image_prompt": "A traditional Kerala temple sanctum with multi-tiered brass oil lamps glowing warmly in the evening twilight.",
+   "wiki_title": "Sabarimala",
+   "search_queries": [
+    "Sabarimala Sannidhanam temple",
+    "Sabarimala Deeparadhana lighting"
+   ],
+   "title": "സന്നിധാനത്തേക്ക്",
+   "points": [
+    "ഡിസംബർ 26-ന് സന്നിധാനത്ത്",
+    "വൈകിട്ട് 6:30-ന് ദീപാരാധന",
+    "അയ്യപ്പന് തങ്കഅങ്കി ചാർത്തും"
+   ]
+  },
+  {
+   "narration": "ഡിസംബർ ഇരുപത്തിയേഴിന് രാവിലെ പതിനൊന്നരയ്ക്കും പന്ത്രണ്ടരയ്ക്കും മധ്യേയാണ് തന്ത്രി കണ്ഠരര് ബ്രഹ്മദത്തന്റെ മുഖ്യകാർമികത്വത്തിൽ പവിത്രമായ മണ്ഡലപൂജ നടക്കുന്നത്.",
+   "keywords": "hindu priest temple ritual",
+   "image_prompt": "A high priest in traditional Kerala white attire performing rituals with flowers and holy water inside a temple.",
+   "wiki_title": "Sabarimala",
+   "search_queries": [
+    "Sabarimala Mandala Puja ritual",
+    "Kerala temple chief priest Tantri performing puja"
+   ],
+   "title": "മണ്ഡലപൂജ",
+   "points": [
+    "ഡിസംബർ 27-ന് പൂജ",
+    "രാവിലെ 11:30 - 12:30 വരെ",
+    "തന്ത്രി കണ്ഠരര് ബ്രഹ്മദത്തൻ നയിക്കും"
+   ]
+  },
+  {
+   "narration": "ആയിരത്തിത്തൊള്ളായിരത്തി എഴുപത്തിമൂന്നിൽ തിരുവിതാംകൂർ മഹാരാജാവ് ശ്രീ ചിത്തിര തിരുനാൾ ബാലരാമവർമ്മ സമർപ്പിച്ചതാണ് മൂന്നരക്കിലോയോളം തൂക്കമുള്ള ഈ വിശുദ്ധ തങ്കഅങ്കി.",
+   "keywords": "royal golden ornaments chest",
+   "image_prompt": "An ornate historic wooden treasure chest filled with shining gold necklaces and a golden crown, representing royal offerings.",
+   "wiki_title": "Chithira Thirunal Balarama Varma",
+   "search_queries": [
+    "Maharaja Chithira Thirunal Balarama Varma",
+    "Sabarimala royal gold attire Aranmula"
+   ],
+   "title": "ചരിത്രം",
+   "points": [
+    "1973-ൽ സമർപ്പിച്ചത്",
+    "ശ്രീ ചിത്തിര തിരുനാൾ",
+    "3.5 കിലോഗ്രാം തങ്കം"
+   ]
+  },
+  {
+   "narration": "ഭക്തരുടെ എണ്ണം എൺപതിനായിരം കവിഞ്ഞതിനാൽ ഡിസംബർ ഇരുപത്തിയാറ്, ഇരുപത്തിയേഴ് തീയതികളിൽ വിർച്വൽ ക്യൂ, സ്പോട്ട് ബുക്കിങ് എന്നിവ ദേവസ്വം ബോർഡ് നിയന്ത്രിച്ചിട്ടുണ്ട്.",
+   "keywords": "temple crowd long queue",
+   "image_prompt": "A massive crowd of devotees dressed in traditional black and blue attire standing in long organized queue lines on a misty mountain slope.",
+   "wiki_title": "Sabarimala",
+   "search_queries": [
+    "Sabarimala queue lines crowd",
+    "Sabarimala pilgrim crowd Devaswom Board"
+   ],
+   "title": "നിയന്ത്രണങ്ങൾ",
+   "points": [
+    "പ്രതിദിനം 80,000+ ഭക്തർ",
+    "ഡിസംബർ 26, 27 നിയന്ത്രണം",
+    "ബുക്കിങ് പരിമിതപ്പെടുത്തി"
+   ]
+  },
+  {
+   "narration": "ദിവസവും ഇതുപോലെ ശബരിമല വാർത്തകളും സമകാലിക സംഭവങ്ങളും അറുപത് സെക്കൻഡിൽ അറിയാൻ 'കുട്ടേട്ടൻ' ഫേസ്ബുക്ക് പേജ് ഇപ്പോൾ തന്നെ ഫോളോ ചെയ്യൂ.",
+   "keywords": "smartphone social media news",
+   "image_prompt": "A hand holding a modern smartphone displaying a social media news feed with a follow button highlighted.",
+   "wiki_title": "",
+   "search_queries": [
+    "mobile screen facebook feed follow page",
+    "smartphone held in hand displaying news app"
+   ],
+   "title": "ഫോളോ ചെയ്യൂ",
+   "points": [
+    "ദിവസവും 60 സെക്കൻഡ് വാർത്തകൾ",
+    "വിശദമായ വിവരങ്ങൾ ഉടൻ",
+    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ"
+   ]
+  }
+ ],
+ "caption": "തങ്കഅങ്കി ഘോഷയാത്ര ഡിസംബർ 23-ന് ആരംഭിക്കും! 🌟\n\nശബരിമല മണ്ഡലപൂജ മഹോത്സവത്തിന്റെ തീയതികളും തങ്കഅങ്കി ഘോഷയാത്രയുടെ വിവരങ്ങളും പുറത്തുവിട്ടു. 2026 ഡിസംബർ 27-നാണ് ഈ വർഷത്തെ പവിത്രമായ മണ്ഡലപൂജ സന്നിധാനത്ത് നടക്കുന്നത്. ഇതിനായി അയ്യപ്പ വിഗ്രഹത്തിൽ ചാർത്താനുള്ള തിരുവാഭരണമായ തങ്കഅങ്കി വഹിച്ചുകൊണ്ടുള്ള ഘോഷയാത്ര ഡിസംബർ 23-ന് രാവിലെ 7:00 മണിക്ക് ആറന്മുള ശ്രീ പാർത്ഥസാരഥി ക്ഷേത്രത്തിൽ നിന്ന് പുറപ്പെടും. രാവിലെ 5:00 മണി മുതൽ 7:00 മണി വരെ ഭക്തർക്ക് തങ്കഅങ്കി ദർശിക്കാനുള്ള പ്രത്യേക അവസരം ആറന്മുള ക്ഷേത്രമുറ്റത്ത് ഉണ്ടായിരിക്കും.\n\nഈ ഘോഷയാത്ര ഡിസംബർ 23 മുതൽ 25 വരെ വിവിധ ക്ഷേത്രങ്ങളിലെ സ്വീകരണങ്ങൾക്ക് ശേഷം, 26-ന് ഉച്ചയ്ക്ക് 1:30-ഓടെ പമ്പയിലെത്തും. തുടർന്ന് വൈകിട്ട് 5:00 മണിക്ക് ശരംകുത്തിയിലെത്തിക്കുന്ന തങ്കഅങ്കി അതീവ സുരക്ഷയോടെ സന്നിധാനത്തേക്ക് ആനയിക്കും. വൈകിട്ട് 6:30-ന് ദീപാരാധനയ്ക്ക് മുന്നോടിയായി തന്ത്രിയും മേൽശാന്തിയും ചേർന്ന് ഇത് ഏറ്റുവാങ്ങി അയ്യപ്പവിഗ്രഹത്തിൽ ചാർത്തി ദീപാരാധന നടത്തും.\n\nആയിരത്തിത്തൊള്ളായിരത്തി എഴുപത്തിമൂന്നിൽ തിരുവിതാംകൂർ മഹാരാജാവായിരുന്ന ശ്രീ ചിത്തിര തിരുനാൾ ബാലരാമവർമ്മ ഭഗവാന് സമർപ്പിച്ചതാണ് ഈ തങ്കഅങ്കി. ഏകദേശം 420 മുതൽ 453 പവൻ വരെ (3.5 കിലോഗ്രാം സ്വർണം) തൂക്കമുള്ള ഈ വിശുദ്ധ തിരുവാഭരണം വർഷം മുഴുവൻ ആറന്മുള ക്ഷേത്രത്തിലെ സുരക്ഷിത മുറിയിലാണ് സൂക്ഷിക്കുന്നത്.\n\nഡിസംബർ 27-ന് രാവിലെ 11:30 നും 12:30 നും ഇടയിൽ തന്ത്രി കണ്ഠരര് ബ്രഹ്മദത്തൻ, മേൽശാന്തി അരിക്കര സുബ്രഹ്മണ്യൻ ശങ്കരൻ നമ്പൂതിരി എന്നിവരുടെ മുഖ്യകാർമികത്വത്തിലാണ് മണ്ഡലപൂജ നടക്കുന്നത്. അന്ന് രാത്രി 10:00 മണിക്ക് ഹരിവരാസനം പാടി നട അടയ്ക്കും. വീണ്ടും ഡിസംബർ 30-ന് വൈകിട്ട് 5:00 മണിക്ക് മകരവിളക്ക് ഉത്സവത്തിനായി നട തുറക്കും.\n\nനിലവിൽ സന്നിധാനത്ത് തിരക്ക് എൺപതിനായിരം കടന്നതിനാൽ പടി കയറാൻ ഭക്തർക്ക് 12 മണിക്കൂറിലധികം കാത്തിരിക്കേണ്ടി വരുന്നുണ്ട്. ഇത് പരിഗണിച്ച് ഡിസംബർ 26, 27 തീയതികളിൽ വിർച്വൽ ക്യൂ, സ്പോട്ട് ബുക്കിങ് എന്നിവ ദേവസ്വം ബോർഡ് പരിമിതപ്പെടുത്തിയിട്ടുണ്ട്. തീർത്ഥാടകർക്കായി സന്നിധാനത്ത് വിപുലമായ സദ്യയും മറ്റ് ക്രമീകരണങ്ങളും ഏർപ്പെടുത്തിയിട്ടുണ്ട്.\n\nഈ മണ്ഡലകാലത്ത് ദർശന സമയം പതിനെട്ട് മണിക്കൂറായി വർദ്ധിപ്പിച്ചതും തിരക്കേറിയ ദിവസങ്ങളിലെ ബുക്കിങ് നിയന്ത്രണങ്ങളും തിരക്ക് കുറയ്ക്കാൻ സഹായിക്കുമെന്ന് കരുതുന്നുണ്ടോ? നിങ്ങളുടെ അഭിപ്രായങ്ങൾ താഴെ പങ്കുവെക്കൂ!\n\n📲 ദിവസവും ഇതുപോലെ ശബരിമല വാർത്തകളും സമകാലിക സംഭവങ്ങളും 60 സെക്കൻഡിൽ അറിയാൻ 'കുട്ടേട്ടൻ' ഫേസ്ബുക്ക് പേജ് ഇപ്പോൾ തന്നെ ഫോളോ ചെയ്യൂ!\n\n#Sabarimala #MandalaPuja #Sabarimala2026 #ThankaAnki #Ayyappa #Aranmula #KeralaNews #KuttettanNews",
+ "cover": {
+  "tag": "അപ്ഡേറ്റ്",
+  "top": "ശബരിമല മണ്ഡലപൂജ",
+  "big": "തങ്കഅങ്കി",
+  "highlight": "ഡിസംബർ 23 മുതൽ",
+  "teaser": "പൂജാ സമയവും നിയന്ത്രണങ്ങളും അറിയാം...",
+  "art_prompt": "Cinematic visual of a traditional gold-plated casket adorned with orange marigold flower garlands, sitting under warm oil lamp lights inside a South Indian temple courtyard at dawn, highly detailed."
+ }
 }
