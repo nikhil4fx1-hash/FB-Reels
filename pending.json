@@ -69,7 +69,6 @@
  "context": "പുതിയ മണ്ഡല പുനർനിർണയ ബിൽ കേരളത്തിന് ഗുണകരമാകുമെന്ന ചർച്ചകൾ സജീവമാകുന്നു.",
  "handled": [
   141182112,
-  141182112,
   141182113,
   141182134,
   141182147,
@@ -117,7 +116,8 @@
   141182398,
   141182408,
   141182413,
-  141182417
+  141182417,
+  141182420
  ],
  "hook": {
   "type": "number",
@@ -248,5 +248,6 @@
   "highlight": "2026-ലെ മാറ്റം",
   "teaser": "മണ്ഡല പുനർനിർണയം കേരളത്തിന് നേട്ടമാകുമോ?",
   "art_prompt": "A dramatic 3D map of Kerala state glowing in gold light, surrounded by abstract political boundary lines and a silhouette of the Indian Parliament in the background."
- }
+ },
+ "image_mode": "scrape"
 }
