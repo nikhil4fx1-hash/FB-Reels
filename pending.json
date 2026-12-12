@@ -1,7 +1,7 @@
 {
- "status": "waiting_media",
+ "status": "posted",
  "created": 1797055233.3244452,
- "offset": 141182419,
+ "offset": 141182421,
  "topic": "മണ്ഡല പുനർനിർണയം: കേരളത്തിന് എന്ത് നേട്ടം? വിശദമായി അറിയാം",
  "suggested_at": 1797053524.4504437,
  "seen_topics": [
@@ -249,5 +249,6 @@
   "teaser": "മണ്ഡല പുനർനിർണയം കേരളത്തിന് നേട്ടമാകുമോ?",
   "art_prompt": "A dramatic 3D map of Kerala state glowing in gold light, surrounded by abstract political boundary lines and a silhouette of the Indian Parliament in the background."
  },
- "image_mode": "scrape"
+ "image_mode": "scrape",
+ "last_cover_layout": "diagonal_triple_brush"
 }
