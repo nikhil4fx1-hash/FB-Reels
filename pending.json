@@ -68,7 +68,6 @@
  ],
  "context": "സന്നിധാനത്തും പരിസരപ്രദേശങ്ങളിലും പുകയില വിരുദ്ധ പരിശോധനകൾ ശക്തമാക്കി എക്സൈസ് വകുപ്പ് നിരവധി കേസുകൾ രജിസ്റ്റർ ചെയ്തു.",
  "handled": [
-  141182134,
   141182147,
   141182227,
   141182229,
@@ -117,7 +116,8 @@
   141182417,
   141182420,
   141182423,
-  141182426
+  141182426,
+  141182429
  ],
  "hook": {
   "type": "result",
@@ -254,5 +254,6 @@
   "highlight": "നിരവധി കേസുകൾ!",
   "teaser": "പുകയില ഉൽപ്പന്നങ്ങൾ പിടിച്ചെടുത്തു...",
   "art_prompt": "Cinematic visual of a misty temple path in Kerala with traditional brass lamps and dramatic lighting, clean background without people or text"
- }
+ },
+ "image_mode": "scrape"
 }
