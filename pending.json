@@ -68,7 +68,6 @@
  ],
  "context": "കർണാടകയിലെ പുതിയ കോൺഗ്രസ് സർക്കാർ കൊണ്ടുവന്ന ഗോ സംരക്ഷണ ബില്ലിനെതിരെ നിയമസഭയിൽ ബിജെപി അംഗങ്ങൾ പശുവിന്റെ മുഖംമൂടി ധരിച്ച് പ്രതിഷേധിച്ചു.",
  "handled": [
-  141182147,
   141182227,
   141182229,
   141182231,
@@ -117,7 +116,8 @@
   141182420,
   141182423,
   141182426,
-  141182429
+  141182429,
+  141182432
  ],
  "hook": {
   "type": "secret",
@@ -271,5 +271,6 @@
   "highlight": "₹10 ലക്ഷം പിഴ!",
   "teaser": "ബിജെപിയെ ഞെട്ടിച്ച് പുതിയ നിയമം...",
   "art_prompt": "A modern government assembly building hall with dynamic lighting, symbolizing law and reform, with abstract scales of justice in the background. Cinematic, dramatic, text-free."
- }
+ },
+ "image_mode": "scrape"
 }
