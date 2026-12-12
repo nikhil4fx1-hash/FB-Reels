@@ -68,7 +68,6 @@
  ],
  "context": "മണ്ഡല പുനർനിർണ്ണയത്തിനായുള്ള ഭരണഘടനാ ഭേദഗതി ബില്ലിന് രാഷ്ട്രപതി അംഗീകാരം നൽകി.",
  "handled": [
-  141182231,
   141182235,
   141182238,
   141182241,
@@ -117,7 +116,8 @@
   141182429,
   141182432,
   141182435,
-  141182438
+  141182438,
+  141182441
  ],
  "hook": {
   "type": "number",
@@ -255,5 +255,6 @@
   "highlight": "824 സീറ്റുകൾ!",
   "teaser": "ഭരണഘടനാ ഭേദഗതിക്ക് രാഷ്ട്രപതിയുടെ അംഗീകാ",
   "art_prompt": "A modern, dramatic digital illustration of the Indian Parliament building lit up under a starry sky, with an artistic overlay of a legal gavel and constitution scroll, very clean and symbolic, no text."
- }
+ },
+ "image_mode": "scrape"
 }
