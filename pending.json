@@ -68,7 +68,6 @@
  ],
  "context": "ചൈനയുടെ പുതിയ ഊർജ്ജ പരീക്ഷണം മൂന്ന് മണിക്കൂർ അതിക്രമിച്ചു; ലോകം ശ്രദ്ധിക്കുന്നു",
  "handled": [
-  141182227,
   141182229,
   141182231,
   141182235,
@@ -117,7 +116,8 @@
   141182423,
   141182426,
   141182429,
-  141182432
+  141182432,
+  141182435
  ],
  "hook": {
   "type": "number",
@@ -271,5 +271,6 @@
   "highlight": "3 മണിക്കൂർ റെക്കോർഡ്!",
   "teaser": "ലോകത്തെ ഞെട്ടിച്ച് പുതിയ നേട്ടം...",
   "art_prompt": "An artistic cinematic drawing of a giant high-tech tokamak nuclear reactor, glowing blue-white core with strong power currents and electromagnetic waves, highly detailed, textless."
- }
+ },
+ "image_mode": "scrape"
 }
