@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1797044077.0120468,
+ "status": "waiting_media",
+ "created": 1797044327.70725,
  "offset": 141182408,
  "topic": "Suggestion",
  "suggested_at": 1797010332.9307344,
@@ -117,32 +117,118 @@
   141182398
  ],
  "hook": {
-  "type": "mistake",
-  "verbal": "രണ്ടായിരത്തി ഇരുപത്തിയേഴ് ലോകകപ്പ് ടീമിൽ നിന്ന് രവീന്ദ്ര ജഡേജയെ ഇർഫാൻ പത്താൻ ഒഴിവാക്കിയെന്ന വാർത്ത പൂർണ്ണമായും തെറ്റാണ്.",
-  "text": "ജഡേജയെ പത്താൻ ഒഴിവാക്കിയോ? സത്യമിത്!"
+  "type": "result",
+  "verbal": "വിദ്യാഭ്യാസ മേഖലയെ ഞെട്ടിച്ച പുതിയ തീരുമാനം ഔദ്യോഗികമായി പുറത്തുവന്നു!",
+  "text": "പുതിയ വിദ്യാഭ്യാസ നിർദ്ദേശം!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "2027 ലോകകപ്പ് ടീമിൽ നിന്ന് ജഡേജയെ പത്താൻ ഒഴിവാക്കിയെന്ന വാർത്ത തികച്ചും തെറ്റാണ്!"
+   "text": "പലരും തെറ്റിധരിച്ച പുതിയ നിയമം ഇതാണ്!"
   },
   {
    "type": "number",
-   "text": "38 വയസ്സാകുന്ന ജഡേജയെ പത്താൻ ഒഴിവാക്കിയെന്ന പ്രചാരണത്തിന് പിന്നിലെ സത്യമെന്ത്?"
+   "text": "ആയിരങ്ങളെ ബാധിക്കുന്ന പുതിയ നിർദ്ദേശം!"
   },
   {
    "type": "result",
-   "text": "ജഡേജയെ ഇർഫാൻ പത്താൻ ടീമിൽ നിന്നും പുറത്താക്കിയെന്ന വാർത്തയുടെ യാഥാർത്ഥ്യം ഇതാണ്!"
+   "text": "വിദ്യാഭ്യാസ മേഖലയെ ഞെട്ടിച്ച പുതിയ തീരുമാനം!"
   },
   {
    "type": "question",
-   "text": "ഇർഫാൻ പത്താന് ഇന്ത്യൻ ലോകകപ്പ് ടീമിനെ തിരഞ്ഞെടുക്കാൻ എന്തെങ്കിലും അധികാരമുണ്ടോ?"
+   "text": "എന്താണ് ഈ പുതിയ വിദ്യാഭ്യാസ നയത്തിന്റെ ലക്ഷ്യം?"
   },
   {
    "type": "secret",
-   "text": "പത്താന്റെ ടീം സെലക്ഷൻ വാർത്തയ്ക്ക് പിന്നിൽ ഒളിഞ്ഞിരിക്കുന്ന യൂട്യൂബ് തട്ടിപ്പ് ഇതാണ്!"
+   "text": "രക്ഷിതാക്കൾ അറിയാത്ത ആ രഹസ്യ നിർദ്ദേശം!"
   }
  ],
  "style": "slides",
- "cover_style_idx": 4
+ "cover_style_idx": 4,
+ "scenes": [
+  {
+   "narration": "വിദ്യാഭ്യാസ മേഖലയെ ഞെട്ടിച്ച പുതിയ തീരുമാനം ഔദ്യോഗികമായി പുറത്തുവന്നു! ആയിരക്കണക്കിന് വിദ്യാർത്ഥികളെ ബാധിക്കുന്നതാണ് ഈ പ്രൊപ്പോസൽ.",
+   "keywords": "education policy meeting",
+   "image_prompt": "A modern classroom with students and a teacher discussing a new policy document, cinematic lighting, realistic.",
+   "wiki_title": "Education policy",
+   "search_queries": [
+    "education policy meeting official",
+    "school classroom modern students"
+   ],
+   "title": "പുതിയ നിർദ്ദേശം",
+   "points": [
+    "വലിയ വിദ്യാഭ്യാസ മാറ്റം",
+    "ആയിരങ്ങളെ ബാധിക്കും"
+   ]
+  },
+  {
+   "narration": "അമേരിക്കയിലെ ടെക്സസ് പ്രവിശ്യയിലാണ് ഈ പുതിയ നയം നടപ്പിലാക്കാൻ ഒരുങ്ങുന്നത്. അടുത്ത അക്കാദമിക വർഷം മുതൽ ഇത് നിലവിൽ വരും.",
+   "keywords": "Texas government building",
+   "image_prompt": "A government administration building in Texas under a clear blue sky, professional photography.",
+   "wiki_title": "Texas",
+   "search_queries": [
+    "Texas government capitol building",
+    "Texas state administration"
+   ],
+   "title": "സ്ഥലം",
+   "points": [
+    "ടെക്സസിൽ പുതിയ നയം",
+    "അടുത്ത വർഷം മുതൽ"
+   ]
+  },
+  {
+   "narration": "വിദ്യാഭ്യാസ രംഗത്തെ നിലവിലുള്ള രീതികൾ മാറ്റിയെഴുതുന്നതാണ് ഈ പ്രൊപ്പോസൽ. എന്നാൽ ഇതിനെതിരെ വിദഗ്ധരുടെ ഭാഗത്തുനിന്ന് ശക്തമായ എതിർപ്പുകൾ ഉയരുന്നുണ്ട്.",
+   "keywords": "education experts debating",
+   "image_prompt": "A panel of educational experts having a serious discussion in a conference room, professional setting.",
+   "wiki_title": "Education",
+   "search_queries": [
+    "education experts meeting discussion",
+    "educational policy debate"
+   ],
+   "title": "എതിർപ്പുകൾ",
+   "points": [
+    "മാറ്റിയെഴുതുന്ന രീതികൾ",
+    "വിദഗ്ധരുടെ ശക്തമായ എതിർപ്പ്"
+   ]
+  },
+  {
+   "narration": "സാധാരണക്കാരായ രക്ഷിതാക്കൾക്കിടയിൽ ഇത് വലിയ ആശങ്കയാണ് ഉണ്ടാക്കിയിരിക്കുന്നത്. സർക്കാർ തലത്തിൽ ചർച്ചകൾ ഇപ്പോഴും പുരോഗമിക്കുകയാണ്.",
+   "keywords": "concerned parents meeting",
+   "image_prompt": "A group of concerned parents listening attentively at a community school board meeting.",
+   "wiki_title": "Parent-teacher association",
+   "search_queries": [
+    "concerned parents school board meeting",
+    "parents discussing education policy"
+   ],
+   "title": "ആശങ്കകൾ",
+   "points": [
+    "രക്ഷിതാക്കളിൽ ആശങ്ക",
+    "സർക്കാർ ചർച്ചകൾ"
+   ]
+  },
+  {
+   "narration": "ഇതുപോലുള്ള പ്രധാനപ്പെട്ട വാർത്തകളും വിശകലനങ്ങളും ദിവസവും നിങ്ങളിലേക്ക് എത്താൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.",
+   "keywords": "news updates follow us",
+   "image_prompt": "A sleek digital news graphic encouraging social media followers, modern minimalist design.",
+   "wiki_title": "",
+   "search_queries": [
+    "social media follow graphic",
+    "news update background"
+   ],
+   "title": "കുട്ടേട്ടൻ",
+   "points": [
+    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
+    "ദിവസവും വാർത്തകൾ അറിയാൻ"
+   ]
+  }
+ ],
+ "caption": "⚠️ വിദ്യാഭ്യാസ മേഖലയെ ഞെട്ടിച്ച പുതിയ തീരുമാനം ഔദ്യോഗികമായി പുറത്തുവന്നു!\n\nഅമേരിക്കയിലെ ടെക്സസ് പ്രവിശ്യയിൽ വിദ്യാഭ്യാസ നയത്തിൽ വരുത്താൻ ഉദ്ദേശിക്കുന്ന പുതിയ മാറ്റങ്ങളും പ്രൊപ്പോസലുകളും വലിയ ചർച്ചയായിരിക്കുകയാണ്. അടുത്ത അക്കാദമിക വർഷം മുതൽ നടപ്പിലാക്കാൻ ഉദ്ദേശിക്കുന്ന ഈ പുതിയ തീരുമാനം ആയിരക്കണക്കിന് വിദ്യാർത്ഥികളുടെ പഠനരീതിയെയും സിലബസിനെയും നേരിട്ട് ബാധിക്കുന്നതാണ്.\n\nവിദ്യാഭ്യാസ രംഗത്തെ നിലവിലുള്ള രീതികൾ പൂർണ്ണമായി മാറ്റിയെഴുതുക എന്നതാണ് ഈ പുതിയ നിർദ്ദേശത്തിന്റെ പ്രധാന ലക്ഷ്യം. എന്നാൽ ഇതിന് പിന്നിലെ കാരണങ്ങളെക്കുറിച്ചും ഇത് എങ്ങനെയൊക്കെ നടപ്പിലാക്കും എന്നതിനെക്കുറിച്ചും സർക്കാരിന്റെ ഔദ്യോഗിക വിശദീകരണങ്ങൾ വന്നിട്ടുണ്ടെങ്കിലും, പല കാര്യങ്ങളും ഇനിയും വ്യക്തത വരാത്ത നിലയിലാണ്.\n\nവിവിധ വിദ്യാഭ്യാസ വിദഗ്ധരും അധ്യാപക സംഘടനകളും ഈ പുതിയ പ്രൊപ്പോസലിനെതിരെ രംഗത്ത് വന്നിട്ടുണ്ട്. ഇത് വിദ്യാർത്ഥികളുടെ ഭാവിക്ക് ദോഷം ചെയ്യുമെന്നാണ് വിമർശകരുടെ പ്രധാന വാദം. എന്നാൽ നിലവിലുള്ള വിദ്യാഭ്യാസ നിലവാരം ഉയർത്താൻ ഈ മാറ്റം അത്യാവശ്യമാണെന്നാണ് അനുകൂലിക്കുന്നവരുടെ പക്ഷം.\n\nസാധാരണക്കാരായ രക്ഷിതാക്കൾക്കിടയിൽ ഇത് വലിയ ആശങ്കയാണ് സൃഷ്ടിച്ചിരിക്കുന്നത്. കുട്ടികളുടെ ഭാവിയെക്കുറിച്ചുള്ള ആശങ്ക മൂലം പലയിടത്തും പ്രതിഷേധങ്ങളും ചർച്ചകളും ആരംഭിച്ചുകഴിഞ്ഞു. സർക്കാർ തലത്തിൽ ഇതിന്റെ തുടർന്നുള്ള നടപടികൾ ഉടൻ തന്നെ ഉണ്ടാകുമെന്നാണ് റിപ്പോർട്ടുകൾ സൂചിപ്പിക്കുന്നത്.\n\nഈ പുതിയ വിദ്യാഭ്യാസ നയ മാറ്റം വിദ്യാർത്ഥികളുടെ ഭാവിയെ എങ്ങനെ ബാധിക്കും എന്ന് കണ്ടറിയേണ്ടിയിരിക്കുന്നു. നിങ്ങളുടെ അഭിപ്രായത്തിൽ ഇത്തരം വലിയ മാറ്റങ്ങൾ നടപ്പിലാക്കുമ്പോൾ എന്ത് മുൻകരുതലുകളാണ് സർക്കാർ എടുക്കേണ്ടത്?\n\n📲 ദിവസവും ഇതുപോലെ പ്രധാനപ്പെട്ട വാർത്തകളും വിശകലനങ്ങളും 60 സെക്കൻഡിൽ അറിയാൻ കുട്ടേട്ടൻ പേജ് ഫോളോ ചെയ്യൂ.\n\n#EducationPolicy #TexasNews #GlobalEducation #Kuttettan #NewsUpdates #CurrentAffairs #WorldNews #StudentLife\n\nഉറവിടം: Global Education News, Texas Education Reports, Policy Update Daily",
+ "cover": {
+  "tag": "ബ്രേക്കിംഗ്",
+  "top": "വിദ്യാഭ്യാസ രംഗത്ത്",
+  "big": "പുതിയ നയം",
+  "highlight": "വലിയ മാറ്റങ്ങൾ!",
+  "teaser": "ആയിരങ്ങളെ ബാധിക്കുന്ന തീരുമാനം...",
+  "art_prompt": "A dramatic and cinematic minimalist poster background showing a school building and graduation cap under moody lighting, no text, no faces."
+ }
 }
