@@ -73,6 +73,10 @@ WIKI_CACHE = {}
 USE_NEWS_IMAGES = os.environ.get("USE_NEWS_IMAGES") == "1"
 USE_GEMINI_IMAGE = os.environ.get("USE_GEMINI_IMAGE") == "1"
 
+# Cloudflare Workers AI Credentials (loaded strictly from GitHub Secrets)
+CF_ACCOUNT_ID = (os.environ.get("CF_ACCOUNT_ID") or "").strip()
+CF_API_TOKEN = (os.environ.get("CF_API_TOKEN") or "").strip()
+
 
 def load_gemini_keys():
     """Collects GEMINI_API_KEY_4U, _TG, _FX, _FX1, _FX2 (and any legacy keys) in priority order."""
@@ -304,7 +308,8 @@ Inside JSON strings write line breaks as \\n.
 
 "key_facts": 8 to 12 short Malayalam strings with the most important concrete facts (who/what/when/where/numbers/reasons).
 
-"hooks": the 5 candidate hooks: [{{"type": "mistake|number|result|question|secret", "text": "..."}}]
+"hooks": the 5 candidate hooks: [{{"type": "mistake", "text": "..."}}, {{"type": "number", "text": "..."}}, {{"type": "result", "text": "..."}},
+          {{"type": "question", "text": "..."}}, {{"type": "secret", "text": "..."}}]
 "chosen_hook": {{"type": "...", "verbal": "the hook as spoken in scene 1", "text": "the same promise as 2 to 5
   on-screen words for the cover"}}
 
@@ -923,7 +928,7 @@ def eleven_tts(text, filename):
         payload["language_code"] = "ml"
     try:
         r = requests.post(
-            f"https://api.elevenlabs.io/v1/text-to-speech/{ELEVENLABS_VOICE_ID}",
+            f"https://api.elevenlabs.com/v1/text-to-speech/{ELEVENLABS_VOICE_ID}",
             headers={"xi-api-key": ELEVENLABS_API_KEY, "Content-Type": "application/json"},
             json=payload, timeout=90)
         if r.status_code == 200:
@@ -1169,7 +1174,185 @@ def download_bgm(filename="bgm.mp3"):
 
 
 # ======================================================================
-# Poster-style cover (shown as the first frames of the reel)
+# Cloudflare AI Ditto Thumbnail Generator (Facebook Cover Thumbnail ONLY)
+# ======================================================================
+CF_DITTO_THEMES = [
+    {"bg": "radial-gradient(circle at 50% 22%, #134eb8 0%, #091d4f 50%, #03081c 100%)", "brush": "#e60000", "l2": "#fff700", "l3": "#00e5ff", "swoosh1": "#ffe600", "swoosh2": "#ff1744"},
+    {"bg": "radial-gradient(circle at 50% 22%, #6e1028 0%, #2b0714 50%, #0d0208 100%)", "brush": "#d50000", "l2": "#ffe600", "l3": "#ffffff", "swoosh1": "#00e5ff", "swoosh2": "#ffe600"},
+    {"bg": "radial-gradient(circle at 50% 22%, #085c6e 0%, #052638 50%, #020c17 100%)", "brush": "#d90000", "l2": "#00f0ff", "l3": "#ffe600", "swoosh1": "#ffe600", "swoosh2": "#00f0ff"},
+]
+
+
+def _cf_fix_malayalam(text):
+    text = (text or "").replace("\u200c", "")
+    replacements = {
+        "ണ്\u200dഡ": "ണ്ട", "ണ്\u200dണ": "ണ്ണ", "ന്\u200dത": "ന്ത",
+        "ന്\u200dന": "ന്ന", "ല്\u200dല": "ല്ല", "ര്\u200dറ": "റ്റ",
+        "മ്\u200dപ": "മ്പ", "ങ്\u200dങ": "ങ്ങ", "ഞ്\u200dച": "ഞ്ച",
+    }
+    for bad, good in replacements.items():
+        text = text.replace(bad, good)
+    return text.strip()
+
+
+def _cf_translate_to_en(ml_text):
+    try:
+        q = urllib.parse.quote(ml_text)
+        url = f"https://translate.googleapis.com/translate_a/single?client=gtx&sl=ml&tl=en&dt=t&q={q}"
+        r = requests.get(url, timeout=10)
+        if r.status_code == 200:
+            en = "".join([part[0] for part in r.json()[0] if part[0]])
+            if en.strip():
+                return en.strip()
+    except Exception:
+        pass
+    return ml_text
+
+
+def _cf_get_suspense_plan(clean_topic):
+    en_topic = _cf_translate_to_en(clean_topic)
+    url = f"https://api.cloudflare.com/client/v4/accounts/{CF_ACCOUNT_ID}/ai/run/@cf/meta/llama-3.1-8b-instruct"
+    headers = {"Authorization": f"Bearer {CF_API_TOKEN}", "Content-Type": "application/json"}
+
+    system_prompt = (
+        "You are a viral Malayalam YouTube Shorts & Facebook Reels visual director. "
+        "NEVER put the full news sentence on the thumbnail. Extract ONLY the core subject and a curiosity suspense hook.\n"
+        "Output ONLY valid JSON with these exact keys:\n"
+        '{"line1": "Core subject in 1-2 short Malayalam words (max 16 chars)", '
+        '"line2": "Big punchy keyword in 1 Malayalam word (max 12 chars)", '
+        '"line3": "Short suspense question in MAX 2-3 Malayalam words (max 18 chars, e.g. ഇനി എന്ത് സംഭവിക്കും?)", '
+        '"img1": "exact bright daylight scene matching the English topic for top (iconic landmarks/symbols/objects), NO random portraits", '
+        '"img2": "symbolic close-up object directly related to the English topic for middle-left, studio light, NO human faces", '
+        '"img3": "wide dramatic scene directly related to the English topic for bottom, vivid colors, NO close-up faces", '
+        '"badge": "2-word uppercase English stamp like NEW LAW, BIG UPDATE, MUST WATCH, FACT CHECK"}\n'
+        "Return ONLY raw JSON."
+    )
+
+    payload = {
+        "messages": [
+            {"role": "system", "content": system_prompt},
+            {"role": "user", "content": f"Malayalam Topic: {clean_topic}\nEnglish Meaning: {en_topic}"}
+        ],
+        "response_format": {"type": "json_object"}
+    }
+
+    try:
+        res = requests.post(url, headers=headers, data=json.dumps(payload, ensure_ascii=True), timeout=25)
+        if res.status_code == 200:
+            data = res.json().get("result", {}).get("response", {})
+            if isinstance(data, str):
+                data = json.loads(data[data.find("{"):data.rfind("}") + 1])
+            if data.get("line1") and data.get("line2") and data.get("line3"):
+                l1 = _cf_fix_malayalam(data["line1"])
+                l2 = _cf_fix_malayalam(data["line2"])
+                l3 = " ".join(_cf_fix_malayalam(data["line3"]).split()[:3])
+                badge = data.get("badge", "BIG UPDATE").strip().upper()
+                if len(badge) > 14:
+                    badge = "MUST WATCH"
+                return l1, l2, l3, data.get("img1", ""), data.get("img2", ""), data.get("img3", ""), badge
+    except Exception as e:
+        print(f"   ⚠️ CF Plan fallback: {e}")
+
+    words = clean_topic.split()
+    l1 = _cf_fix_malayalam(" ".join(words[:2]) if len(words) >= 2 else clean_topic)
+    l2 = _cf_fix_malayalam(words[2] if len(words) >= 3 else "പുതിയ മാറ്റം!")
+    return (
+        l1, l2, "ഇനി എന്ത് സംഭവിക്കും?",
+        f"Editorial news illustration of {en_topic}, iconic symbols and landmarks, bright daylight, vivid colors, no random faces, no text",
+        f"Close-up symbolic object representing {en_topic}, golden emblem and glowing map, studio lighting, no faces, no text",
+        f"Wide dramatic scene representing {en_topic}, rich colors, bright lighting, no close-up faces, no text",
+        "MUST WATCH"
+    )
+
+
+def _cf_generate_b64(prompt):
+    url = f"https://api.cloudflare.com/client/v4/accounts/{CF_ACCOUNT_ID}/ai/run/@cf/black-forest-labs/flux-1-schnell"
+    headers = {"Authorization": f"Bearer {CF_API_TOKEN}", "Content-Type": "application/json"}
+    full_prompt = f"{prompt}, NO random portraits, NO dark shadows, bright daylight commercial news graphic art, vibrant saturated colors, crystal clear, 8k, no text, no watermark"
+
+    res = requests.post(url, headers=headers, data=json.dumps({"prompt": full_prompt, "steps": 4}, ensure_ascii=True), timeout=45)
+    if res.status_code == 200:
+        if "application/json" in res.headers.get("Content-Type", ""):
+            return res.json()["result"]["image"]
+        return base64.b64encode(res.content).decode("utf-8")
+    raise Exception(f"Cloudflare Image Error: {res.text[:160]}")
+
+
+def make_cf_ditto_poster(topic_text, out="cover.jpg"):
+    """Generates the exact SVG Paint-Brush + 3 Blended CF Images + Suspense Malayalam Hook cover thumbnail."""
+    if not CF_ACCOUNT_ID or not CF_API_TOKEN:
+        return None
+    try:
+        from playwright.sync_api import sync_playwright
+        clean_topic = _cf_fix_malayalam(topic_text or CONTEXT.get("topic") or "ഇന്നത്തെ പ്രധാന വാർത്ത")
+        print(f"   🎨 Cloudflare Ditto Thumbnail നിർമ്മിക്കുന്നു: {clean_topic}")
+        l1, l2, l3, p1, p2, p3, badge = _cf_get_suspense_plan(clean_topic)
+        theme = random.SystemRandom().choice(CF_DITTO_THEMES)
+
+        b64_1 = _cf_generate_b64(p1)
+        b64_2 = _cf_generate_b64(p2)
+        b64_3 = _cf_generate_b64(p3)
+
+        html = f"""<!DOCTYPE html>
+<html lang="ml"><head><meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anek+Malayalam:wght@800&family=Montserrat:wght@900&display=swap" rel="stylesheet">
+<style>
+  * {{ box-sizing: border-box; margin: 0; padding: 0; }}
+  body {{ width: 1080px; height: 1920px; overflow: hidden; font-family: 'Anek Malayalam', sans-serif; }}
+  #poster {{ width: 1080px; height: 1920px; position: relative; background: {theme['bg']}; overflow: hidden; }}
+  .sunburst {{ position: absolute; top: -200px; left: -200px; width: 1480px; height: 1480px; background: repeating-conic-gradient(from 0deg, rgba(0, 195, 255, 0.08) 0deg 10deg, transparent 10deg 20deg); border-radius: 50%; z-index: 1; }}
+  .layer-img {{ position: absolute; object-fit: cover; filter: contrast(1.15) saturate(1.35) brightness(1.08); -webkit-mask-image: radial-gradient(ellipse 68% 64% at 50% 50%, rgba(0,0,0,1) 38%, rgba(0,0,0,0.6) 68%, rgba(0,0,0,0) 96%); z-index: 2; }}
+  #img1 {{ top: -20px; left: -40px; width: 1160px; height: 960px; }}
+  #img2 {{ top: 530px; left: -110px; width: 820px; height: 820px; opacity: 0.95; z-index: 3; }}
+  #img3 {{ bottom: -30px; left: -40px; width: 1160px; height: 960px; z-index: 2; }}
+  .vignette {{ position: absolute; inset: 0; background: radial-gradient(circle at 50% 50%, transparent 55%, rgba(0, 4, 20, 0.65) 100%); z-index: 5; }}
+  .brush-container {{ position: absolute; top: 605px; left: 30px; width: 1020px; height: 290px; transform: rotate(-2.5deg); filter: drop-shadow(0 18px 25px rgba(0,0,0,0.85)); z-index: 9; }}
+  .text-zone {{ position: absolute; top: 625px; width: 100%; display: flex; flex-direction: column; align-items: center; z-index: 10; }}
+  .line1 {{ font-size: 92px; font-weight: 800; color: #ffffff; line-height: 1.15; text-align: center; transform: rotate(-2.5deg); padding: 15px 60px; text-shadow: 0 6px 0 #000, -4px -4px 0 #000, 4px 4px 0 #000, 0 14px 25px rgba(0,0,0,0.95); }}
+  .line2 {{ font-size: 168px; font-weight: 800; color: {theme['l2']}; line-height: 1.12; text-align: center; margin-top: 22px; max-width: 980px; text-shadow: 0 10px 0 #000, -6px -6px 0 #000, 6px 6px 0 #000, 0 22px 35px rgba(0,0,0,0.95); }}
+  .swoosh-svg {{ width: 880px; height: 45px; margin-top: 4px; filter: drop-shadow(0 8px 12px rgba(0,0,0,0.9)); }}
+  .stamp {{ position: absolute; top: 1185px; right: 60px; background: linear-gradient(135deg, #ff1744, #b71c1c); color: #ffffff; font-family: 'Montserrat', sans-serif; font-size: 46px; font-weight: 900; padding: 14px 34px; border: 7px solid #ffffff; border-radius: 16px; transform: rotate(-10deg); box-shadow: 0 15px 35px rgba(0,0,0,0.9); z-index: 12; }}
+  .bottom-zone {{ position: absolute; bottom: 125px; width: 100%; display: flex; flex-direction: column; align-items: center; z-index: 10; }}
+  .line3 {{ font-size: 104px; font-weight: 800; color: {theme['l3']}; line-height: 1.18; text-align: center; max-width: 960px; text-shadow: 0 8px 0 #000, -5px -5px 0 #000, 5px 5px 0 #000, 0 20px 30px rgba(0,0,0,0.95); }}
+</style></head>
+<body><div id="poster">
+  <div class="sunburst"></div>
+  <img id="img1" class="layer-img" src="data:image/jpeg;base64,{b64_1}">
+  <img id="img2" class="layer-img" src="data:image/jpeg;base64,{b64_2}">
+  <img id="img3" class="layer-img" src="data:image/jpeg;base64,{b64_3}">
+  <div class="vignette"></div>
+  <svg class="brush-container" viewBox="0 0 1000 280" preserveAspectRatio="none">
+    <path d="M45,25 L940,18 L995,35 L955,52 L998,75 L965,95 L992,120 L950,145 L996,170 L960,195 L988,225 L940,255 L55,262 L12,240 L48,215 L5,190 L42,165 L8,140 L50,115 L10,88 L45,62 L15,40 Z" fill="{theme['brush']}"/>
+  </svg>
+  <div class="text-zone">
+    <div class="line1">{l1}</div>
+    <div class="line2">{l2}</div>
+    <svg class="swoosh-svg" viewBox="0 0 900 50"><path d="M20,38 Q450,2 880,32 Q450,22 20,38 Z" fill="{theme['swoosh1']}"/></svg>
+  </div>
+  <div class="stamp">{badge}</div>
+  <div class="bottom-zone">
+    <div class="line3">{l3}</div>
+    <svg class="swoosh-svg" viewBox="0 0 900 50"><path d="M30,36 Q450,4 870,34 Q450,22 30,36 Z" fill="{theme['swoosh2']}"/></svg>
+  </div>
+</div></body></html>"""
+
+        with sync_playwright() as p:
+            browser = p.chromium.launch()
+            page = browser.new_page(viewport={"width": 1080, "height": 1920})
+            page.set_content(html, wait_until="networkidle")
+            page.wait_for_timeout(1500)
+            page.locator("#poster").screenshot(path=out, type="jpeg", quality=93)
+            browser.close()
+
+        print(f"   ✅ Cloudflare Ditto Thumbnail തയ്യാറായി: {out}")
+        return out
+    except Exception as e:
+        print(f"   ⚠️ Cloudflare Ditto Thumbnail പിശക് (പഴയ പോസ്റ്ററിലേക്ക് മാറുന്നു): {e}")
+        return None
+
+
+# ======================================================================
+# Fallback Poster-style cover templates (used only if CF Ditto fails)
 # ======================================================================
 COVER_FONTS_MAL = ["/usr/local/share/fonts/NotoSansMalayalam-Bold.ttf",
                    "/usr/share/fonts/truetype/noto/NotoSansMalayalam-Bold.ttf",
@@ -1542,15 +1725,15 @@ def build_slide_clip(scene, idx, duration, t_start, total_dur, lead=0.0, bg_path
 
 
 # ======================================================================
-# 6 Distinct ChatGPT-Style Paint-Brush Cover Poster Templates (Randomized)
+# 6 Distinct ChatGPT-Style Paint-Brush Cover Poster Templates (Fallback)
 # ======================================================================
 COVER_LAYOUTS = [
-    "classic_spotlight",      # 0: Full-bleed top/bottom visuals + Red/Yellow brush + Hero + White torn-paper brush + Curved arrow
-    "parchment_split",        # 1: Left photo + Right aged parchment scroll + Crimson hero brush + Staggered yellow brush + 3D '?'
-    "sunburst_stamp",         # 2: Radial sunburst rays + Giant 3D top headline + Yellow brush + Red ink rubber stamp + Hanging plaque
-    "editorial_staggered",    # 3: Tilted doc card w/ stamp + Upper yellow brush block + Right tilted red brush + Bottom navy brush
-    "diagonal_triple_brush",  # 4: Split dual top photos w/ center 3D '?' + 3 angled diagonal brushes (Red/Yellow/Black) + Bottom '?'
-    "royal_framed_hero",      # 5: Top pill badge + Framed hero photo card + Gold brush + Giant outlined text + Crimson brush
+    "classic_spotlight",
+    "parchment_split",
+    "sunburst_stamp",
+    "editorial_staggered",
+    "diagonal_triple_brush",
+    "royal_framed_hero",
 ]
 
 COVER_THEMES = [
@@ -1588,7 +1771,6 @@ COVER_THEMES = [
 
 
 def _fit_box_text(draw, text, max_w, max_h, start_size, min_size=24, max_lines=3):
-    """Shrinks and wraps Malayalam text into 1-3 balanced lines so it NEVER overflows its brush banner."""
     text = (text or "").strip()
     words = text.split()
     for size in range(start_size, min_size - 1, -2):
@@ -1624,7 +1806,6 @@ def _fit_box_text(draw, text, max_w, max_h, start_size, min_size=24, max_lines=3
 def _paint_brush_banner(canvas, cx, y_top, text, bg_color, fg_color, accent_color=None,
                         max_w=960, max_h=340, start_size=84, min_size=26, angle=-1.8,
                         stroke=0, max_lines=3, min_width=0, speed_underline=False):
-    """Draws an authentic rough bristle / torn-edge paint-brush banner centered at cx."""
     probe = ImageDraw.Draw(Image.new("RGBA", (10, 10)))
     pad_x, pad_y = 68, 28
     f, lines, line_h = _fit_box_text(probe, text, max_w - pad_x * 2, max_h - pad_y * 2,
@@ -1698,7 +1879,6 @@ def _paint_brush_banner(canvas, cx, y_top, text, bg_color, fg_color, accent_colo
 
 
 def _draw_parchment_card(canvas, cx, y_top, text, max_w=540, max_h=390):
-    """Draws an aged warm-gold parchment scroll card with curled top/bottom rolls (inspired by 92448.png)."""
     probe = ImageDraw.Draw(Image.new("RGBA", (10, 10)))
     pad_x, pad_y = 46, 48
     f, lines, line_h = _fit_box_text(probe, text, max_w - pad_x * 2, max_h - pad_y * 2, 68, min_size=28, max_lines=3)
@@ -1713,10 +1893,8 @@ def _draw_parchment_card(canvas, cx, y_top, text, max_w=540, max_h=390):
     layer = Image.alpha_composite(layer, sh)
 
     d = ImageDraw.Draw(layer)
-    # Main parchment sheet
     d.rounded_rectangle([pad + 12, pad + 16, pad + bw - 12, pad + bh - 16], 18,
                         fill=(242, 214, 152, 250), outline=(165, 118, 52, 255), width=4)
-    # Top & bottom scroll rolls
     d.rounded_rectangle([pad, pad + 2, pad + bw, pad + 34], 16,
                         fill=(224, 186, 112, 255), outline=(145, 98, 38, 255), width=3)
     d.rounded_rectangle([pad, pad + bh - 34, pad + bw, pad + bh - 2], 16,
@@ -1728,7 +1906,6 @@ def _draw_parchment_card(canvas, cx, y_top, text, max_w=540, max_h=390):
         ty = pad + pad_y + k * line_h + (line_h - (bb[3] - bb[1])) / 2 - bb[1]
         d.text((pad + (bw - lw) / 2, ty), ln, font=f, fill=(75, 22, 8, 255))
 
-    # Red brush underline stroke
     uy = pad + bh - 54
     d.rounded_rectangle([pad + 85, uy, pad + bw - 85, uy + 10], 5, fill=(215, 24, 38, 245))
     canvas.alpha_composite(layer, (int(cx - layer.width / 2), int(y_top - pad)))
@@ -1736,7 +1913,6 @@ def _draw_parchment_card(canvas, cx, y_top, text, max_w=540, max_h=390):
 
 
 def _draw_rubber_stamp(canvas, cx, cy, label="BREAKING", angle=-14):
-    """Draws a tilted red ink rubber stamp box (inspired by 92370.png & 92306.png)."""
     txt = (label or "BREAKING").upper()
     f = _cover_font(txt, 38)
     probe = ImageDraw.Draw(Image.new("RGBA", (10, 10)))
@@ -1757,7 +1933,6 @@ def _draw_rubber_stamp(canvas, cx, cy, label="BREAKING", angle=-14):
 
 
 def _draw_sunburst_top(canvas, h_rays=820, c1=(185, 16, 28), c2=(235, 130, 16)):
-    """Draws radial sunburst rays at top with smooth bottom fade (inspired by 92370.png)."""
     layer = Image.new("RGBA", (W, h_rays), c1 + (255,))
     d = ImageDraw.Draw(layer)
     cx, cy = W // 2, int(h_rays * 0.42)
@@ -1782,7 +1957,6 @@ def _draw_sunburst_top(canvas, h_rays=820, c1=(185, 16, 28), c2=(235, 130, 16)):
 
 
 def _draw_3d_badge_symbol(canvas, cx, cy, symbol="?", size=190, fill=(228, 22, 36), outline=(255, 232, 60)):
-    """Draws a bold glowing 3D '?' or '!' symbol badge (inspired by 92464.png, 92448.png, 92283.png)."""
     f = _cover_font(symbol, size)
     probe = ImageDraw.Draw(Image.new("RGBA", (10, 10)))
     tw = int(probe.textlength(symbol, font=f))
@@ -1794,7 +1968,6 @@ def _draw_3d_badge_symbol(canvas, cx, cy, symbol="?", size=190, fill=(228, 22, 3
     layer.alpha_composite(glow, ((layer.width - glow.width) // 2, (layer.height - glow.height) // 2))
     d = ImageDraw.Draw(layer)
     tx, ty = pad, pad - bb[1]
-    # 3D extrusion layers
     for depth in range(10, 0, -2):
         d.text((tx + depth, ty + depth), symbol, font=f, fill=(20, 10, 12, 220))
     d.text((tx, ty), symbol, font=f, fill=fill + (255,), stroke_width=8, stroke_fill=outline + (255,))
@@ -1802,14 +1975,12 @@ def _draw_3d_badge_symbol(canvas, cx, cy, symbol="?", size=190, fill=(228, 22, 3
 
 
 def _draw_hanging_plaque(canvas, cx, y_top, text, bg_color=(215, 22, 36)):
-    """Draws a hanging red signboard badge with two top cords (inspired by 92370.png bottom-right)."""
     probe = ImageDraw.Draw(Image.new("RGBA", (10, 10)))
     f, lines, line_h = _fit_box_text(probe, text, 320, 140, 48, min_size=26, max_lines=2)
     bw, bh = 370, max(125, line_h * len(lines) + 42)
     pad = 45
     layer = Image.new("RGBA", (bw + pad * 2, bh + pad * 2), (0, 0, 0, 0))
     d = ImageDraw.Draw(layer)
-    # Hanging cords
     d.line([(pad + 70, 8), (pad + 70, pad + 6)], fill=(230, 210, 180, 240), width=5)
     d.line([(pad + bw - 70, 8), (pad + bw - 70, pad + 6)], fill=(230, 210, 180, 240), width=5)
     d.rounded_rectangle([pad + 6, pad + 10, pad + bw + 6, pad + bh + 10], 24, fill=(0, 0, 0, 170))
@@ -1824,7 +1995,6 @@ def _draw_hanging_plaque(canvas, cx, y_top, text, bg_color=(215, 22, 36)):
 
 
 def _draw_curved_arrow(canvas, start_xy, end_xy, color=(225, 20, 35)):
-    """Draws a bold white-outlined curved pointer arrow."""
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(layer)
     x0, y0 = start_xy
@@ -1849,7 +2019,6 @@ def _draw_curved_arrow(canvas, start_xy, end_xy, color=(225, 20, 35)):
 
 
 def _photo_card(path, size, radius=30, angle=0):
-    """Creates a rounded, white-bordered, drop-shadowed photo card for the cover."""
     im = ImageOps.fit(Image.open(path).convert("RGB"), size, Image.Resampling.LANCZOS)
     mask = Image.new("L", size, 0)
     ImageDraw.Draw(mask).rounded_rectangle([0, 0, size[0] - 1, size[1] - 1], radius, fill=255)
@@ -1870,7 +2039,6 @@ def _photo_card(path, size, radius=30, angle=0):
 
 
 def fetch_cover_photos(scenes, count=2):
-    """Finds up to 2 AI-verified related photos from the scenes so top and bottom of the cover both have rich visuals."""
     found = []
     if not scenes:
         return found
@@ -1920,7 +2088,6 @@ def _blend_bottom_photo(canvas, path, y_start=1120, darken=0.35):
 
 
 def make_poster(cover, art_path=None, out="cover.jpg", photo_path=None, style_idx=None, extra_photos=None, layout_name=None):
-    """Generates a non-repetitive, randomly chosen ChatGPT-style Malayalam thumbnail poster across 6 distinct layouts."""
     cover = cover or {}
     top = as_text(cover.get("top")).strip()
     big = as_text(cover.get("big")).strip()
@@ -1944,7 +2111,6 @@ def make_poster(cover, art_path=None, out="cover.jpg", photo_path=None, style_id
         canvas = make_slide_bg({"bg1": th["bg1"], "bg2": th["bg2"]}).convert("RGBA")
         cx = W // 2
 
-        # ---------------- LAYOUT 0: classic_spotlight (95084.png / 92464.png) ----------------
         if layout == "classic_spotlight":
             if art_path and os.path.exists(art_path):
                 raw = Image.open(art_path).convert("RGB")
@@ -1996,7 +2162,6 @@ def make_poster(cover, art_path=None, out="cover.jpg", photo_path=None, style_id
             elif y < 1265:
                 _draw_curved_arrow(canvas, (615, y - 6), (515, badge_y + 42), color=th["tag_bg"])
 
-        # ---------------- LAYOUT 1: parchment_split (92448.png) ----------------
         elif layout == "parchment_split":
             if p1:
                 left_im = ImageOps.fit(Image.open(p1).convert("RGB"), (520, 680), Image.Resampling.LANCZOS).convert("RGBA")
@@ -2005,11 +2170,9 @@ def make_poster(cover, art_path=None, out="cover.jpg", photo_path=None, style_id
                 _blend_bottom_photo(canvas, p2, 1060, 0.36)
             canvas.alpha_composite(_glow_sprite(950, th["glow"], 55), (60, 520))
 
-            # Top-right parchment scroll card
             scroll_txt = top or big or PAGE_NAME
             _draw_parchment_card(canvas, 775, 165, scroll_txt, max_w=510, max_h=390)
 
-            # Center full-width crimson paint-brush banner
             y = 605
             hero_banner_txt = " ".join(p for p in (big, highlight) if p) or top
             bh = _paint_brush_banner(canvas, cx, y, hero_banner_txt, (218, 18, 34), (255, 255, 255),
@@ -2017,7 +2180,6 @@ def make_poster(cover, art_path=None, out="cover.jpg", photo_path=None, style_id
                                      start_size=94, min_size=34, angle=-1.2, stroke=3, max_lines=2, min_width=880)
             y += bh + 28
 
-            # Staggered middle-right yellow brush banner + left curved arrow
             if teaser:
                 _paint_brush_banner(canvas, 690, y + 10, teaser, (255, 218, 0), (20, 12, 12),
                                     accent_color=(200, 15, 25), max_w=640, max_h=220,
@@ -2025,20 +2187,17 @@ def make_poster(cover, art_path=None, out="cover.jpg", photo_path=None, style_id
                 _draw_curved_arrow(canvas, (455, y - 10), (330, y + 95), color=(225, 20, 35))
                 y += 235
 
-            # Bottom-left red brush banner + bottom-right 3D '?' / '!' badge
             badge_y = min(max(y + 10, 1235), 1335)
             _paint_brush_banner(canvas, 310, badge_y, PAGE_NAME, (220, 20, 35), (255, 255, 255),
                                 max_w=470, max_h=120, start_size=56, min_size=28, angle=-2.0,
                                 max_lines=1, min_width=300, speed_underline=True)
             _draw_3d_badge_symbol(canvas, 820, badge_y + 30, "?" if is_question else "!", size=185)
 
-        # ---------------- LAYOUT 2: sunburst_stamp (92370.png) ----------------
         elif layout == "sunburst_stamp":
             _draw_sunburst_top(canvas, h_rays=860, c1=(185, 16, 28), c2=(240, 138, 16))
             if p1:
                 _blend_bottom_photo(canvas, p1, 690, 0.22)
 
-            # Giant 3D top headline
             y = 165
             if top:
                 d = ImageDraw.Draw(canvas)
@@ -2053,33 +2212,27 @@ def make_poster(cover, art_path=None, out="cover.jpg", photo_path=None, style_id
                     y += line_h
                 y += 16
 
-            # Wide yellow brush banner with multi-line hero + highlight
             main_brush = " ".join(p for p in (big, highlight) if p) or top
             if main_brush:
                 bh = _paint_brush_banner(canvas, cx, y, main_brush, (255, 224, 0), (18, 20, 28),
                                          accent_color=(215, 16, 32), max_w=960, max_h=340,
                                          start_size=88, min_size=32, angle=-1.8, max_lines=3, min_width=820)
-                # Red rubber ink stamp overlapping right edge of yellow brush
                 _draw_rubber_stamp(canvas, 845, y + bh + 28, label=tag, angle=-14)
                 y += bh + 35
 
-            # Bottom-right hanging red signboard plaque + downward arrow
             plaque_y = min(max(y + 180, 1210), 1310)
             _draw_curved_arrow(canvas, (450, plaque_y - 30), (635, plaque_y + 65), color=(225, 20, 35))
             _draw_hanging_plaque(canvas, 835, plaque_y, teaser or PAGE_NAME, bg_color=(215, 22, 36))
 
-        # ---------------- LAYOUT 3: editorial_staggered (92306.png) ----------------
         elif layout == "editorial_staggered":
             if p1:
                 _blend_top_photo(canvas, p1, 680)
             if p2:
                 _blend_bottom_photo(canvas, p2, 860, 0.28)
 
-            # Top-left tilted document stamp card + curved red arrow
             _draw_rubber_stamp(canvas, 270, 270, label=tag, angle=-9)
             _draw_curved_arrow(canvas, (475, 240), (610, 415), color=(225, 20, 35))
 
-            # Upper-center huge yellow brush block
             y = 430
             yellow_txt = " ".join(p for p in (top, big) if p)
             if yellow_txt:
@@ -2088,14 +2241,12 @@ def make_poster(cover, art_path=None, out="cover.jpg", photo_path=None, style_id
                                          start_size=86, min_size=32, angle=-1.2, max_lines=3, min_width=860)
                 y += bh + 18
 
-            # Middle-right tilted red brush banner
             if highlight:
                 bh = _paint_brush_banner(canvas, 695, y, highlight, (215, 18, 32), (255, 255, 255),
                                          max_w=640, max_h=220, start_size=72, min_size=30, angle=-2.2,
                                          max_lines=2, min_width=460, speed_underline=True)
                 y += bh + 28
 
-            # Bottom full-width dark navy/black paint-brush banner
             bot_y = min(max(y + 30, 1130), 1240)
             bot_txt = " ".join(p for p in (teaser, PAGE_NAME) if p)
             _paint_brush_banner(canvas, cx, bot_y, bot_txt, (12, 22, 52), (255, 255, 255),
@@ -2103,9 +2254,7 @@ def make_poster(cover, art_path=None, out="cover.jpg", photo_path=None, style_id
                                 start_size=62, min_size=28, angle=-1.0, max_lines=2, min_width=860,
                                 speed_underline=True)
 
-        # ---------------- LAYOUT 4: diagonal_triple_brush (92283.png) ----------------
         elif layout == "diagonal_triple_brush":
-            # Split top dual-photo (left p1, right p2)
             if p1:
                 im_l = ImageOps.fit(Image.open(p1).convert("RGB"), (540, 760), Image.Resampling.LANCZOS).convert("RGBA")
                 canvas.alpha_composite(im_l, (0, 0))
@@ -2113,7 +2262,6 @@ def make_poster(cover, art_path=None, out="cover.jpg", photo_path=None, style_id
                 im_r = ImageOps.fit(Image.open(p2).convert("RGB"), (540, 760), Image.Resampling.LANCZOS).convert("RGBA")
                 canvas.alpha_composite(im_r, (540, 0))
             if p1 or p2:
-                # Soft fade at y=600..760
                 fade_bar = Image.new("RGBA", (W, 180), (0, 0, 0, 0))
                 fd = ImageDraw.Draw(fade_bar)
                 for yy in range(180):
@@ -2123,7 +2271,6 @@ def make_poster(cover, art_path=None, out="cover.jpg", photo_path=None, style_id
             if p1:
                 _blend_bottom_photo(canvas, p1, 1180, 0.35)
 
-            # Three stacked diagonal paint-brush banners
             y = 665
             if top:
                 bh = _paint_brush_banner(canvas, cx, y, top, (222, 18, 32), (255, 232, 0),
@@ -2147,7 +2294,6 @@ def make_poster(cover, art_path=None, out="cover.jpg", photo_path=None, style_id
             _draw_3d_badge_symbol(canvas, cx, bot_sym_y, "?" if is_question else "!", size=165,
                                   fill=(255, 224, 0), outline=(218, 18, 32))
 
-        # ---------------- LAYOUT 5: royal_framed_hero (95085.jpg polished) ----------------
         else:
             if p2:
                 _blend_bottom_photo(canvas, p2, 1120, 0.38)
@@ -2201,7 +2347,6 @@ def make_poster(cover, art_path=None, out="cover.jpg", photo_path=None, style_id
 
 
 def generate_poster_art(art_prompt, out="poster_art.jpg"):
-    """AI artwork for the poster background (no text in it: the Malayalam text is drawn by us, so it is always correct)."""
     if not art_prompt:
         return None
     prompt = (f"{art_prompt}. Cinematic, dramatic lighting, vertical 9:16 poster background, no text, no letters, "
@@ -2261,7 +2406,6 @@ def detect_scene_cuts(voice_files, scenes, total):
         if len(gaps) < n - 1:
             return None
         cuts = sorted(c for _, c in sorted(gaps, reverse=True)[:n - 1])
-        # sanity check against the text length of every scene
         weights = [max(1, len(s["narration"])) for s in scenes]
         ws = float(sum(weights))
         bounds = [0.0] + cuts + [total]
@@ -2372,23 +2516,25 @@ async def build_reel(scenes, output="final_reel.mp4", scene_media=None, voice_fi
         voice = CompositeAudioClip([a.set_start(st) for a, st in zip(audio_clips, starts)]).set_duration(t)
 
     slides = (style or REEL_STYLE) == "slides"
-    cover_path, cd = None, 0.0
+    cover_path = None
     LAST_COVER["path"] = None
+
+    # Generate Cover Thumbnail ONLY for Facebook Cover Upload (video starts directly from 1st slide at 0.0s)
     if manual_cover_path and os.path.exists(manual_cover_path):
         cover_path = manual_cover_path
-        cd = min(float(os.environ.get("COVER_SECONDS") or 2.5), durations[0] * 0.6)
-        print(f"   🖼️ നിങ്ങൾ അയച്ച കവർ തംബ്‌നെയിൽ ഉപയോഗിക്കുന്നു ({cd:.1f}s)")
-    elif slides and cover and os.environ.get("USE_COVER", "1") != "0":
-        art = generate_poster_art(as_text(cover.get("art_prompt"))) if os.environ.get("AI_POSTER", "1") != "0" else None
-        own_imgs = [p for ps in (scene_media or []) for (p, k) in (ps or []) if k == "image"]
-        fetched = fetch_cover_photos(scenes, count=2) if len(own_imgs) < 2 else []
-        all_cov = list(dict.fromkeys(own_imgs + fetched))
-        rel_photo = all_cov[0] if all_cov else None
-        extra_cov = all_cov[1:] if len(all_cov) > 1 else []
-        cover_path = make_poster(cover, art, photo_path=rel_photo, style_idx=cover_style_idx,
-                                 extra_photos=extra_cov, layout_name=LAST_COVER.get("next_layout"))
-        if cover_path:
-            cd = min(float(os.environ.get("COVER_SECONDS") or 2.5), durations[0] * 0.6)
+        print("   🖼️ നിങ്ങൾ അയച്ച കവർ തംബ്‌നെയിൽ Facebook കവറിനായി മാത്രം സെറ്റ് ചെയ്തു")
+    elif os.environ.get("USE_COVER", "1") != "0":
+        cover_path = make_cf_ditto_poster(CONTEXT.get("topic") or as_text((cover or {}).get("top")), out="cover.jpg")
+        if not cover_path and cover:
+            art = generate_poster_art(as_text(cover.get("art_prompt"))) if os.environ.get("AI_POSTER", "1") != "0" else None
+            own_imgs = [p for ps in (scene_media or []) for (p, k) in (ps or []) if k == "image"]
+            fetched = fetch_cover_photos(scenes, count=2) if len(own_imgs) < 2 else []
+            all_cov = list(dict.fromkeys(own_imgs + fetched))
+            rel_photo = all_cov[0] if all_cov else None
+            extra_cov = all_cov[1:] if len(all_cov) > 1 else []
+            cover_path = make_poster(cover, art, photo_path=rel_photo, style_idx=cover_style_idx,
+                                     extra_photos=extra_cov, layout_name=LAST_COVER.get("next_layout"))
+
     t_starts = [sum(durations[:j]) for j in range(len(durations))]
     total_dur = sum(durations)
     user_pool = [m for ps in (scene_media or []) for m in (ps or [])]
@@ -2398,7 +2544,7 @@ async def build_reel(scenes, output="final_reel.mp4", scene_media=None, voice_fi
     for i, scene in enumerate(keep):
         print(f"\nസീൻ {i+1}: {scene['narration'][:50]}...")
         duration = durations[i]
-        if slides:                         # animated text slide
+        if slides:                         # animated text slide starts immediately from 0.0s
             own = scene_media[i] if (scene_media and i < len(scene_media) and scene_media[i]) else []
             bg_path = next((p for p, k in own if k == "image"), None)
             if not bg_path and image_mode and i < len(keep) - 1:   # scrape + AI-verify story scenes, skip final CTA slide
@@ -2406,7 +2552,7 @@ async def build_reel(scenes, output="final_reel.mp4", scene_media=None, voice_fi
                 if kind_ != "image":
                     bg_path = None
             video_parts.append(build_slide_clip(scene, i, duration, t_starts[i], total_dur,
-                                                lead=cd if i == 0 else 0.0, bg_path=bg_path))
+                                                lead=0.0, bg_path=bg_path))
             continue
         chosen = scene_media[i] if (scene_media and i < len(scene_media)) else None
         if not chosen and user_pool:
@@ -2439,35 +2585,18 @@ async def build_reel(scenes, output="final_reel.mp4", scene_media=None, voice_fi
         time.sleep(1)
 
     print("\n[5] വീഡിയോ എഡിറ്റ് ചെയ്യുന്നു...")
-    LAST_COVER["path"] = None
-    used_images = [p for ps in (scene_media or []) for (p, k) in (ps or []) if k == "image"]
-    used_images += [f"scene_{i}.jpg" for i in range(len(video_parts)) if os.path.exists(f"scene_{i}.jpg")]
-    used_images += [f for f in sorted(os.listdir(".")) if re.match(r"(kw|pick)_.*\.jpg$", f)]
-    used_images = list(dict.fromkeys(p for p in used_images if os.path.exists(p)))
-    if manual_cover_path and cover_path:
-        first = video_parts[0]
-        video_parts[0] = concatenate_videoclips([ImageClip(cover_path).set_duration(cd), first.subclip(cd)],
-                                                method="compose").set_duration(durations[0])
-        LAST_COVER["path"] = cover_path
-        print(f"   🖼️ നിങ്ങളുടെ തംബ്‌നെയിൽ ആദ്യ {cd:.1f} സെക്കൻഡിൽ ചേർത്തു")
-    elif slides:
-        if cover_path:
-            first = video_parts[0]
-            video_parts[0] = concatenate_videoclips([ImageClip(cover_path).set_duration(cd), first.subclip(cd)],
-                                                    method="compose").set_duration(durations[0])
-            LAST_COVER["path"] = cover_path
-            print(f"   🖼️ പോസ്റ്റർ ആദ്യ {cd:.1f} സെക്കൻഡിൽ ചേർത്തു")
-    elif cover and os.environ.get("USE_COVER", "1") != "0":
+    if not cover_path and not slides and cover and os.environ.get("USE_COVER", "1") != "0":
+        used_images = [p for ps in (scene_media or []) for (p, k) in (ps or []) if k == "image"]
+        used_images += [f"scene_{i}.jpg" for i in range(len(video_parts)) if os.path.exists(f"scene_{i}.jpg")]
+        used_images += [f for f in sorted(os.listdir(".")) if re.match(r"(kw|pick)_.*\.jpg$", f)]
+        used_images = list(dict.fromkeys(p for p in used_images if os.path.exists(p)))
         cover_path = make_poster(cover, photo_path=used_images[0] if used_images else None,
                                  style_idx=cover_style_idx, extra_photos=used_images[1:2]) or make_cover(used_images, cover)
-        if cover_path:
-            cd = min(float(os.environ.get("COVER_SECONDS") or 2.2), durations[0] * 0.6)
-            first = video_parts[0]
-            cover_clip = ImageClip(cover_path).set_duration(cd)
-            video_parts[0] = concatenate_videoclips([cover_clip, first.subclip(cd)], method="compose") \
-                .set_duration(durations[0])
-            LAST_COVER["path"] = cover_path
-            print(f"   🖼️ കവർ ആദ്യ {cd:.1f} സെക്കൻഡിൽ ചേർത്തു")
+
+    LAST_COVER["path"] = cover_path if (cover_path and os.path.exists(cover_path)) else None
+    if LAST_COVER["path"]:
+        print("   🖼️ തംബ്‌നെയിൽ വീഡിയോയ്ക്കുള്ളിൽ ചേർക്കാതെ Facebook Cover ആയി മാത്രം മാറ്റിവെച്ചു")
+
     final_video = concatenate_videoclips(video_parts, method="compose")
 
     final_audio = voice
@@ -3318,7 +3447,7 @@ async def plan():
              "     2 Kerala cricket stadium, cheering fans",
              "📷 ഫോട്ടോ/വീഡിയോ: ചിത്രം കിട്ടാൻ സാധ്യതയില്ലാത്ത സീനിന് നിങ്ങളുടെ ഫോട്ടോ അയക്കൂ, "
              "caption-ൽ സീൻ നമ്പർ എഴുതൂ (ഉദാ: 3).",
-             "🖼️ സ്വന്തമായി തംബ്‌നെയിൽ ഉണ്ടാക്കിയെങ്കിൽ: ആ ഫോട്ടോയ്ക്ക് caption ആയി  cover  എന്ന് എഴുതി അയക്കൂ (അല്ലെങ്കിൽ ആ 1 ഫോട്ടോ മാത്രം അയച്ച് 'auto' അയക്കൂ).",
+             "🖼️ സ്വന്തമായി തംബ്‌നെയിൽ ഉണ്ടാക്കിയെങ്കിൽ: ആ ഫോട്ടോയ്ക്ക് caption ആയി  cover  എന്ന് എഴുതി അയക്കൂ (ഇല്ലെങ്കിൽ Cloudflare AI ഓട്ടോമാറ്റിക്കായി തംബ്‌നെയിൽ ഉണ്ടാക്കും).",
              "നമ്പർ ഇല്ലാതെ അയച്ചാൽ അവ ബാക്കി സീനുകളിൽ ക്രമത്തിൽ വരും. ഒന്നും നൽകാത്ത സീനിന് ബോട്ടിന്റെ "
              "സ്വന്തം കീവേഡ് ഉപയോഗിക്കും.",
              "🎙️ സ്വന്തം ശബ്ദത്തിൽ വേണമെങ്കിൽ: ഈ സ്ക്രിപ്റ്റ് വായിച്ച് voice message അയക്കൂ. "
@@ -3328,9 +3457,9 @@ async def plan():
              "എല്ലാം അയച്ച ശേഷം  reel  എന്ന് ടൈപ്പ് ചെയ്യൂ. എല്ലാം ബോട്ടിന് വിടാൻ  auto  എന്ന് അയക്കൂ.",
              "വേറെ വിഷയം: /new വിഷയം   |   ഒഴിവാക്കാൻ: cancel", ""]
     instr_slides = [
-        "🖼️ ഈ റീൽ ടെക്സ്റ്റ്-സ്ലൈഡ് ശൈലിയിലാണ്: പെയിന്റ്-ബ്രഷ് പോസ്റ്റർ + ഓരോ സീനിലും ടൈപ്പ് ചെയ്തുവരുന്ന പ്രധാന പോയിന്റുകൾ (താഴെ 🧾 കാണാം).",
+        "🖼️ ഈ റീൽ ടെക്സ്റ്റ്-സ്ലൈഡ് ശൈലിയിലാണ്: 1st slide മുതൽ വീഡിയോ തുടങ്ങും + Cloudflare AI തംബ്‌നെയിൽ Facebook കവറായി ഓട്ടോമാറ്റിക്കായി സെറ്റ് ആകും!",
         "ഇങ്ങനെ മതിയെങ്കിൽ  reel  എന്ന് അയക്കൂ. ഇന്റർനെറ്റ് ചിത്രങ്ങൾ ബാക്ക്ഗ്രൗണ്ടിൽ വേണമെങ്കിൽ  auto  അയക്കൂ.",
-        "🎨 സ്വന്തമായി ChatGPT തംബ്‌നെയിൽ ഉണ്ടാക്കിയെങ്കിൽ: ആ 1 ഫോട്ടോ അയച്ച ശേഷം  auto  അയക്കൂ (അല്ലെങ്കിൽ caption-ൽ cover എന്ന് എഴുതൂ) — അത് കവർ ആക്കി ബാക്കി സീനുകൾ ഓട്ടോയിൽ എടുക്കും!",
+        "🎨 സ്വന്തമായി തംബ്‌നെയിൽ ഉണ്ടാക്കിയെങ്കിൽ: ആ 1 ഫോട്ടോ അയച്ച ശേഷം  auto  അയക്കൂ (അല്ലെങ്കിൽ caption-ൽ cover എന്ന് എഴുതൂ).",
         "ഓപ്ഷണൽ: ഏതെങ്കിലും സ്ലൈഡിന്റെ ബാക്ക്ഗ്രൗണ്ടായി നിങ്ങളുടെ ഫോട്ടോ വേണമെങ്കിൽ അയക്കൂ (caption-ൽ സീൻ നമ്പർ).",
         "🎙️ സ്വന്തം ശബ്ദത്തിൽ വേണമെങ്കിൽ: ഈ സ്ക്രിപ്റ്റ് വായിച്ച് voice message അയക്കൂ (സീനുകൾക്കിടയിൽ ഒരു ചെറിയ ഇടവേള വിടൂ).",
         "വേറെ വിഷയം: /new വിഷയം   |   ഒഴിവാക്കാൻ: cancel", ""]
@@ -3346,36 +3475,6 @@ async def plan():
         print("❌ ടെലിഗ്രാമിൽ അയക്കാൻ കഴിഞ്ഞില്ല. സ്റ്റേറ്റ് സേവ് ചെയ്തില്ല.")
         sys.exit(1)
     tg_send("📝 പോസ്റ്റ് ടെക്സ്റ്റ് (ക്യാപ്ഷൻ):\n\n" + caption)
-    if isinstance(cover, dict) and (cover.get("top") or cover.get("big") or cover.get("highlight")):
-        _cgpt_styles = [
-            (
-                f"Top red paint-brush banner text: '{cover.get('top', '')}'\n"
-                f"Huge bold yellow headline text in center: '{cover.get('big', '')}'\n"
-                f"Large torn-paper white paint-brush banner below it with bold black & red text: '{cover.get('highlight', '')} {cover.get('teaser', '')}'\n"
-                f"Bottom-left yellow brush badge: '{PAGE_NAME}' with a curved red arrow pointing to a relevant bottom visual."
-            ),
-            (
-                f"Top-left dramatic photo + Top-right aged parchment scroll card with dark brown text: '{cover.get('top', '')}'\n"
-                f"Center full-width crimson paint-brush banner with huge yellow & white text: '{cover.get('big', '')} {cover.get('highlight', '')}'\n"
-                f"Lower-right tilted yellow paint-brush banner: '{cover.get('teaser', '')}' with a red curved arrow pointing left and a glowing 3D '?' badge at the bottom."
-            ),
-            (
-                f"Vibrant crimson-and-gold radial sunburst rays at top with giant 3D yellow headline: '{cover.get('top', '')}'\n"
-                f"Wide yellow paint-brush banner across center with bold black & red text: '{cover.get('big', '')} {cover.get('highlight', '')}' and a tilted red rubber ink stamp '{cover.get('tag', 'BREAKING')}' on the right edge.\n"
-                f"Dramatic bottom visual + hanging red signboard plaque on bottom-right: '{cover.get('teaser', '') or PAGE_NAME}'."
-            ),
-            (
-                f"Top split dual-photo with a glowing 3D red '?' emblem in the middle.\n"
-                f"Three stacked diagonal paint-brush banners in the lower center: 1) Red brush with huge yellow text '{cover.get('top', '')}', "
-                f"2) Yellow brush with bold black text '{cover.get('big', '')}', 3) Black brush with bold white text '{cover.get('highlight', '')} {cover.get('teaser', '')}' and red speed lines underneath."
-            ),
-        ]
-        cgpt_prompt = (
-            f"Create a high-contrast vertical 9:16 Malayalam YouTube/Facebook Reels news thumbnail poster about: {topic}.\n"
-            + random.SystemRandom().choice(_cgpt_styles) + "\n"
-            "Ensure accurate, crisp, legible Malayalam script, dramatic lighting, no cut-off text."
-        )
-        tg_send("🎨 ChatGPT-ൽ തംബ്‌നെയിൽ ഉണ്ടാക്കാൻ ഈ പ്രോംപ്റ്റ് കോപ്പി ചെയ്യാം (ഉണ്ടാക്കിയ ഫോട്ടോ ഇവിടെ അയച്ച് 'auto' അയച്ചാൽ മതി):\n\n" + cgpt_prompt)
     save_state(state)
     if not check_facebook_permissions():
         tg_send("⚠️ മുന്നറിയിപ്പ്: ഫേസ്ബുക്ക് ടോക്കൺ ഇപ്പോൾ പ്രവർത്തിക്കുന്നില്ല, റീൽ പോസ്റ്റ് ആകില്ല.\n"
