@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1797054932.7332008,
+ "status": "waiting_media",
+ "created": 1797055233.3244452,
  "offset": 141182419,
  "topic": "മണ്ഡല പുനർനിർണയം: കേരളത്തിന് എന്ത് നേട്ടം? വിശദമായി അറിയാം",
  "suggested_at": 1797053524.4504437,
@@ -120,33 +120,133 @@
   141182417
  ],
  "hook": {
-  "type": "result",
-  "verbal": "പകൽ കിട്ടുന്ന സോളാർ വൈദ്യുതി ഇനി രാത്രിയിലും ഉപയോഗിക്കാൻ കെഎസ്ഇബിയുടെ വൻ പദ്ധതി!",
-  "text": "പകൽ സോളാർ രാത്രിയിലും!"
+  "type": "number",
+  "verbal": "രണ്ടായിരത്തി ഇരുപത്തിയാറാം ആണ്ടിൽ കേരളത്തിന്റെ ഇരുപത് ലോക്സഭാ സീറ്റുകൾക്ക് എന്ത് സംഭവിക്കുമെന്ന് നിങ്ങൾക്കറിയാമോ?",
+  "text": "2026-ൽ കേരളത്തിന്റെ 20 സീറ്റുകൾക്ക് എന്ത് സംഭവിക്കും?"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "കറണ്ട് ബിൽ കുറയ്ക്കാൻ വെറുതെ സോളാർ മാത്രം സ്ഥാപിച്ചിട്ട് കാര്യമില്ല!"
+   "text": "കുടുംബസൂത്രണം നടപ്പാക്കിയതിന് കേരളത്തിന് കിട്ടാൻ പോകുന്നത് വലിയൊരു പണിയാണോ?"
   },
   {
    "type": "number",
-   "text": "അമ്പത് സബ്സ്റ്റേഷനുകളിൽ പുതിയ ബാറ്ററികൾ വെയ്ക്കാൻ എഴുനൂറ്റിയെഴുപത്തിയൊന്ന് കോടി!"
+   "text": "2026-ൽ കേരളത്തിന്റെ 20 സീറ്റുകൾക്ക് എന്ത് സംഭവിക്കും?"
   },
   {
    "type": "result",
-   "text": "പകൽ ഉണ്ടാക്കുന്ന സോളാർ വൈദ്യുതി ഇനി രാത്രിയിലും വീടുകളിൽ പ്രകാശിക്കും!"
+   "text": "ജനസംഖ്യ കുറഞ്ഞത് കേരളത്തിന് തിരിച്ചടിയാകുന്നു; മണ്ഡല പുനർനിർണയം വരുന്നു."
   },
   {
    "type": "question",
-   "text": "പകൽ ഉൽപാദിപ്പിക്കുന്ന സോളാർ ഊർജ്ജം രാത്രിയിലേക്ക് എങ്ങനെ മാറ്റിവെക്കാം?"
+   "text": "മണ്ഡല പുനർനിർണയം വന്നാൽ കേരളത്തിന് സീറ്റുകൾ നഷ്ടപ്പെടുമോ അതോ കൂടുമോ?"
   },
   {
    "type": "secret",
-   "text": "കെഎസ്ഇബിയുടെ ഈ പുതിയ സാങ്കേതികവിദ്യ കോടികളുടെ വൈദ്യുതി ലാഭിക്കാൻ സഹായിക്കും!"
+   "text": "വടക്കേ ഇന്ത്യയ്ക്ക് കൂടുതൽ സീറ്റുകൾ; കേരളത്തിന്റെ രാഷ്ട്രീയ കരുത്ത് കുറയുന്നു."
   }
  ],
  "style": "slides",
  "cover_style_idx": 1,
- "image_mode": "scrape"
+ "scenes": [
+  {
+   "narration": "രണ്ടായിരത്തി ഇരുപത്തിയാറാം ആണ്ടിൽ കേരളത്തിന്റെ ഇരുപത് ലോക്സഭാ സീറ്റുകൾക്ക് എന്ത് സംഭവിക്കുമെന്ന് നിങ്ങൾക്കറിയാമോ? മണ്ഡല പുനർനിർണയം അഥവാ ഡിലിമിറ്റേഷൻ എന്ന വലിയ മാറ്റമാണ് വരുന്നത്.",
+   "keywords": "india parliament map",
+   "image_prompt": "A cinematic wide shot of the Indian Parliament building in New Delhi with a digital map of India overlay showing constituency lines.",
+   "wiki_title": "Delimitation Commission of India",
+   "search_queries": [
+    "Indian Parliament building New Delhi",
+    "India map constituencies"
+   ],
+   "title": "എന്താണ് മാറ്റം?",
+   "points": [
+    "മണ്ഡല പുനർനിർണയം വരുന്നു",
+    "2026-ൽ വലിയ മാറ്റം"
+   ]
+  },
+  {
+   "narration": "ജനസംഖ്യയുടെ അടിസ്ഥാനത്തിൽ ഓരോ സംസ്ഥാനത്തെയും സീറ്റുകൾ മാറ്റിവരയ്ക്കുന്ന രീതിയാണിത്. നിലവിൽ ആയിരത്തി തൊള്ളായിരത്തി എഴുപത്തിയൊന്നിലെ സെൻസസ് പ്രകാരമാണ് സീറ്റുകൾ നിശ്ചയിച്ചിരിക്കുന്നത്.",
+   "keywords": "census data india",
+   "image_prompt": "Vintage style black and white photo of Indian census officers in 1971 taking notes in a rural village.",
+   "wiki_title": "1971 Census of India",
+   "search_queries": [
+    "1971 India census workers",
+    "old Indian documents census"
+   ],
+   "title": "പശ്ചാത്തലം",
+   "points": [
+    "1971-ലെ സെൻസസ് അടിസ്ഥാനം",
+    "ജനസംഖ്യ അനുസരിച്ച് സീറ്റുകൾ"
+   ]
+  },
+  {
+   "narration": "കുടുംബസൂത്രണം നന്നായി നടപ്പാക്കിയ കേരളം പോലുള്ള തെക്കൻ സംസ്ഥാനങ്ങളിൽ ജനസംഖ്യ കുറവാണ്. എന്നാൽ ഉത്തരേന്ത്യയിൽ ജനസംഖ്യ കുതിച്ചുയരുകയാണ്.",
+   "keywords": "kerala family planning",
+   "image_prompt": "A modern healthcare center in Kerala with a small happy family in the foreground, representing low population growth.",
+   "wiki_title": "Demographics of Kerala",
+   "search_queries": [
+    "Kerala family planning posters",
+    "Kerala population growth chart"
+   ],
+   "title": "പ്രശ്നം ഇതാണ്",
+   "points": [
+    "കേരളത്തിൽ ജനസംഖ്യ കുറഞ്ഞു",
+    "ഉത്തരേന്ത്യയിൽ കുതിച്ചുചാട്ടം"
+   ]
+  },
+  {
+   "narration": "പുതിയ സെൻസസ് വന്നാൽ ഉത്തരേന്ത്യയ്ക്ക് കൂടുതൽ സീറ്റുകൾ ലഭിക്കും. ഇത് പാർലമെന്റിൽ കേരളത്തിന്റെ രാഷ്ട്രീയ സ്വാധീനം കുറയാൻ കാരണമായേക്കാം എന്ന് വിദഗ്ധർ ആശങ്കപ്പെടുന്നു.",
+   "keywords": "political power representation",
+   "image_prompt": "A conceptual image of a weighing scale with more weights on one side labeled North India and fewer on the side labeled South India.",
+   "wiki_title": "Lok Sabha",
+   "search_queries": [
+    "Lok Sabha session hall",
+    "Indian politicians debating"
+   ],
+   "title": "ആശങ്കകൾ",
+   "points": [
+    "കേരളത്തിന്റെ സ്വാധീനം കുറയാം",
+    "വടക്കൻ സംസ്ഥാനങ്ങൾക്ക് മുൻതൂക്കം"
+   ]
+  },
+  {
+   "narration": "എന്നാൽ വികസനവും വിദ്യാഭ്യാസവും മാനദണ്ഡമാക്കിയാൽ കേരളത്തിന് ഗുണമുണ്ടാകുമെന്ന ചർച്ചകളും സജീവമാണ്. ഇത് സംബന്ധിച്ച കൃത്യമായ ബില്ലും തീരുമാനങ്ങളും വരാനിരിക്കുന്നതേയുള്ളൂ.",
+   "keywords": "kerala development index",
+   "image_prompt": "A futuristic representation of Kerala with high literacy and healthcare icons, symbolizing social development.",
+   "wiki_title": "Education in Kerala",
+   "search_queries": [
+    "Kerala literacy rate celebration",
+    "Kerala social development index"
+   ],
+   "title": "ഗുണമുണ്ടാകുമോ?",
+   "points": [
+    "വികസനം മാനദണ്ഡമാക്കിയാൽ നേട്ടം",
+    "പുതിയ ബില്ലിൽ പ്രതീക്ഷ"
+   ]
+  },
+  {
+   "narration": "സങ്കീർണ്ണമായ വാർത്തകൾ ലളിതമായി അറുപത് സെക്കൻഡിൽ അറിയാൻ കുട്ടേട്ടൻ പേജ് ഇപ്പോൾ തന്നെ ഫോളോ ചെയ്യൂ.",
+   "keywords": "follow button social media",
+   "image_prompt": "A friendly 3D character holding a mobile phone showing a follow button with a 'Kuttettan' logo.",
+   "wiki_title": "Facebook",
+   "search_queries": [
+    "follow us on social media icon",
+    "Malayalam news explainer"
+   ],
+   "title": "ഫോളോ ചെയ്യൂ",
+   "points": [
+    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
+    "ദിവസവും വാർത്താ വിശദീകരണം"
+   ]
+  }
+ ],
+ "caption": "മണ്ഡല പുനർനിർണയം: കേരളത്തിന് തിരിച്ചടിയോ അതോ നേട്ടമോ? 🗳️\n\nഇന്ത്യൻ രാഷ്ട്രീയത്തിൽ വലിയ മാറ്റങ്ങൾക്ക് വഴിവെക്കുന്ന മണ്ഡല പുനർനിർണയം അഥവാ ഡിലിമിറ്റേഷൻ ചർച്ചകൾ സജീവമാകുകയാണ്. 2026-ഓടെ നിലവിലെ സീറ്റ് മരവിപ്പിക്കൽ അവസാനിക്കുന്നതോടെ, പുതിയ സെൻസസ് അടിസ്ഥാനമാക്കി ലോക്സഭാ മണ്ഡലങ്ങളുടെ അതിർത്തികൾ പുനർനിർണയിക്കും. ഇതോടെ കേരളത്തിന്റെ നിലവിലെ 20 ലോക്സഭാ സീറ്റുകളുടെ എണ്ണത്തിൽ മാറ്റം വരുമോ എന്നതാണ് പ്രധാന ചോദ്യം.\n\nഎന്താണ് ഇതിന് പിന്നിലെ കാരണം? നിലവിൽ 1971-ലെ സെൻസസ് പ്രകാരമാണ് സീറ്റുകൾ നിശ്ചയിച്ചിരിക്കുന്നത്. എന്നാൽ കഴിഞ്ഞ 50 വർഷത്തിനിടെ കേരളം ഉൾപ്പെടെയുള്ള തെക്കൻ സംസ്ഥാനങ്ങൾ ജനസംഖ്യാ നിയന്ത്രണത്തിൽ വലിയ വിജയം കൈവരിച്ചു. അതേസമയം ഉത്തരേന്ത്യൻ സംസ്ഥാനങ്ങളിൽ ജനസംഖ്യ വലിയ തോതിൽ വർധിച്ചു. കേവലം ജനസംഖ്യ മാത്രം മാനദണ്ഡമാക്കിയാൽ ഉത്തരേന്ത്യയ്ക്ക് കൂടുതൽ സീറ്റുകൾ ലഭിക്കുകയും കേരളം പോലുള്ള സംസ്ഥാനങ്ങളുടെ രാഷ്ട്രീയ സ്വാധീനം പാർലമെന്റിൽ കുറയുകയും ചെയ്യും.\n\nഎന്നാൽ പുതിയ ചർച്ചകൾ പ്രകാരം, ജനസംഖ്യയ്ക്ക് പുറമെ സംസ്ഥാനങ്ങളുടെ വികസന സൂചികകൾ, വിദ്യാഭ്യാസം, ആരോഗ്യ നേട്ടങ്ങൾ എന്നിവ കൂടി പരിഗണിച്ചാൽ കേരളത്തിന് ഇത് ഗുണകരമാകുമെന്നും കരുതപ്പെടുന്നു. കുടുംബസൂത്രണം നടപ്പാക്കിയതിന് ശിക്ഷിക്കപ്പെടുന്നതിന് പകരം, വികസന നേട്ടങ്ങൾക്ക് പ്രതിഫലം നൽകുന്ന രീതിയിലുള്ള ഒരു ഫോർമുല വേണമെന്നാണ് കേരളം ഉൾപ്പെടെയുള്ള സംസ്ഥാനങ്ങളുടെ ആവശ്യം.\n\nപുതിയ സെൻസസ് നടപടികൾ പൂർത്തിയായ ശേഷമായിരിക്കും ഡിലിമിറ്റേഷൻ കമ്മീഷൻ അന്തിമ തീരുമാനമെടുക്കുക. ഇത് സാധാരണക്കാരായ വോട്ടർമാരെയും ബാധിക്കും. നിങ്ങളുടെ മണ്ഡലത്തിന്റെ അതിർത്തികൾ മാറാനും പുതിയ ജനപ്രതിനിധികൾ വരാനും ഇത് കാരണമാകും.\n\nജനസംഖ്യ മാത്രം നോക്കി സീറ്റുകൾ നിശ്ചയിക്കുന്നത് കേരളം പോലുള്ള സംസ്ഥാനങ്ങളോട് ചെയ്യുന്ന അനീതിയാണോ? അതോ ജനാധിപത്യത്തിൽ ജനസംഖ്യ തന്നെയാണോ പ്രധാന മാനദണ്ഡം? നിങ്ങളുടെ അഭിപ്രായം താഴെ പറയൂ.\n\n📲 ദിവസവും ഇതുപോലെ 60 സെക്കൻഡിൽ വാർത്താ വിശദീകരണങ്ങൾ ലഭിക്കാൻ കുട്ടേട്ടൻ പേജ് ഫോളോ ചെയ്യൂ.\n\n#Delimitation #KeralaPolitics #LokSabha #KeralaNews #Kuttettan #PoliticalAnalysis #India2026 #Constituency\n\nഉറവിടം: The Hindu, Indian Express, Election Commission of India",
+ "cover": {
+  "tag": "വിശദീകരണം",
+  "top": "കേരളത്തിന്റെ സീറ്റുകൾ",
+  "big": "കുറയുമോ?",
+  "highlight": "2026-ലെ മാറ്റം",
+  "teaser": "മണ്ഡല പുനർനിർണയം കേരളത്തിന് നേട്ടമാകുമോ?",
+  "art_prompt": "A dramatic 3D map of Kerala state glowing in gold light, surrounded by abstract political boundary lines and a silhouette of the Indian Parliament in the background."
+ }
 }
