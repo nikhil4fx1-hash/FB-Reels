@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1797082720.3416917,
+ "status": "waiting_media",
+ "created": 1797082977.9342134,
  "offset": 141182437,
  "topic": "2026-ൽ ഗൂഗിളിൽ ഇന്ത്യക്കാർ ഏറ്റവും കൂടുതൽ തിരഞ്ഞത് എന്താണ്?",
  "suggested_at": 1797082593.912692,
@@ -120,34 +120,156 @@
   141182435
  ],
  "hook": {
-  "type": "number",
-  "verbal": "മൂന്ന് മണിക്കൂർ പ്ലാസ്മ നിലനിർത്തി ചൈനീസ് റിയാക്ടർ റെക്കോർഡിട്ടു!",
-  "text": "3 മണിക്കൂർ റെക്കോർഡിട്ട് ചൈന!"
+  "type": "result",
+  "verbal": "സിനിമയെയും ക്രിക്കറ്റിനെയും തോൽപ്പിച്ച് സ്വർണവിലയാണ് രണ്ടായിരത്തി ഇരുപത്തിയാറിൽ ഇന്ത്യക്കാർ ഗൂഗിളിൽ ഏറ്റവും കൂടുതൽ തിരഞ്ഞത്.",
+  "text": "സിനിമയെയല്ല, സ്വർണത്തെയാണ് തിരഞ്ഞത്!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "ചൈനയുടെ ആണവ റിയാക്ടർ പരീക്ഷണം വെറുമൊരു അവകാശവാദമെന്ന് കരുതരുത്!"
+   "text": "ക്രിക്കറ്റും സിനിമയുമല്ല കഴിഞ്ഞവർഷം ഇന്ത്യക്കാർ ഗൂഗിളിൽ ഏറ്റവും കൂടുതൽ തിരഞ്ഞത്!"
   },
   {
    "type": "number",
-   "text": "മൂന്ന് മണിക്കൂർ പ്ലാസ്മ നിലനിർത്തി ചൈനീസ് റിയാക്ടർ റെക്കോർഡിട്ടു!"
+   "text": "രണ്ടായിരത്തി ഇരുപത്തിയാറിൽ ഇന്ത്യക്കാരുടെ ഒന്നാം നമ്പർ ഗൂഗിൾ സെർച്ച് ഇതായിരുന്നു!"
   },
   {
    "type": "result",
-   "text": "ലോകത്തെ അത്ഭുതപ്പെടുത്തി ചൈനയുടെ പുതിയ റിയാക്ടർ മൂന്ന് മണിക്കൂർ പ്രവർത്തിച്ചു!"
+   "text": "സിനിമയെയും ക്രിക്കറ്റിനെയും തോൽപ്പിച്ച് സ്വർണം ഗൂഗിളിൽ ഒന്നാമതെത്തി!"
   },
   {
    "type": "question",
-   "text": "എന്താണ് ലോകശ്രദ്ധ നേടിയ ചൈനയുടെ എച്ച്എച്ച് എഴുപത് റിയാക്ടർ?"
+   "text": "കഴിഞ്ഞവർഷം ഇന്ത്യക്കാർ ഗൂഗിളിൽ ഏറ്റവും കൂടുതൽ തിരഞ്ഞത് എന്താണെന്നോ?"
   },
   {
    "type": "secret",
-   "text": "ഗെയിം നിർമ്മാതാക്കൾ പണം മുടക്കിയ റിയാക്ടർ ചൈനക്ക് നേട്ടമായി!"
+   "text": "ആർക്കും അറിയാത്ത ആ വമ്പൻ ഗൂഗിൾ രഹസ്യം പുറത്തുവന്നു!"
   }
  ],
  "style": "slides",
  "cover_style_idx": 2,
  "last_cover_layout": "editorial_staggered",
- "image_mode": "scrape"
+ "scenes": [
+  {
+   "narration": "സിനിമയെയും ക്രിക്കറ്റിനെയും തോൽപ്പിച്ച് സ്വർണവിലയാണ് രണ്ടായിരത്തി ഇരുപത്തിയാറിൽ ഇന്ത്യക്കാർ ഗൂഗിളിൽ ഏറ്റവും കൂടുതൽ തിരഞ്ഞത്.",
+   "keywords": "gold google search",
+   "image_prompt": "A modern computer screen displaying Google search bar with the text 'Gold rate today' shining, surrounded by blurry golden icons of cricket bats and cinema reels, cinematic 8k.",
+   "wiki_title": "Google Year in Search",
+   "search_queries": [
+    "Google search screen with trending list",
+    "Gold bars on financial digital table"
+   ],
+   "title": "ഒന്നാമത് സ്വർണം",
+   "points": [
+    "ഒന്നാം സ്ഥാനം സ്വർണവിലയ്ക്ക്",
+    "ക്രിക്കറ്റും സിനിമയും പിന്നിലായി",
+    "ഗൂഗിൾ 2026 റിപ്പോർട്ട്"
+   ]
+  },
+  {
+   "narration": "രണ്ടായിരത്തി ഇരുപത്തിയാറ് ജനുവരി ഒന്നിന് ഒരു ലക്ഷത്തി മുപ്പത്തിയാറായിരത്തി തൊള്ളായിരത്തി നാൽപ്പത്തിമൂന്ന് രൂപയായിരുന്ന സ്വർണവില വെറും ഇരുപത്തൊൻപത് ദിവസത്തിനുള്ളിൽ ഒരു ലക്ഷത്തി എഴുപത്തിയയ്യായിരത്തി മുന്നൂറ്റിനാൽപത് രൂപയായി കുതിച്ചുയർന്നു.",
+   "keywords": "gold price surge",
+   "image_prompt": "A graph showing a steep upward curve of gold prices in India, with background showing shimmering gold coins, highly detailed, photorealistic.",
+   "wiki_title": "Gold as an investment",
+   "search_queries": [
+    "Indian gold coins rate graphic charts",
+    "Golden jewelry showcase Kerala store"
+   ],
+   "title": "വിലക്കയറ്റം",
+   "points": [
+    "തുടക്കം ₹1,36,943 രൂപയിൽ",
+    "റെക്കോർഡ് വില ₹1,75,340",
+    "വില കുതിച്ചുയർന്ന ജനുവരി"
+   ]
+  },
+  {
+   "narration": "എന്നാൽ നവംബർ ഇരുപത്തിയഞ്ചോടെ വില കുത്തനെ താഴ്ന്ന് ഒരു ലക്ഷത്തി ഇരുപത്തൊന്നായിരത്തി മുപ്പത്തിയെട്ട് രൂപയിലെത്തി. ഈ വലിയ കയറ്റിറക്കങ്ങളാണ് ആളുകളെ ദിവസവും വില നോക്കാൻ പ്രേരിപ്പിച്ചത്.",
+   "keywords": "gold price crash",
+   "image_prompt": "A graph illustrating a sharp downward drop in prices, with hands holding gold bars looking concerned, financial news style.",
+   "wiki_title": "Gold",
+   "search_queries": [
+    "Stock market crash red line graph",
+    "Gold bullion lying on financial newspaper"
+   ],
+   "title": "വിലയിടിവ്",
+   "points": [
+    "താഴ്ന്ന നിരക്ക് ₹1,21,038",
+    "31% ഇടിവ് രേഖപ്പെടുത്തി",
+    "ദിവസേനയുള്ള വില പരിശോധന"
+   ]
+  },
+  {
+   "narration": "ഇതോടൊപ്പം മെയ് പതിമൂന്നിന് കേന്ദ്ര സർക്കാർ സ്വർണത്തിന്റെ ഇറക്കുമതി തീരുവ പതിനഞ്ച് ശതമാനമായി ഉയർത്തിയതും ജനങ്ങൾക്കിടയിൽ വലിയ ചർച്ചകൾക്കും തിരച്ചിലുകൾക്കും കാരണമായി.",
+   "keywords": "gold import duty",
+   "image_prompt": "An official Indian government document and stamp with gold coins and calculators next to it on a dark table, professional macro photography.",
+   "wiki_title": "National Payments Corporation of India",
+   "search_queries": [
+    "Customs officer inspecting gold shipment",
+    "Indian rupee bundles with calculator"
+   ],
+   "title": "നികുതി വർദ്ധനവ്",
+   "points": [
+    "ഇറക്കുമതി തീരുവ 15% ആയി",
+    "തീരുമാനം മെയ് 13 ന്",
+    "ജനങ്ങളിൽ ആശങ്ക പടർന്നു"
+   ]
+  },
+  {
+   "narration": "സാങ്കേതിക രംഗത്ത് ഗൂഗിൾ ജെമിനിയും ക്ലോഡും ആദ്യ പത്തിൽ ഇടംപിടിച്ചപ്പോൾ രാഷ്ട്രീയ രംഗത്ത് ഡീലിമിറ്റേഷൻ എന്ന വാക്കിന്റെ അർത്ഥവും ജനങ്ങൾ ഒട്ടേറെ തിരഞ്ഞു.",
+   "keywords": "ai models trends",
+   "image_prompt": "A modern futuristic workspace displaying screens with AI chatbot interfaces of Gemini and Claude and political maps of India, high tech aesthetic.",
+   "wiki_title": "Gemini (chatbot)",
+   "search_queries": [
+    "Google Gemini logo on smartphone screen",
+    "Indian Parliament House New Delhi"
+   ],
+   "title": "മറ്റു തിരച്ചിലുകൾ",
+   "points": [
+    "ജെമിനിയും ക്ലോഡും മുൻപന്തിയിൽ",
+    "ഡീലിമിറ്റേഷൻ ചർച്ചയായി",
+    "'67' മീമും ലിസ്റ്റിലുണ്ട്"
+   ]
+  },
+  {
+   "narration": "സാമ്പത്തിക അസ്ഥിരതയുള്ള സമയത്ത് തങ്ങളുടെ സമ്പാദ്യം സുരക്ഷിതമാക്കാൻ ഇന്ത്യൻ മധ്യവർഗ്ഗം സ്വർണത്തെയാണ് ഏറ്റവും കൂടുതൽ വിശ്വസിക്കുന്നത് എന്നാണ് ഈ റിപ്പോർട്ട് തെളിയിക്കുന്നത്.",
+   "keywords": "indian savings gold",
+   "image_prompt": "A happy middle class Indian family smiling together, looking at a small gold coin held safely in a hand, warm domestic lighting.",
+   "wiki_title": "Gold",
+   "search_queries": [
+    "Indian family choosing gold jewelry in showroom",
+    "Safe locker with gold and bonds"
+   ],
+   "title": "സാമ്പത്തിക സുരക്ഷ",
+   "points": [
+    "സുരക്ഷിത നിക്ഷേപം",
+    "മിഡിൽ ക്ലാസ് സുരക്ഷ",
+    "കൃത്യമായ വിവാഹ പ്ലാനിംഗ്"
+   ]
+  },
+  {
+   "narration": "ദിവസവും ഇതുപോലെ പ്രധാന വാർത്തകൾ അറുപത് സെക്കൻഡിൽ ലളിതമായി മനസ്സിലാക്കാൻ കുട്ടേട്ടൻ ഫേസ്ബുക്ക് പേജ് ഇപ്പോൾത്തന്നെ ഫോളോ ചെയ്യൂ.",
+   "keywords": "follow social media",
+   "image_prompt": "A sleek modern graphics background with Facebook 'Follow' icon and a friendly cartoon character giving a thumbs up, bright inviting colors.",
+   "wiki_title": "",
+   "search_queries": [
+    "Facebook page follow action phone screen",
+    "Professional smartphone recording setup"
+   ],
+   "title": "ഇപ്പോൾത്തന്നെ ഫോളോ ചെയ്യൂ",
+   "points": [
+    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
+    "ദിവസവും 60 സെക്കൻഡ് വിശദീകരണം",
+    "വിലപ്പെട്ട അറിവുകൾ നിങ്ങളിലേക്ക്"
+   ]
+  }
+ ],
+ "caption": "2026-ൽ ഇന്ത്യക്കാർ ഗൂഗിളിൽ ഏറ്റവും കൂടുതൽ തിരഞ്ഞത് എന്താണ്? 📈\n\n2026 ഡിസംബർ 9-ന് ഗൂഗിൾ ഇന്ത്യ പുറത്തുവിട്ട വാർഷിക \"ഇയർ ഇൻ സെർച്ച് 2026\" റിപ്പോർട്ട് അനുസരിച്ച്, ചരിത്രത്തിലാദ്യമായി ക്രിക്കറ്റും സിനിമയും താരങ്ങളെയുമെല്ലാം പിന്നിലാക്കി സ്വർണവിലയെക്കുറിച്ചുള്ള വിവരങ്ങളാണ് ഇന്ത്യക്കാർ ഏറ്റവും കൂടുതൽ തിരഞ്ഞത്. \"Gold rate today\" എന്ന തിരച്ചിലാണ് ഒന്നാമതെത്തിയത്. വെള്ളി വിലയെക്കുറിച്ചുള്ള \"Silver rate today\" ആറാം സ്ഥാനത്തുമുണ്ട്. ജനുവരി 1 മുതൽ നവംബർ 23 വരെയുള്ള കാലയളവിലെ വിവരങ്ങളാണ് ഈ റിപ്പോർട്ടിനായി ഗൂഗിൾ പരിശോധിച്ചത്. 2025-നെ അപേക്ഷിച്ച് ഒരു മാസത്തിനിടെ പത്തിരട്ടിയിലധികം ആളുകൾ തിരഞ്ഞ വാക്കുകളാണ് ഈ ലിസ്റ്റിലുള്ളത്.\n\nഎന്തുകൊണ്ടാണ് സ്വർണവില ഇത്രയധികം തിരയപ്പെട്ടത്? 2026-ൽ സ്വർണവിലയിലുണ്ടായ അതിശക്തമായ ചാഞ്ചാട്ടങ്ങളാണ് ഇതിന് കാരണം. 2026 ജനുവരി 1-ന് പത്ത് ഗ്രാം 24 കാരറ്റ് സ്വർണത്തിന് 1,36,943 രൂപയായിരുന്നു വില. എന്നാൽ അന്താരാഷ്ട്ര വിപണിയിലെ ആശങ്കകളെത്തുടർന്ന് ജനുവരി 29-ഓടെ വില 1,75,340 രൂപ എന്ന എക്കാലത്തെയും റെക്കോർഡ് നിരക്കിലെത്തി. എന്നാൽ ജൂലൈയിൽ ശരാശരി 1,44,410 രൂപയായും ആഗസ്റ്റിൽ 1,55,010 രൂപയായും മാറിയ വില നവംബർ 25-ന് ഈ വർഷത്തെ ഏറ്റവും കുറഞ്ഞ നിരക്കായ 1,21,038 രൂപയായി കുറഞ്ഞു. ജനുവരിയിലെ ഉയർന്ന നിരക്കിനേക്കാൾ 31 ശതമാനത്തിന്റെ വലിയ ഇടിവാണ് ഇതുണ്ടാക്കിയത്. ഡിസംബർ 9 ആയപ്പോഴേക്കും വില 1,31,020 രൂപയായി തിരിച്ചുകയറി. ഈ വിലവ്യതിയാനം കാരണം നിക്ഷേപകരും സാധാരണക്കാരും ദിവസവും വില പരിശോധിക്കാൻ നിർബന്ധിതരായി.\n\nകൂടാതെ, 2026 മെയ് 13-ന് കേന്ദ്ര സർക്കാർ സ്വർണത്തിന്റെ ഇറക്കുമതി തീരുവ 15 ശതമാനമായി (10 ശതമാനം അടിസ്ഥാന കസ്റ്റംസ് ഡ്യൂട്ടിയും 5 ശതമാനം എഗ്രിക്കൾച്ചർ ഇൻഫ്രാസ്ട്രക്ചർ സെസും) ഉയർത്തിയിരുന്നു. ഇത് ജനങ്ങൾക്കിടയിൽ വലിയ ആശങ്കയുണ്ടാക്കുകയും തിരച്ചിലുകൾ വൻതോതിൽ വർദ്ധിക്കാൻ കാരണമാകുകയും ചെയ്തു.\n\nസാങ്കേതികവിദ്യയിലും രാഷ്ട്രീയത്തിലും വലിയ താല്പര്യമാണ് ഇന്ത്യക്കാർ കാണിച്ചത്. ഗൂഗിൾ ജെമിനി (9-ാം സ്ഥാനം), ആന്ത്രോപിക് ക്ലോഡ് (10-ാം സ്ഥാനം) എന്നീ എഐ ടൂളുകൾ ആദ്യ പത്തിൽ ഇടംപിടിച്ചു. രാഷ്ട്രീയ രംഗത്ത് പാർലമെന്റിൽ ഡീലിമിറ്റേഷൻ ബില്ലുകൾ വന്നതോടെ \"delimitation meaning\" എന്ന വാക്ക് ആളുകൾ ഏറെ തിരഞ്ഞു. ദക്ഷിണേന്ത്യൻ സംസ്ഥാനങ്ങൾക്ക് സീറ്റുകൾ കുറയുമെന്ന ആശങ്ക ഉയർത്തിയ ചർച്ചയാണിത്. ഇതോടൊപ്പം കുട്ടികൾക്കിടയിൽ പ്രശസ്തമായ \"67\" എന്ന മീമിന്റെ അർത്ഥവും മുതിർന്നവർ ഗൂഗിളിൽ തിരഞ്ഞു.\n\nഫിലിപ്പ് ഫിനാൻഷ്യൽ വിദഗ്ദ്ധരുടെ അഭിപ്രായത്തിൽ, സ്വർണവില ഇത്രയധികം തിരയുന്നത് ഇന്ത്യൻ മധ്യവർഗ്ഗം തങ്ങളുടെ സമ്പാദ്യം സുരക്ഷിതമാക്കാൻ നടത്തുന്ന മുൻകരുതലാണ് വ്യക്തമാക്കുന്നത്. ഐപിഎൽ രണ്ടാം സ്ഥാനത്തും, ഡബ്ല്യുപിഎൽ മൂന്നാം സ്ഥാനത്തും വന്നപ്പോൾ ഗൂഗിൾ ജെമിനിയും ക്ലോഡും ലിസ്റ്റിൽ വന്നത് ഇന്ത്യക്കാരുടെ ഡിജിറ്റൽ പുരോഗതിയെയാണ് കാണിക്കുന്നത്.\n\nഈ കഴിഞ്ഞ വർഷങ്ങളിൽ സ്വർണവില ഇത്രയധികം കുതിച്ചുകയറിയതും താഴേക്ക് പതിച്ചതുമെല്ലാം നിങ്ങളുടെ കുടുംബ ബഡ്ജറ്റിനെ എങ്ങനെയാണ് ബാധിച്ചത്? പുതിയ വിലക്കുറവിൽ സ്വർണം വാങ്ങാൻ നിങ്ങൾ പദ്ധതിയിടുന്നുണ്ടോ?\n\n📲 ദിവസവും ഇതുപോലെ പ്രധാന വാർത്തകൾ 60 സെക്കൻഡിൽ ലഭിക്കാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ!\n\n#GoldRateToday #GoogleTrends2026 #Kuttettan #MalayalamNews #GoldPriceKerala #SilverRate #FinancialNews #GoogleSearch",
+ "cover": {
+  "tag": "ബ്രേക്കിംഗ്",
+  "top": "2026 ഗൂഗിൾ ട്രെൻഡ്സ്",
+  "big": "സ്വർണം",
+  "highlight": "ഒന്നാം സ്ഥാനത്ത്!",
+  "teaser": "സിനിമയേയും ക്രിക്കറ്റിനേയും തോൽപ്പിച്ച് ",
+  "art_prompt": "A macro shot of shining gold bars stacked neatly next to a tablet screen displaying volatile financial charts and search graphs, warm atmospheric lighting, high fidelity, 8k resolution, no text"
+ }
 }
