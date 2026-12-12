@@ -1,7 +1,7 @@
 {
- "status": "waiting_media",
+ "status": "posted",
  "created": 1797058496.9973333,
- "offset": 141182422,
+ "offset": 141182424,
  "topic": "ഇപിഎഫ്ഒ പുതിയ പോർട്ടൽ: പിഎഫ് തുക നിക്ഷേപിച്ചോ എന്ന് പരിശോധിക്കാം",
  "suggested_at": 1797057212.3321218,
  "seen_topics": [
@@ -126,8 +126,8 @@
  },
  "hooks": [],
  "style": "slides",
- "cover_style_idx": 1,
- "last_cover_layout": "diagonal_triple_brush",
+ "cover_style_idx": 2,
+ "last_cover_layout": "royal_framed_hero",
  "scenes": [
   {
    "narration": "ശമ്പളത്തിൽ നിന്ന് പിഎഫ് പിടിച്ചെങ്കിലും തൊഴിലുടമ അത് അക്കൗണ്ടിൽ നിക്ഷേപിച്ചോ എന്ന് നിങ്ങൾ പരിശോധിച്ചോ?",
