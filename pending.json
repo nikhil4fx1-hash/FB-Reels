@@ -1,7 +1,7 @@
 {
- "status": "waiting_media",
+ "status": "posted",
  "created": 1797091911.436642,
- "offset": 141182440,
+ "offset": 141182442,
  "topic": "മണ്ഡല പുനർനിർണ്ണയം നിയമമായി; ഭരണഘടനാ ഭേദഗതിക്ക് അംഗീകാരം!",
  "suggested_at": 1797085943.9630158,
  "seen_topics": [
@@ -147,8 +147,8 @@
   }
  ],
  "style": "slides",
- "cover_style_idx": 4,
- "last_cover_layout": "classic_spotlight",
+ "cover_style_idx": 1,
+ "last_cover_layout": "parchment_split",
  "scenes": [
   {
    "narration": "എണ്ണൂറ്റി ഇരുപത്തിനാല് ലോക്സഭാ സീറ്റുകൾ! പുതിയ പാർലമെന്റ് നിയമത്തിന് രാഷ്ട്രപതി ദ്രൗപതി മുർമു അംഗീകാരം നൽകി കഴിഞ്ഞു.",
