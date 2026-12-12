@@ -68,7 +68,6 @@
  ],
  "context": "ഇന്ത്യക്കാർ 2026-ൽ ഗൂഗിളിൽ ഏറ്റവും കൂടുതൽ തിരഞ്ഞത് സ്വർണവിലയെക്കുറിച്ചുള്ള വിവരങ്ങളാണെന്ന് റിപ്പോർട്ടുകൾ പുറത്തുവന്നു.",
  "handled": [
-  141182229,
   141182231,
   141182235,
   141182238,
@@ -117,7 +116,8 @@
   141182426,
   141182429,
   141182432,
-  141182435
+  141182435,
+  141182438
  ],
  "hook": {
   "type": "result",
@@ -271,5 +271,6 @@
   "highlight": "ഒന്നാം സ്ഥാനത്ത്!",
   "teaser": "സിനിമയേയും ക്രിക്കറ്റിനേയും തോൽപ്പിച്ച് ",
   "art_prompt": "A macro shot of shining gold bars stacked neatly next to a tablet screen displaying volatile financial charts and search graphs, warm atmospheric lighting, high fidelity, 8k resolution, no text"
- }
+ },
+ "image_mode": "scrape"
 }
