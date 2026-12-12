@@ -115,7 +115,8 @@
   141182389,
   141182395,
   141182398,
-  141182408
+  141182408,
+  141182413
  ],
  "hook": {
   "type": "number",
@@ -252,5 +253,6 @@
   "highlight": "ഡിസംബർ 23 മുതൽ",
   "teaser": "പൂജാ സമയവും നിയന്ത്രണങ്ങളും അറിയാം...",
   "art_prompt": "Cinematic visual of a traditional gold-plated casket adorned with orange marigold flower garlands, sitting under warm oil lamp lights inside a South Indian temple courtyard at dawn, highly detailed."
- }
+ },
+ "image_mode": "scrape"
 }
