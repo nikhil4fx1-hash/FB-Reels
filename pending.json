@@ -1,8 +1,8 @@
 {
- "status": "choosing",
- "created": 1797134059.9042532,
- "offset": 141182447,
- "topic": "പട്ടികജാതി-പട്ടികവർഗ്ഗ കുടുംബങ്ങൾക്കായി പുതിയ ഭവന പദ്ധതികളുമായി കേരള സർക്കാർ\n   ↳ കെ.ആർ നാരായണൻ ഭവന പദ്ധതി, കരിന്തണ്ടൻ ഭവന പദ്ധതി എന്നിവയിലായി 32,000 വീടുകൾ കേരള സർക്കാർ നിർമ്മിച്ചു നൽകും.",
+ "status": "planning",
+ "created": 1797134739.6965792,
+ "offset": 141182448,
+ "topic": "എന്തുകൊണ്ടാണ് മറ്റൊരാൾ കോട്ടുവായ ഇടുമ്പോൾ നമുക്കും വരുന്നത്?",
  "suggested_at": 1797133571.0803719,
  "seen_topics": [
   "'എന്റെ പേരിലെ മിർസ മാത്രമാണ് അവർ കാണുന്നത്'; ദിയ മിർസ",
@@ -66,7 +66,7 @@
   "യുപി രാഷ്ട്രീയത്തിൽ കോൺഗ്രസിന്റെ നിർണായക നീക്കം",
   "ഗൗരി ഖാൻ ഉൾപ്പെടെയുള്ളവരുടെ റെസ്റ്റോറന്റ് ലൈസൻസുകൾ റദ്ദാക്കി"
  ],
- "context": "",
+ "context": "FACT REEL. Answer: മനുഷ്യരിലെ സഹാനുഭൂതിയും തലച്ചോറിലെ മിറർ ന്യൂറോണുകളുടെ പ്രവർത്തനവുമാണ് മറ്റൊരാൾ കോട്ടുവായ ഇടുമ്പോൾ നമ്മെയും അതിലേക്ക് നയിക്കുന്നത്.. Scene 1 must open with a curiosity question such as 'ഇത് എന്തുകൊണ്ടാണെന്ന് അറിയാമോ?' and tease the answer. Reveal the answer in the middle scenes.",
  "handled": [
   141182238,
   141182241,
@@ -149,39 +149,5 @@
  "style": "slides",
  "cover_style_idx": 3,
  "last_cover_layout": "editorial_staggered",
- "image_mode": "scrape",
- "suggestions": [
-  {
-   "topic": "എന്തുകൊണ്ടാണ് ആപ്പിൾ വെള്ളത്തിൽ പൊങ്ങിക്കിടക്കുന്നത്?",
-   "context": "FACT REEL. Answer: ആപ്പിളിന്റെ വ്യാപ്തത്തിന്റെ 25 ശതമാനത്തോളം വായു അടങ്ങിയിരിക്കുന്നതിനാലാണ് അത് വെള്ളത്തിൽ താഴാതെ പൊങ്ങിക്കിടക്കുന്നത്.. Scene 1 must open with a curiosity question such as 'ഇത് എന്തുകൊണ്ടാണെന്ന് അറിയാമോ?' and tease the answer. Reveal the answer in the middle scenes."
-  },
-  {
-   "topic": "എന്തുകൊണ്ടാണ് മറ്റൊരാൾ കോട്ടുവായ ഇടുമ്പോൾ നമുക്കും വരുന്നത്?",
-   "context": "FACT REEL. Answer: മനുഷ്യരിലെ സഹാനുഭൂതിയും തലച്ചോറിലെ മിറർ ന്യൂറോണുകളുടെ പ്രവർത്തനവുമാണ് മറ്റൊരാൾ കോട്ടുവായ ഇടുമ്പോൾ നമ്മെയും അതിലേക്ക് നയിക്കുന്നത്.. Scene 1 must open with a curiosity question such as 'ഇത് എന്തുകൊണ്ടാണെന്ന് അറിയാമോ?' and tease the answer. Reveal the answer in the middle scenes."
-  },
-  {
-   "topic": "എന്തുകൊണ്ടാണ് ഉറക്കത്തിൽ നമ്മൾ തുമ്മാത്തത്?",
-   "context": "FACT REEL. Answer: ഗാഢനിദ്രയിലായിരിക്കുമ്പോൾ തുമ്മലിന് കാരണമാകുന്ന നാഡീവ്യവസ്ഥയുടെ പ്രവർത്തനങ്ങളെ തലച്ചോറ് താൽക്കാലികമായി നിർത്തിവെക്കുന്നതിനാലാണ് ഉറക്കത്തിൽ തുമ്മൽ വരാത്തത്.. Scene 1 must open with a curiosity question such as 'ഇത് എന്തുകൊണ്ടാണെന്ന് അറിയാമോ?' and tease the answer. Reveal the answer in the middle scenes."
-  },
-  {
-   "topic": "എന്തുകൊണ്ടാണ് ഏത്തപ്പഴം വളഞ്ഞിരിക്കുന്നത്?",
-   "context": "FACT REEL. Answer: വാഴപ്പഴങ്ങൾ ഗുരുത്വാകർഷണത്തിന് വിപരീതമായി സൂര്യപ്രകാശത്തെ ലക്ഷ്യമാക്കി മുകളിലേക്ക് വളരുന്നതുകൊണ്ടാണ് അവയ്ക്ക് സ്വാഭാവികമായ വളവ് ഉണ്ടാകുന്നത്.. Scene 1 must open with a curiosity question such as 'ഇത് എന്തുകൊണ്ടാണെന്ന് അറിയാമോ?' and tease the answer. Reveal the answer in the middle scenes."
-  },
-  {
-   "topic": "എന്തുകൊണ്ടാണ് വെള്ളത്തിൽ ഏറെനേരം ഇരിക്കുമ്പോൾ വിരലുകൾ ചുളിയുന്നത്?",
-   "context": "FACT REEL. Answer: നനഞ്ഞ പ്രതലങ്ങളിൽ കാര്യങ്ങൾ കൂടുതൽ ദൃഢമായി പിടിക്കാൻ സഹായിക്കുന്നതിനായി നാഡീവ്യൂഹം സ്വയം വരുത്തുന്ന ഒരു പ്രതികരണമാണിത്.. Scene 1 must open with a curiosity question such as 'ഇത് എന്തുകൊണ്ടാണെന്ന് അറിയാമോ?' and tease the answer. Reveal the answer in the middle scenes."
-  },
-  {
-   "topic": "എന്തുകൊണ്ടാണ് വൈദ്യുതി കമ്പിയിലിരിക്കുന്ന പക്ഷികൾക്ക് ഷോക്കേൽക്കാത്തത്?",
-   "context": "FACT REEL. Answer: പക്ഷിയുടെ രണ്ട് കാലുകളും ഒരേ ലൈനിൽ മാത്രമായതിനാൽ സർക്യൂട്ട് പൂർത്തിയാകാതെയും വോൾട്ടേജ് വ്യത്യാസമില്ലാതെയും വൈദ്യുതി ശരീരത്തിലൂടെ പ്രവഹിക്കാത്തതിനാലാണിത്.. Scene 1 must open with a curiosity question such as 'ഇത് എന്തുകൊണ്ടാണെന്ന് അറിയാമോ?' and tease the answer. Reveal the answer in the middle scenes."
-  },
-  {
-   "topic": "എന്തുകൊണ്ടാണ് തിളപ്പിച്ച വെള്ളത്തിൽ നിന്നുണ്ടാക്കുന്ന ഐസ് കൂടുതൽ സുതാര്യമായിരിക്കുന്നത്?",
-   "context": "FACT REEL. Answer: വെള്ളം തിളപ്പിക്കുമ്പോൾ അതിലടങ്ങിയ സൂക്ഷ്മവാതകങ്ങളും വായുകുമിളകളും പുറത്തുപോകുന്നതിനാലാണ് അത്തരം ഐസ് സ്ഫടികം പോലെ തെളിഞ്ഞുകാണുന്നത്.. Scene 1 must open with a curiosity question such as 'ഇത് എന്തുകൊണ്ടാണെന്ന് അറിയാമോ?' and tease the answer. Reveal the answer in the middle scenes."
-  },
-  {
-   "topic": "എന്തുകൊണ്ടാണ് നമ്മൾ കണ്ണുചിമ്മുന്നത് ഓർക്കാത്തത്?",
-   "context": "FACT REEL. Answer: കണ്ണുചിമ്മുന്ന ആ ചെറിയ നിമിഷങ്ങളിൽ തലച്ചോറ് കാഴ്ചയുടെ അനുഭവം തടസ്സപ്പെടാത്ത വിധം സ്വയം പൊരുത്തപ്പെടുന്നതുകൊണ്ടാണ് നാം അത് ശ്രദ്ധിക്കാത്തത്.. Scene 1 must open with a curiosity question such as 'ഇത് എന്തുകൊണ്ടാണെന്ന് അറിയാമോ?' and tease the answer. Reveal the answer in the middle scenes."
-  }
- ]
+ "image_mode": "scrape"
 }
