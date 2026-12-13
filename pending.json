@@ -1,7 +1,7 @@
 {
- "status": "waiting_media",
+ "status": "posted",
  "created": 1797154913.968682,
- "offset": 141182475,
+ "offset": 141182477,
  "topic": "എഐ മനുഷ്യരെ വഞ്ചിക്കുമോ? ശ്രീധർ വെമ്പുവിന്റെ മുന്നറിയിപ്പ്",
  "suggested_at": 1797154359.4883955,
  "seen_topics": [
@@ -147,8 +147,8 @@
   }
  ],
  "style": "slides",
- "cover_style_idx": 2,
- "last_cover_layout": "editorial_staggered",
+ "cover_style_idx": 4,
+ "last_cover_layout": "parchment_split",
  "scenes": [
   {
    "narration": "എഐ നമ്മളെ വഞ്ചിക്കുമോ? സോഹോ സ്ഥാപകൻ ശ്രീധർ വെമ്പു നൽകുന്ന മുന്നറിയിപ്പ് വളരെ ഗൗരവമുള്ളതാണ്.",
