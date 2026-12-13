@@ -1,8 +1,8 @@
 {
- "status": "choosing",
- "created": 1797140491.3745596,
- "offset": 141182466,
- "topic": "• വ്യാജ ടിക്കറ്റുകൾ പിടികൂടി. മലപ്പുറം പരപ്പനങ്ങാടിയിൽ നിന്ന് 200 രൂപ നിരക്കിൽ വിറ്റിരുന്ന വ്യാജ വെർച്വൽ ക്യൂ ടിക്കറ്റുകളുടെ നിർമാണ കേന്ദ്രം ദേവസ്വം വിജിലൻസ് കണ്ടെത്തി.\n• വ്യാപകമായ തട്ടിപ്പ്. പ്രതിദിനം പതിനായിരത്തിലധികം വ്യാജ കൂപ്പണുകൾ നിർമ്മിക്കപ്പെട്ടതായും ഈ മാസം ഇതുവരെ 13,577 വ്യാജ കൂപ്പണുകൾ കണ്ടെത്തിയതായും Mathrubhumi News റിപ്പോർട്ട് ചെയ്യുന്നു",
+ "status": "planning",
+ "created": 1797143746.2037075,
+ "offset": 141182467,
+ "topic": "റെയിൽവൺ ആപ്പ്: തത്കാൽ ടിക്കറ്റ് ബുക്കിംഗ് ഇനി എളുപ്പമാകും",
  "suggested_at": 1797143522.140078,
  "seen_topics": [
   "മിസ് ഭാരതിയിൽ വോട്ടിങ് തർക്കം; ലാലു യാദവിൻ്റെ മക്കൾ വിവാദത്തിൽ!",
@@ -66,7 +66,7 @@
   "അനന്ത് സിംഗിന്റെ മകളുടെ ഇൻസ്റ്റഗ്രാം പോസ്റ്റ് വിവാദമാകുന്നു",
   "മണ്ഡല പുനർനിർണ്ണയ നിയമം പ്രാബല്യത്തിൽ; എന്താണ് മാറ്റങ്ങൾ?"
  ],
- "context": "",
+ "context": "പുതിയ റെയിൽവൺ ആപ്പിലൂടെ തത്കാൽ ടിക്കറ്റ് ബുക്കിംഗ് കൂടുതൽ ലളിതമാകുന്നു",
  "handled": [
   141182262,
   141182267,
@@ -149,170 +149,5 @@
  "style": "slides",
  "cover_style_idx": 4,
  "last_cover_layout": "royal_framed_hero",
- "scenes": [
-  {
-   "narration": "പതിമൂവായിരത്തിലധികം ശബരിമല വ്യാജ ടിക്കറ്റുകൾ പിടികൂടിയ തട്ടിപ്പ് ഇങ്ങനെയാണ്! രണ്ടായിരത്തി ഇരുപത്തിയാറ് ഡിസംബറിൽ പമ്പയിൽ പതിമൂവായിരത്തി അഞ്ഞൂറ്റി എഴുപത്തിയേഴ് വ്യാജ വെർച്വൽ ക്യൂ ടിക്കറ്റുകൾ പോലീസ് കണ്ടെത്തി.",
-   "keywords": "sabarimala queue pilgrims",
-   "image_prompt": "A huge crowd of devotees waiting in a long queue at the Sabarimala Pampa entry point, police checking paper tickets, high dynamic range, photo-realistic.",
-   "wiki_title": "Sabarimala",
-   "search_queries": [
-    "Sabarimala queue pilgrims Pampa",
-    "Kerala Police checking queue passes Pampa"
-   ],
-   "title": "പമ്പയിലെ പരിശോധന",
-   "points": [
-    "13,577 വ്യാജ ടിക്കറ്റുകൾ",
-    "പമ്പയിൽ കണ്ടെത്തി",
-    "വൻ തട്ടിപ്പ് പുറത്ത്"
-   ]
-  },
-  {
-   "narration": "ബുക്കിങ് ക്യാൻസൽ ചെയ്താൽ ആ സ്ലോട്ടുകൾ എട്ട് മണിക്കൂർ കഴിഞ്ഞ് മാത്രമേ റിലീസ് ചെയ്യൂ എന്ന് ദേവസ്വം ബോർഡ് മാറ്റിയതോടെയാണ് തട്ടിപ്പുകാർ വ്യാജ ടിക്കറ്റ് നിർമാണത്തിലേക്ക് തിരിഞ്ഞത്.",
-   "keywords": "website security update",
-   "image_prompt": "A laptop screen showing a security website backend for online ticket booking with padlock symbols and error logs, dark cyber style, photo-realistic.",
-   "wiki_title": "Travancore Devaswom Board",
-   "search_queries": [
-    "Devaswom Board virtual queue website",
-    "Sabarimala booking portal computer screen"
-   ],
-   "title": "കാരണം ഇതാണ്",
-   "points": [
-    "സിസ്റ്റം മാറ്റിയതോടെ",
-    "തട്ടിപ്പ് രീതിയും മാറി",
-    "സ്ലോട്ടുകൾ ലോക്ക് ചെയ്തു"
-   ]
-  },
-  {
-   "narration": "പഴയ യഥാർത്ഥ ടിക്കറ്റുകൾ ഫോട്ടോഷോപ്പ് ചെയ്ത് ഭക്തരുടെ പേരും ചിത്രവും തീയതിയും മാറ്റി എഴുതുകയായിരുന്നു രീതി. എന്നാൽ ടിക്കറ്റിലെ ക്യൂആർ കോഡും ഐഡി നമ്പറും പഴയത് തന്നെയായിരുന്നു.",
-   "keywords": "photoshop ticket editing",
-   "image_prompt": "An image editing software workspace on a monitor screen, with a pilgrim pass document being modified, focusing on photo and date replacement, high-tech studio.",
-   "wiki_title": "Sabarimala",
-   "search_queries": [
-    "Photoshop editing document mockup",
-    "Digital ticket forgery editing on screen"
-   ],
-   "title": "തട്ടിപ്പിന്റെ രീതി",
-   "points": [
-    "പഴയ ടിക്കറ്റുകൾ എഡിറ്റ് ചെയ്തു",
-    "പേരും ചിത്രവും മാറ്റി",
-    "ക്യൂആർ കോഡ് പഴയത് തന്നെ"
-   ]
-  },
-  {
-   "narration": "പമ്പയിൽ സ്കാൻ ചെയ്യുമ്പോൾ ഇത് വ്യാജമാണെന്ന് തെളിയുമെങ്കിലും, തിരക്ക് കാരണം മെഷീൻ്റെ തകരാർ ആണെന്ന് കരുതി വിവരങ്ങൾ രേഖപ്പെടുത്തി പോലീസ് ഭക്തരെ കടത്തിവിട്ടത് തട്ടിപ്പുകാർക്ക് സഹായമായി.",
-   "keywords": "scanner failed ticket",
-   "image_prompt": "A police officer holding a barcode scanner that displays a red error light while scanning a paper pass in a crowded transit area, photo-realistic.",
-   "wiki_title": "Pamba River",
-   "search_queries": [
-    "Police scanner failure ticket check",
-    "Pilgrims checking point Pamba crowd"
-   ],
-   "title": "പ്രയോജനപ്പെടുത്തിയ പഴുത്",
-   "points": [
-    "തിരക്ക് മുതലെടുത്തു",
-    "സ്കാനർ തകരാറെന്ന് കരുതി",
-    "ഭക്തരെ കടത്തിവിട്ടു"
-   ]
-  },
-  {
-   "narration": "വിജിലൻസ് സംഘം ഡെക്കോയ് ഭക്തരെ ഉപയോഗിച്ച് മലപ്പുറം പരപ്പനങ്ങാടിയിലെ സൈറിക്സ് ഐടി സൊല്യൂഷൻസിൽ നിന്ന് ഇരുനൂറ് രൂപയ്ക്ക് ടിക്കറ്റ് വാങ്ങി തട്ടിപ്പ് ഉറപ്പിക്കുകയും റെയ്ഡ് നടത്തി നാൽപ്പത്തിനാല് വ്യാജ ടിക്കറ്റുകൾ പിടിച്ചെടുക്കുകയും ചെയ്തു.",
-   "keywords": "police raid electronics",
-   "image_prompt": "An electronics service center raided by investigators, with computer systems, printers, and fake paper tickets on the desk, natural lighting, photo-realistic.",
-   "wiki_title": "Parappanangadi",
-   "search_queries": [
-    "Computer service center raid Kerala",
-    "Vigilance seizing computer files evidence"
-   ],
-   "title": "കെണിയൊരുക്കി വിജിലൻസ്",
-   "points": [
-    "മലപ്പുറത്ത് റെയ്ഡ്",
-    "ടിക്കറ്റിന് 200 രൂപ",
-    "പ്രതി പിടിയിൽ"
-   ]
-  },
-  {
-   "narration": "ശബരിമല സ്പെഷ്യൽ കമ്മിഷണറുടെ റിപ്പോർട്ടിനെ തുടർന്ന് ഹൈക്കോടതി ഇതിൽ സൈബർ പോലീസ് അന്വേഷണത്തിന് ഉത്തരവിട്ടു. വെബ്സൈറ്റിൽ ഒടിപി സുരക്ഷയും ആധാർ നിർബന്ധമാക്കലും ഇനി ഉണ്ടാകും.",
-   "keywords": "high court security",
-   "image_prompt": "A dignified court building with the emblem of Kerala, representing judicial orders and legal investigations, sharp details, photo-realistic.",
-   "wiki_title": "High Court of Kerala",
-   "search_queries": [
-    "High Court of Kerala Ernakulam building",
-    "Kerala Police Cyber Wing headquarters"
-   ],
-   "title": "ഇനി എന്ത്?",
-   "points": [
-    "സൈബർ പോലീസ് അന്വേഷണം",
-    "ഒടിപി നിർബന്ധമാക്കും",
-    "ആധാർ മാത്രം മതി"
-   ]
-  },
-  {
-   "narration": "ദിവസവും ഇതുപോലെ പ്രധാന വാർത്തകളുടെ കൃത്യമായ വിശദീകരണങ്ങൾ അറുപത് സെക്കൻഡിൽ കാണാൻ കുട്ടേട്ടൻ പേജ് ഇപ്പോൾത്തന്നെ ഫോളോ ചെയ്യൂ!",
-   "keywords": "follow button screen",
-   "image_prompt": "A smartphone held in hand showing a clean, modern social media profile page with a bright blue follow button clicked, high depth of field, minimalist.",
-   "wiki_title": "",
-   "search_queries": [
-    "Malayali guy holding smartphone news feed",
-    "Social media profile page follow button smartphone"
-   ],
-   "title": "കുട്ടേട്ടൻ ഫോളോ ചെയ്യാം",
-   "points": [
-    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
-    "ദിവസവും 60 സെക്കൻഡിൽ",
-    "വാർത്തകളുടെ വിശദീകരണം"
-   ]
-  }
- ],
- "caption": "🚨 ശബരിമലയിൽ പതിമൂവായിരത്തിലധികം വ്യാജ ടിക്കറ്റുകൾ പിടിച്ചെടുത്ത വലിയ തട്ടിപ്പ് പുറത്തായിരിക്കുന്നു! ശബരിമല തീർത്ഥാടകരെ ലക്ഷ്യമിട്ട് നടന്ന ഞെട്ടിക്കുന്ന ഒരു വ്യാജ വെർച്വൽ ക്യൂ ടിക്കറ്റ് തട്ടിപ്പാണ് ദേവസ്വം വിജിലൻസും പോലീസും ചേർന്ന് കണ്ടെത്തിയത്. രണ്ടായിരത്തി ഇരുപത്തിയാറ് ഡിസംബർ ആദ്യവാരത്തിൽ പമ്പയിലെ പരിശോധനയിലാണ് പതിമൂവായിരത്തി അഞ്ഞൂറ്റി എഴുപത്തിയേഴ് വ്യാജ ടിക്കറ്റുകൾ തിരിച്ചറിഞ്ഞത്. ഇതേക്കുറിച്ച് വിജിലൻസ് നടത്തിയ തന്ത്രപരമായ അന്വേഷണമാണ് മലപ്പുറം പരപ്പനങ്ങാടിയിലെ തട്ടിപ്പ് കേന്ദ്രത്തെ വെളിച്ചത്തുകൊണ്ടുവന്നത്.\n\nമുമ്പ് ഏജൻസികൾ വെർച്വൽ ക്യൂ സ്ലോട്ടുകൾ കൂട്ടത്തോടെ ബുക്ക് ചെയ്ത് മറിച്ചുവിൽക്കുകയായിരുന്നു ചെയ്തിരുന്നത്. എന്നാൽ ഒരേ സമയം ടിക്കറ്റുകൾ ക്യാൻസൽ ചെയ്ത് സ്വന്തമാക്കുന്നത് തടയാൻ ദേവസ്വം ബോർഡ് സിസ്റ്റത്തിൽ മാറ്റം വരുത്തി. ഒരു ടിക്കറ്റ് ക്യാൻസൽ ചെയ്താൽ ആ സ്ലോട്ട് എട്ട് മണിക്കൂറിലേക്ക് ലോക്ക് ചെയ്യുകയും പിന്നീട് റാൻഡം ആയി മാത്രമേ റിലീസ് ചെയ്യുകയുള്ളൂ എന്നും വന്നതോടെയാണ് തട്ടിപ്പുകാർ ടിക്കറ്റുകൾ വ്യാജമായി നിർമിക്കാൻ തുടങ്ങിയത്. മുൻപ് ഉപയോഗിച്ച യഥാർത്ഥ ടിക്കറ്റുകൾ ഫോട്ടോഷോപ്പ് ഉപയോഗിച്ച് എഡിറ്റ് ചെയ്ത് ഭക്തരുടെ ചിത്രവും പേരും തീയതിയും മാറ്റിയെഴുതുകയാണ് ഇവർ ചെയ്തത്. എന്നാൽ ക്യൂആർ കോഡും ഐഡി നമ്പറും പഴയത് തന്നെയായിരുന്നു.\n\nപമ്പയിൽ സ്കാൻ ചെയ്യുമ്പോൾ \"ആൾറെഡി വെരിഫൈഡ്\" എന്നോ അല്ലെങ്കിൽ റീഡ് ചെയ്യാൻ കഴിയാത്തതോ ആയാണ് ഇവ കണ്ടത്. എന്നാൽ പതിനായിരക്കണക്കിന് ഭക്തരുടെ തിരക്കുള്ള സമയങ്ങളിൽ തടസ്സങ്ങൾ ഒഴിവാക്കാൻ മെഷീൻ്റെയോ നെറ്റിന്റെയോ പ്രശ്നമാണെന്ന് കരുതി പോലീസ് ഇവരുടെ വിവരങ്ങൾ എഴുതിയെടുത്ത് കടത്തിവിട്ടത് തട്ടിപ്പുകാർക്ക് സഹായമായി. ഒടുവിൽ വിജിലൻസ് ഒരു ഡെക്കോയ് ഭക്തനെ അയച്ച് മലപ്പുറം പരപ്പനങ്ങാടിയിലെ സൈറിക്സ് ഐടി സൊല്യൂഷൻസിൽ നിന്നും ഇരുനൂറ് രൂപയ്ക്ക് ടിക്കറ്റുകൾ വാങ്ങിയതോടെയാണ് തട്ടിപ്പ് വ്യക്തമായത്. ഇവിടെ റെയ്ഡ് നടത്തി നിരവധി വ്യാജ ടിക്കറ്റുകൾ പോലീസ് പിടിച്ചെടുത്തു.\n\nഈ വലിയ തട്ടിപ്പിനെക്കുറിച്ച് അന്വേഷിക്കാൻ കേരള ഹൈക്കോടതി സൈബർ പോലീസിന് ഉത്തരവ് നൽകിയിട്ടുണ്ട്. സുരക്ഷ ശക്തിപ്പെടുത്താൻ വെബ്സൈറ്റിൽ ഒടിപി സംവിധാനവും ടിക്കറ്റിന് ആധാർ കാർഡ് നിർബന്ധമാക്കലും ദേവസ്വം ബോർഡ് ആലോചിക്കുന്നുണ്ട്. ശബരിമല പോലൊരു പവിത്രമായ തീർത്ഥാടനത്തിൽ പോലും ഇത്തരം തട്ടിപ്പുകൾ നടക്കുന്നത് ഭക്തരുടെ സുരക്ഷയെ വലിയ രീതിയിലാണ് ബാധിക്കുന്നത്. ഇത്തരം തട്ടിപ്പുകൾ ഒഴിവാക്കാൻ കൂടുതൽ കർശനമായ ഡിജിറ്റൽ പരിശോധനകൾ നടപ്പിലാക്കേണ്ടതല്ലേ? നിങ്ങളുടെ അഭിപ്രായങ്ങൾ താഴെ പങ്കുവെക്കൂ.\n\n📲 ദിവസവും ഇതുപോലെ എല്ലാ പ്രധാന വാർത്തകളുടെയും കൃത്യമായ വിശദീകരണങ്ങൾ അറുപത് സെക്കൻഡിൽ അറിയാൻ കുട്ടേട്ടൻ പേജ് ഇപ്പോൾത്തന്നെ ഫോളോ ചെയ്യൂ!\n\n#Sabarimala #KeralaNews #VirtualQueue #DevaswomBoard #Malappuram #KeralaPolice #Kuttettan",
- "cover": {
-  "tag": "റെയ്ഡ്",
-  "top": "ശബരിമലയിലെ വലിയ",
-  "big": "വ്യാജ ടിക്കറ്റ്",
-  "highlight": "13,500 എണ്ണം!",
-  "teaser": "മലപ്പുറത്ത് തട്ടിപ്പ് കേന്ദ്രം പൂട്ടിച്ച",
-  "art_prompt": "A dramatic dark conceptual illustration of a smartphone screen displaying a broken QR code with digital glitch effects, set against a dark, misty forest background at night, cinematic lighting, text-free."
- },
- "image_mode": "scrape",
- "suggestions": [
-  {
-   "topic": "മിച്ചൽ മാർഷ് ഐപിഎൽ 2027-ൽ നിന്ന് വിട്ടുനിൽക്കുന്നു",
-   "context": "കുടുംബപരമായ കാരണങ്ങളാൽ ഐപിഎൽ 2027-ൽ കളിക്കില്ലെന്ന് മാർഷ് അറിയിച്ചു",
-   "where": "Google Trends"
-  },
-  {
-   "topic": "ജാൻസന്റെ ഐപിഎൽ വിരമിക്കൽ; ലീഗ് മാതൃക ചർച്ചയാകുന്നു",
-   "context": "ജാൻസന്റെ വിരമിക്കൽ ഐപിഎൽ ലീഗ് മാതൃകയെക്കുറിച്ചുള്ള പുതിയ ചർച്ചകൾക്ക് വഴിതെളിക്കുന്നു",
-   "where": "Google Trends"
-  },
-  {
-   "topic": "ട്രംപിന്റെ പുതിയ ക്രിപ്റ്റോ പ്രോജക്റ്റ്: വേൾഡ് ലിബർട്ടി ഫിനാൻഷ്യൽ",
-   "context": "ട്രംപിന്റെ പുതിയ ക്രിപ്റ്റോ ടോക്കൺ വിതരണവും പ്രവർത്തനരീതിയും ചർച്ചയാകുന്നു",
-   "where": "Google Trends, News"
-  },
-  {
-   "topic": "റെയിൽവൺ ആപ്പ്: തത്കാൽ ടിക്കറ്റ് ബുക്കിംഗ് ഇനി എളുപ്പമാകും",
-   "context": "പുതിയ റെയിൽവൺ ആപ്പിലൂടെ തത്കാൽ ടിക്കറ്റ് ബുക്കിംഗ് കൂടുതൽ ലളിതമാകുന്നു",
-   "where": "Google Trends"
-  },
-  {
-   "topic": "ബിഗ് ബോസിൽ പുതിയ തർക്കം; പ്രേക്ഷകർ ആശയക്കുഴപ്പത്തിൽ",
-   "context": "ബിഗ് ബോസ് വീട്ടിലെ പുതിയ വഴക്കുകളും പ്രതികരണങ്ങളും സോഷ്യൽ മീഡിയയിൽ ട്രെൻഡിംഗ്",
-   "where": "Google Trends, Instagram"
-  },
-  {
-   "topic": "എച്ച്-1ബി വിസ നിയന്ത്രണങ്ങൾ? ജെഡി വാൻസിന്റെ പ്രസ്താവന",
-   "context": "ഐബിഎം പോലുള്ള കമ്പനികളുടെ എച്ച്-1ബി നിയമനങ്ങളെക്കുറിച്ചുള്ള ജെഡി വാൻസിന്റെ പരാമർശം",
-   "where": "News, X"
-  },
-  {
-   "topic": "അനന്ത് സിംഗിന്റെ മകളുടെ ഇൻസ്റ്റഗ്രാം പോസ്റ്റ് വിവാദമാകുന്നു",
-   "context": "വിവാഹത്തിന് പിന്നാലെ മകൾ പങ്കുവെച്ച പോസ്റ്റും ഹാക്കിംഗ് ആരോപണവും ചർച്ചയാകുന്നു",
-   "where": "News, Instagram"
-  },
-  {
-   "topic": "മണ്ഡല പുനർനിർണ്ണയ നിയമം പ്രാബല്യത്തിൽ; എന്താണ് മാറ്റങ്ങൾ?",
-   "context": "ഡിലിമിറ്റേഷൻ നിയമവും ഭരണഘടനാ ഭേദഗതിയും ഇന്ന് മുതൽ നിലവിൽ വന്നു",
-   "where": "News, Google Trends"
-  }
- ]
+ "image_mode": "scrape"
 }
