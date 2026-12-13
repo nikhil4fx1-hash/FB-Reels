@@ -1,7 +1,7 @@
 {
- "status": "waiting_media",
+ "status": "posted",
  "created": 1797178031.6977928,
- "offset": 141182503,
+ "offset": 141182505,
  "topic": "വണ്ടലൂർ മൃഗശാലയിൽ നിന്ന് രക്ഷപ്പെട്ട കടുവയെ എട്ട് ദിവസത്തിന് ശേഷം പിടികൂടി",
  "suggested_at": 1797177552.461605,
  "seen_topics": [
@@ -147,8 +147,8 @@
   }
  ],
  "style": "slides",
- "cover_style_idx": 0,
- "last_cover_layout": "royal_framed_hero",
+ "cover_style_idx": 2,
+ "last_cover_layout": "editorial_staggered",
  "scenes": [
   {
    "narration": "ചെന്നൈ നഗരത്തെ വിറപ്പിച്ച ആ നരഭോജി കടുവയെ ഒടുവിൽ സുരക്ഷിതമായി ജീവനോടെ പിടികൂടി. വണ്ടലൂർ മൃഗശാലയിലെ പുനരധിവാസ കേന്ദ്രത്തിൽ നിന്ന് രക്ഷപ്പെട്ട ടി മുപ്പത്തിയേഴ് എന്ന കടുവയെയാണ് വനം വകുപ്പ് പിടികൂടിയത്.",
