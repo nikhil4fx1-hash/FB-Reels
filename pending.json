@@ -68,7 +68,6 @@
  ],
  "context": "",
  "handled": [
-  141182292,
   141182294,
   141182306,
   141182308,
@@ -117,7 +116,8 @@
   141182473,
   141182476,
   141182486,
-  141182489
+  141182489,
+  141182497
  ],
  "hook": {
   "type": "number",
@@ -254,5 +254,6 @@
   "highlight": "2000 പേർ കയറി!",
   "teaser": "ഫോട്ടോഷോപ്പ് തട്ടിപ്പിന്റെ ഞെട്ടിക്കുന്ന",
   "art_prompt": "Dramatic digital artwork of a traditional ancient temple hill silhouetted against a dark fiery sky with glowing digital code overlays and warning graphics, cinematic lighting, text-free"
- }
+ },
+ "image_mode": "scrape"
 }
