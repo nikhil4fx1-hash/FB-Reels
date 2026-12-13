@@ -1,7 +1,7 @@
 {
- "status": "waiting_media",
+ "status": "posted",
  "created": 1797163735.739973,
- "offset": 141182484,
+ "offset": 141182487,
  "topic": "പകൽ വെയിലും രാത്രി തണുപ്പും; കേരളത്തിൽ അപൂർവ്വ കാലാവസ്ഥാ മാറ്റം",
  "suggested_at": 1797163368.2991807,
  "seen_topics": [
@@ -147,8 +147,8 @@
   }
  ],
  "style": "slides",
- "cover_style_idx": 4,
- "last_cover_layout": "parchment_split",
+ "cover_style_idx": 2,
+ "last_cover_layout": "diagonal_triple_brush",
  "scenes": [
   {
    "narration": "ഒരൊറ്റ ദിവസം പതിനഞ്ചു ഡിഗ്രി താപനില മാറിമറിയുന്ന അപൂർവ്വ പ്രതിഭാസത്തിലാണ് ഇപ്പോൾ കേരളം ഉള്ളത്. രണ്ടായിരത്തി ഇരുപത്തിയാറ് ഡിസംബർ പകുതിയോടെയാണ് പകൽ കടുത്ത ചൂടും രാത്രി കഠിന തണുപ്പും അനുഭവപ്പെടാൻ തുടങ്ങിയത്.",
