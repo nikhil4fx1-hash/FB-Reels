@@ -1,8 +1,8 @@
 {
- "status": "posted",
- "created": 1797135412.7422185,
- "offset": 141182452,
- "topic": "എന്തുകൊണ്ടാണ് മറ്റൊരാൾ കോട്ടുവായ ഇടുമ്പോൾ നമുക്കും വരുന്നത്?",
+ "status": "planning",
+ "created": 1797135863.4645445,
+ "offset": 141182453,
+ "topic": "Trend",
  "suggested_at": 1797133571.0803719,
  "seen_topics": [
   "'എന്റെ പേരിലെ മിർസ മാത്രമാണ് അവർ കാണുന്നത്'; ദിയ മിർസ",
@@ -149,112 +149,5 @@
  "style": "slides",
  "cover_style_idx": 0,
  "last_cover_layout": "parchment_split",
- "scenes": [
-  {
-   "narration": "അമ്പതു വയസ്സുകഴിഞ്ഞവരിൽ കോട്ടുവായ പകരാൻ നാല്പത്തിയൊന്ന് ശതമാനം മാത്രമേ സാധ്യതയുള്ളൂ എന്ന് പഠനങ്ങൾ വ്യക്തമാക്കുന്നു. ഇതിന് പിന്നിലെ യഥാർത്ഥ കാരണം തലച്ചോറിലെ മിറർ ന്യൂറോണുകളാണ്.",
-   "keywords": "yawning elderly research",
-   "image_prompt": "An elderly person holding their hand to their mouth, yawning mildly in a cozy living room, warm soft lighting",
-   "wiki_title": "Yawn",
-   "search_queries": [
-    "elderly person yawning portrait",
-    "doctor explaining brain scan"
-   ],
-   "title": "യഥാർത്ഥ വസ്തുത",
-   "points": [
-    "41% സാധ്യത മാത്രം",
-    "50 വയസ്സ് കഴിഞ്ഞവരിൽ",
-    "മിറർ ന്യൂറോണുകളുടെ പ്രവർത്തനം"
-   ]
-  },
-  {
-   "narration": "മറ്റൊരാൾ കോട്ടുവായ ഇടുന്നത് കാണുമ്പോൾ നമ്മുടെ തലച്ചോറിലെ മിറർ ന്യൂറോണുകൾ ഉണരുകയും നമ്മളെക്കൊണ്ട് അത് അനുകരിപ്പിക്കുകയും ചെയ്യുന്നു. ഈ സ്വാഭാവിക അനുകരണത്തെ എക്കോഫിനോമിന എന്ന് വിളിക്കുന്നു.",
-   "keywords": "mirror neurons action",
-   "image_prompt": "A conceptual digital art representation of active neural pathways in the human brain, glowing with blue and orange energy",
-   "wiki_title": "Mirror neuron",
-   "search_queries": [
-    "mirror neurons brain illustration",
-    "yawning person face closeup"
-   ],
-   "title": "കാരണം ഒന്ന്",
-   "points": [
-    "മിറർ ന്യൂറോണുകൾ ഉണരുന്നു",
-    "അറിയാതെ അനുകരിക്കുന്നു",
-    "എക്കോഫിനോമിന പ്രതിഭാസം"
-   ]
-  },
-  {
-   "narration": "നമ്മുടെ തലച്ചോറിലെ ചൂട് ക്രമീകരിക്കാനും കൂടുതൽ ജാഗ്രതയുള്ളവരാക്കാനും കോട്ടുവായ സഹായിക്കുന്നുണ്ടെന്ന് രണ്ടായിരത്തിയേഴിലെ ഒരു പഠനം വ്യക്തമാക്കുന്നു. കൂടാതെ പരസ്പരമുള്ള സ്നേഹവും അടുപ്പവും ഇതിന് ആക്കം കൂട്ടുന്നു.",
-   "keywords": "brain cooling yawn",
-   "image_prompt": "A graphic diagram of human head showing jaw muscles stretching and cool air flow cooling the brain, high resolution",
-   "wiki_title": "Thermoregulation",
-   "search_queries": [
-    "brain cooling illustration medical",
-    "man cooling down with water splash"
-   ],
-   "title": "കാരണം രണ്ട്",
-   "points": [
-    "തലച്ചോറിലെ ചൂട് കുറയ്ക്കുന്നു",
-    "2007-ലെ ശാസ്ത്രീയ പഠനം",
-    "സ്നേഹവും അടുപ്പവും കൂട്ടുന്നു"
-   ]
-  },
-  {
-   "narration": "രണ്ടായിരത്തിപ്പതിനേഴിൽ യൂണിവേഴ്സിറ്റി ഓഫ് നോട്ടിംഗ്ഹാം നടത്തിയ പഠനത്തിൽ കോട്ടുവായ തടയാൻ ശ്രമിക്കുന്നത് അതിന്റെ തീവ്രത വർദ്ധിപ്പിക്കുമെന്ന് കണ്ടെത്തി. മോട്ടോർ കോർട്ടക്സിലെ ഉത്തേജനമാണ് ഇതിന് കാരണം.",
-   "keywords": "motor cortex yawn",
-   "image_prompt": "A clinical laboratory setup with researchers using advanced neurological monitoring equipment on a patient, professional environment",
-   "wiki_title": "Motor cortex",
-   "search_queries": [
-    "nottingham university laboratory",
-    "transcranial magnetic stimulation brain"
-   ],
-   "title": "ഗവേഷണ ഫലം",
-   "points": [
-    "തടയാൻ നോക്കിയാൽ കൂടും",
-    "നോട്ടിംഗ്ഹാം യൂണിവേഴ്സിറ്റി പഠനം",
-    "മോട്ടോർ കോർട്ടക്സ് ഉത്തേജനം"
-   ]
-  },
-  {
-   "narration": "സാധാരണയായി ദിവസത്തിൽ ഇരുപത് തവണ വരെ കോട്ടുവായ ഇടുന്നത് സ്വാഭാവികമാണ്. എന്നാൽ പതിനഞ്ച് മിനിറ്റിനുള്ളിൽ മൂന്നിൽ കൂടുതൽ തവണ ഉണ്ടായാൽ അത് ആരോഗ്യപ്രശ്നങ്ങളുടെ സൂചനയാകാം.",
-   "keywords": "yawning health warning",
-   "image_prompt": "A tired woman sitting at her desk, yawning with a clock in the background, representing exhaustion",
-   "wiki_title": "Sleep deprivation",
-   "search_queries": [
-    "tired woman checking heart rate",
-    "person yawning in office setup"
-   ],
-   "title": "ആരോഗ്യ വശം",
-   "points": [
-    "20 തവണ വരെ സ്വാഭാവികം",
-    "15 മിനിറ്റിൽ 3 തവണയെങ്കിൽ",
-    "ആരോഗ്യ പ്രശ്നങ്ങളുടെ സൂചന"
-   ]
-  },
-  {
-   "narration": "ഇതുപോലുള്ള ശാസ്ത്രീയ വിവരങ്ങളും പുതിയ വാർത്തകളും ദിവസവും അറുപത് സെക്കൻഡിൽ ലളിതമായി മനസ്സിലാക്കാൻ കുട്ടേട്ടൻ ഫേസ്ബുക്ക് പേജ് ഇപ്പോൾത്തന്നെ ഫോളോ ചെയ്യൂ.",
-   "keywords": "follow social media",
-   "image_prompt": "A hand holding a modern smartphone with a clean facebook profile displayed on screen, showing follow button in focus",
-   "wiki_title": "Facebook",
-   "search_queries": [
-    "facebook page follow button mobile",
-    "smiling malayali youth with phone"
-   ],
-   "title": "ഫോളോ ചെയ്യൂ",
-   "points": [
-    "കുട്ടേട്ടൻ പേജ് ഫോളോ ചെയ്യൂ",
-    "ശാസ്ത്ര വിവരങ്ങൾ ദിവസവും",
-    "60 സെക്കൻഡിൽ ലളിതമായി"
-   ]
-  }
- ],
- "caption": "കോട്ടുവായ പകരുന്നത് എന്തുകൊണ്ട്? യഥാർത്ഥ ശാസ്ത്രം ഇതാണ്! 🥱\n\nമറ്റൊരാൾ കോട്ടുവായ ഇടുന്നത് കാണുമ്പോഴോ, കേൾക്കുമ്പോഴോ, അല്ലെങ്കിൽ അതിനെക്കുറിച്ച് വെറുതെ ചിന്തിക്കുമ്പോഴോ പോലും നമുക്കും കോട്ടുവായ വരുന്നത് എന്തുകൊണ്ടാണെന്ന് നിങ്ങൾ ചിന്തിച്ചിട്ടുണ്ടോ? ഇതിന് പിന്നിൽ വലിയൊരു ശാസ്ത്രീയ രഹസ്യമുണ്ട്. ഡ്യൂക്ക് യൂണിവേഴ്സിറ്റിയിലെ ഡോക്ടർ എലിസബത്ത് സിരുള്ളിയുടെ നേതൃത്വത്തിൽ മുന്നൂറ്റി ഇരുപത്തിയെട്ട് ആരോഗ്യവാന്മാരായ ആളുകളിൽ നടത്തിയ പഠനമനുസരിച്ച്, പ്രായവും കോട്ടുവായ പകരലും തമ്മിൽ വലിയ ബന്ധമുണ്ട്. ഇരുപത്തിയഞ്ച് വയസ്സിൽ താഴെയുള്ളവരിൽ എൺപത്തിരണ്ട് ശതമാനം പേർക്കും കോട്ടുവായ പകർന്നു എങ്കിൽ, അമ്പത് വയസ്സിന് മുകളിലുള്ളവരിൽ ഇത് വെറും നാല്പത്തിയൊന്ന് ശതമാനം മാത്രമാണ്.\n\nനമ്മുടെ തലച്ചോറിലെ ചില പ്രത്യേക കോശങ്ങളായ മിറർ ന്യൂറോണുകളാണ് ഇതിന് പ്രധാന കാരണം. മറ്റൊരാൾ ഒരു പ്രവർത്തി ചെയ്യുന്നത് കാണുമ്പോൾ നമ്മുടെ തലച്ചോറിലും അതേ ന്യൂറോണുകൾ ഉണരുകയും ആ പ്രവർത്തി നമ്മളെക്കൊണ്ട് ചെയ്യിക്കാൻ പ്രേരിപ്പിക്കുകയും ചെയ്യുന്നു. ഈ ഉപബോധമനസ്സിലെ അനുകരണത്തെ 'എക്കോഫിനോമിന' എന്നാണ് ശാസ്ത്രം വിളിക്കുന്നത്. ബെയ്‌ലർ യൂണിവേഴ്സിറ്റിയിലെ ബ്രയാൻ റണ്ടിലിന്റെ നേതൃത്വത്തിൽ നൂറ്റി മുപ്പത്തിയഞ്ച് വിദ്യാർത്ഥികളിൽ നടത്തിയ പഠനം സൂചിപ്പിക്കുന്നത്, സഹാനുഭൂതി കുറഞ്ഞവരിൽ കോട്ടുവായ പകരാനുള്ള സാധ്യത കുറവാണെന്നാണ്. പരിചയമില്ലാത്ത ആളുകളേക്കാൾ കുടുംബാംഗങ്ങളോ സുഹൃത്തുക്കളോ കോട്ടുവായ ഇടുമ്പോൾ ഇത് പകരാൻ സാധ്യത കൂടുതലാണ്.\n\nതലച്ചോറിലെ ചൂട് ക്രമീകരിക്കാൻ കോട്ടുവായ സഹായിക്കുന്നുവെന്നാണ് രണ്ടായിരത്തിയേഴിൽ ഡോക്ടർ ആൻഡ്രൂ ഗാലപ്പ് കണ്ടെത്തിയത്. കോട്ടുവായ ഇടുമ്പോൾ മുഖത്തെ പേശികൾ വലിഞ്ഞ് തലച്ചോറിലേക്ക് തണുത്ത രക്തം പ്രവഹിക്കുന്നു. ഇത് നമ്മെ കൂടുതൽ ജാഗരൂകരാക്കും. രണ്ടായിരത്തിപ്പതിനേഴിൽ യൂണിവേഴ്സിറ്റി ഓഫ് നോട്ടിംഗ്ഹാം നടത്തിയ പഠനത്തിൽ കണ്ടെത്തിയത്, കോട്ടുവായ തടയാൻ ശ്രമിക്കുന്തോറും അത് ചെയ്യാനുള്ള പ്രേരണ വർദ്ധിക്കുമെന്നാണ്. മോട്ടോർ കോർട്ടക്സിലെ ഉത്തേജനമാണ് ഇതിലേക്ക് നയിക്കുന്നത്.\n\nസാധാരണയായി ഒരു ദിവസം ഇരുപത് തവണ വരെ കോട്ടുവായ ഇടുന്നത് ആരോഗ്യകരമാണ്. എന്നാൽ പതിനഞ്ച് മിനിറ്റിനുള്ളിൽ മൂന്നിൽ കൂടുതൽ തവണ കോട്ടുവായ വന്നാൽ അത് അമിത ഉറക്കക്കുറവ്, ഹൃദയസംബന്ധമായ പ്രശ്നങ്ങൾ, അല്ലെങ്കിൽ രക്തത്തിലെ പഞ്ചസാരയുടെ കുറവ് എന്നിവയുടെ സൂചനയാകാം.\n\nഓഫീസിലോ ക്ലാസ്സ് മുറിയിലോ ഇരിക്കുമ്പോൾ നിങ്ങളുടെ കൂട്ടുകാർ കോട്ടുവായ ഇട്ടത് കണ്ട് നിങ്ങൾക്കും ഉടനെ കോട്ടുവായ വന്നിട്ടുള്ള അനുഭവം ഉണ്ടായിട്ടുണ്ടോ? കമന്റിൽ പങ്കുവെക്കൂ!\n\n📲 ദിവസവും ഇതുപോലെ അറുപത് സെക്കൻഡിൽ ലളിതമായ ശാസ്ത്രവിശേഷങ്ങളും പുതിയ വാർത്തകളും അറിയാൻ കുട്ടേട്ടൻ ഫേസ്ബുക്ക് പേജ് ഫോളോ ചെയ്യൂ!\n\n#YawningScience #Neurology #Empathy #MirrorNeurons #MentalHealth #ScienceFacts #KeralaNews #Kuttettan",
- "cover": {
-  "tag": "ശാസ്ത്രം",
-  "top": "പകരുന്ന കോട്ടുവായയുടെ",
-  "big": "രഹസ്യം!",
-  "highlight": "അറിയേണ്ട വിവരങ്ങൾ",
-  "teaser": "മറ്റുള്ളവർ ചെയ്യുമ്പോൾ നമുക്കും വരുന്നത്",
-  "art_prompt": "A stylized conceptual rendering of a human brain with synapses firing glowing energy lines, high-tech abstract style, black background, textless, premium quality"
- },
  "image_mode": "scrape"
 }
