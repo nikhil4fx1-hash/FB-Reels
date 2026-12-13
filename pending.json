@@ -1,8 +1,8 @@
 {
- "status": "cancelled",
- "created": 1797139000.7033823,
- "offset": 141182460,
- "topic": "Suggestion",
+ "status": "planning",
+ "created": 1797139103.9417565,
+ "offset": 141182461,
+ "topic": "2027-ൽ ലോകത്തെ കാത്തിരിക്കുന്നത് അജ്ഞാത രോഗമോ?\n   ↳ വാൻഗയുടെ പ്രവചനങ്ങൾ സോഷ്യൽ മീഡിയയിൽ വലിയ ചർച്ചയാകുന്നു",
  "suggested_at": 1797138723.7572048,
  "seen_topics": [
   "ഇന്ത്യ-ഇയു വ്യാപാര കരാർ: നമുക്ക് എന്ത് ലഭിക്കും?",
@@ -148,106 +148,5 @@
  ],
  "style": "slides",
  "cover_style_idx": 0,
- "last_cover_layout": "parchment_split",
- "scenes": [
-  {
-   "narration": "എൻവിഡിയ സിഇഒ ജെൻസൻ ഹുവാങ്ങിന് ട്രംപ് ഭരണകൂടം പ്രത്യേക ഇളവ് നൽകുന്നുണ്ടോ? ചൈനയിലേക്കുള്ള ചിപ്പ് കയറ്റുമതി അന്വേഷണത്തിൽ സിഇഒയുടെ സ്വാധീനം കാരണം കാലതാമസം ഉണ്ടാകുന്നു എന്ന നിർദ്ദേശം അമേരിക്കൻ കൊമേഴ്‌സ് ഡിപ്പാർട്ട്‌മെന്റ് തള്ളി.",
-   "keywords": "Nvidia CEO Jensen Huang",
-   "image_prompt": "A high-quality cinematic portrait of Jensen Huang in his signature black leather jacket, standing in front of a futuristic digital background with AI chip patterns, 8k resolution.",
-   "wiki_title": "Jensen Huang",
-   "search_queries": [
-    "Jensen Huang Nvidia CEO portrait",
-    "Nvidia headquarters Santa Clara"
-   ],
-   "title": "ആരോപണം",
-   "points": [
-    "സിഇഒയ്ക്ക് പ്രത്യേക ഇളവില്ല",
-    "അന്വേഷണം തുടരുന്നു"
-   ]
-  },
-  {
-   "narration": "രണ്ടായിരത്തി ഇരുപത്തിയാറ് ഡിസംബർ പന്ത്രണ്ടിനാണ് ഈ ഔദ്യോഗിക വിശദീകരണം പുറത്തുവന്നത്. ട്രംപുമായുള്ള ജെൻസൻ ഹുവാങ്ങിന്റെ അടുത്ത ബന്ധം അന്വേഷണത്തെ മന്ദഗതിയിലാക്കി എന്നായിരുന്നു പ്രധാന വിമർശനം.",
-   "keywords": "US Commerce Department",
-   "image_prompt": "The exterior of the United States Department of Commerce building in Washington D.C., cinematic lighting, evening shot.",
-   "wiki_title": "United States Department of Commerce",
-   "search_queries": [
-    "United States Department of Commerce building",
-    "Donald Trump and Jensen Huang"
-   ],
-   "title": "പശ്ചാത്തലം",
-   "points": [
-    "2026 ഡിസംബർ 12",
-    "രാഷ്ട്രീയ സ്വാധീനം ആരോപണം"
-   ]
-  },
-  {
-   "narration": "എഐ ചിപ്പ് വിപണിയിലെ ഭീമന്മാരായ എൻവിഡിയയ്ക്ക് ചൈന വലിയൊരു വിപണിയാണ്. എന്നാൽ സുരക്ഷാ കാരണങ്ങളാൽ ചൈനയിലേക്കുള്ള അത്യാധുനിക ചിപ്പുകളുടെ കയറ്റുമതിക്ക് അമേരിക്ക കർശന നിയന്ത്രണം ഏർപ്പെടുത്തിയിട്ടുണ്ട്.",
-   "keywords": "AI Chips China",
-   "image_prompt": "A glowing AI microchip with circuit lines resembling a map of China and USA, symbolic of the chip war, high tech aesthetic.",
-   "wiki_title": "Nvidia",
-   "search_queries": [
-    "Nvidia AI chips H100",
-    "China semiconductor industry"
-   ],
-   "title": "ചിപ്പ് യുദ്ധം",
-   "points": [
-    "എൻവിഡിയയും ചൈനയും",
-    "കയറ്റുമതി നിയന്ത്രണം"
-   ]
-  },
-  {
-   "narration": "ഈ നിയന്ത്രണങ്ങൾ എൻവിഡിയ ലംഘിക്കുന്നുണ്ടോ എന്നാണ് കൊമേഴ്‌സ് ഡിപ്പാർട്ട്‌മെന്റ് പരിശോധിക്കുന്നത്. നിയമത്തിന് മുന്നിൽ എല്ലാവരും തുല്യരാണെന്നും അന്വേഷണം കൃത്യമായ ചട്ടങ്ങൾ പാലിച്ചാണ് നടക്കുന്നതെന്നും അധികൃതർ ആവർത്തിച്ചു.",
-   "keywords": "Investigation Law",
-   "image_prompt": "A symbolic representation of justice with a digital scale of justice over a background of computer code and hardware.",
-   "wiki_title": "Export administration regulations",
-   "search_queries": [
-    "US export control investigation",
-    "semiconductor trade war"
-   ],
-   "title": "അന്വേഷണം",
-   "points": [
-    "നിയമം എല്ലാവർക്കും തുല്യം",
-    "ചട്ടങ്ങൾ പാലിക്കുന്നു"
-   ]
-  },
-  {
-   "narration": "വൻകിട കമ്പനികൾക്ക് രാഷ്ട്രീയ സ്വാധീനം ഉപയോഗിച്ച് അന്വേഷണങ്ങളിൽ നിന്ന് രക്ഷപ്പെടാൻ സാധിക്കുമോ എന്ന ചർച്ചയാണിത് വീണ്ടും സജീവമാക്കുന്നത്. ആഗോള വിപണിയെ തന്നെ ബാധിക്കുന്ന ഒന്നാണിത്.",
-   "keywords": "Global Economy Tech",
-   "image_prompt": "A busy stock market trading floor with large screens showing Nvidia stock prices and global trade graphs.",
-   "wiki_title": "Global economy",
-   "search_queries": [
-    "Nvidia stock market graph",
-    "global technology trade"
-   ],
-   "title": "പ്രത്യാഘാതം",
-   "points": [
-    "വൻകിട കമ്പനികളുടെ സ്വാധീനം",
-    "ആഗോള വിപണിയിലെ ചർച്ച"
-   ]
-  },
-  {
-   "narration": "ലോകത്തെ മാറ്റിമറിക്കുന്ന ഇത്തരം വാർത്തകൾ ലളിതമായി അറുപത് സെക്കൻഡിൽ അറിയാൻ കുട്ടേട്ടൻ പേജ് ഇപ്പോൾ തന്നെ ഫോളോ ചെയ്യൂ.",
-   "keywords": "Follow Kuttettan",
-   "image_prompt": "A friendly illustration of a Malayali man pointing to a follow button on a smartphone screen, vibrant colors.",
-   "wiki_title": "Kerala",
-   "search_queries": [
-    "Malayali man using smartphone",
-    "social media follow icon"
-   ],
-   "title": "ഫോളോ ചെയ്യൂ",
-   "points": [
-    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
-    "ദിവസവും വാർത്താ വിശദീകരണം"
-   ]
-  }
- ],
- "caption": "എൻവിഡിയ സിഇഒയ്ക്ക് ട്രംപ് ഭരണകൂടം പ്രത്യേക ഇളവ് നൽകുന്നുണ്ടോ? 🇺🇸\n\nഅമേരിക്കൻ കൊമേഴ്‌സ് ഡിപ്പാർട്ട്‌മെന്റ് 2026 ഡിസംബർ 12-ന് പുറത്തുവിട്ട റിപ്പോർട്ടുകൾ പ്രകാരം, എൻവിഡിയ സിഇഒ ജെൻസൻ ഹുവാങ്ങിന് പ്രത്യേക പരിഗണന നൽകുന്നു എന്ന ആരോപണം തള്ളിക്കളഞ്ഞു. ചൈനയിലേക്കുള്ള അത്യാധുനിക എഐ ചിപ്പുകളുടെ കയറ്റുമതിയുമായി ബന്ധപ്പെട്ട അന്വേഷണത്തിൽ ഹുവാങ്ങിന്റെ രാഷ്ട്രീയ സ്വാധീനം ഇടപെടുന്നു എന്നായിരുന്നു പ്രധാന വിമർശനം.\n\nഎന്താണ് ഈ ആരോപണത്തിന് പിന്നിൽ? ട്രംപ് ഭരണകൂടവുമായി ജെൻസൻ ഹുവാങ്ങിനുള്ള അടുത്ത ബന്ധം അന്വേഷണത്തെ മന്ദഗതിയിലാക്കുന്നു എന്ന് ചില കേന്ദ്രങ്ങൾ നിർദ്ദേശിച്ചിരുന്നു (Suggestion). എന്നാൽ അന്വേഷണം കൃത്യമായ ചട്ടങ്ങൾ പാലിച്ചാണ് നടക്കുന്നതെന്നും ആർക്കും പ്രത്യേക ഇളവുകൾ നൽകുന്നില്ലെന്നും അധികൃതർ വ്യക്തമാക്കി.\n\nഎന്തുകൊണ്ടാണ് ഈ അന്വേഷണം ഇത്ര പ്രാധാന്യമുള്ളതാകുന്നത്? ലോകത്തിലെ ഏറ്റവും മൂല്യമുള്ള ചിപ്പ് നിർമ്മാതാക്കളാണ് എൻവിഡിയ. അവരുടെ എഐ ചിപ്പുകൾക്ക് ചൈനയിൽ വലിയ ഡിമാൻഡുണ്ട്. എന്നാൽ സുരക്ഷാ കാരണങ്ങളാൽ അമേരിക്ക ഈ കയറ്റുമതി നിയന്ത്രിക്കുന്നു. ഈ നിയന്ത്രണങ്ങൾ എൻവിഡിയ ലംഘിക്കുന്നുണ്ടോ എന്നാണ് അധികൃതർ പരിശോധിക്കുന്നത്.\n\nഅമേരിക്കയും ചൈനയും തമ്മിലുള്ള സാങ്കേതിക വ്യാപാര യുദ്ധത്തിൽ എൻവിഡിയ പോലുള്ള ഭീമൻ കമ്പനികൾക്ക് മേലുള്ള ഇത്തരം അന്വേഷണങ്ങൾ ആഗോള വിപണിയെ തന്നെ ബാധിക്കുന്ന ഒന്നാണ്. വൻകിട കമ്പനികൾക്ക് രാഷ്ട്രീയ സ്വാധീനം ഉപയോഗിച്ച് അന്വേഷണങ്ങളിൽ നിന്ന് രക്ഷപ്പെടാൻ സാധിക്കുന്നു എന്ന വിമർശനം നിലനിൽക്കുമ്പോഴാണ് കൊമേഴ്‌സ് ഡിപ്പാർട്ട്‌മെന്റിന്റെ ഈ വിശദീകരണം വരുന്നത്.\n\nവൻകിട കമ്പനികൾക്ക് രാഷ്ട്രീയ സ്വാധീനം ഉപയോഗിച്ച് നിയമങ്ങളിൽ ഇളവ് നേടാൻ കഴിയുമെന്ന് നിങ്ങൾ കരുതുന്നുണ്ടോ? നിങ്ങളുടെ അഭിപ്രായം താഴെ പറയൂ.\n\n📲 ആഗോള വാർത്തകൾ ലളിതമായി അറുപത് സെക്കൻഡിൽ അറിയാൻ കുട്ടേട്ടൻ പേജ് ഇപ്പോൾ തന്നെ ഫോളോ ചെയ്യൂ.\n\n#Nvidia #JensenHuang #Trump #USChinaTrade #AITech #Kuttettan #MalayalamNews #TechNews #GlobalEconomy\n\nഉറവിടം: CBS News, The Guardian, Washington Post",
- "cover": {
-  "tag": "ലോകവാർത്ത",
-  "top": "അമേരിക്ക - ചൈന",
-  "big": "എൻവിഡിയ",
-  "highlight": "അന്വേഷണം തടഞ്ഞോ?",
-  "teaser": "സിഇഒയ്ക്ക് പ്രത്യേക ഇളവ്? സത്യമെന്ത്...",
-  "art_prompt": "A dramatic, high-contrast cinematic background showing a glowing microchip circuit board with the flags of USA and China faintly visible in the bokeh background, cold blue and warm orange lighting, 8k resolution, no text."
- }
+ "last_cover_layout": "parchment_split"
 }
