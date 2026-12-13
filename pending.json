@@ -68,7 +68,6 @@
  ],
  "context": "",
  "handled": [
-  141182241,
   141182253,
   141182262,
   141182267,
@@ -117,7 +116,8 @@
   141182438,
   141182441,
   141182445,
-  141182451
+  141182451,
+  141182462
  ],
  "hook": {
   "type": "result",
@@ -255,5 +255,6 @@
   "highlight": "സൂപ്പർ മനുഷ്യർ!",
   "teaser": "ബാബ വംഗയുടെ വൈറൽ പ്രവചനങ്ങളിലെ സത്യം...",
   "art_prompt": "A dark, dramatic empty throne with a glowing mysterious light from above, surrounded by fog, high fantasy cinematic style, no people, no text."
- }
+ },
+ "image_mode": "scrape"
 }
