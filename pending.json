@@ -1,5 +1,5 @@
 {
- "status": "posted",
+ "status": "choosing",
  "created": 1797134059.9042532,
  "offset": 141182447,
  "topic": "പട്ടികജാതി-പട്ടികവർഗ്ഗ കുടുംബങ്ങൾക്കായി പുതിയ ഭവന പദ്ധതികളുമായി കേരള സർക്കാർ\n   ↳ കെ.ആർ നാരായണൻ ഭവന പദ്ധതി, കരിന്തണ്ടൻ ഭവന പദ്ധതി എന്നിവയിലായി 32,000 വീടുകൾ കേരള സർക്കാർ നിർമ്മിച്ചു നൽകും.",
@@ -149,121 +149,39 @@
  "style": "slides",
  "cover_style_idx": 3,
  "last_cover_layout": "editorial_staggered",
- "scenes": [
+ "image_mode": "scrape",
+ "suggestions": [
   {
-   "narration": "മുപ്പത്തിരണ്ടായിരം വീടുകൾ! കേരളത്തിലെ പട്ടികജാതി പട്ടികവർഗ്ഗ കുടുംബങ്ങൾക്കായി പുതിയ രണ്ട് ഭവന പദ്ധതികൾ സർക്കാർ പ്രഖ്യാപിച്ചു.",
-   "keywords": "housing project kerala",
-   "image_prompt": "Cinematic wide angle shot of modern small houses being built in a green rural landscape under a clear blue sky",
-   "wiki_title": "Kerala",
-   "search_queries": [
-    "rural housing project Kerala",
-    "new house construction village Kerala"
-   ],
-   "title": "വൻ പദ്ധതി",
-   "points": [
-    "32,000 പുതിയ വീടുകൾ",
-    "SC/ST വിഭാഗങ്ങൾക്ക് ആശ്വാസം"
-   ]
+   "topic": "എന്തുകൊണ്ടാണ് ആപ്പിൾ വെള്ളത്തിൽ പൊങ്ങിക്കിടക്കുന്നത്?",
+   "context": "FACT REEL. Answer: ആപ്പിളിന്റെ വ്യാപ്തത്തിന്റെ 25 ശതമാനത്തോളം വായു അടങ്ങിയിരിക്കുന്നതിനാലാണ് അത് വെള്ളത്തിൽ താഴാതെ പൊങ്ങിക്കിടക്കുന്നത്.. Scene 1 must open with a curiosity question such as 'ഇത് എന്തുകൊണ്ടാണെന്ന് അറിയാമോ?' and tease the answer. Reveal the answer in the middle scenes."
   },
   {
-   "narration": "പട്ടികജാതി വിഭാഗത്തിനായി കെ ആർ നാരായണൻ ഭവന പദ്ധതിയും, പട്ടികവർഗ്ഗ വിഭാഗങ്ങൾക്കായി കരിന്തണ്ടൻ ഭവന പദ്ധതിയുമൊരുങ്ങും.",
-   "keywords": "naming welfare scheme",
-   "image_prompt": "Architectural blueprints and documents placed neatly on an office table beside a model of a small concrete house",
-   "wiki_title": "K. R. Narayanan",
-   "search_queries": [
-    "K R Narayanan former President",
-    "Kerala government official document desk"
-   ],
-   "title": "രണ്ട് പദ്ധതികൾ",
-   "points": [
-    "കെ.ആർ നാരായണൻ പദ്ധതി",
-    "കരിന്തണ്ടൻ ഭവന പദ്ധതി"
-   ]
+   "topic": "എന്തുകൊണ്ടാണ് മറ്റൊരാൾ കോട്ടുവായ ഇടുമ്പോൾ നമുക്കും വരുന്നത്?",
+   "context": "FACT REEL. Answer: മനുഷ്യരിലെ സഹാനുഭൂതിയും തലച്ചോറിലെ മിറർ ന്യൂറോണുകളുടെ പ്രവർത്തനവുമാണ് മറ്റൊരാൾ കോട്ടുവായ ഇടുമ്പോൾ നമ്മെയും അതിലേക്ക് നയിക്കുന്നത്.. Scene 1 must open with a curiosity question such as 'ഇത് എന്തുകൊണ്ടാണെന്ന് അറിയാമോ?' and tease the answer. Reveal the answer in the middle scenes."
   },
   {
-   "narration": "പട്ടികജാതി പട്ടികവർഗ്ഗ വികസന വകുപ്പിന്റെ ഫണ്ട് ഉപയോഗിച്ച് തദ്ദേശ സ്ഥാപനങ്ങൾ വഴിയാണ് അർഹരായ ഗുണഭോക്താക്കളെ കണ്ടെത്തുന്നത്.",
-   "keywords": "panchayat office administration",
-   "image_prompt": "Exterior view of an Indian local government village council office surrounded by tropical coconut trees",
-   "wiki_title": "Panchayati raj in India",
-   "search_queries": [
-    "Kerala grama panchayat building exterior",
-    "local government office Kerala"
-   ],
-   "title": "നടത്തിപ്പ് രീതി",
-   "points": [
-    "പഞ്ചായത്ത് വഴി ഗുണഭോക്താക്കൾ",
-    "വകുപ്പ് നേരിട്ട് ഫണ്ട് നൽകും"
-   ]
+   "topic": "എന്തുകൊണ്ടാണ് ഉറക്കത്തിൽ നമ്മൾ തുമ്മാത്തത്?",
+   "context": "FACT REEL. Answer: ഗാഢനിദ്രയിലായിരിക്കുമ്പോൾ തുമ്മലിന് കാരണമാകുന്ന നാഡീവ്യവസ്ഥയുടെ പ്രവർത്തനങ്ങളെ തലച്ചോറ് താൽക്കാലികമായി നിർത്തിവെക്കുന്നതിനാലാണ് ഉറക്കത്തിൽ തുമ്മൽ വരാത്തത്.. Scene 1 must open with a curiosity question such as 'ഇത് എന്തുകൊണ്ടാണെന്ന് അറിയാമോ?' and tease the answer. Reveal the answer in the middle scenes."
   },
   {
-   "narration": "ചരിത്രപരമായ പാർപ്പിട പിന്നാക്കാവസ്ഥ പരിഹരിക്കാനും സ്വന്തമായി സുരക്ഷിത തണലൊരുക്കി സാമൂഹിക നീതി ഉറപ്പാക്കാനുമാണ് ഈ തീരുമാനം.",
-   "keywords": "social justice housing",
-   "image_prompt": "A sturdy, newly painted traditional Kerala village house standing proudly against lush green foliage",
-   "wiki_title": "Scheduled Castes and Scheduled Tribes",
-   "search_queries": [
-    "traditional rural home Kerala exterior",
-    "simple house village Kerala"
-   ],
-   "title": "പ്രധാന ലക്ഷ്യം",
-   "points": [
-    "സുരക്ഷിത പാർപ്പിടം",
-    "സാമൂഹിക നീതി ഉറപ്പാക്കൽ"
-   ]
+   "topic": "എന്തുകൊണ്ടാണ് ഏത്തപ്പഴം വളഞ്ഞിരിക്കുന്നത്?",
+   "context": "FACT REEL. Answer: വാഴപ്പഴങ്ങൾ ഗുരുത്വാകർഷണത്തിന് വിപരീതമായി സൂര്യപ്രകാശത്തെ ലക്ഷ്യമാക്കി മുകളിലേക്ക് വളരുന്നതുകൊണ്ടാണ് അവയ്ക്ക് സ്വാഭാവികമായ വളവ് ഉണ്ടാകുന്നത്.. Scene 1 must open with a curiosity question such as 'ഇത് എന്തുകൊണ്ടാണെന്ന് അറിയാമോ?' and tease the answer. Reveal the answer in the middle scenes."
   },
   {
-   "narration": "തീരുമാനത്തെ ജനം സ്വാഗതം ചെയ്യുമ്പോൾ, വീടുകളുടെ നിർമ്മാണ നിലവാരവും സമയബന്ധിതമായ പൂർത്തീകരണവും സർക്കാർ കർശനമായി ഉറപ്പുവരുത്തേണ്ടതുണ്ട്.",
-   "keywords": "construction quality inspection",
-   "image_prompt": "Close-up of freshly laid red brick wall and concrete beam of a house under construction",
-   "wiki_title": "Building construction",
-   "search_queries": [
-    "brick wall construction Kerala",
-    "house building work site India"
-   ],
-   "title": "ശ്രദ്ധിക്കേണ്ടത്",
-   "points": [
-    "നിർമ്മാണ നിലവാരം പ്രധാനം",
-    "സമയബന്ധിതമായി തീർക്കണം"
-   ]
+   "topic": "എന്തുകൊണ്ടാണ് വെള്ളത്തിൽ ഏറെനേരം ഇരിക്കുമ്പോൾ വിരലുകൾ ചുളിയുന്നത്?",
+   "context": "FACT REEL. Answer: നനഞ്ഞ പ്രതലങ്ങളിൽ കാര്യങ്ങൾ കൂടുതൽ ദൃഢമായി പിടിക്കാൻ സഹായിക്കുന്നതിനായി നാഡീവ്യൂഹം സ്വയം വരുത്തുന്ന ഒരു പ്രതികരണമാണിത്.. Scene 1 must open with a curiosity question such as 'ഇത് എന്തുകൊണ്ടാണെന്ന് അറിയാമോ?' and tease the answer. Reveal the answer in the middle scenes."
   },
   {
-   "narration": "ഈ മുപ്പത്തിരണ്ടായിരം വീടുകൾ യാഥാർത്ഥ്യമായാൽ സംസ്ഥാനത്തെ ആയിരക്കണക്കിന് പാർശ്വവൽക്കരിക്കപ്പെട്ട കുടുംബങ്ങളുടെ ജീവിതനിലവാരത്തിൽ വലിയ മാറ്റമുണ്ടാകും.",
-   "keywords": "better living conditions",
-   "image_prompt": "A warm, bright sunny courtyard of an Indian rural home with flowering plants and clean pathways",
-   "wiki_title": "Poverty in India",
-   "search_queries": [
-    "happy rural house front yard Kerala",
-    "clean village living Kerala"
-   ],
-   "title": "പ്രതീക്ഷകൾ",
-   "points": [
-    "ജീവിതനിലവാരം ഉയരും",
-    "പാർശ്വവൽക്കൃതർക്ക് വലിയ ആശ്വാസം"
-   ]
+   "topic": "എന്തുകൊണ്ടാണ് വൈദ്യുതി കമ്പിയിലിരിക്കുന്ന പക്ഷികൾക്ക് ഷോക്കേൽക്കാത്തത്?",
+   "context": "FACT REEL. Answer: പക്ഷിയുടെ രണ്ട് കാലുകളും ഒരേ ലൈനിൽ മാത്രമായതിനാൽ സർക്യൂട്ട് പൂർത്തിയാകാതെയും വോൾട്ടേജ് വ്യത്യാസമില്ലാതെയും വൈദ്യുതി ശരീരത്തിലൂടെ പ്രവഹിക്കാത്തതിനാലാണിത്.. Scene 1 must open with a curiosity question such as 'ഇത് എന്തുകൊണ്ടാണെന്ന് അറിയാമോ?' and tease the answer. Reveal the answer in the middle scenes."
   },
   {
-   "narration": "ഇതുപോലുള്ള പ്രധാന വാർത്തകളും പദ്ധതികളും ലളിതമായി വേഗത്തിൽ മനസ്സിലാക്കാൻ കുട്ടേട്ടൻ പേജ് ഇപ്പോൾ തന്നെ ഫോളോ ചെയ്യൂ.",
-   "keywords": "social media update",
-   "image_prompt": "Modern graphic layout on a soft background symbolizing social communication, news feeds, and digital interaction",
-   "wiki_title": "",
-   "search_queries": [
-    "smartphone holding digital news screen",
-    "clean media studio background"
-   ],
-   "title": "ഫോളോ ചെയ്യൂ",
-   "points": [
-    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
-    "വിശ്വാസ്യതയുള്ള വാർത്തകൾക്ക്"
-   ]
+   "topic": "എന്തുകൊണ്ടാണ് തിളപ്പിച്ച വെള്ളത്തിൽ നിന്നുണ്ടാക്കുന്ന ഐസ് കൂടുതൽ സുതാര്യമായിരിക്കുന്നത്?",
+   "context": "FACT REEL. Answer: വെള്ളം തിളപ്പിക്കുമ്പോൾ അതിലടങ്ങിയ സൂക്ഷ്മവാതകങ്ങളും വായുകുമിളകളും പുറത്തുപോകുന്നതിനാലാണ് അത്തരം ഐസ് സ്ഫടികം പോലെ തെളിഞ്ഞുകാണുന്നത്.. Scene 1 must open with a curiosity question such as 'ഇത് എന്തുകൊണ്ടാണെന്ന് അറിയാമോ?' and tease the answer. Reveal the answer in the middle scenes."
+  },
+  {
+   "topic": "എന്തുകൊണ്ടാണ് നമ്മൾ കണ്ണുചിമ്മുന്നത് ഓർക്കാത്തത്?",
+   "context": "FACT REEL. Answer: കണ്ണുചിമ്മുന്ന ആ ചെറിയ നിമിഷങ്ങളിൽ തലച്ചോറ് കാഴ്ചയുടെ അനുഭവം തടസ്സപ്പെടാത്ത വിധം സ്വയം പൊരുത്തപ്പെടുന്നതുകൊണ്ടാണ് നാം അത് ശ്രദ്ധിക്കാത്തത്.. Scene 1 must open with a curiosity question such as 'ഇത് എന്തുകൊണ്ടാണെന്ന് അറിയാമോ?' and tease the answer. Reveal the answer in the middle scenes."
   }
- ],
- "caption": "🏠 32,000 പുതിയ വീടുകൾ: കേരളത്തിലെ SC/ST കുടുംബങ്ങൾക്ക് ആശ്വാസമായി പുതിയ ഭവന പദ്ധതികൾ!\n\nസംസ്ഥാനത്തെ പാർശ്വവൽക്കരിക്കപ്പെട്ട ജനവിഭാഗങ്ങൾക്ക് സുരക്ഷിതമായ പാർപ്പിടം ഉറപ്പാക്കാൻ ലക്ഷ്യമിട്ട് രണ്ട് പുതിയ ഭവന പദ്ധതികൾ കേരള സർക്കാർ പ്രഖ്യാപിച്ചു. മുൻ രാഷ്ട്രപതിയുടെ പേരിൽ പട്ടികജാതി വിഭാഗത്തിനായി 'കെ.ആർ നാരായണൻ ഭവന പദ്ധതി'യും, ഗോത്രനായകന്റെ സ്മരണയിൽ പട്ടികവർഗ്ഗ വിഭാഗങ്ങൾക്കായി 'കരിന്തണ്ടൻ ഭവന പദ്ധതി'യുമാണ് രൂപീകരിച്ചിരിക്കുന്നത്. രണ്ട് പദ്ധതികളിലുമായി ആകെ 32,000 വീടുകളാണ് നിർമ്മിച്ച് നൽകുന്നത്.\n\nപട്ടികജാതി, പട്ടികവർഗ്ഗ കുടുംബങ്ങൾ തലമുറകളായി നേരിടുന്ന ഭവനരാഹിത്യത്തിനും ഭൂപ്രശ്നങ്ങൾക്കും ശാശ്വത പരിഹാരം കാണുക, ദാരിദ്ര്യം ലഘൂകരിക്കുക, എല്ലാവർക്കും അന്തസ്സുള്ള ജീവിതസാഹചര്യം ഒരുക്കുക എന്നിവയാണ് പദ്ധതിയുടെ പ്രധാന ലക്ഷ്യങ്ങൾ. ഭരണഘടനാപരമായ സാമൂഹിക നീതി നടപ്പിലാക്കുക എന്ന ഉത്തരവാദിത്തം കൂടിയാണ് ഇതിലൂടെ സർക്കാർ നിർവ്വഹിക്കുന്നത്.\n\nപട്ടികജാതി-പട്ടികവർഗ്ഗ വികസന വകുപ്പാണ് പദ്ധതിയുടെ സാമ്പത്തിക വിഹിതം കൈകാര്യം ചെയ്യുന്നത്. പഞ്ചായത്തുകൾ ഉൾപ്പെടെയുള്ള തദ്ദേശ സ്വയംഭരണ സ്ഥാപനങ്ങൾ വഴിയാണ് ദാരിദ്ര്യരേഖയ്ക്ക് താഴെയുള്ള അർഹരായ ഗുണഭോക്താക്കളെ കണ്ടെത്തുക. ഫണ്ടുകൾ ഘട്ടംഘട്ടമായി നൽകി നിർമ്മാണം പൂർത്തിയാക്കാനാണ് നിശ്ചയിച്ചിരിക്കുന്നത്.\n\nചരിത്രപരമായ മുന്നേറ്റമായി സാമൂഹിക പ്രവർത്തകർ ഇതിനെ കാണുമ്പോൾ തന്നെ, പദ്ധതിയുടെ സമയബന്ധിതമായ നടത്തിപ്പിനെക്കുറിച്ച് ആശങ്കകളും ഉയരുന്നുണ്ട്. നിർമ്മാണ സാമഗ്രികളുടെ ഗുണനിലവാരം ഉറപ്പാക്കണമെന്നും ഉദ്യോഗസ്ഥതലത്തിലെ കാലതാമസം ഒഴിവാക്കണമെന്നും ആവശ്യമുയരുന്നുണ്ട്. എല്ലാ ജില്ലകളിലേക്കും വിഹിതം തുല്യമായി എത്തുമോ എന്നതും പ്രധാനമാണ്.\n\nഅർഹരായ ഗുണഭോക്താക്കളുടെ പട്ടിക അന്തിമമാക്കലും ബജറ്റ് ഫണ്ട് തദ്ദേശ സ്ഥാപനങ്ങളിലേക്ക് കൈമാറലുമാണ് അടുത്ത ഘട്ടത്തിൽ നടക്കുക. ഈ മുപ്പത്തിരണ്ടായിരം വീടുകൾ പൂർത്തിയാകുന്നതോടെ വലിയൊരു വിഭാഗം ജനങ്ങളുടെ ജീവിതനിലവാരത്തിൽ സുപ്രധാന മാറ്റമുണ്ടാകും.\n\nഇത്തരം ഭവനപദ്ധതികൾ സമയബന്ധിതമായി പാവപ്പെട്ടവരിലേക്ക് എത്താൻ സർക്കാർ സംവിധാനങ്ങൾ കൂടുതൽ ശ്രദ്ധിക്കേണ്ട കാര്യങ്ങൾ എന്തൊക്കെയായിരിക്കണം?\n\n📲 ജനങ്ങൾക്ക് ഉപകാരപ്രദമായ പ്രധാന വാർത്തകളും വസ്തുതകളും കൃത്യമായി അറിയാൻ കുട്ടേട്ടൻ പേജ് ഇപ്പോൾ തന്നെ ഫോളോ ചെയ്യൂ.\n\n#KeralaGovernment #HousingScheme #KRNarayanan #Karinthandan #KeralaNews #SocialJustice #KeralaWelfare #Kuttettan\n\nഉറവിടം: Kerala SC/ST Development Department Official Briefings, Kerala State Government Welfare Announcements, Malayalam Regional News Reports",
- "cover": {
-  "tag": "വമ്പൻ പദ്ധതി",
-  "top": "കേരള സർക്കാരിന്റെ പ്രഖ്യാപനം",
-  "big": "32,000 വീടുകൾ",
-  "highlight": "പുതിയ ഭവന പദ്ധതികൾ!",
-  "teaser": "കെ.ആർ നാരായണൻ, കരിന്തണ്ടൻ പദ്ധതികൾ വരുന്",
-  "art_prompt": "Cinematic, dramatic, clean illustration of architectural blueprints transitioning into a small, sturdy modern home in a rural landscape, golden warm sunlight, deep contrast, no text, no people"
- },
- "image_mode": "scrape"
+ ]
 }
