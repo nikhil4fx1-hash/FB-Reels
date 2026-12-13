@@ -68,7 +68,6 @@
  ],
  "context": "കേരളത്തിൽ പകൽ സമയത്ത് കടുത്ത ചൂടും രാത്രിയാകുമ്പോൾ താപനില വൻതോതിൽ താഴുകയും ചെയ്യുന്ന പുതിയ പ്രതിഭാസം അനുഭവപ്പെടുന്നു.",
  "handled": [
-  141182277,
   141182280,
   141182292,
   141182294,
@@ -117,7 +116,8 @@
   141182465,
   141182468,
   141182473,
-  141182476
+  141182476,
+  141182486
  ],
  "hook": {
   "type": "number",
@@ -239,5 +239,6 @@
   "highlight": "മാറ്റം!",
   "teaser": "പകൽ കടുത്ത ചൂട്, രാത്രി മരംകോച്ചുന്ന തണു",
   "art_prompt": "A dramatic landscape of Kerala, showing a burning orange sun rays breaking through one side, and cold white mountain fog rolling over on the other side, highly contrasted atmosphere."
- }
+ },
+ "image_mode": "scrape"
 }
