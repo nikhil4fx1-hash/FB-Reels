@@ -68,7 +68,6 @@
  ],
  "context": "AI ആളുകളെ മിഥ്യയിലേക്ക് നയിക്കുമെന്ന സോഹോ സ്ഥാപകന്റെ മുന്നറിയിപ്പ് ചർച്ചയാകുന്നു",
  "handled": [
-  141182274,
   141182277,
   141182280,
   141182292,
@@ -117,7 +116,8 @@
   141182462,
   141182465,
   141182468,
-  141182473
+  141182473,
+  141182476
  ],
  "hook": {
   "type": "question",
@@ -249,5 +249,6 @@
   "highlight": "എഐ വഞ്ചിക്കുമോ?",
   "teaser": "സത്യം ഇനി തിരിച്ചറിയാൻ കഴിയില്ല...",
   "art_prompt": "A dramatic, cinematic digital landscape where reality is cracking like glass, revealing a glitchy, artificial digital world underneath, high contrast, no text."
- }
+ },
+ "image_mode": "scrape"
 }
