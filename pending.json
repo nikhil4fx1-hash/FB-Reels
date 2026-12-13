@@ -68,7 +68,6 @@
  ],
  "context": "8th Pay Commission-ഉം ശമ്പള കുടിശ്ശികയുമായി ബന്ധപ്പെട്ട വാർത്തകൾ ചർച്ചയാകുന്നു.",
  "handled": [
-  141182280,
   141182292,
   141182294,
   141182306,
@@ -117,7 +116,8 @@
   141182468,
   141182473,
   141182476,
-  141182486
+  141182486,
+  141182489
  ],
  "hook": {
   "type": "number",
@@ -271,5 +271,6 @@
   "highlight": "18 മാസം!",
   "teaser": "ലക്ഷങ്ങൾ അക്കൗണ്ടിലേക്ക് എത്തും...",
   "art_prompt": "A glowing, futuristic physical coin and a digital bar chart representing massive wealth accumulation, shot on a dark dramatic studio background with warm golden lighting, 3D render."
- }
+ },
+ "image_mode": "scrape"
 }
