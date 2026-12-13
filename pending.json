@@ -68,7 +68,6 @@
  ],
  "context": "പുതിയ റെയിൽവൺ ആപ്പിലൂടെ തത്കാൽ ടിക്കറ്റ് ബുക്കിംഗ് കൂടുതൽ ലളിതമാകുന്നു",
  "handled": [
-  141182262,
   141182267,
   141182274,
   141182277,
@@ -117,7 +116,8 @@
   141182445,
   141182451,
   141182462,
-  141182465
+  141182465,
+  141182468
  ],
  "hook": {
   "type": "number",
@@ -255,5 +255,6 @@
   "highlight": "ബുക്കിംഗ് 11 സെക്കൻഡിൽ",
   "teaser": "തത്കാൽ ബുക്കിംഗ് ഇനി വളരെ എളുപ്പമാകും...",
   "art_prompt": "A modern Indian bullet train with sleek blue streaks of light, high speed, dynamic and powerful energy, dark technical and futuristic background, no text"
- }
+ },
+ "image_mode": "scrape"
 }
