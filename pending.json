@@ -1,7 +1,7 @@
 {
- "status": "waiting_media",
+ "status": "posted",
  "created": 1797135412.7422185,
- "offset": 141182451,
+ "offset": 141182452,
  "topic": "എന്തുകൊണ്ടാണ് മറ്റൊരാൾ കോട്ടുവായ ഇടുമ്പോൾ നമുക്കും വരുന്നത്?",
  "suggested_at": 1797133571.0803719,
  "seen_topics": [
@@ -147,8 +147,8 @@
   }
  ],
  "style": "slides",
- "cover_style_idx": 3,
- "last_cover_layout": "editorial_staggered",
+ "cover_style_idx": 0,
+ "last_cover_layout": "parchment_split",
  "scenes": [
   {
    "narration": "അമ്പതു വയസ്സുകഴിഞ്ഞവരിൽ കോട്ടുവായ പകരാൻ നാല്പത്തിയൊന്ന് ശതമാനം മാത്രമേ സാധ്യതയുള്ളൂ എന്ന് പഠനങ്ങൾ വ്യക്തമാക്കുന്നു. ഇതിന് പിന്നിലെ യഥാർത്ഥ കാരണം തലച്ചോറിലെ മിറർ ന്യൂറോണുകളാണ്.",
