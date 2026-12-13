@@ -1,7 +1,7 @@
 {
- "status": "waiting_media",
+ "status": "posted",
  "created": 1797144198.0998538,
- "offset": 141182467,
+ "offset": 141182469,
  "topic": "റെയിൽവൺ ആപ്പ്: തത്കാൽ ടിക്കറ്റ് ബുക്കിംഗ് ഇനി എളുപ്പമാകും",
  "suggested_at": 1797143522.140078,
  "seen_topics": [
@@ -147,8 +147,8 @@
   }
  ],
  "style": "slides",
- "cover_style_idx": 4,
- "last_cover_layout": "royal_framed_hero",
+ "cover_style_idx": 2,
+ "last_cover_layout": "sunburst_stamp",
  "scenes": [
   {
    "narration": "തത്കാൽ ബുക്കിംഗ് ഇനി വെറും പതിനൊന്ന് സെക്കൻഡിൽ പൂർത്തിയാക്കാൻ റെയിൽവൺ ആപ്പിലൂടെ സാധിക്കും! സാധാരണ പെയ്മെന്റ് പരാജയങ്ങൾ ഒഴിവാക്കാൻ ഈ പുതിയ ആപ്പ് സഹായിക്കുന്നു.",
