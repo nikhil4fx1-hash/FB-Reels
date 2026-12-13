@@ -68,7 +68,6 @@
  ],
  "context": "",
  "handled": [
-  141182235,
   141182238,
   141182241,
   141182253,
@@ -117,7 +116,8 @@
   141182432,
   141182435,
   141182438,
-  141182441
+  141182441,
+  141182445
  ],
  "hook": {
   "type": "number",
@@ -264,5 +264,6 @@
   "highlight": "പുതിയ ഭവന പദ്ധതികൾ!",
   "teaser": "കെ.ആർ നാരായണൻ, കരിന്തണ്ടൻ പദ്ധതികൾ വരുന്",
   "art_prompt": "Cinematic, dramatic, clean illustration of architectural blueprints transitioning into a small, sturdy modern home in a rural landscape, golden warm sunlight, deep contrast, no text, no people"
- }
+ },
+ "image_mode": "scrape"
 }
