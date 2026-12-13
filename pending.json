@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1797172866.927715,
+ "status": "waiting_media",
+ "created": 1797173242.3792863,
  "offset": 141182499,
  "topic": "സ്പെഷ്യൽ അരി തന്നില്ലെങ്കിൽ റേഷൻ കടകളിൽ പ്രധാനമന്ത്രിയുടെ ചിത്രം വെക്കില്ല",
  "suggested_at": 1797172728.1011744,
@@ -120,34 +120,140 @@
   141182497
  ],
  "hook": {
-  "type": "number",
-  "verbal": "പ്രതിദിനം രണ്ടായിരത്തിലധികം വ്യാജ ടിക്കറ്റുകളാണ് ശബരിമലയിൽ ഉദ്യോഗസ്ഥരുടെ കണ്ണ് വെട്ടിച്ച് കയറിപ്പോയത്.",
-  "text": "2000 വ്യാജ ടിക്കറ്റുകൾ!"
+  "type": "result",
+  "verbal": "ഇരുപത്തയ്യായിരം ടൺ ക്രിസ്മസ് അരി തന്നില്ലെങ്കിൽ റേഷൻ കടകളിൽ പ്രധാനമന്ത്രിയുടെ ചിത്രം വെക്കില്ലെന്ന് കേരള സർക്കാർ പ്രഖ്യാപിച്ചു.",
+  "text": "അരി തന്നില്ലെങ്കിൽ മോദിയുടെ പടമില്ല!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "സെർവർ തകരാറാണെന്ന് കരുതി വിട്ടത് പ്രതിദിനം രണ്ടായിരം വ്യാജ ടിക്കറ്റുകൾ!"
+   "text": "അരിക്ക് വേണ്ടി കേരളം കാണിച്ച ആ അബദ്ധം ഇതാണ്!"
   },
   {
    "type": "number",
-   "text": "പ്രതിദിനം 2000 വ്യാജ ടിക്കറ്റുകൾ; ശബരിമലയിലെ വൻ തട്ടിപ്പ് ഇങ്ങനെ!"
+   "text": "ഇരുപത്തയ്യായിരം ടൺ അരിയും റേഷൻ കടയിലെ ചിത്രവും!"
   },
   {
    "type": "result",
-   "text": "സന്നിധാനത്തെ അനിയന്ത്രിത തിരക്കിന് പിന്നിൽ ഫോട്ടോഷോപ്പ് ചെയ്ത വ്യാജ ടിക്കറ്റുകൾ!"
+   "text": "അരി തന്നില്ലെങ്കിൽ റേഷൻ കടകളിൽ മോദിയുടെ ചിത്രം വെക്കില്ല!"
   },
   {
    "type": "question",
-   "text": "സൗജന്യ വെർച്വൽ ക്യൂ ടിക്കറ്റിൽ ഇവർ എങ്ങനെ ലക്ഷങ്ങൾ തട്ടി?"
+   "text": "റേഷൻ കടകളിൽ മോദിയുടെ ഫോട്ടോ നിർബന്ധമാക്കുന്നത് എന്തുകൊണ്ട്?"
   },
   {
    "type": "secret",
-   "text": "ദർശനം കഴിഞ്ഞവരുടെ ടിക്കറ്റ് ഉപയോഗിച്ച് ശബരിമലയിൽ നടന്ന വൻ തട്ടിപ്പ്!"
+   "text": "പണം നൽകുന്ന അരിക്ക് എന്തിനാണ് മോദിയുടെ പരസ്യം?"
   }
  ],
  "style": "slides",
  "cover_style_idx": 3,
  "last_cover_layout": "diagonal_triple_brush",
- "image_mode": "scrape"
+ "scenes": [
+  {
+   "narration": "ഇരുപത്തയ്യായിരം ടൺ ക്രിസ്മസ് അരി തന്നില്ലെങ്കിൽ റേഷൻ കടകളിൽ പ്രധാനമന്ത്രിയുടെ ചിത്രം വെക്കില്ലെന്ന് കേരള സർക്കാർ പ്രഖ്യാപിച്ചു.",
+   "keywords": "ration shop kerala",
+   "image_prompt": "A small traditional ration shop in Kerala with a wooden counter and sacks of rice, surrounded by lush green coconut palms under a clear blue sky.",
+   "wiki_title": "Kerala",
+   "search_queries": [
+    "Kerala ration shop",
+    "Public Distribution System Kerala"
+   ],
+   "title": "മുന്നറിയിപ്പ്",
+   "points": [
+    "25,000 ടൺ അരി വേണം",
+    "അനുമതി നൽകിയില്ലെങ്കിൽ",
+    "മോദിയുടെ ചിത്രം വെക്കില്ല"
+   ]
+  },
+  {
+   "narration": "ഉത്സവ സീസണിൽ വിലക്കയറ്റം തടയാൻ എഫ്സിഐയിൽ നിന്നും പണം നൽകി അരി വാങ്ങാനാണ് സംസ്ഥാന സർക്കാർ അനുമതി തേടിയത്.",
+   "keywords": "rice bags market",
+   "image_prompt": "Sacks of raw white rice stored inside a large government food warehouse with bright lighting and professional atmosphere.",
+   "wiki_title": "Food Corporation of India",
+   "search_queries": [
+    "Food Corporation of India godown",
+    "rice warehouse India"
+   ],
+   "title": "ആവശ്യം",
+   "points": [
+    "വിലക്കയറ്റം തടയാൻ ശ്രമം",
+    "പണം നൽകി വാങ്ങും",
+    "കേന്ദ്ര നിലപാട് നിർണ്ണായകം"
+   ]
+  },
+  {
+   "narration": "എന്നാൽ അരി അനുവദിക്കണമെങ്കിൽ പ്രധാനമന്ത്രിയുടെ ചിത്രവും ക്യുആർ കോഡും ഉള്ള പരസ്യബോർഡുകൾ സ്ഥാപിക്കണമെന്ന് കേന്ദ്രം കടുത്ത വ്യവസ്ഥ വെക്കുകയായിരുന്നു.",
+   "keywords": "promotional banner billboard",
+   "image_prompt": "An empty public notice board at a government office designed to hold large posters, professional setup.",
+   "wiki_title": "Pradhan Mantri Garib Kalyan Anna Yojana",
+   "search_queries": [
+    "Pradhan Mantri Garib Kalyan Anna Yojana banner",
+    "government advertising board"
+   ],
+   "title": "നിബന്ധന",
+   "points": [
+    "ചിത്രവും ക്യുആർ കോഡും",
+    "പരസ്യം നിർബന്ധമാക്കി",
+    "കേന്ദ്രത്തിന്റെ സമ്മർദ്ദം"
+   ]
+  },
+  {
+   "narration": "അരി വൈകരുതെന്ന് കരുതി മുഖ്യമന്ത്രി ആദ്യം കത്തയച്ചെങ്കിലും കേന്ദ്രം വീണ്ടും കടുംപിടുത്തം തുടർന്നതോടെ കേരളം ഒടുവിൽ കടുത്ത നിലപാടിലേക്ക് മാറി.",
+   "keywords": "official state government",
+   "image_prompt": "A modern administrative government building in Kerala with official signage and clean architectural design.",
+   "wiki_title": "Anoop Jacob",
+   "search_queries": [
+    "Anoop Jacob Kerala",
+    "Kerala government secretariat"
+   ],
+   "title": "തീരുമാനം",
+   "points": [
+    "ആദ്യം കത്തയച്ച് അനുനയിച്ചു",
+    "പിന്നീട് നിലപാട് മാറ്റി",
+    "വിട്ടുവീഴ്ചയ്ക്കില്ലെന്ന് മന്ത്രി"
+   ]
+  },
+  {
+   "narration": "സ്വന്തം പണം കൊടുത്തു വാങ്ങുന്ന അരിയുടെ പേരിൽ രാഷ്ട്രീയ പരസ്യം അനുവദിക്കില്ലെന്ന് ഭക്ഷ്യമന്ത്രി അനൂപ് ജേക്കബ് വ്യക്തമാക്കിയിട്ടുണ്ട്.",
+   "keywords": "minister press meet",
+   "image_prompt": "A formal press conference table with microphones and official banners in Kerala, professional journalism setup.",
+   "wiki_title": "Anoop Jacob",
+   "search_queries": [
+    "Kerala Minister press conference",
+    "minister Anoop Jacob speaking"
+   ],
+   "title": "പ്രതികരണം",
+   "points": [
+    "റേഷൻ ജനങ്ങളുടെ അവകാശം",
+    "ആരുടെയും ഔദാര്യമല്ല",
+    "ചിത്രം വെക്കില്ലെന്ന് മന്ത്രി"
+   ]
+  },
+  {
+   "narration": "കേരളത്തിലെ ഇത്തരം പ്രധാന രാഷ്ട്രീയ തർക്കങ്ങളുടെയും വാർത്തകളുടെയും വസ്തുതകൾ ദിവസവും അറുപത് സെക്കൻഡിൽ അറിയാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.",
+   "keywords": "social media follow",
+   "image_prompt": "A modern abstract visual representing social media connections with a prominent follow button on a dark tech background.",
+   "wiki_title": "",
+   "search_queries": [
+    "smartphone holding with follow button",
+    "social media interaction"
+   ],
+   "title": "ഫോളോ ചെയ്യാം",
+   "points": [
+    "ദിവസവും പ്രധാന വാർത്തകൾ",
+    "ലളിതമായ രാഷ്ട്രീയ വിശകലനം",
+    "കുട്ടേട്ടൻ പേജ് ഫോളോ ചെയ്യൂ"
+   ]
+  }
+ ],
+ "caption": "അരി തന്നില്ലെങ്കിൽ റേഷൻ കടകളിൽ മോദിയുടെ പടം വെക്കില്ല! 🌾\n\nകേരളത്തിലെ റേഷൻ കടകളിൽ കേന്ദ്ര സർക്കാർ വിതരണം ചെയ്യുന്ന പദ്ധതികളുടെ ഭാഗമായി പ്രധാനമന്ത്രി നരേന്ദ്ര മോദിയുടെ ചിത്രം പ്രദർശിപ്പിക്കുന്നതിനെച്ചൊല്ലി പുതിയ രാഷ്ട്രീയ പോരാട്ടം ഉടലെടുത്തിരിക്കുകയാണ്. ക്രിസ്മസ്-പുതുവത്സര ഉത്സവ സീസണിൽ പൊതുവിപണിയിലെ അരിവില നിയന്ത്രിക്കുന്നതിനായി കേരള സർക്കാർ ആവശ്യപ്പെട്ട 25,000 മെട്രിക് ടൺ പ്രത്യേക അരി വിഹിതം കേന്ദ്ര സർക്കാർ അനുവദിച്ചില്ലെങ്കിൽ, റേഷൻ കടകളിൽ പ്രധാനമന്ത്രിയുടെ ചിത്രം വെക്കില്ലെന്ന് സംസ്ഥാന ഭക്ഷ്യവകുപ്പ് വ്യക്തമാക്കി.\n\nഎന്താണ് ഈ തർക്കത്തിന് പിന്നിൽ? ഡിസംബർ ആദ്യവാരം കേരളത്തിൽ അരിവില കുതിച്ചുയർന്നതിനെത്തുടർന്ന്, വില നിയന്ത്രിക്കാൻ 25,000 മെട്രിക് ടൺ അരി എഫ്.സി.ഐ വഴി ഓപ്പൺ മാർക്കറ്റ് സെയിൽ സ്കീം (OMSS) പ്രകാരം വാങ്ങാൻ സംസ്ഥാനം അനുമതി തേടിയിരുന്നു. ഇതിന് പൂർണ്ണ തുക നൽകാൻ സംസ്ഥാനം തയാറായിരുന്നു. എന്നാൽ ഈ അരി അനുവദിക്കണമെങ്കിൽ റേഷൻ കടകളിൽ പ്രധാനമന്ത്രിയുടെ ചിത്രവും ക്യുആർ കോഡും വെക്കണമെന്ന വ്യവസ്ഥ എഫ്.സി.ഐ മുന്നോട്ട് വെച്ചു. അരി ലഭിക്കാൻ ആദ്യം യു.ഡി.എഫ് സർക്കാർ ഇതിന് വഴങ്ങുകയും മുഖ്യമന്ത്രി വി.ഡി. സതീശൻ പ്രധാനമന്ത്രിക്ക് കത്തയക്കുകയും ചെയ്തു. എന്നാൽ ഇതിനെതിരെ പ്രതിപക്ഷ നേതാവ് പിണറായി വിജയൻ രംഗത്തെത്തി.\n\nഎന്നാൽ കത്തയച്ചിട്ടും കേന്ദ്രം അനുമതി വൈകിച്ചതോടെയാണ് ഭക്ഷ്യമന്ത്രി അനൂപ് ജേക്കബ് നിലപാട് കടുപ്പിച്ചത്. പണം നൽകി വാങ്ങുന്ന അരിക്ക് പരസ്യം വെക്കേണ്ടതില്ലെന്നും, ജനങ്ങളുടെ അവകാശമാണ് റേഷനെന്നും അദ്ദേഹം പറഞ്ഞു. എൽ.ഡി.എഫ് ഭരണകാലത്ത് ഈ ചിത്രങ്ങൾ റേഷൻ കടകളിൽ വെക്കാതെ സൂക്ഷിച്ചുവെക്കുകയായിരുന്നു. റേഷൻ വിതരണം പൗരന്മാരുടെ അവകാശമാണെന്നും ഇത് രാഷ്ട്രീയ പ്രചാരണത്തിനുള്ള ഉപകരണമല്ലെന്നും സംസ്ഥാനം വ്യക്തമാക്കുന്നു.\n\nഈ രാഷ്ട്രീയ വടംവലി കാരണം ദുരിതത്തിലാകുന്നത് സാധാരണക്കാരാണ്. ഉത്സവ സീസണിൽ വിലക്കയറ്റം തടയാൻ കഴിഞ്ഞില്ലെങ്കിൽ ജനങ്ങൾക്ക് അത് വലിയ പ്രതിസന്ധിയാകും. ഈ തർക്കം തുടരുമ്പോൾ കേന്ദ്ര നിലപാട് എന്താകുമെന്നാണ് ഇനി കാണേണ്ടത്.\n\nപണം നൽകി വാങ്ങുന്ന റേഷൻ വിഹിതത്തിനും ഇങ്ങനെ രാഷ്ട്രീയ പരസ്യം നൽകണമെന്ന് കേന്ദ്ര സർക്കാർ നിർബന്ധിക്കുന്നത് ശരിയാണോ? നിങ്ങളുടെ അഭിപ്രായങ്ങൾ പങ്കുവെക്കൂ.\n\n📲 ഇതുപോലെയുള്ള ലളിതവും കൃത്യവുമായ രാഷ്ട്രീയ വിശകലനങ്ങൾ ദിവസവും അറിയാൻ ഇപ്പോൾത്തന്നെ 'കുട്ടേട്ടൻ' ഫോളോ ചെയ്യൂ!\n\n#KeralaNews #RationShopRow #KeralaPolitics #Kuttettan #FoodSecurity #AnoopJacob #NarendraModi #KeralaRation\n\nഉറവിടം: Mathrubhumi, Kerala Kaumudi, The New Indian Express",
+ "cover": {
+  "tag": "ബ്രേക്കിംഗ്",
+  "top": "കേരളം VS കേന്ദ്രം",
+  "big": "അരിപ്പോര്!",
+  "highlight": "ചിത്രം വെക്കില്ല!",
+  "teaser": "അരി തന്നില്ലെങ്കിൽ മോദിയുടെ പടമില്ല...",
+  "art_prompt": "A dynamic close-up shot of dry white rice grains spilling out of a traditional burlap sack onto a dark wooden table with soft side lighting, no text, no people."
+ }
 }
