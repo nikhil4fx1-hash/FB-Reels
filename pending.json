@@ -68,7 +68,6 @@
  ],
  "context": "രാമായണത്തിന്റെ എക്സ്റ്റൻഡഡ് എഡിഷൻ സ്ട്രീമിംഗിലേക്ക് എത്തുന്നു.",
  "handled": [
-  141182267,
   141182274,
   141182277,
   141182280,
@@ -117,7 +116,8 @@
   141182451,
   141182462,
   141182465,
-  141182468
+  141182468,
+  141182473
  ],
  "hook": {
   "type": "question",
@@ -271,5 +271,6 @@
   "highlight": "വാടക നൽകണോ?",
   "teaser": "സബ്സ്ക്രിപ്ഷൻ ഉള്ളവരും വീണ്ടും പണം നൽകേണ",
   "art_prompt": "A majestic golden cinematic crown lying on a digital glowing screen with traditional Indian motifs and a deep blue background, dramatic lighting, high quality, text-free."
- }
+ },
+ "image_mode": "scrape"
 }
