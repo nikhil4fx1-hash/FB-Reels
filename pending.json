@@ -1,7 +1,7 @@
 {
- "status": "waiting_media",
+ "status": "posted",
  "created": 1797139260.6694012,
- "offset": 141182461,
+ "offset": 141182463,
  "topic": "2027-ൽ ലോകത്തെ കാത്തിരിക്കുന്നത് അജ്ഞാത രോഗമോ?\n   ↳ വാൻഗയുടെ പ്രവചനങ്ങൾ സോഷ്യൽ മീഡിയയിൽ വലിയ ചർച്ചയാകുന്നു",
  "suggested_at": 1797138723.7572048,
  "seen_topics": [
@@ -147,8 +147,8 @@
   }
  ],
  "style": "slides",
- "cover_style_idx": 0,
- "last_cover_layout": "parchment_split",
+ "cover_style_idx": 3,
+ "last_cover_layout": "classic_spotlight",
  "scenes": [
   {
    "narration": "രണ്ടായിരത്തി ഇരുപത്തിയേഴിൽ അജ്ഞാത രോഗവും സൂപ്പർ മനുഷ്യരും വരുമെന്ന് പ്രചരണം! അന്തരിച്ച ബൾഗേറിയൻ പ്രവചനക്കാരി ബാബ വംഗയുടേതെന്ന പേരിൽ സോഷ്യൽ മീഡിയയിൽ ഇത് വലിയ ചർച്ചയാണ്.",
