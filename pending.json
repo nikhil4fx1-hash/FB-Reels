@@ -68,7 +68,6 @@
  ],
  "context": "",
  "handled": [
-  141182238,
   141182241,
   141182253,
   141182262,
@@ -117,7 +116,8 @@
   141182435,
   141182438,
   141182441,
-  141182445
+  141182445,
+  141182451
  ],
  "hook": {
   "type": "number",
@@ -255,5 +255,6 @@
   "highlight": "അറിയേണ്ട വിവരങ്ങൾ",
   "teaser": "മറ്റുള്ളവർ ചെയ്യുമ്പോൾ നമുക്കും വരുന്നത്",
   "art_prompt": "A stylized conceptual rendering of a human brain with synapses firing glowing energy lines, high-tech abstract style, black background, textless, premium quality"
- }
+ },
+ "image_mode": "scrape"
 }
