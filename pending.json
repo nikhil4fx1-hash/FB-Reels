@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1797163508.4337268,
+ "status": "waiting_media",
+ "created": 1797163735.739973,
  "offset": 141182484,
  "topic": "പകൽ വെയിലും രാത്രി തണുപ്പും; കേരളത്തിൽ അപൂർവ്വ കാലാവസ്ഥാ മാറ്റം",
  "suggested_at": 1797163368.2991807,
@@ -121,32 +121,123 @@
  ],
  "hook": {
   "type": "number",
-  "verbal": "മൂന്ന് പുതിയ കരാറുകളുമായി ബ്രിട്ടൻ വീണ്ടും യൂറോപ്യൻ യൂണിയനിലേക്ക് മടങ്ങുകയാണോ?",
-  "text": "3 പുതിയ കരാറുകൾ!"
+  "verbal": "ഒരൊറ്റ ദിവസം പതിനഞ്ചു ഡിഗ്രി താപനില മാറിമറിയുന്ന അപൂർവ്വ പ്രതിഭാസത്തിലാണ് ഇപ്പോൾ കേരളം ഉള്ളത്.",
+  "text": "15 ഡിഗ്രി താപവ്യതിയാനം!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "ബ്രെക്സിറ്റ് വലിയ തെറ്റെന്ന് ബ്രിട്ടീഷ് പ്രധാനമന്ത്രി തുറന്നുപറഞ്ഞോ?"
+   "text": "ഈ കാണുന്ന തണുപ്പ് സാധാരണ മഞ്ഞുകാലമല്ല, തെറ്റിദ്ധരിക്കരുത്!"
   },
   {
    "type": "number",
-   "text": "3 പുതിയ കരാറുകളുമായി ബ്രിട്ടൻ വീണ്ടും യൂറോപ്യൻ യൂണിയനിലേക്ക്?"
+   "text": "ഒരൊറ്റ ദിവസം പതിനഞ്ചു ഡിഗ്രി താപവ്യതിയാനം അനുഭവപ്പെട്ട് കേരളം!"
   },
   {
    "type": "result",
-   "text": "മാക്രോൺ വിളിക്കുന്നു വെൽക്കം ബാക്ക്! ബ്രിട്ടൻ തിരികെ വരുന്നു."
+   "text": "പകൽ കടുത്ത വേനലും രാത്രി കൊടും തണുപ്പും; കേരളത്തിൽ അപൂർവ്വ പ്രതിഭാസം!"
   },
   {
    "type": "question",
-   "text": "ബ്രിട്ടൻ വീണ്ടും യൂറോപ്യൻ യൂണിയന്റെ ഭാഗമാകാൻ പോകുകയാണോ?"
+   "text": "എന്തുകൊണ്ടാണ് കേരളത്തിൽ പകൽ പൊള്ളുന്ന വെയിലും രാത്രിയിൽ കഠിന തണുപ്പും അനുഭവപ്പെടുന്നത്?"
   },
   {
    "type": "secret",
-   "text": "ആരും അറിയാതെ ബ്രിട്ടൻ ഒപ്പുവെച്ച പുതിയ മൂന്ന് കരാറുകൾ!"
+   "text": "രണ്ട് മഹാചുഴലിക്കാറ്റുകൾ ചേർന്ന് കേരളത്തിന്റെ ആകാശത്തുനിന്നും ഈർപ്പം തുടച്ചുമാറ്റി!"
   }
  ],
  "style": "slides",
  "cover_style_idx": 4,
- "last_cover_layout": "parchment_split"
+ "last_cover_layout": "parchment_split",
+ "scenes": [
+  {
+   "narration": "ഒരൊറ്റ ദിവസം പതിനഞ്ചു ഡിഗ്രി താപനില മാറിമറിയുന്ന അപൂർവ്വ പ്രതിഭാസത്തിലാണ് ഇപ്പോൾ കേരളം ഉള്ളത്. രണ്ടായിരത്തി ഇരുപത്തിയാറ് ഡിസംബർ പകുതിയോടെയാണ് പകൽ കടുത്ത ചൂടും രാത്രി കഠിന തണുപ്പും അനുഭവപ്പെടാൻ തുടങ്ങിയത്.",
+   "keywords": "kerala weather sun mist",
+   "image_prompt": "An artistic split-screen image showing one side with a blazing hot sun over a dry Kerala landscape, and the other side with cool, thick white morning mist over tea plantations, dramatic climate contrast.",
+   "wiki_title": "Kerala",
+   "search_queries": [
+    "Kerala weather mist morning",
+    "Kerala hot sun daytime"
+   ],
+   "title": "അപൂർവ്വ പ്രതിഭാസം",
+   "points": [
+    "15 ഡിഗ്രി താപവ്യതിയാനം",
+    "പകൽ പൊള്ളുന്ന വെയിൽ",
+    "രാത്രി കൊടും തണുപ്പ്"
+   ]
+  },
+  {
+   "narration": "ഇതിനുപിന്നിൽ പ്രവർത്തിച്ചത് കനി, ബെർട്രാൻഡ് എന്നീ രണ്ട് ഇരട്ട ചുഴലിക്കാറ്റുകളാണ്. ഇവ കേരളത്തിന്റെ അന്തരീക്ഷത്തിലെ ഈർപ്പവും മേഘങ്ങളും പൂർണ്ണമായി വലിച്ചെടുത്തു കൊണ്ട് ആകാശം തീർത്തും മേഘരഹിതമാക്കി മാറ്റി.",
+   "keywords": "twin cyclones satellite",
+   "image_prompt": "A cinematic weather satellite visualization showing twin tropical cyclones swirling on opposite sides of the equator near the Indian Ocean.",
+   "wiki_title": "Cyclone",
+   "search_queries": [
+    "cyclone indian ocean satellite view",
+    "tropical cyclone storm swirl"
+   ],
+   "title": "കാരണം ഇതാണ്",
+   "points": [
+    "ഇരട്ട ചുഴലിക്കാറ്റുകൾ",
+    "ഈർപ്പം നഷ്ടപ്പെട്ടു",
+    "മേഘമില്ലാത്ത ആകാശം"
+   ]
+  },
+  {
+   "narration": "മേഘങ്ങളില്ലാത്തതിനാൽ പകൽ സൂര്യപ്രകാശം നേരിട്ട് പതിച്ച് താപനില രണ്ട് മുതൽ നാല് ഡിഗ്രി വരെ ഉയരുന്നു. രാത്രിയിൽ ഈ ചൂട് തടസ്സമില്ലാതെ അതിവേഗം ബഹിരാകാശത്തേക്ക് തിരിച്ചുപോകുന്നതിനാലാണ് കഠിനമായ തണുപ്പ് അനുഭവപ്പെടുന്നത്.",
+   "keywords": "terrestrial radiation space",
+   "image_prompt": "An informational graphic styled illustration showing thermal energy radiating from Earth's bare surface directly into outer space under a cloudless night sky.",
+   "wiki_title": "Radiative cooling",
+   "search_queries": [
+    "radiative cooling clear night sky",
+    "terrestrial radiation atmosphere"
+   ],
+   "title": "ശാസ്ത്രം",
+   "points": [
+    "സൂര്യപ്രകാശം നേരിട്ട് പതിക്കുന്നു",
+    "ചൂട് ബഹിരാകാശത്തേക്ക് പോകുന്നു",
+    "അതിവേഗം തണുക്കുന്നു"
+   ]
+  },
+  {
+   "narration": "ദുരന്തനിവാരണ അതോറിറ്റി കടുത്ത ജാഗ്രതാ നിർദ്ദേശം നൽകിയിട്ടുണ്ട്. പകൽ പതിനൊന്ന് മുതൽ മൂന്ന് മണി വരെ നേരിട്ട് വെയിൽ കൊള്ളരുതെന്നും ദാഹമില്ലെങ്കിലും ധാരാളം വെള്ളം കുടിക്കണമെന്നും അറിയിപ്പിൽ പറയുന്നു.",
+   "keywords": "drinking water hot sun",
+   "image_prompt": "A person wearing light cotton clothes in Kerala drinking water from a steel bottle during a bright sunny afternoon.",
+   "wiki_title": "Kerala State Disaster Management Authority",
+   "search_queries": [
+    "KSDMA heat advisory Kerala",
+    "drinking water hot summer sun"
+   ],
+   "title": "മുന്നറിയിപ്പ്",
+   "points": [
+    "പകൽ വെയിൽ ഒഴിവാക്കുക",
+    "ധാരാളം വെള്ളം കുടിക്കുക",
+    "കോട്ടൺ വസ്ത്രങ്ങൾ ധരിക്കുക"
+   ]
+  },
+  {
+   "narration": "ദിവസവും ഇതുപോലെ നമ്മുടെ നാട്ടിലെ പ്രധാന വാർത്തകളും അവയുടെ കൃത്യമായ ശാസ്ത്രീയ വിശകലനങ്ങളും അറുപത് സെക്കൻഡിൽ അറിയാൻ ഇപ്പോൾത്തന്നെ കുട്ടേട്ടൻ എന്ന പേജ് ഫോളോ ചെയ്യൂ.",
+   "keywords": "follow social media icon",
+   "image_prompt": "A modern graphic representing a smartphone with a follow button and social media news feed icons tailored in a warm aesthetic.",
+   "wiki_title": "",
+   "search_queries": [
+    "smartphone screen social media graphic",
+    "follow us dynamic icon"
+   ],
+   "title": "ഫോളോ ചെയ്യൂ",
+   "points": [
+    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
+    "ദിവസവും 60 സെക്കൻഡ്",
+    "കൃത്യമായ വിശകലനം"
+   ]
+  }
+ ],
+ "caption": "പകൽ കടുത്ത ചൂടും രാത്രി കഠിന തണുപ്പും! കേരളത്തിൽ അപൂർവ്വ കാലാവസ്ഥാ മാറ്റം ☀️❄️\n\nകേരളത്തിൽ മുൻപെങ്ങുമില്ലാത്ത വിധം കടുത്ത താപവ്യതിയാനമാണ് ഇപ്പോൾ അനുഭവപ്പെടുന്നത്. രണ്ടായിരത്തി ഇരുപത്തിയാറ് ഡിസംബർ പത്തോടെയാണ് ഈ മാറ്റം ദൃശ്യമായത്. പുനലൂരിൽ പുലർച്ചെയുള്ള താപനില ഇരുപത് ഡിഗ്രി സെൽഷ്യസിലേക്ക് താഴ്ന്നു. അതേസമയം കോട്ടയം, കണ്ണൂർ, കാസർഗോഡ്, എറണാകുളം തുടങ്ങിയ ജില്ലകളിൽ രാവിലെ ഒൻപത് മണിവരെ നീണ്ടുനിൽക്കുന്ന കനത്ത മൂടൽമഞ്ഞാണ് ഉള്ളത്. എന്നാൽ ഇതിന് ശേഷം പെട്ടെന്ന് തന്നെ താപനില ഉയരുകയും ചൂട് സാധാരണയേക്കാൾ രണ്ട് മുതൽ നാല് ഡിഗ്രി വരെ കൂടുകയും ചെയ്യുന്നു.\n\nഎന്താണ് ഇതിനു പിന്നിലെ കാരണം?\nഭൂമധ്യരേഖയ്ക്ക് ഇരുവശത്തുമായി ഒരേ സമയം രൂപംകൊണ്ട 'കനി', 'ബെർട്രാൻഡ്' എന്നീ ഇരട്ട ചുഴലിക്കാറ്റുകളാണ് ഇതിന് വഴിതെളിച്ചത്. മാലദ്വീപിൽ ലാൻഡ് ചെയ്ത കനി ചുഴലിക്കാറ്റും തെക്കൻ അർദ്ധഗോളത്തിലെ ബെർട്രാൻഡും ചേർന്ന് അന്തരീക്ഷത്തിലെ ഈർപ്പവും മേഘങ്ങളും പൂർണ്ണമായി വലിച്ചെടുത്തു. ഇതോടെ കേരളത്തിന് മുകളിൽ ആകാശം തീർത്തും മേഘരഹിതമായി മാറി.\n\nമേഘങ്ങളുടെ ആവരണം ഇല്ലാത്തതിനാൽ പകൽ സമയത്ത് സൂര്യപ്രകാശം നേരിട്ട് പതിച്ച് ഭൂമി അതിവേഗം ചൂടാകുന്നു. എന്നാൽ രാത്രിയാകുമ്പോൾ ഈ ചൂടിനെ അന്തരീക്ഷത്തിൽ തടഞ്ഞുനിർത്താൻ മേഘങ്ങളോ ഈർപ്പമോ ഇല്ലാത്തതിനാൽ താപം അതിവേഗം ബഹിരാകാശത്തേക്ക് തിരിച്ചുപോകുന്നു (Radiation effect). ഇതാണ് രാത്രിയിലെ കഠിനമായ തണുപ്പിന് കാരണം. സാധാരണ മഞ്ഞുകാലത്തിന്റെ വരവല്ല ഇതെന്നും ആഗോളതാപനവും എൽ നിനോ പ്രതിഭാസവും ഇതിന് ആക്കം കൂട്ടുന്നുവെന്നും കാലാവസ്ഥാ നിരീക്ഷണ കേന്ദ്രം ഡയറക്ടർ നീത കെ ഗോപാൽ വ്യക്തമാക്കി.\n\nഅന്തരീക്ഷം വലിയതോതിൽ വരണ്ടുപോകുന്നതിനാൽ തീപിടുത്തങ്ങൾ ഉണ്ടാകാൻ സാധ്യതയുണ്ടെന്ന് ദുരന്തനിവാരണ അതോറിറ്റി മുന്നറിയിപ്പ് നൽകുന്നു. പൊതുജനങ്ങൾ പകൽ പതിനൊന്ന് മണി മുതൽ മൂന്ന് മണി വരെ നേരിട്ട് വെയിൽ കൊള്ളുന്നത് ഒഴിവാക്കണമെന്നും, ഡീഹൈഡ്രേഷൻ തടയാൻ ധാരാളം വെള്ളം കുടിക്കണമെന്നും കോട്ടൺ വസ്ത്രങ്ങൾ ഉപയോഗിക്കണമെന്നും നിർദ്ദേശമുണ്ട്.\n\nനിങ്ങളുടെ പ്രദേശത്ത് ഇത്തരം കടുത്ത താപവ്യതിയാനം അനുഭവപ്പെടുന്നുണ്ടോ? ഈ കാലാവസ്ഥ മാറ്റത്തെക്കുറിച്ച് നിങ്ങളുടെ അഭിപ്രായം എന്താണ്?\n\n📲 ദിവസവും ഇതുപോലെ സങ്കീർണ്ണമായ വാർത്തകൾ വളരെ ലളിതമായി അറുപത് സെക്കൻഡിൽ മനസ്സിലാക്കാൻ കുട്ടേട്ടൻ എന്ന ഫേസ്ബുക്ക് പേജ് ഇപ്പോൾത്തന്നെ ഫോളോ ചെയ്യൂ!\n\n#KeralaWeather #ClimateChange #KSDMA #CycloneKani #KeralaNews #WeatherUpdates #Kuttettan\n\nഉറവിടം: India Meteorological Department (IMD), Kerala State Disaster Management Authority (KSDMA), NASA Earth Observatory",
+ "cover": {
+  "tag": "ബ്രേക്കിംഗ്",
+  "top": "കേരളത്തിൽ അപൂർവ്വ",
+  "big": "കാലാവസ്ഥാ",
+  "highlight": "മാറ്റം!",
+  "teaser": "പകൽ കടുത്ത ചൂട്, രാത്രി മരംകോച്ചുന്ന തണു",
+  "art_prompt": "A dramatic landscape of Kerala, showing a burning orange sun rays breaking through one side, and cold white mountain fog rolling over on the other side, highly contrasted atmosphere."
+ }
 }
