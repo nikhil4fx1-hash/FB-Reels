@@ -1,7 +1,7 @@
 {
- "status": "waiting_media",
+ "status": "posted",
  "created": 1797173242.3792863,
- "offset": 141182499,
+ "offset": 141182501,
  "topic": "സ്പെഷ്യൽ അരി തന്നില്ലെങ്കിൽ റേഷൻ കടകളിൽ പ്രധാനമന്ത്രിയുടെ ചിത്രം വെക്കില്ല",
  "suggested_at": 1797172728.1011744,
  "seen_topics": [
@@ -147,8 +147,8 @@
   }
  ],
  "style": "slides",
- "cover_style_idx": 3,
- "last_cover_layout": "diagonal_triple_brush",
+ "cover_style_idx": 0,
+ "last_cover_layout": "royal_framed_hero",
  "scenes": [
   {
    "narration": "ഇരുപത്തയ്യായിരം ടൺ ക്രിസ്മസ് അരി തന്നില്ലെങ്കിൽ റേഷൻ കടകളിൽ പ്രധാനമന്ത്രിയുടെ ചിത്രം വെക്കില്ലെന്ന് കേരള സർക്കാർ പ്രഖ്യാപിച്ചു.",
