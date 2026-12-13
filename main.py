@@ -343,8 +343,7 @@ ENGAGEMENT RULES: the first sentence of scene 1 must contain a specific number, 
     own view in the comments. It must be different for every post and specific to the story. Do NOT use a generic
     stock line such as "നിങ്ങളുടെ അഭിപ്രായം കമന്റ് ചെയ്യൂ", do not sound forced or begging, and never ask for
     likes, shares or tags. The ending question must never replace details: the news must already be complete.
-  - If the goal is followers: one short line before the hashtags that gives the concrete reason to follow
-    '{PAGE_NAME}' (the same promise as in the reel's CTA), starting with 📲
+  - Do NOT include any subscribe, follow, or promotional call-to-action line (such as "ഫോളോ ചെയ്യൂ", "സബ്സ്ക്രൈബ് ചെയ്യൂ", or 📲 lines) in the caption text; keep that exclusively inside the reel video and use all available caption characters for the actual news details.
   - 5 to 8 relevant hashtags at the very end
 
 "cover": the TEXT HOOK as a news-channel style thumbnail poster, in Malayalam, very short and punchy. Use a number
@@ -1450,6 +1449,46 @@ def _wrap_lines(text, max_w, sizes=(70, 62, 54, 46)):
     return f, size, lines
 
 
+LOGO_PATH = os.environ.get("LOGO_PATH") or "logo.png"
+OUTRO_PATH = os.environ.get("OUTRO_PATH") or "outro.mp4"
+_LOGO_SPRITE_CACHE = {"key": None, "img": None}
+
+
+def _get_logo_sprite(size=108):
+    """Loads logo.png (or logo.jpg), fits into a neat circular badge with soft shadow & white rim."""
+    candidates = [LOGO_PATH, "logo.png", "logo.jpg", "logo.jpeg", "logo.webp"]
+    path = next((p for p in candidates if p and os.path.exists(p)), None)
+    if not path:
+        return None
+    mtime = os.path.getmtime(path)
+    cache_key = (path, mtime, size)
+    if _LOGO_SPRITE_CACHE["key"] == cache_key:
+        return _LOGO_SPRITE_CACHE["img"]
+    try:
+        raw = Image.open(path).convert("RGBA")
+        # Fit inside square without cutting off edges, then mask to clean circle
+        im = ImageOps.fit(raw, (size, size), Image.Resampling.LANCZOS)
+        mask = Image.new("L", (size, size), 0)
+        ImageDraw.Draw(mask).ellipse([0, 0, size - 1, size - 1], fill=255)
+        pad = 12
+        badge = Image.new("RGBA", (size + pad * 2, size + pad * 2), (0, 0, 0, 0))
+        sh = Image.new("RGBA", badge.size, (0, 0, 0, 0))
+        ImageDraw.Draw(sh).ellipse([pad - 2, pad + 2, pad + size + 2, pad + size + 6], fill=(0, 0, 0, 140))
+        sh = sh.filter(ImageFilter.GaussianBlur(4))
+        badge = Image.alpha_composite(badge, sh)
+        ImageDraw.Draw(badge).ellipse([pad - 3, pad - 3, pad + size + 3, pad + size + 3], fill=(255, 255, 255, 225))
+        badge.paste(im, (pad, pad), mask)
+        # Slightly translucent (92% opacity) so it looks like a sleek broadcast bug
+        alpha = badge.split()[3].point(lambda a: int(a * 0.92))
+        badge.putalpha(alpha)
+        _LOGO_SPRITE_CACHE["key"] = cache_key
+        _LOGO_SPRITE_CACHE["img"] = badge
+        return badge
+    except Exception as e:
+        print(f"   ⚠️ ലോഗോ ലോഡ് ചെയ്യാൻ കഴിഞ്ഞില്ല: {e}")
+        return None
+
+
 def build_slide_clip(scene, idx, duration, t_start, total_dur, lead=0.0, bg_path=None):
     """One animated slide: zooming photo background (alternating zoom-in / zoom-out) + typed key-point cards."""
     pal = PALETTES[idx % len(PALETTES)]
@@ -1556,6 +1595,9 @@ def build_slide_clip(scene, idx, duration, t_start, total_dur, lead=0.0, bg_path
                 cx = last_line_end + 8
                 cy = ys[k] + 25 + last_li * c["line_h"]
                 d.rectangle([cx, cy, cx + 8, cy + int(c["line_h"] * 0.78)], fill=c["acc"])
+        logo_spr = _get_logo_sprite(108)
+        if logo_spr is not None:
+            img.paste(logo_spr, (52, 118), logo_spr)
         return np.array(img)
 
     return VideoClip(make_frame, duration=duration)
@@ -2488,6 +2530,18 @@ async def build_reel(scenes, output="final_reel.mp4", scene_media=None, voice_fi
                 .set_duration(durations[0])
             LAST_COVER["path"] = cover_path
             print(f"   🖼️ കവർ ആദ്യ {cd:.1f} സെക്കൻഡിൽ ചേർത്തു")
+    if not slides:
+        logo_spr = _get_logo_sprite(108)
+        if logo_spr is not None:
+            logo_arr = np.array(logo_spr)
+            video_parts = [
+                CompositeVideoClip(
+                    [vp, ImageClip(logo_arr).set_duration(vp.duration).set_position((52, 118))],
+                    size=(W, H),
+                ).set_duration(vp.duration)
+                for vp in video_parts
+            ]
+
     final_video = concatenate_videoclips(video_parts, method="compose")
 
     final_audio = voice
@@ -2501,6 +2555,19 @@ async def build_reel(scenes, output="final_reel.mp4", scene_media=None, voice_fi
             pass
 
     final_video = final_video.set_audio(final_audio).set_duration(voice.duration)
+
+    # Optional: if outro.mp4 exists in the repo and total length stays <= MAX_REEL_SECONDS, append it cleanly
+    outro_file = next((p for p in (OUTRO_PATH, "outro.mp4") if p and os.path.exists(p)), None)
+    if outro_file:
+        try:
+            oc = fill_portrait(VideoFileClip(outro_file))
+            if oc.duration > 5.0:
+                oc = oc.subclip(0, 5.0)
+            if final_video.duration + oc.duration <= MAX_REEL_SECONDS + 2:
+                final_video = concatenate_videoclips([final_video, oc], method="compose")
+                print(f"   🎬 Outro ക്ലിപ്പ് ചേർത്തു ({oc.duration:.1f}s)")
+        except Exception as e:
+            print(f"   ⚠️ Outro ചേർക്കാൻ കഴിഞ്ഞില്ല: {e}")
     print(f"ആകെ ദൈർഘ്യം: {voice.duration:.1f}s")
     try:
         final_video.write_videofile(output, fps=24, codec="libx264", audio_codec="aac",
