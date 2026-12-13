@@ -68,7 +68,6 @@
  ],
  "context": "",
  "handled": [
-  141182253,
   141182262,
   141182267,
   141182274,
@@ -117,7 +116,8 @@
   141182441,
   141182445,
   141182451,
-  141182462
+  141182462,
+  141182465
  ],
  "hook": {
   "type": "number",
@@ -271,5 +271,6 @@
   "highlight": "13,500 എണ്ണം!",
   "teaser": "മലപ്പുറത്ത് തട്ടിപ്പ് കേന്ദ്രം പൂട്ടിച്ച",
   "art_prompt": "A dramatic dark conceptual illustration of a smartphone screen displaying a broken QR code with digital glitch effects, set against a dark, misty forest background at night, cinematic lighting, text-free."
- }
+ },
+ "image_mode": "scrape"
 }
