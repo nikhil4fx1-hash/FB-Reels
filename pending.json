@@ -68,7 +68,6 @@
  ],
  "context": "ഫേസ്ബുക്ക്, ഇൻസ്റ്റാഗ്രാം, വാട്സ്ആപ്പ് എന്നീ സോഷ്യൽ മീഡിയ ആപ്പുകളുടെ പ്രവർത്തനം ആഗോളതലത്തിൽ തടസ്സപ്പെട്ടു.",
  "handled": [
-  141182338,
   141182342,
   141182344,
   141182346,
@@ -117,7 +116,8 @@
   141182526,
   141182534,
   141182535,
-  141182536
+  141182536,
+  141182539
  ],
  "hook": {
   "type": "number",
@@ -278,5 +278,6 @@
   "highlight": "6 ആപ്പുകൾ നിശ്ചലമായി",
   "teaser": "ഫേസ്ബുക്കും വാട്സാപ്പും പണിമുടക്കിയപ്പോൾ",
   "art_prompt": "A modern futuristic network grid with breaking digital lines, dark blue and vibrant red, abstract connection breakdown, cinematic lighting, text-free background"
- }
+ },
+ "image_mode": "scrape"
 }
