@@ -68,7 +68,6 @@
  ],
  "context": "റാഗിങ് കേസിൽ പ്രതികളായ ഒൻപത് മെഡിക്കൽ വിദ്യാർത്ഥികളെ കോളേജ് സസ്‌പെൻഡ് ചെയ്തു",
  "handled": [
-  141182367,
   141182369,
   141182372,
   141182374,
@@ -117,7 +116,8 @@
   141182543,
   141182553,
   141182557,
-  141182560
+  141182560,
+  141182564
  ],
  "hook": {
   "type": "number",
@@ -264,5 +264,6 @@
   "highlight": "9 പേർ സസ്പെൻഷനിൽ",
   "teaser": "ഒരു ഫോറൻസിക് വഴിത്തിരിവ് കൂടി...",
   "art_prompt": "A modern metallic iPad or tablet lying on an empty study desk in a dimly lit, silent college classroom with soft shadows"
- }
+ },
+ "image_mode": "scrape"
 }
