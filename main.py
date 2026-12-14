@@ -1489,52 +1489,89 @@ def _get_logo_sprite(size=108):
         return None
 
 
+SLIDE_PATTERNS = ("all_left", "all_right", "zigzag_lr", "zigzag_rl", "mixed_chaos")
+_SLIDE_RNG = random.SystemRandom()
+
+
+def _pick_card_dirs(scene_idx, n_cards, pattern=None):
+    """Returns per-card slide directions ('left' or 'right') for rich random variety."""
+    pat = pattern or _SLIDE_RNG.choice(SLIDE_PATTERNS)
+    if pat == "all_left":
+        return ["left"] * n_cards
+    if pat == "all_right":
+        return ["right"] * n_cards
+    if pat == "zigzag_lr":
+        return ["left" if k % 2 == 0 else "right" for k in range(n_cards)]
+    if pat == "zigzag_rl":
+        return ["right" if k % 2 == 0 else "left" for k in range(n_cards)]
+    # mixed_chaos: genuinely random per card, guaranteeing at least one left and one right when n_cards >= 2
+    dirs = [_SLIDE_RNG.choice(("left", "right")) for _ in range(n_cards)]
+    if n_cards >= 2 and len(set(dirs)) == 1:
+        flip_i = _SLIDE_RNG.randrange(n_cards)
+        dirs[flip_i] = "right" if dirs[flip_i] == "left" else "left"
+    return dirs
+
+
 def build_slide_clip(scene, idx, duration, t_start, total_dur, lead=0.0, bg_path=None):
-    """One animated slide: zooming photo background (alternating zoom-in / zoom-out) + typed key-point cards."""
-    pal = PALETTES[idx % len(PALETTES)]
+    """One animated slide: random motion/card layout/directions + typed key-point cards."""
+    pal_idx = (idx + _SLIDE_RNG.randrange(len(PALETTES))) % len(PALETTES)
+    pal = PALETTES[pal_idx]
     has_bg_photo = bool(bg_path and os.path.exists(bg_path))
-    zw, zh = (int(W * 1.15), int(H * 1.15)) if has_bg_photo else (W, H)
+    motion_mode = _SLIDE_RNG.choice(("zoom_in", "zoom_out", "pan_lr", "pan_rl"))
+    zw, zh = (int(W * 1.16), int(H * 1.16)) if has_bg_photo else (W, H)
     bg = make_slide_bg(pal, bg_path, size=(zw, zh))
-    wm_layer = None
-    try:
-        wm_layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-        ImageDraw.Draw(wm_layer).text((W - 760, H - 1010), f"{idx + 1:02d}", font=_cover_font("01", 620), fill=(255, 255, 255, 24))
-        if not has_bg_photo:
-            bg = Image.alpha_composite(bg.convert("RGBA"), wm_layer).convert("RGB")
-    except Exception:
-        wm_layer = None
-    glow = [(_glow_sprite(900, pal["acc"][0], 55), 0.0), (_glow_sprite(700, pal["acc"][1], 45), 2.1)]
+
+    glow_phase_a = _SLIDE_RNG.uniform(0.0, 6.28)
+    glow_phase_b = _SLIDE_RNG.uniform(0.0, 6.28)
+    glow = [(_glow_sprite(900, pal["acc"][0], 55), glow_phase_a), (_glow_sprite(700, pal["acc"][1], 45), glow_phase_b)]
     points = [p for p in (scene.get("points") or []) if as_text(p).strip()][:3] or fallback_points(scene)
     title = as_text(scene.get("title")).strip()
     card_w, x0 = 960, 60
     probe = ImageDraw.Draw(Image.new("RGB", (10, 10)))
 
+    # Randomize accent order & subtle card width/alignment per card
+    acc_pool = list(pal["acc"])
+    _SLIDE_RNG.shuffle(acc_pool)
+    card_dirs = _pick_card_dirs(idx, len(points))
+    card_aligns = ["center"] * len(points)
+
     cards = []
     for k, text in enumerate(points):
         text = as_text(text).strip()
-        f, size, lines = _wrap_lines(text, card_w - 150)
+        cw_k = _SLIDE_RNG.choice([960, 920, 940])
+        cx_k = (W - cw_k) // 2
+        f, size, lines = _wrap_lines(text, cw_k - 150)
         line_h = int(size * 1.38)
         h = line_h * len(lines) + 46
-        acc = pal["acc"][k % len(pal["acc"])]
-        card = Image.new("RGBA", (card_w, h), (0, 0, 0, 0))
+        acc = acc_pool[k % len(acc_pool)]
+        card = Image.new("RGBA", (cw_k, h), (0, 0, 0, 0))
         cd_ = ImageDraw.Draw(card)
-        cd_.rounded_rectangle([0, 0, card_w - 1, h - 1], 28, fill=(8, 10, 24, 212))
-        cd_.rounded_rectangle([0, 0, 24, h - 1], 12, fill=acc + (255,))
+        cd_.rounded_rectangle([0, 0, cw_k - 1, h - 1], 28, fill=(8, 10, 24, 212))
+        if card_dirs[k] == "left":
+            cd_.rounded_rectangle([0, 0, 24, h - 1], 12, fill=acc + (255,))
+        else:
+            cd_.rounded_rectangle([cw_k - 24, 0, cw_k - 1, h - 1], 12, fill=acc + (255,))
         clusters = [text_clusters(l) for l in lines]
-        cards.append({"img": card, "h": h, "font": f, "line_h": line_h, "lines": lines, "clusters": clusters,
-                      "total": sum(len(c) for c in clusters), "acc": acc})
-    gap = 28
-    block_h = sum(c["h"] for c in cards) + gap * (len(cards) - 1)
-    y_top = int(max(440, (H - block_h) / 2 - 40))
+        cards.append({"img": card, "w": cw_k, "x0": cx_k, "h": h, "font": f, "line_h": line_h,
+                      "lines": lines, "clusters": clusters, "total": sum(len(c) for c in clusters),
+                      "acc": acc, "dir": card_dirs[k], "align": card_aligns[k]})
+
+    gap = _SLIDE_RNG.choice([24, 28, 34])
+    block_h = sum(c["h"] for c in cards) + gap * max(0, len(cards) - 1)
+    y_shift = _SLIDE_RNG.randint(-75, 75)
+    y_top = int(max(410, min(H - block_h - 350, (H - block_h) / 2 - 40 + y_shift)))
     ys, y = [], y_top
     for c in cards:
         ys.append(y)
         y += c["h"] + gap
 
     title_img = None
+    title_y = int(max(240, y_top - 140))
+    title_x = _SLIDE_RNG.choice([60, 120, 200])
     if title:
         tf = _cover_font(title, 54)
         tw = int(probe.textlength(title, font=tf)) + 90
+        title_x = min(title_x, max(40, W - tw - 60))
         title_img = Image.new("RGBA", (tw, 100), (0, 0, 0, 0))
         td = ImageDraw.Draw(title_img)
         td.rounded_rectangle([0, 0, tw - 1, 99], 50, fill=pal["acc"][0] + (255,))
@@ -1542,20 +1579,36 @@ def build_slide_clip(scene, idx, duration, t_start, total_dur, lead=0.0, bg_path
 
     usable = max(1.0, duration - lead)
     n = len(cards)
-    starts = [lead + 0.5 + k * ((usable * 0.78 - 0.5) / max(1, n)) for k in range(n)]
-    type_time = [min(1.7, max(0.6, ((usable * 0.78 - 0.5) / max(1, n)) * 0.85)) for _ in range(n)]
+    starts = [lead + 0.45 + k * ((usable * 0.78 - 0.45) / max(1, n)) for k in range(n)]
+    type_time = [min(1.65, max(0.55, ((usable * 0.78 - 0.45) / max(1, n)) * 0.85)) for _ in range(n)]
 
     def make_frame(t):
         if has_bg_photo:
             prog = min(1.0, max(0.0, t / max(0.1, duration)))
-            # Alternate smooth Zoom-In (even scenes) and Zoom-Out (odd scenes)
-            z = (1.0 + 0.14 * prog) if (idx % 2 == 0) else (1.14 - 0.14 * prog)
-            cw, ch = int(W / z), int(H / z)
-            x0_c = (zw - cw) // 2
-            y0_c = (zh - ch) // 2
+            if motion_mode == "zoom_in":
+                z = 1.0 + 0.15 * prog
+                cw, ch = int(W / z), int(H / z)
+                x0_c = (zw - cw) // 2
+                y0_c = (zh - ch) // 2
+            elif motion_mode == "zoom_out":
+                z = 1.15 - 0.15 * prog
+                cw, ch = int(W / z), int(H / z)
+                x0_c = (zw - cw) // 2
+                y0_c = (zh - ch) // 2
+            elif motion_mode == "pan_lr":
+                z = 1.10
+                cw, ch = int(W / z), int(H / z)
+                max_dx = max(1, zw - cw)
+                x0_c = int(max_dx * prog)
+                y0_c = (zh - ch) // 2
+            else:  # pan_rl
+                z = 1.10
+                cw, ch = int(W / z), int(H / z)
+                max_dx = max(1, zw - cw)
+                x0_c = int(max_dx * (1.0 - prog))
+                y0_c = (zh - ch) // 2
             img = bg.crop((x0_c, y0_c, x0_c + cw, y0_c + ch)).resize((W, H), Image.Resampling.BILINEAR)
-            if wm_layer is not None:
-                img.paste(wm_layer, (0, 0), wm_layer)
+
         else:
             img = bg.copy()
         for spr, ph in glow:
@@ -1570,7 +1623,7 @@ def build_slide_clip(scene, idx, duration, t_start, total_dur, lead=0.0, bg_path
         if title_img is not None:
             e = _ease_out((t - lead - 0.1) / 0.4)
             if e > 0:
-                img.paste(title_img, (x0, int(300 - 70 * (1 - e))), title_img)
+                img.paste(title_img, (title_x, int(title_y - 65 * (1 - e))), title_img)
         for k, c in enumerate(cards):
             tk = t - starts[k]
             if tk < 0:
@@ -1578,17 +1631,25 @@ def build_slide_clip(scene, idx, duration, t_start, total_dur, lead=0.0, bg_path
             e = _ease_out(tk / 0.3)
             card = c["img"]
             mask = card.split()[3].point(lambda v, a=e: int(v * a))
-            img.paste(card, (int(x0 + 140 * (1 - e)), ys[k]), mask)
+            # Slide from left (-220px) or right (+220px) per card
+            slide_dx = -220 if c["dir"] == "left" else 220
+            cur_x0 = int(c["x0"] + slide_dx * (1 - e))
+            img.paste(card, (cur_x0, ys[k]), mask)
             m = int(c["total"] * min(1.0, max(0.0, (tk - 0.15) / type_time[k])))
             d = ImageDraw.Draw(img)
             shown = m
+            text_base_x = cur_x0 + (76 if c["dir"] == "right" else 56)
+            avail_text_w = c["w"] - 132
             for li, (cl, line) in enumerate(zip(c["clusters"], c["lines"])):
                 part = "".join(cl[:shown]) if shown > 0 else ""
                 shown = max(0, shown - len(cl))
                 if part:
-                    d.text((x0 + 56, ys[k] + 23 + li * c["line_h"]), part, font=c["font"], fill="white",
+                    lw = d.textlength(part, font=c["font"])
+                    tx = text_base_x + max(0.0, (avail_text_w - lw) / 2.0)
+                    ty = ys[k] + 23 + li * c["line_h"]
+                    d.text((tx, ty), part, font=c["font"], fill="white",
                            stroke_width=2, stroke_fill=(0, 0, 0))
-                    last_line_end = x0 + 60 + d.textlength(part, font=c["font"])
+                    last_line_end = tx + lw
                     last_li = li
             typing = m < c["total"] or (tk - 0.15) < type_time[k] + 0.7
             if typing and m > 0 and int(t * 2.2) % 2 == 0:
@@ -2629,6 +2690,30 @@ def upload_to_facebook(video_path, caption):
                     last_err = str(res1)
                     time.sleep(5 * attempt)
                     continue
+
+                # Re-encode with -movflags +faststart & standard yuv420p/44100Hz so Meta rupload accepts it cleanly
+                clean_mp4 = "fb_ready_" + os.path.basename(video_path)
+                if not clean_mp4.endswith(".mp4"):
+                    clean_mp4 += ".mp4"
+                ff_exe = "ffmpeg"
+                try:
+                    import imageio_ffmpeg
+                    ff_exe = imageio_ffmpeg.get_ffmpeg_exe()
+                except Exception:
+                    pass
+                try:
+                    subprocess.run(
+                        [ff_exe, "-y", "-i", video_path,
+                         "-c:v", "libx264", "-pix_fmt", "yuv420p", "-profile:v", "high",
+                         "-movflags", "+faststart", "-c:a", "aac", "-ar", "44100", "-ac", "2", "-b:a", "128k",
+                         clean_mp4],
+                        check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=180
+                    )
+                    if os.path.exists(clean_mp4) and os.path.getsize(clean_mp4) > 10000:
+                        video_path = clean_mp4
+                        file_size = str(os.path.getsize(video_path))
+                except Exception as fe:
+                    print(f"   ⚠️ faststart normalize skipped: {fe}")
 
                 upload_url = f"https://rupload.facebook.com/video-upload/v18.0/{video_id}"
                 headers = {
