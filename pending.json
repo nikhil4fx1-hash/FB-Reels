@@ -1,7 +1,7 @@
 {
- "status": "waiting_media",
+ "status": "posted",
  "created": 1797220290.7345636,
- "offset": 141182518,
+ "offset": 141182538,
  "topic": "മൈക്രോസോഫ്റ്റ് തകർച്ച; ഇൻഡിഗോ വിമാന സർവീസുകൾക്ക് തടസ്സം",
  "suggested_at": 1797218783.9189553,
  "seen_topics": [
@@ -147,8 +147,8 @@
   }
  ],
  "style": "slides",
- "cover_style_idx": 2,
- "last_cover_layout": "royal_framed_hero",
+ "cover_style_idx": 4,
+ "last_cover_layout": "editorial_staggered",
  "scenes": [
   {
    "narration": "ഇരുപത്തിയൊന്ന് ജൂലൈ പത്തൊൻപതിന് ലോകവ്യാപകമായി ഉണ്ടായ സാങ്കേതിക തകർച്ച ഇൻഡിഗോ സർവീസുകളെ ബാധിച്ചു.",
