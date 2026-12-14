@@ -68,7 +68,6 @@
  ],
  "context": "പെൻഗ്വിൻ പ്രസിദ്ധീകരണവുമായി സോണിയ ഗാന്ധിയുടെ പുസ്തക കരാർ തകർന്നതിന്റെ കാരണം പുറത്ത്",
  "handled": [
-  141182369,
   141182372,
   141182374,
   141182376,
@@ -117,7 +116,8 @@
   141182553,
   141182557,
   141182560,
-  141182564
+  141182564,
+  141182567
  ],
  "hook": {
   "type": "number",
@@ -270,5 +270,6 @@
   "highlight": "തകർന്നത് എന്തിന്?",
   "teaser": "പെൻഗ്വിൻ കരാർ റദ്ദാക്കാൻ കാരണമായ ആ വാചകം",
   "art_prompt": "A dramatic close-up of a half-open hardcover book with warm dramatic lighting against a dark, minimalist library background, showcasing a sense of mystery and intellect."
- }
+ },
+ "image_mode": "scrape"
 }
