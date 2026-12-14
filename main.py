@@ -434,11 +434,36 @@ Exact structure:
 def save_fitted(img_bytes, filename):
     img = Image.open(io.BytesIO(img_bytes)).convert("RGB")
     if img.width / img.height > 1.2:
-        # landscape: blurred full-screen backdrop + whole photo in the middle
-        bg = ImageOps.fit(img, (W, H), Image.Resampling.LANCZOS).filter(ImageFilter.GaussianBlur(40))
-        fg = img.resize((W, int(img.height * W / img.width)), Image.Resampling.LANCZOS)
-        bg.paste(fg, (0, (H - fg.height) // 2))
-        img = bg
+        # Landscape photo: blurred full-screen backdrop + smooth feathered-edge blend so there is no sharp cut
+        bg = ImageOps.fit(img, (W, H), Image.Resampling.LANCZOS).filter(ImageFilter.GaussianBlur(42))
+        fg = img.resize((W, int(img.height * W / img.width)), Image.Resampling.LANCZOS).convert("RGBA")
+        fw, fh = fg.size
+        fy = (H - fh) // 2
+
+        # Build a smooth alpha mask with soft top/bottom fade and gentle left/right feathering
+        alpha_1d_y = np.ones((fh,), dtype=np.float32)
+        fade_v = max(24, int(fh * 0.24))
+        for y in range(fade_v):
+            t = y / fade_v
+            smooth_t = t * t * (3.0 - 2.0 * t)  # smoothstep
+            alpha_1d_y[y] = smooth_t
+            alpha_1d_y[fh - 1 - y] = smooth_t
+
+        alpha_1d_x = np.ones((fw,), dtype=np.float32)
+        fade_h = max(16, int(fw * 0.08))
+        for x in range(fade_h):
+            t = x / fade_h
+            smooth_t = t * t * (3.0 - 2.0 * t)
+            alpha_1d_x[x] = smooth_t
+            alpha_1d_x[fw - 1 - x] = smooth_t
+
+        mask_arr = np.clip(alpha_1d_y[:, None] * alpha_1d_x[None, :] * 255.0, 0, 255).astype(np.uint8)
+        mask_img = Image.fromarray(mask_arr, mode="L").filter(ImageFilter.GaussianBlur(10))
+        fg.putalpha(mask_img)
+
+        canvas = bg.convert("RGBA")
+        canvas.alpha_composite(fg, (0, fy))
+        img = canvas.convert("RGB")
     else:
         img = ImageOps.fit(img, (W, H), Image.Resampling.LANCZOS)
     img.save(filename, quality=92)
