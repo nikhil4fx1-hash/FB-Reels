@@ -1,6 +1,6 @@
 {
  "status": "cancelled",
- "created": 1797213430.798333,
+ "created": 1797213895.4464383,
  "offset": 141182510,
  "topic": "ബിഗ് ബോസ് മലയാളം സീസൺ 8 വിജയിയായി ഷിജിൻ!",
  "suggested_at": 1797213255.8742418,
@@ -120,33 +120,140 @@
   141182497
  ],
  "hook": {
-  "type": "result",
-  "verbal": "ചെന്നൈ നഗരത്തെ വിറപ്പിച്ച ആ നരഭോജി കടുവയെ ഒടുവിൽ സുരക്ഷിതമായി ജീവനോടെ പിടികൂടി.",
-  "text": "കടുവയെ ജീവനോടെ പിടികൂടി!"
+  "type": "number",
+  "verbal": "ഇരുപത്തിയെട്ട് മത്സരാർത്ഥികളെ മറികടന്ന് സാധാരണക്കാരനായ ഷിജിൻ ബിഗ് ബോസ് മലയാളം സീസൺ എട്ട് കിരീടം സ്വന്തമാക്കി.",
+  "text": "28 പേരെ തോൽപ്പിച്ച് ഷിജിൻ!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "വനമേഖലയിൽ പന്ത്രണ്ട് വർഷം രാജാവായിരുന്ന കടുവയെ സാധാരണ കൂട്ടിലടച്ചതാണ് അവരുടെ വലിയ പിഴവ്."
+   "text": "ബിഗ് ബോസ് ജയിക്കാൻ സെലിബ്രിറ്റികൾ തന്നെ വേണമെന്ന ധാരണ തെറ്റി!"
   },
   {
    "type": "number",
-   "text": "എട്ട് ദിവസത്തെ വലിയ ഭീതിക്കൊടുവിൽ ആ കടുവയെ ഒടുവിൽ മയക്കുവെടി വെച്ചു പിടികൂടി."
+   "text": "ഇരുപത്തിയെട്ട് മത്സരാർത്ഥികളെ മറികടന്ന് സാധാരണക്കാരനായ ഷിജിൻ ബിഗ് ബോസ് കപ്പടിച്ചു!"
   },
   {
    "type": "result",
-   "text": "ചെന്നൈ നഗരത്തെ വിറപ്പിച്ച ആ നരഭോജി കടുവയെ ഒടുവിൽ സുരക്ഷിതമായി ജീവനോടെ പിടികൂടി."
+   "text": "അസീഫിനെ പിന്നിലാക്കി കോമണർ ഷിജിൻ ബിഗ് ബോസ് സീസൺ എട്ട് കിരീടം ചൂടി!"
   },
   {
    "type": "question",
-   "text": "ആറുനൂറ് കിലോമീറ്റർ ദൂരെനിന്ന് കുങ്കിയാനകളെ വരെ കൊണ്ടുവന്ന് തിരച്ചിൽ നടത്തേണ്ടി വന്നത് എന്തുകൊണ്ടാണ്?"
+   "text": "അമ്പത് ലക്ഷത്തിന്റെ ബിഗ് ബോസ് സമ്മാനത്തുക ഇരുപത്തിയാറ് ലക്ഷത്തിലേക്ക് താണതെങ്ങനെ?"
   },
   {
    "type": "secret",
-   "text": "രണ്ട് പേരെ കൊന്ന ആ കടുവ കൂട്ടിൽ നിന്ന് രക്ഷപ്പെട്ടതിന് പിന്നിലെ കാരണം ഇതാണ്."
+   "text": "അഗ്നിപരീക്ഷ വഴി എത്തിയ തിരുവനന്തപുരത്തുകാരൻ ബിഗ് ബോസ് ചരിത്രം മാറ്റിയെഴുതി!"
   }
  ],
  "style": "slides",
  "cover_style_idx": 2,
- "last_cover_layout": "editorial_staggered"
+ "last_cover_layout": "editorial_staggered",
+ "scenes": [
+  {
+   "narration": "ഇരുപത്തിയെട്ട് മത്സരാർത്ഥികളെ മറികടന്ന് സാധാരണക്കാരനായ ഷിജിൻ ബിഗ് ബോസ് മലയാളം സീസൺ എട്ട് കിരീടം സ്വന്തമാക്കി. സോഷ്യൽ മീഡിയ താരം മുഹമ്മദ് അസീഫാണ് ഫസ്റ്റ് റണ്ണറപ്പ്.",
+   "keywords": "trophy celebration victory",
+   "image_prompt": "Golden confetti raining down on a brightly lit modern television reality show stage with a grand podium and glowing studio lights, dramatic atmosphere.",
+   "wiki_title": "Bigg Boss (Malayalam season 8)",
+   "search_queries": [
+    "Bigg Boss Malayalam grand finale stage",
+    "Mohanlal Bigg Boss Malayalam host"
+   ],
+   "title": "ഫൈനൽ ഫലം",
+   "points": [
+    "ഷിജിൻ സീസൺ 8 ജേതാവ്",
+    "മുഹമ്മദ് അസീഫ് റണ്ണറപ്പ്",
+    "100 ദിവസത്തെ പോരാട്ടം"
+   ]
+  },
+  {
+   "narration": "അഗ്നിപരീക്ഷ എന്ന പ്രത്യേക ഷോയിലൂടെ തിരഞ്ഞെടുക്കപ്പെട്ട തിരുവനന്തപുരം സ്വദേശിയായ ഈ ഡാൻസ് കോച്ചാണ് ബിഗ് ബോസ് മലയാളത്തിൽ വിജയിക്കുന്ന ആദ്യ കോമണർ മത്സരാർത്ഥി.",
+   "keywords": "man smiling stage",
+   "image_prompt": "An energetic Indian male dancer in stylish stage outfit standing confidently on a studio floor under soft warm backlighting.",
+   "wiki_title": "Thiruvananthapuram",
+   "search_queries": [
+    "Bigg Boss Malayalam season 8 winner Shijin",
+    "Shijin dance coach Bigg Boss"
+   ],
+   "title": "ചരിത്ര നേട്ടം",
+   "points": [
+    "ആദ്യ കോമണർ വിജയി",
+    "അഗ്നിപരീക്ഷ വഴി എൻട്രി",
+    "ഡാൻസ് കോച്ച് ഷിജിൻ"
+   ]
+  },
+  {
+   "narration": "ദാരിദ്ര്യം നിറഞ്ഞ ബാല്യകാലത്തെക്കുറിച്ചുള്ള ഷിജിന്റെ തുറന്നുപറച്ചിലുകളും, കളിക്കളത്തിലെ തന്ത്രപരമായ നീക്കങ്ങളും പ്രേക്ഷകരുടെ വലിയ പിന്തുണ നേടിക്കൊടുത്തു.",
+   "keywords": "emotional man thinking",
+   "image_prompt": "A thoughtful young Indian man with expressive eyes looking determined, subtle dramatic lighting in a modern interior setting.",
+   "wiki_title": "Bigg Boss (Malayalam season 8)",
+   "search_queries": [
+    "Shijin Bigg Boss Malayalam moments",
+    "Bigg Boss Malayalam contestants house"
+   ],
+   "title": "വിജയവഴി",
+   "points": [
+    "തുറന്നുപറച്ചിലുകൾ തുണച്ചു",
+    "തന്ത്രപരമായ വ്യക്തിഗത ഗെയിം",
+    "കള്ളന്മാരുടെ ദൈവമെന്ന് പേര്"
+   ]
+  },
+  {
+   "narration": "മത്സരാർത്ഥികൾ പണം എടുത്തതോടെ സമ്മാനത്തുക ഇരുപത്തിയാറ് ലക്ഷത്തോളമായി കുറഞ്ഞെങ്കിലും, ഒരു പുതിയ കാറും ട്രോഫിയും ഷിജിൻ സ്വന്തമാക്കി.",
+   "keywords": "luxury car trophy",
+   "image_prompt": "A modern luxury brand-new car parked next to a glowing golden house-shaped trophy on an elegant studio showroom floor.",
+   "wiki_title": "Maruti Suzuki",
+   "search_queries": [
+    "Bigg Boss Malayalam trophy",
+    "Maruti Suzuki Victoris car"
+   ],
+   "title": "സമ്മാനങ്ങൾ",
+   "points": [
+    "₹26 - ₹38 ലക്ഷം പ്രൈസ് മണി",
+    "മാരുതി സുസുക്കി കാർ",
+    "ഗോൾഡൻ ട്രോഫി"
+   ]
+  },
+  {
+   "narration": "സാധാരണക്കാരന്റെ വിജയമെന്ന് ഒരു വിഭാഗം ആഘോഷിക്കുമ്പോൾ, സഹതാപ തരംഗവും പി ആറുമാണ് വിജയത്തിന് പിന്നിലെന്ന കടുത്ത ആരോപണവും സോഷ്യൽ മീഡിയയിൽ ഉയരുന്നുണ്ട്.",
+   "keywords": "social media debate",
+   "image_prompt": "Two abstract glowing digital screens facing each other showing social media reaction waveforms, split blue and red lighting.",
+   "wiki_title": "Akhil Marar",
+   "search_queries": [
+    "Akhil Marar social media post",
+    "Bigg Boss Malayalam fans debate"
+   ],
+   "title": "ചർച്ചകൾ",
+   "points": [
+    "സോഷ്യൽ മീഡിയയിൽ തർക്കം",
+    "സഹതാപ വോട്ടെന്ന് വിമർശനം",
+    "അഖിൽ മാരാറുടെ പിന്തുണ"
+   ]
+  },
+  {
+   "narration": "നാട്ടിലെയും മറുനാട്ടിലെയും പ്രധാന വാർത്തകളും ട്രെൻഡുകളും ചുരുങ്ങിയ സമയത്തിൽ അറിയാൻ കുട്ടേട്ടൻ പേജ് ഇപ്പോൾത്തന്നെ ഫോളോ ചെയ്യൂ.",
+   "keywords": "news anchor mobile",
+   "image_prompt": "A glowing smartphone displaying interactive news graphics with clean typography and modern icons against a soft dark background.",
+   "wiki_title": "",
+   "search_queries": [
+    "Malayalam breaking news graphic",
+    "Kerala news updates"
+   ],
+   "title": "കുട്ടേട്ടൻ",
+   "points": [
+    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
+    "വാർത്തകൾ 60 സെക്കൻഡിൽ",
+    "വിശകലനങ്ങൾ കൃത്യമായി"
+   ]
+  }
+ ],
+ "caption": "🏆 28 പേരെ തോൽപ്പിച്ച് കോമണർ ഷിജിൻ ബിഗ് ബോസ് കപ്പടിച്ചു!\n\nനൂറ് ദിവസത്തെ വാശിയേറിയ പോരാട്ടത്തിനൊടുവിൽ ബിഗ് ബോസ് മലയാളം സീസൺ 8 കിരീടം സ്വന്തമാക്കി തിരുവനന്തപുരം സ്വദേശിയായ ഷിജിൻ എസ്. 2026 ഡിസംബർ 13 ഞായറാഴ്ച നടന്ന ഗ്രാന്റ് ഫിനാലെയിൽ സൂപ്പർതാരം മോഹൻലാലാണ് വിജയിയെ പ്രഖ്യാപിച്ചത്. സോഷ്യൽ മീഡിയ താരം മുഹമ്മദ് അസീഫ് ഫസ്റ്റ് റണ്ണറപ്പായി ഫിനിഷ് ചെയ്തു. ഫിഷിങ് വ്ലോഗർ കടൽക്കൊമ്പൻ എന്ന ശ്രീരാജ് കെ എസ് സെക്കൻഡ് റണ്ണറപ്പായപ്പോൾ, സീസണിലെ ഏക വനിതാ ഫൈനലിസ്റ്റായ നേഹ ഫാത്തിമ നാലാം സ്ഥാനവും നോബി ബിനു നാലാം റണ്ണറപ്പ് സ്ഥാനവും നേടി. സെപ്റ്റംബർ ആറിന് 21 പേരുമായി തുടങ്ങി, വൈൽഡ് കാർഡുകളോടെ 28 പേർ പങ്കെടുത്ത ബിഗ് ബോസ് ചരിത്രത്തിലെ ഏറ്റവും വലിയ സീസണായിരുന്നു ഇത്.\n\nബിഗ് ബോസ് മലയാളത്തിന്റെ ചരിത്രത്തിൽ ആദ്യമായാണ് ഒരു 'കോമണർ' മത്സരാർത്ഥി കിരീടം ചൂടുന്നത്. 'ബിഗ് ബോസ് അഗ്നിപരീക്ഷ' എന്ന പ്രത്യേക പ്രീ-ഷോ ടൂർണമെന്റിലൂടെയാണ് ഷിജിൻ പ്രധാന വേദിയിലേക്ക് യോഗ്യത നേടിയത്. പത്താം ക്ലാസിൽ പഠിക്കുമ്പോൾ അമ്മയ്ക്കും അനിയത്തിക്കും ഒപ്പം ഒരു മുട്ടയ്ക്കും മൂന്ന് ദോശയ്ക്കുമായി ഓടിയതും, വിശപ്പ് പുറത്തറിയാതിരിക്കാൻ അമ്മ വയറു മുറുക്കിക്കെട്ടിയതുമായ ബാല്യകാലത്തെ ദുരിതങ്ങൾ ഷിജിൻ തുറന്നുപറഞ്ഞത് വലിയ ജനപിന്തുണ നേടിക്കൊടുത്തു. ഗെയ്മിലെ മിടുക്കുകൊണ്ട് മോഹൻലാൽ 'കള്ളന്മാരുടെ ദൈവം' എന്നും മുൻ മത്സരാർത്ഥി അനീഷ് 'ഒറ്റയാൻ' എന്നും ഷിജിനെ വിശേഷിപ്പിച്ചു.\n\nതുടക്കത്തിൽ 50 ലക്ഷം രൂപയായിരുന്ന സമ്മാനത്തുക, രാഹുൽ ഈശ്വർ ഇമ്മ്യൂണിറ്റിക്കായി 24,99,999.95 രൂപ ലേലം വിളിച്ചതും ഗൗതം ജി ശശി 3 ലക്ഷം രൂപയുടെ മണി ബോക്സുമായി മടങ്ങിയതും വഴി കുറഞ്ഞിരുന്നു. ടാസ്കിലൂടെ 4 ലക്ഷം രൂപ മത്സരാർത്ഥികൾ തിരികെപ്പിടിച്ചതോടെ അടിസ്ഥാന തുക 26 ലക്ഷത്തോളമായി. റിപ്പോർട്ടുകൾ പ്രകാരം 26 ലക്ഷം മുതൽ 38 ലക്ഷം രൂപ വരെയുള്ള പ്രൈസ് മണിയും മാരുതി സുസുക്കി വിക്ടോറിസ് ഓറം കാറും സ്വർണ്ണ ട്രോഫിയുമാണ് ഷിജിന് ലഭിച്ചത്.\n\nസാധാരണക്കാരന്റെ വലിയ നേട്ടമായി മുൻ വിജയി അഖിൽ മാരാരടക്കം ഇതിനെ പ്രശംസിക്കുമ്പോൾ, ഷിജിൻ 'കോമൺ മാൻ കാർഡ്' കളിച്ച് സഹതാപ വോട്ട് നേടിയതാണെന്നും വലിയ പി ആർ വർക്ക് പിന്നിലുണ്ടെന്നുമുള്ള കടുത്ത വിമർശനങ്ങൾ മറുഭാഗം ഉയർത്തുന്നുണ്ട്.\n\nഇൻസ്റ്റഗ്രാമിലെ സാധാരണ ഡാൻസ് കണ്ടന്റ് ക്രിയേറ്ററിൽ നിന്ന് കേരളമാകെ അറിയപ്പെടുന്ന താരമായുള്ള ഷിജിന്റെ ഈ വളർച്ചയെ, മികച്ച സ്ട്രാറ്റജിയുടെ വിജയമായാണോ അതോ സഹതാപ തരംഗമായാണോ നിങ്ങൾ കാണുന്നത്?\n\n#BiggBossMalayalam #BiggBossSeason8 #Shijin #Mohanlal #BiggBossWinner #KuttettanNews #Asianet #BiggBossGrandFinale",
+ "cover": {
+  "tag": "ഫിനാലെ",
+  "top": "ബിഗ് ബോസ് സീസൺ 8",
+  "big": "ഷിജിൻ വിജയി!",
+  "highlight": "28 പേരെ തോൽപ്പിച്ചു",
+  "teaser": "കോമണർ ചരിത്രം കുറിച്ച നിമിഷം...",
+  "art_prompt": "Cinematic dramatic wide view of an empty luxury reality show grand stage with golden house-shaped trophy glowing on pedestal under intense spotlights, no people."
+ }
 }
