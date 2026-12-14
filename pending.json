@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1797255420.608113,
+ "status": "waiting_media",
+ "created": 1797255729.0939376,
  "offset": 141182566,
  "topic": "സോണിയ ഗാന്ധിയുടെ ഓർമ്മക്കുറിപ്പ് പുറത്തുမ വന്നത് എന്തുകൊണ്ട്?",
  "suggested_at": 1797255138.8278491,
@@ -121,33 +121,154 @@
  ],
  "hook": {
   "type": "number",
-  "verbal": "അമൃത മെഡിക്കൽ കോളേജിൽ ഒൻപത് വിദ്യാർത്ഥികളെ സസ്പെൻഡ് ചെയ്തതിന് പിന്നിലെന്ത് എന്ന് നോക്കാം.",
-  "text": "ഒൻപത് പേർക്ക് സസ്പെൻഷൻ!"
+  "verbal": "ഒരൊറ്റ വാചകം കാരണം റദ്ദാക്കിയത് സോണിയ ഗാന്ധിയുടെ പുസ്തക കരാർ!",
+  "text": "സോണിയയുടെ കരാർ തകർത്ത വാചകം!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "റാഗിങ് വിവാദത്തിൽ പ്രതിരോധ വക്കീൽ കോടതിയിൽ ഉന്നയിച്ച തെറ്റ് എന്താണ്?"
+   "text": "സോണിയ ഗാന്ധിയുടെ പുസ്തക കരാർ തകരാൻ കാരണം ബിജെപി സമ്മർദ്ദമല്ല!"
   },
   {
    "type": "number",
-   "text": "അമൃത മെഡിക്കൽ കോളേജിൽ ഒൻപത് വിദ്യാർത്ഥികളെ സസ്പെൻഡ് ചെയ്തതിന് പിന്നിലെന്ത്?"
+   "text": "ഒരൊറ്റ വാചകം കാരണം റദ്ദാക്കിയത് സോണിയ ഗാന്ധിയുടെ പുസ്തക കരാർ!"
   },
   {
    "type": "result",
-   "text": "അമൃത മെഡിക്കൽ കോളേജിൽ ഒൻപത് വിദ്യാർത്ഥികൾക്ക് സസ്പെൻഷൻ!"
+   "text": "പെൻഗ്വിൻ ഒഴിവാക്കി, പക്ഷേ വിറ്റഴിഞ്ഞത് രണ്ട് ലക്ഷത്തിലധികം പുസ്തകങ്ങൾ!"
   },
   {
    "type": "question",
-   "text": "അമൃത കോളേജിൽ നടന്നത് റാഗിങ്ങോ അതോ തർക്കമോ?"
+   "text": "സോണിയ ഗാന്ധിയുടെ പുസ്തക കരാർ പെൻഗ്വിൻ റദ്ദാക്കിയത് എന്തുകൊണ്ട്?"
   },
   {
    "type": "secret",
-   "text": "അമൃത കോളേജ് റാഗിങ് കേസിൽ മറഞ്ഞിരിക്കുന്ന വലിയൊരു ട്വിസ്റ്റ്!"
+   "text": "സോണിയ ഗാന്ധിയുടെ പുസ്തക കരാർ തകർത്ത ആ രഹസ്യം പുറത്ത്!"
   }
  ],
  "style": "slides",
  "cover_style_idx": 0,
  "last_cover_layout": "classic_spotlight",
- "image_mode": "scrape"
+ "scenes": [
+  {
+   "narration": "ഒരൊറ്റ വാചകം കാരണം റദ്ദാക്കിയത് സോണിയ ഗാന്ധിയുടെ പുസ്തക കരാർ! രണ്ടായിരത്തി ഇരുപത്തിയാറ് ആഗസ്റ്റിൽ സോണിയ ഗാന്ധിയുടെ പുസ്തകം പെൻഗ്വിൻ റദ്ദാക്കിയത് വലിയ വിവാദമായിരുന്നു.",
+   "keywords": "sonia gandhi book",
+   "image_prompt": "A close-up of a premium book cover titled 'Belonging: A Journey of Love' with a minimal artistic design and the name Sonia Gandhi prominently displayed.",
+   "wiki_title": "Sonia Gandhi",
+   "search_queries": [
+    "Sonia Gandhi book release",
+    "Penguin Random House India books"
+   ],
+   "title": "വിവാദം",
+   "points": [
+    "പുസ്തക കരാർ റദ്ദാക്കി",
+    "സോണിയ ഗാന്ധിയുടെ ഓർമ്മക്കുറിപ്പ്",
+    "ആഗസ്റ്റ് 2026-ൽ വിവാദം"
+   ]
+  },
+  {
+   "narration": "ചൈന ഇന്ത്യൻ അതിർത്തി കൈയേറി എന്ന ഭാഗത്തെക്കുറിച്ചുള്ള ഒരൊറ്റ വാചകം തിരുത്താൻ സോണിയ ഗാന്ധിയുടെ ടീം വിസമ്മതിച്ചതാണ് കരാർ തകരാൻ കാരണമെന്ന് പെൻഗ്വിൻ വെളിപ്പെടുത്തി.",
+   "keywords": "border map documents",
+   "image_prompt": "A macro shot of a hand highlighting a sentence on a typed book manuscript using a yellow highlighter marker.",
+   "wiki_title": "Sino-Indian border dispute",
+   "search_queries": [
+    "India China border dispute papers",
+    "editorial review manuscript"
+   ],
+   "title": "യഥാർത്ഥ കാരണം",
+   "points": [
+    "ചൈനീസ് അതിർത്തി പരാമർശം",
+    "തിരുത്താൻ സോണിയ കൂട്ടാക്കിയില്ല",
+    "കരാർ തകർന്നു"
+   ]
+  },
+  {
+   "narration": "തുടർന്ന് ഹാർപ്പർ കോളിൻസ് പ്രസിദ്ധീകരിച്ച 'ബിലോങ്ങിങ്: എ ജേർണി ഓഫ് ലവ്' എന്ന ഈ പുസ്തകം വൻ വിജയമായി മാറി.",
+   "keywords": "book publisher event",
+   "image_prompt": "A sleek modern office bookshelf filled with rows of newly printed hardcover biographies.",
+   "wiki_title": "HarperCollins",
+   "search_queries": [
+    "HarperCollins India books",
+    "book launch New Delhi"
+   ],
+   "title": "പുതിയ പബ്ലിഷർ",
+   "points": [
+    "ഹാർപ്പർ കോളിൻസ് ഏറ്റെടുത്തു",
+    "നവംബർ 10-ന് റിലീസ് ചെയ്തു",
+    "ആഗോള തലത്തിൽ ചർച്ചയായി"
+   ]
+  },
+  {
+   "narration": "പുറത്തിറങ്ങി ആദ്യ ആഴ്ചയിൽ തന്നെ രണ്ട് ലക്ഷത്തിലധികം കോപ്പികളാണ് വിറ്റുപോയത്. കൂടാതെ ആദ്യ ദിവസം പതിനയ്യായിരം കോപ്പികൾ പത്ത് മിനിറ്റിനുള്ളിൽ ഡെലിവറി ചെയ്ത് പുസ്തകം റെക്കോർഡിട്ടു.",
+   "keywords": "books dispatch warehouse",
+   "image_prompt": "A bustling logistics warehouse with stacks of packaged book boxes labeled for priority shipping.",
+   "wiki_title": "Publishing",
+   "search_queries": [
+    "book delivery package",
+    "online book sales dispatch"
+   ],
+   "title": "റെക്കോർഡ് നേട്ടം",
+   "points": [
+    "2 ലക്ഷം കോപ്പികൾ വിറ്റു",
+    "ആദ്യ ദിവസം വൻ വിതരണം",
+    "ചരിത്രത്തിലെ റെക്കോർഡ്"
+   ]
+  },
+  {
+   "narration": "എന്നാൽ സവർക്കറെക്കുറിച്ചുള്ള ചില പരാമർശങ്ങൾക്കെതിരെ അദ്ദേഹത്തിന്റെ കൊച്ചുമകൻ സത്യകി സവർക്കർ സോണിയ ഗാന്ധിക്ക് നിയമനോട്ടീസ് അയക്കുകയും ചെയ്തിട്ടുണ്ട്.",
+   "keywords": "legal notice document",
+   "image_prompt": "An official printed legal notice document resting on a wooden desk with a vintage fountain pen beside it.",
+   "wiki_title": "Vinayak Damodar Savarkar",
+   "search_queries": [
+    "legal court notice document",
+    "Satyaki Savarkar news"
+   ],
+   "title": "നിയമ നടപടി",
+   "points": [
+    "സവർക്കറുടെ കൊച്ചുമകൻ രംഗത്ത്",
+    "നിയമനോട്ടീസ് അയച്ചു",
+    "പരാമർശം വിവാദത്തിൽ"
+   ]
+  },
+  {
+   "narration": "വിവാദങ്ങൾ പലപ്പോഴും പുസ്തകങ്ങൾക്ക് വലിയ വിപണി നേടിക്കൊടുക്കുന്നു എന്നാണ് ഈ സംഭവം തെളിയിക്കുന്നത്. ഇതിനെക്കുറിച്ച് നിങ്ങളുടെ അഭിപ്രായം എന്താണ്?",
+   "keywords": "readers discuss book",
+   "image_prompt": "Two young adults sitting in a cozy modern cafe, discussing an open book on the table.",
+   "wiki_title": "Book discussion",
+   "search_queries": [
+    "people reading books discussion",
+    "library study talk"
+   ],
+   "title": "വിലയിരുത്തൽ",
+   "points": [
+    "വിവാദങ്ങൾ വിപണിയായി",
+    "വായനക്കാർ ഇരട്ടിയായി",
+    "അഭിപ്രായങ്ങൾ പങ്കുവെക്കൂ"
+   ]
+  },
+  {
+   "narration": "ഇതുപോലുള്ള പ്രധാനപ്പെട്ട വാർത്തകളുടെയും രാഷ്ട്രീയ വിവാദങ്ങളുടെയും ലളിതമായ വിശദീകരണങ്ങൾ ദിവസവും ലഭിക്കാൻ കുട്ടേട്ടൻ പേജ് ഇപ്പോൾ തന്നെ ഫോളോ ചെയ്യൂ!",
+   "keywords": "follow social media",
+   "image_prompt": "A minimalist clean illustration of a smartphone screen showing a 'Follow' button being pressed with a green tick.",
+   "wiki_title": "",
+   "search_queries": [
+    "follow button social media",
+    "smartphone press follow"
+   ],
+   "title": "ഫോളോ ചെയ്യൂ",
+   "points": [
+    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
+    "ദിവസവും ലളിതമായ വിശദീകരണം"
+   ]
+  }
+ ],
+ "caption": "ഒരൊറ്റ വാചകം കാരണം റദ്ദാക്കിയത് സോണിയ ഗാന്ധിയുടെ പുസ്തക കരാർ! 📚\n\nരണ്ടായിരത്തി ഇരുപത്തിയാറ് ആഗസ്റ്റിൽ രാഷ്ട്രീയ-സാഹിത്യ ലോകത്തെ പിടിച്ചുലച്ച വിവാദമായിരുന്നു കോൺഗ്രസ് നേതാവ് സോണിയ ഗാന്ധിയുടെ കന്നി ഓർമ്മക്കുറിപ്പായ 'ബിലോങ്ങിങ്: എ ജേർണി ഓഫ് ലവ്' എന്ന പുസ്തകം പ്രസിദ്ധീകരിക്കുന്നതിൽ നിന്നും പെൻഗ്വിൻ റാൻഡം ഹൗസ് പിന്മാറിയത്. സർക്കാർ സമ്മർദ്ദത്തിന് വഴങ്ങിയാണ് പെൻഗ്വിൻ പിന്മാറിയതെന്ന് കോൺഗ്രസ് ആരോപിച്ചെങ്കിലും, ഇതിന്റെ യഥാർത്ഥ കാരണം തികച്ചും എഡിറ്റോറിയൽ തർക്കമായിരുന്നു എന്ന് പെൻഗ്വിൻ പബ്ലിഷർ മിലി ഐശ്വര്യ വെളിപ്പെടുത്തുകയുണ്ടായി.\n\nചൈനീസ് അതിർത്തിയിലെ ഇന്ത്യൻ പ്രദേശം കൈയേറിയെന്ന അവകാശവാദത്തെക്കുറിച്ചുള്ള, വേണ്ടത്ര തെളിവുകളില്ലാത്ത ഒരു ഒരൊറ്റ വാചകം തിരുത്താൻ സോണിയ ഗാന്ധിയുടെ ടീം തയ്യാറാകാതിരുന്നതാണ് കരാർ തകരാൻ കാരണം. പെൻഗ്വിൻ നിയമ വിഭാഗം നിർദ്ദേശിച്ച ബദൽ വാചകം ആദ്യം അംഗീകരിച്ചെങ്കിലും അവസാന നിമിഷം പഴയ വാചകം തന്നെ നിലനിർത്തണമെന്ന് സോണിയയുടെ ടീം ശാഠ്യം പിടിച്ചു. മാറ്റങ്ങൾ വരുത്തുന്നതിനേക്കാൾ നല്ലത് കരാറിൽ നിന്ന് പിന്മാറുന്നതാണെന്ന് അവർ വ്യക്തമാക്കുകയായിരുന്നു.\n\nഎന്നാൽ ഈ പിന്മാറ്റം പുസ്തകത്തിന് നൽകിയത് വലിയ പ്രശസ്തിയാണ്. പിന്നീട് നവംബർ പത്തിന് ഹാർപ്പർ കോളിൻസ് ഈ പുസ്തകം ഇന്ത്യയിൽ പ്രസിദ്ധീകരിച്ചപ്പോൾ അത് റെക്കോർഡുകൾ തിരുത്തിക്കുറിച്ചു. ആദ്യ ആഴ്ചയിൽ തന്നെ രണ്ട് ലക്ഷത്തിലധികം കോപ്പികൾ വിറ്റുപോയി. ലോഞ്ച് ചെയ്ത ദിവസം വെറും പത്ത് മിനിറ്റിനുള്ളിൽ പതിനയ്യായിരം കോപ്പികൾ വിതരണം ചെയ്ത് പുസ്തകം ഇന്ത്യൻ വിപണിയിലെ അതിവേഗ വിതരണ റെക്കോർഡും സ്വന്തമാക്കി.\n\nഇതിനിടെ സവർക്കറെക്കുറിച്ചുള്ള ചില പരാമർശങ്ങൾക്കെതിരെ സവർക്കറുടെ കൊച്ചുമകൻ സത്യകി സവർക്കർ സോണിയ ഗാന്ധിക്ക് നിയമനോട്ടീസ് അയച്ചതും പുസ്തകത്തെ വീണ്ടും വിവാദങ്ങളിലേക്ക് നയിച്ചു. വിവാദങ്ങൾ പലപ്പോഴും പുസ്തകങ്ങൾക്ക് വലിയൊരു പരസ്യമായി മാറുകയാണോ ചെയ്യുന്നത്?\n\n#SoniaGandhi #Belonging #PenguinIndia #HarperCollins #IndianPolitics #BookControversy #KuttettanNews #MalayalamNews\n\nഉറവിടം: NDTV, The Hindu, Asianet News Malayalam, Media One Online",
+ "cover": {
+  "tag": "ബ്രേക്കിംഗ്",
+  "top": "സോണിയ ഗാന്ധിയുടെ",
+  "big": "പുസ്തക കരാർ",
+  "highlight": "തകർന്നത് എന്തിന്?",
+  "teaser": "പെൻഗ്വിൻ കരാർ റദ്ദാക്കാൻ കാരണമായ ആ വാചകം",
+  "art_prompt": "A dramatic close-up of a half-open hardcover book with warm dramatic lighting against a dark, minimalist library background, showcasing a sense of mystery and intellect."
+ }
 }
