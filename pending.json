@@ -68,7 +68,6 @@
  ],
  "context": "അഡീഷണൽ ജില്ലാ ജഡ്ജിയുടെ ബെൻസ് കാറുമായി ബന്ധപ്പെട്ട കേസിൽ സുപ്രീം കോടതി",
  "handled": [
-  141182346,
   141182356,
   141182367,
   141182369,
@@ -117,7 +116,8 @@
   141182536,
   141182539,
   141182543,
-  141182553
+  141182553,
+  141182557
  ],
  "hook": {
   "type": "question",
@@ -249,5 +249,6 @@
   "highlight": "സുപ്രീം കോടതി ഇടപെടൽ",
   "teaser": "പണം എവിടെ നിന്ന് വന്നു? കോടതി ചോദിക്കുന്",
   "art_prompt": "A dramatic low-angle shot of a courthouse pillar with a blurred luxury car emblem in the background, cinematic lighting, dark tones, no text."
- }
+ },
+ "image_mode": "scrape"
 }
