@@ -1,7 +1,7 @@
 {
- "status": "waiting_media",
+ "status": "posted",
  "created": 1797215166.9737434,
- "offset": 141182514,
+ "offset": 141182516,
  "topic": "ഇന്ത്യാ-യുഎസ് കരാറും സ്വർണ്ണവിലയും: പുതിയ കുതിപ്പിന് സാധ്യതയുണ്ടോ?",
  "suggested_at": 1797214509.702319,
  "seen_topics": [
@@ -147,8 +147,8 @@
   }
  ],
  "style": "slides",
- "cover_style_idx": 2,
- "last_cover_layout": "editorial_staggered",
+ "cover_style_idx": 4,
+ "last_cover_layout": "sunburst_stamp",
  "scenes": [
   {
    "narration": "ഇന്ത്യാ യുഎസ് കരാർ യാഥാർഥ്യമായാൽ സ്വർണ്ണവില വൻതോതിൽ താഴേക്ക് പതിക്കും. മയാമിയിൽ നടക്കുന്ന ജി ഇരുപത് ഉച്ചകോടിയിൽ പുതിയ വ്യാപാര കരാർ അന്തിമഘട്ടത്തിലാണ്.",
