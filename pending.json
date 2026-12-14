@@ -68,7 +68,6 @@
  ],
  "context": "മൈക്രോസോഫ്റ്റ് ഔട്ട്‌േജ് കാരണം ഇൻഡിഗോ വിമാന സർവീസുകൾ തടസ്സപ്പെട്ടു.",
  "handled": [
-  141182306,
   141182308,
   141182314,
   141182321,
@@ -117,7 +116,8 @@
   141182486,
   141182489,
   141182497,
-  141182515
+  141182515,
+  141182526
  ],
  "hook": {
   "type": "result",
@@ -249,5 +249,6 @@
   "highlight": "വിമാന സർവീസുകൾ തടസ്സപ്പെട്ടു",
   "teaser": "കാരണം ഇതാണ്...",
   "art_prompt": "A cinematic digital illustration of an airplane grounded on a runway with binary code matrix patterns overlaying the sky, dramatic lighting, no text, no people"
- }
+ },
+ "text_mode": "none"
 }
