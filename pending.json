@@ -68,7 +68,6 @@
  ],
  "context": "ഇന്ത്യയും അമേരിക്കയും തമ്മിലുള്ള പുതിയ കരാറുകൾ സ്വർണ്ണവിലയിൽ വലിയ മാറ്റമുണ്ടാക്കുമെന്ന് റിപ്പോർട്ട്",
  "handled": [
-  141182294,
   141182306,
   141182308,
   141182314,
@@ -117,7 +116,8 @@
   141182476,
   141182486,
   141182489,
-  141182497
+  141182497,
+  141182515
  ],
  "hook": {
   "type": "result",
@@ -270,5 +270,6 @@
   "highlight": "കുത്തനെ കുറയുമോ?",
   "teaser": "15% നികുതി 6% ആക്കാൻ നീക്കം...",
   "art_prompt": "Cinematic 3D render of shiny gold bullions placed beside glowing economic charts, financial scales and international trade flags, text-free, dramatic cinematic lighting"
- }
+ },
+ "image_mode": "scrape"
 }
