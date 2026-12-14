@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1797220121.139751,
+ "status": "waiting_media",
+ "created": 1797220290.7345636,
  "offset": 141182518,
  "topic": "മൈക്രോസോഫ്റ്റ് തകർച്ച; ഇൻഡിഗോ വിമാന സർവീസുകൾക്ക് തടസ്സം",
  "suggested_at": 1797218783.9189553,
@@ -121,33 +121,133 @@
  ],
  "hook": {
   "type": "result",
-  "verbal": "ഇന്ത്യാ യുഎസ് കരാർ യാഥാർഥ്യമായാൽ സ്വർണ്ണവില വൻതോതിൽ താഴേക്ക് പതിക്കും.",
-  "text": "സ്വർണ്ണവില കുത്തനെ കുറയുമോ?"
+  "verbal": "ഇൻഡിഗോ വിമാന സർവീസുകൾ മുടങ്ങിയതിന് പിന്നിൽ മൈക്രോസോഫ്റ്റ് തകർച്ചയോ?",
+  "text": "ഇൻഡിഗോ സർവീസുകൾ മുടങ്ങി"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "അമേരിക്കൻ കരാർ വന്നാൽ സ്വർണ്ണവില കൂടുമെന്നത് വെറും തെറ്റായ ധാരണയാണ്"
+   "text": "മൈക്രോസോഫ്റ്റ് തകർന്നതല്ല, യഥാർത്ഥ കാരണം വേറെയാണ്!"
   },
   {
    "type": "number",
-   "text": "സ്വർണ്ണത്തിന്റെ 15 ശതമാനം നികുതി 6 ശതമാനമായി കുറയാൻ പോകുന്നു"
+   "text": "ലക്ഷക്കണക്കിന് കമ്പ്യൂട്ടറുകൾ തകർന്നത് എങ്ങനെയെന്ന് അറിയാമോ?"
   },
   {
    "type": "result",
-   "text": "ഇന്ത്യാ യുഎസ് കരാർ ഒപ്പിട്ടാൽ സ്വർണ്ണവില വൻതോതിൽ താഴേക്ക് പതിക്കും"
+   "text": "ഇൻഡിഗോ വിമാന സർവീസുകൾ മുടങ്ങിയതിന് പിന്നിൽ മൈക്രോസോഫ്റ്റ് തകർച്ചയോ?"
   },
   {
    "type": "question",
-   "text": "പുതിയ ഇന്ത്യാ യുഎസ് കരാർ സ്വർണ്ണവില കുത്തനെ കുറയ്ക്കുമോ?"
+   "text": "എന്തുകൊണ്ടാണ് ഇൻഡിഗോ സർവീസുകൾ പെട്ടെന്ന് നിലച്ചുപോയത്?"
   },
   {
    "type": "secret",
-   "text": "അമേരിക്കൻ വ്യാപാര കരാർ ഇന്ത്യൻ സ്വർണ്ണവില കുറയ്ക്കുന്ന രഹസ്യം ഇതാണ്"
+   "text": "ആഗോള ഐടി തകർച്ചയ്ക്ക് പിന്നിലെ ആരും പറയാത്ത സാങ്കേതിക കാരണം"
   }
  ],
  "style": "slides",
  "cover_style_idx": 4,
  "last_cover_layout": "sunburst_stamp",
- "image_mode": "scrape"
+ "scenes": [
+  {
+   "narration": "ഇരുപത്തിയൊന്ന് ജൂലൈ പത്തൊൻപതിന് ലോകവ്യാപകമായി ഉണ്ടായ സാങ്കേതിക തകർച്ച ഇൻഡിഗോ സർവീസുകളെ ബാധിച്ചു.",
+   "keywords": "airport indigo computer",
+   "image_prompt": "A modern airport terminal with stranded passengers looking at flight status screens displaying delays, cinematic lighting",
+   "wiki_title": "IndiGo",
+   "search_queries": [
+    "IndiGo flight delay airport crowd",
+    "airport check in counter queue digital failure"
+   ],
+   "title": "പ്രധാന വിവരങ്ങൾ",
+   "points": [
+    "ഇൻഡിഗോ സർവീസുകൾ തടസ്സപ്പെട്ടു",
+    "ജൂലൈ പത്തൊൻപതിലെ ആഗോള തകർച്ച"
+   ]
+  },
+  {
+   "narration": "മൈക്രോസോഫ്റ്റ് വിൻഡോസ് സംവിധാനങ്ങളെ ബാധിച്ച ഈ തകർച്ചയ്ക്ക് കാരണം ക്രൗഡ്സ്ട്രൈക്ക് എന്ന സുരക്ഷാ സ്ഥാപനമാണ്.",
+   "keywords": "microsoft windows computer screen",
+   "image_prompt": "A computer screen showing the blue screen of death error in a modern office, dramatic mood",
+   "wiki_title": "Microsoft Windows",
+   "search_queries": [
+    "Windows Blue Screen of Death error screen",
+    "Microsoft Windows operating system error"
+   ],
+   "title": "കാരണം",
+   "points": [
+    "ക്രൗഡ്സ്ട്രൈക്ക് സോഫ്റ്റ്‌വെയർ പിഴവ്",
+    "വിൻഡോസ് സംവിധാനം തടസ്സപ്പെട്ടു"
+   ]
+  },
+  {
+   "narration": "ഫാൽക്കൺ സെൻസർ സോഫ്റ്റ്‌വെയറിലെ ഒരു അപ്ഡേറ്റ് പിഴവാണ് കമ്പ്യൂട്ടറുകളിൽ ബ്ലൂ സ്ക്രീൻ ഓഫ് ഡെത്ത് ഉണ്ടാക്കിയത്.",
+   "keywords": "software code server room",
+   "image_prompt": "Close up of server racks in a data center with blue warning lights blinking, technical background",
+   "wiki_title": "CrowdStrike",
+   "search_queries": [
+    "CrowdStrike Falcon sensor software code",
+    "server room blinking lights technology"
+   ],
+   "title": "സാങ്കേതിക കാരണം",
+   "points": [
+    "ഫാൽക്കൺ സെൻസർ പിഴവ്",
+    "ബ്ലൂ സ്ക്രീൻ ഓഫ് ഡെത്ത്"
+   ]
+  },
+  {
+   "narration": "കേർണൽ ലെവൽ ആക്സസ് ഉള്ളതിനാൽ സോഫ്റ്റ്‌വെയർ പിഴവ് നേരിട്ട് വിൻഡോസ് സംവിധാനത്തെ തകർത്തു കളഞ്ഞു.",
+   "keywords": "coding system crash laptop",
+   "image_prompt": "A laptop on a desk showing system error code lines, dark moody cinematic style",
+   "wiki_title": "Kernel (operating system)",
+   "search_queries": [
+    "computer kernel level system architecture",
+    "software code error laptop screen"
+   ],
+   "title": "പ്രവർത്തനം",
+   "points": [
+    "കേർണൽ ലെവൽ ആക്സസ്",
+    "നേരിട്ട് ബാധിച്ച തകരാർ"
+   ]
+  },
+  {
+   "narration": "ഇൻഡിഗോയുടെ ചെക്ക് ഇൻ സംവിധാനങ്ങളും ഫ്ലൈറ്റ് ഷെഡ്യൂളിംഗും നിലച്ചതോടെ വിമാനത്താവളങ്ങളിൽ വൻ തിരക്കുണ്ടായി.",
+   "keywords": "airport queue passengers boarding pass",
+   "image_prompt": "Crowded airport departure lobby with confused passengers holding luggage and boarding passes",
+   "wiki_title": "IndiGo destinations",
+   "search_queries": [
+    "airport crowded check in queue passengers",
+    "stranded passengers at airport terminal"
+   ],
+   "title": "യാത്രക്കാർക്ക് ബുദ്ധിമുട്ട്",
+   "points": [
+    "ചെക്ക് ഇൻ സംവിധാനം നിലച്ചു",
+    "വിമാനത്താവളങ്ങളിൽ വൻ തിരക്ക്"
+   ]
+  },
+  {
+   "narration": "ഇതുപോലുള്ള ആഗോള സാങ്കേതിക വാർത്തകൾ ദിവസവും അറിയാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.",
+   "keywords": "follow social media news update",
+   "image_prompt": "A smartphone displaying a news update page with follow button, clean minimalist background",
+   "wiki_title": "",
+   "search_queries": [
+    "smartphone news app notification screen",
+    "social media follow button concept"
+   ],
+   "title": "കുട്ടേട്ടൻ",
+   "points": [
+    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
+    "ദിവസവും അപ്ഡേറ്റുകൾ കിട്ടാൻ"
+   ]
+  }
+ ],
+ "caption": "ഇൻഡിഗോ വിമാന സർവീസുകൾ മുടങ്ങിയതിന് പിന്നിൽ മൈക്രോസോഫ്റ്റ് തകർച്ചയോ? ✈️\n\nഇരുപത്തിയൊന്ന് ജൂലൈ പത്തൊൻപതിന് ലോകവ്യാപകമായി ഉണ്ടായ വലിയൊരു സാങ്കേതിക തകർച്ച വ്യോമയാന മേഖലയെയും മറ്റ് പല പ്രധാന മേഖലകളെയും ഗുരുതരമായി ബാധിച്ചിരുന്നു. ഇന്ത്യയിലെ ഏറ്റവും വലിയ സ്വകാര്യ വിമാനക്കമ്പനിയായ ഇൻഡിഗോയുടെ സർവീസുകളെയും ഈ പ്രതിസന്ധി നേരിട്ട് ബാധിക്കുകയുണ്ടായി. ലക്ഷക്കണക്കിന് കമ്പ്യൂട്ടറുകളെയാണ് ഈ പ്രശ്നം ആഗോളതലത്തിൽ തകർത്തത്.\n\nയഥാർത്ഥത്തിൽ ഇത് മൈക്രോസോഫ്റ്റ് കമ്പനിയുടെ തകർച്ചയല്ലായിരുന്നു. മറിച്ച്, കമ്പ്യൂട്ടറുകളിൽ ഉപയോഗിക്കുന്ന ക്രൗഡ്സ്ട്രൈക്ക് എന്ന സൈബർ സുരക്ഷാ സ്ഥാപനം പുറത്തിറക്കിയ ഒരു സോഫ്റ്റ്‌വെയർ അപ്ഡേറ്റിലെ പിഴവാണ് ഇതിന് കാരണം. മൈക്രോസോഫ്റ്റ് വിൻഡോസ് ഓപ്പറേറ്റിംഗ് സിസ്റ്റം ഉപയോഗിക്കുന്ന ഡിവൈസുകളെയാണ് ഈ പ്രശ്നം ബാധിച്ചത്.\n\nക്രൗഡ്സ്ട്രൈക്കിന്റെ ഫാൽക്കൺ സെൻസർ സോഫ്റ്റ്‌വെയറിലുണ്ടായ ലോജിക് എറർ ആണ് പ്രശ്നത്തിന് തുടക്കമിട്ടത്. ഈ സോഫ്റ്റ്‌വെയറിന് വിൻഡോസ് സിസ്റ്റത്തിന്റെ കേർണൽ ലെവലിൽ അതായത് ഏറ്റവും പ്രധാനപ്പെട്ട കോർ ഭാഗത്ത് പ്രവർത്തിക്കാനുള്ള അനുമതിയുണ്ടായിരുന്നു. അതിനാൽ അപ്ഡേറ്റിലെ പിഴവ് നേരിട്ട് വിൻഡോസ് സിസ്റ്റം തകരാറിലാകുന്നതിനും ബ്ലൂ സ്ക്രീൻ ഓഫ് ഡെത്ത് സംഭവിക്കുന്നതിനും കാരണമായി.\n\nഇൻഡിഗോയുടെ ദൈനംദിന പ്രവർത്തനങ്ങളെ ഇത് बुरी तरह ബാധിച്ചു. ഫ്ലൈറ്റ് ഷെഡ്യൂളിംഗ്, ചെക്ക് ഇൻ കൗണ്ടറുകൾ, പാസഞ്ചർ മാനേജ്മെന്റ് സിസ്റ്റം എന്നിവയെല്ലാം പ്രവർത്തനരഹിതമായി. വിമാനത്താവളങ്ങളിൽ യാത്രക്കാർ മണിക്കൂറുകളോളം വരിനിൽക്കേണ്ടി വരികയും കടുത്ത ആശയക്കുഴപ്പം ഉണ്ടാകുകയും ചെയ്തു.\n\nക്രൗഡ്സ്ട്രൈക്ക് സിഇഒ ജോർജ് കുർട്സ് ഇത് സൈബർ ആക്രമണമല്ലെന്നും സോഫ്റ്റ്‌വെയർ അപ്ഡേറ്റ് പിഴവാണെന്നും ഔദ്യോഗികമായി വ്യക്തമാക്കിയിരുന്നു. ഇത്തരം സാങ്കേതിക തകർച്ചകൾ ഭാവിയിൽ ഒഴിവാക്കാൻ കമ്പനികൾ പുതിയ സുരക്ഷാ മുൻകരുതലുകൾ സ്വീകരിക്കേണ്ടതുണ്ട്.\n\nസാങ്കേതികവിദ്യയെ ഇത്രയധികം ആശ്രയിക്കുന്ന നമ്മുടെ യാത്രാ സംവിധാനങ്ങൾ ഇത്തരം ഒരു ചെറിയ സോഫ്റ്റ്‌വെയർ പിഴവ് മൂലം സ്തംഭിച്ചു പോകുന്നത് ഒഴിവാക്കാൻ എന്ത് മുൻകരുതലുകളാണ് വിമാനക്കമ്പനികൾ എടുക്കേണ്ടത്?\n\n#MicrosoftOutage #IndiGo #GlobalITOutage #CrowdStrike #TechNews #Kuttettan #MalayalamNews\n\nഉറവിടം: Reuters, Bloomberg, The Economic Times, CrowdStrike Official Blog",
+ "cover": {
+  "tag": "ബ്രേക്കിംഗ്",
+  "top": "മൈക്രോസോഫ്റ്റ് തകർച്ച",
+  "big": "ഇൻഡിഗോ മുടങ്ങി",
+  "highlight": "വിമാന സർവീസുകൾ തടസ്സപ്പെട്ടു",
+  "teaser": "കാരണം ഇതാണ്...",
+  "art_prompt": "A cinematic digital illustration of an airplane grounded on a runway with binary code matrix patterns overlaying the sky, dramatic lighting, no text, no people"
+ }
 }
