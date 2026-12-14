@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1797258923.4559941,
+ "status": "waiting_media",
+ "created": 1797259457.0393536,
  "offset": 141182569,
  "topic": "പുതിയ 10 കിലോ LPG സിലിണ്ടർ; അറിയേണ്ടതെല്ലാം!",
  "suggested_at": 1797258719.7675688,
@@ -120,34 +120,149 @@
   141182567
  ],
  "hook": {
-  "type": "number",
-  "verbal": "ഒരൊറ്റ വാചകം കാരണം റദ്ദാക്കിയത് സോണിയ ഗാന്ധിയുടെ പുസ്തക കരാർ!",
-  "text": "സോണിയയുടെ കരാർ തകർത്ത വാചകം!"
+  "type": "question",
+  "verbal": "നിങ്ങളുടെ ഗ്യാസ് സിലിണ്ടറിനുള്ളിലെ ഗ്യാസ് ഇനി നേരിട്ട് കാണണോ? പത്ത് കിലോയുടെ പുതിയ കമ്പോസിറ്റ് സിലിണ്ടറുകൾ വിപണിയിലെത്തിക്കഴിഞ്ഞു.",
+  "text": "ഗ്യാസ് ഇനി നേരിട്ട് കാണാം!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "സോണിയ ഗാന്ധിയുടെ പുസ്തക കരാർ തകരാൻ കാരണം ബിജെപി സമ്മർദ്ദമല്ല!"
+   "text": "ഗ്യാസ് തീരുന്നത് അറിയാൻ ഇനി സിലിണ്ടർ കുലുക്കി നോക്കേണ്ട!"
   },
   {
    "type": "number",
-   "text": "ഒരൊറ്റ വാചകം കാരണം റദ്ദാക്കിയത് സോണിയ ഗാന്ധിയുടെ പുസ്തക കരാർ!"
+   "text": "പത്ത് കിലോയുടെ പുതിയ ഗ്യാസ് സിലിണ്ടർ കേരളത്തിലെ വീടുകളിലേക്ക്!"
   },
   {
    "type": "result",
-   "text": "പെൻഗ്വിൻ ഒഴിവാക്കി, പക്ഷേ വിറ്റഴിഞ്ഞത് രണ്ട് ലക്ഷത്തിലധികം പുസ്തകങ്ങൾ!"
+   "text": "ഭാരം പകുതിയായി കുറഞ്ഞു; പുതിയ എൽപിജി സിലിണ്ടറുകൾ വിപണിയിൽ!"
   },
   {
    "type": "question",
-   "text": "സോണിയ ഗാന്ധിയുടെ പുസ്തക കരാർ പെൻഗ്വിൻ റദ്ദാക്കിയത് എന്തുകൊണ്ട്?"
+   "text": "നിങ്ങളുടെ ഗ്യാസ് സിലിണ്ടറിനുള്ളിലെ ഗ്യാസ് ഇനി നേരിട്ട് കാണണോ?"
   },
   {
    "type": "secret",
-   "text": "സോണിയ ഗാന്ധിയുടെ പുസ്തക കരാർ തകർത്ത ആ രഹസ്യം പുറത്ത്!"
+   "text": "സ്റ്റീൽ സിലിണ്ടറുകൾക്ക് പകരം ഇനി ഫൈബർ സിലിണ്ടറുകൾ വരുന്നു!"
   }
  ],
  "style": "slides",
  "cover_style_idx": 0,
  "last_cover_layout": "editorial_staggered",
- "image_mode": "scrape"
+ "scenes": [
+  {
+   "narration": "നിങ്ങളുടെ ഗ്യാസ് സിലിണ്ടറിനുള്ളിലെ ഗ്യാസ് ഇനി നേരിട്ട് കാണണോ? പത്ത് കിലോയുടെ പുതിയ കമ്പോസിറ്റ് സിലിണ്ടറുകൾ വിപണിയിലെത്തിക്കഴിഞ്ഞു.",
+   "keywords": "LPG composite cylinder",
+   "image_prompt": "A modern, translucent 10kg composite LPG cylinder in a bright Indian kitchen, showing the liquid level inside clearly, cinematic lighting.",
+   "wiki_title": "Liquefied petroleum gas",
+   "search_queries": [
+    "10kg composite LPG cylinder India",
+    "Indane composite cylinder"
+   ],
+   "title": "പുതിയ മാറ്റം",
+   "points": [
+    "10 കിലോ സിലിണ്ടർ",
+    "ഗ്യാസ് നേരിട്ട് കാണാം"
+   ]
+  },
+  {
+   "narration": "സ്റ്റീലിന് പകരം ഫൈബർ ഗ്ലാസും പോളിമറും ചേർത്താണ് ഇത് നിർമ്മിച്ചിരിക്കുന്നത്. അതുകൊണ്ട് തന്നെ ഇതിന് ഭാരം വളരെ കുറവാണ്.",
+   "keywords": "composite material fiberglass",
+   "image_prompt": "Close up of the composite material texture of a gas cylinder, showing layers of fiberglass and polymer, high tech look.",
+   "wiki_title": "Composite material",
+   "search_queries": [
+    "fiberglass composite cylinder structure",
+    "LPG cylinder manufacturing technology"
+   ],
+   "title": "നിർമ്മാണം",
+   "points": [
+    "ഫൈബർ ഗ്ലാസ് നിർമ്മിതം",
+    "ഭാരം വളരെ കുറവ്"
+   ]
+  },
+  {
+   "narration": "ഈ സിലിണ്ടറുകൾ സുതാര്യമാണ്. പുറത്തുനിന്ന് നോക്കിയാൽ തന്നെ ഗ്യാസ് എത്രത്തോളമുണ്ടെന്ന് നമുക്ക് കൃത്യമായി അറിയാൻ സാധിക്കും.",
+   "keywords": "translucent gas cylinder",
+   "image_prompt": "A person looking at a translucent gas cylinder in a kitchen, pointing at the visible fuel level inside.",
+   "wiki_title": "Indian Oil Corporation",
+   "search_queries": [
+    "translucent LPG cylinder level indicator",
+    "composite cylinder transparency"
+   ],
+   "title": "പ്രത്യേകത",
+   "points": [
+    "സുതാര്യമായ ഡിസൈൻ",
+    "അളവ് കൃത്യമായി അറിയാം"
+   ]
+  },
+  {
+   "narration": "തുരുമ്പ് പിടിക്കില്ല എന്നതാണ് മറ്റൊരു പ്രത്യേകത. കൂടാതെ ആധുനിക സുരക്ഷാ സംവിധാനങ്ങളോടെയാണ് ഇവ നിർമ്മിച്ചിരിക്കുന്നത്.",
+   "keywords": "rust free cylinder",
+   "image_prompt": "A clean, shiny composite cylinder next to an old rusted steel cylinder for comparison, clean kitchen floor.",
+   "wiki_title": "Corrosion",
+   "search_queries": [
+    "rust free composite LPG cylinder",
+    "LPG cylinder safety features"
+   ],
+   "title": "സുരക്ഷ",
+   "points": [
+    "തുരുമ്പ് പിടിക്കില്ല",
+    "കൂടുതൽ സുരക്ഷിതം"
+   ]
+  },
+  {
+   "narration": "ഇൻഡേൻ, ഭാരത് ഗ്യാസ്, എച്ച് പി ഗ്യാസ് എന്നീ കമ്പനികൾ വഴിയാണ് പത്ത് കിലോയുടെ ഈ സിലിണ്ടറുകൾ ലഭ്യമാകുന്നത്.",
+   "keywords": "Indian oil companies",
+   "image_prompt": "Logos of Indian Oil, Bharat Petroleum, and HP Gas displayed on a modern background.",
+   "wiki_title": "Public sector undertakings in India",
+   "search_queries": [
+    "Indane Bharat HP Gas logos",
+    "LPG distributors India"
+   ],
+   "title": "ലഭ്യത",
+   "points": [
+    "പ്രധാന കമ്പനികൾ",
+    "എല്ലായിടത്തും ലഭ്യമാകും"
+   ]
+  },
+  {
+   "narration": "ചെറിയ കുടുംബങ്ങൾക്കും ഫ്ലാറ്റുകളിൽ താമസിക്കുന്നവർക്കും ഇത് വലിയ ഉപകാരമാകും. പഴയ പതിനാല് പോയിന്റ് രണ്ട് കിലോ സിലിണ്ടറുകൾക്ക് പകരമാണിത്.",
+   "keywords": "small family kitchen",
+   "image_prompt": "A small happy family in a modern apartment kitchen using the new compact gas cylinder.",
+   "wiki_title": "Apartment",
+   "search_queries": [
+    "small family kitchen India",
+    "carrying light gas cylinder"
+   ],
+   "title": "ആർക്കുവേണ്ടി?",
+   "points": [
+    "ചെറിയ കുടുംബങ്ങൾക്ക്",
+    "ഫ്ലാറ്റുകൾക്ക് അനുയോജ്യം"
+   ]
+  },
+  {
+   "narration": "ദിവസവും ഇതുപോലെ അറുപത് സെക്കൻഡിൽ വാർത്തകളുടെ വിശദീകരണം കിട്ടാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.",
+   "keywords": "follow button social media",
+   "image_prompt": "A friendly illustration of a person holding a phone with a follow button, Kerala style background.",
+   "wiki_title": "Social media",
+   "search_queries": [
+    "follow for news updates",
+    "Malayalam news explainer"
+   ],
+   "title": "ഫോളോ ചെയ്യൂ",
+   "points": [
+    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
+    "ദിവസവും വിശദീകരണം"
+   ]
+  }
+ ],
+ "caption": "പുതിയ 10 കിലോ കമ്പോസിറ്റ് സിലിണ്ടർ: അറിയേണ്ടതെല്ലാം! ♨️\n\nനമ്മുടെ അടുക്കളകളിലെ സ്ഥിരം കാഴ്ചയായ ഭാരമേറിയ സ്റ്റീൽ സിലിണ്ടറുകൾക്ക് പകരം ഇനി ഭാരം കുറഞ്ഞ കമ്പോസിറ്റ് സിലിണ്ടറുകൾ എത്തുന്നു. ഇന്ത്യൻ ഓയിൽ കോർപ്പറേഷൻ (Indane), ഭാരത് പെട്രോളിയം (Bharat Gas), ഹിന്ദുസ്ഥാൻ പെട്രോളിയം (HP Gas) എന്നീ കമ്പനികളാണ് പത്ത് കിലോ ശേഷിയുള്ള ഈ പുതിയ സിലിണ്ടറുകൾ വിപണിയിലിറക്കിയിരിക്കുന്നത്. \n\nഎന്താണ് ഇതിന്റെ പ്രത്യേകത? സ്റ്റീലിന് പകരം ഫൈബർ ഗ്ലാസും പോളിമറും ചേർത്ത മൂന്ന് പാളികളായാണ് ഇത് നിർമ്മിച്ചിരിക്കുന്നത്. അതുകൊണ്ട് തന്നെ ഇതിന് ഭാരം വളരെ കുറവാണ്. സാധാരണ സിലിണ്ടറുകൾ കൈകാര്യം ചെയ്യാൻ ബുദ്ധിമുട്ടുന്ന പ്രായമായവർക്കും സ്ത്രീകൾക്കും ഇത് വലിയ ആശ്വാസമാകും. ഇതിന്റെ ഏറ്റവും വലിയ പ്രത്യേകത ഇത് സുതാര്യമാണ് (Translucent) എന്നതാണ്. സിലിണ്ടറിനുള്ളിൽ എത്രത്തോളം ഗ്യാസ് ബാക്കിയുണ്ടെന്ന് നമുക്ക് പുറത്തുനിന്ന് തന്നെ നേരിട്ട് കാണാൻ സാധിക്കും. ഗ്യാസ് പെട്ടെന്ന് തീർന്നുപോകുമോ എന്ന പേടി ഇനി വേണ്ട എന്നർത്ഥം.\n\nസുരക്ഷയുടെ കാര്യത്തിലും ഈ കമ്പോസിറ്റ് സിലിണ്ടറുകൾ മുന്നിലാണ്. ഇവയ്ക്ക് തുരുമ്പ് പിടിക്കില്ല. സ്റ്റീൽ സിലിണ്ടറുകൾ കാലപ്പഴക്കം കൊണ്ട് തുരുമ്പ് പിടിച്ച് തറയിൽ പാടുകൾ ഉണ്ടാക്കാറുണ്ട്, എന്നാൽ പുതിയ സിലിണ്ടറുകൾ ഉപയോഗിക്കുമ്പോൾ ആ പ്രശ്നമില്ല. കൂടാതെ, തീപിടുത്തം പോലുള്ള സാഹചര്യങ്ങളിൽ ഇവ പൊട്ടിത്തെറിക്കാനുള്ള സാധ്യത സ്റ്റീൽ സിലിണ്ടറുകളെ അപേക്ഷിച്ച് വളരെ കുറവാണെന്നാണ് വിദഗ്ധർ പറയുന്നത്.\n\nചെറിയ കുടുംബങ്ങൾക്കും, ഫ്ലാറ്റുകളിൽ താമസിക്കുന്നവർക്കും, ബാച്ചിലേഴ്സിനും ഈ പത്ത് കിലോ സിലിണ്ടർ ഏറെ അനുയോജ്യമാണ്. നിലവിലുള്ള പതിനാല് പോയിന്റ് രണ്ട് കിലോ സിലിണ്ടർ കണക്ഷൻ ഉള്ളവർക്കും സെക്യൂരിറ്റി ഡെപ്പോസിറ്റിൽ മാറ്റം വരുത്തിക്കൊണ്ട് ഈ പുതിയ സിലിണ്ടറിലേക്ക് മാറാൻ സാധിക്കും. കേരളത്തിലെ പ്രധാന നഗരങ്ങളിൽ ഇപ്പോൾ തന്നെ ഇവ ലഭ്യമായി തുടങ്ങിയിട്ടുണ്ട്. നിങ്ങളുടെ ഗ്യാസ് ഏജൻസിയുമായി ബന്ധപ്പെട്ടാൽ കൂടുതൽ വിവരങ്ങൾ അറിയാൻ സാധിക്കും.\n\nഭാരമേറിയ പഴയ സിലിണ്ടറുകൾക്ക് പകരം ഈ പുതിയ ലൈറ്റ് വെയിറ്റ് സിലിണ്ടറുകൾ ഉപയോഗിക്കാൻ നിങ്ങൾ താല്പര്യപ്പെടുന്നുണ്ടോ? നിങ്ങളുടെ അഭിപ്രായങ്ങൾ താഴെ പങ്കുവെക്കുമല്ലോ?\n\n#LPG #CompositeCylinder #Indane #BharatGas #HPGas #KeralaNews #KitchenTips #Kuttettan #MalayalamNews\n\nഉറവിടം: Indian Oil Corporation Limited (IOCL), Bharat Petroleum Corporation Limited (BPCL), The Economic Times, Mathrubhumi News",
+ "cover": {
+  "tag": "പുതിയത്",
+  "top": "വീടുകളിലേക്ക് പുതിയ",
+  "big": "കമ്പോസിറ്റ് സിലിണ്ടർ",
+  "highlight": "10 കിലോ മാത്രം!",
+  "teaser": "ഗ്യാസ് തീരുന്നത് ഇനി നേരിട്ട് കാണാം...",
+  "art_prompt": "A sleek, modern translucent gas cylinder standing in a minimalist high-end kitchen, soft natural light, cinematic depth of field, vibrant colors, no text or people."
+ }
 }
