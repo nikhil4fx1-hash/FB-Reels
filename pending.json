@@ -1,8 +1,8 @@
 {
- "status": "posted",
- "created": 1797242329.1880028,
- "offset": 141182558,
- "topic": "ജഡ്ജിയുടെ ബെൻസ് കാർ: സുപ്രീം കോടതിയുടെ ഇടപെടൽ",
+ "status": "planning",
+ "created": 1797247009.8002782,
+ "offset": 141182559,
+ "topic": "തിരക്കും കാത്തിരിപ്പും: ശബരിമലയിൽ തിരക്ക് തുടരുകയാണെങ്കിലും മുൻ ദിവസങ്ങളെ അപേക്ഷിച്ച് നേരിയ കുറവുണ്ട്. പകൽച്ചൂട് വർദ്ധിക്കുന്നത് വലിയ നടപ്പന്തലിലും ആഴിക്ക് സമീപവും കാത്തുനിൽക്കുന്ന കുട്ടികൾക്കും പ്രായമായവർക്കും ബുദ്ധിമുട്ടുണ്ടാക്കുന്നുണ്ട്. സത്രം-പുല്ലുമേട് കാനനപാതയിലൂടെ ശനിയാഴ്ച 7,982 തീർത്ഥാടകർ എത്തിയത് ഇതുവരെയുള്ള റെക്കോർഡാണ്.",
  "suggested_at": 1797241898.2805727,
  "seen_topics": [
   "ഒമാൻ വിസയുടെ പേരിൽ യാത്ര നിഷേധിച്ചു; മംഗലാപുരം എയർപോർട്ടിന് പിഴ",
@@ -66,7 +66,7 @@
   "ഇന്ത്യയും കാനഡയും തമ്മിൽ പുതിയ വ്യാപാര കരാർ",
   "ബസ്സിൽ നിന്ന് ഇറക്കിവിട്ട സംഭവം; എംഎൽഎയ്ക്ക് വേണ്ടി അന്വേഷണം"
  ],
- "context": "അഡീഷണൽ ജില്ലാ ജഡ്ജിയുടെ ബെൻസ് കാറുമായി ബന്ധപ്പെട്ട കേസിൽ സുപ്രീം കോടതി",
+ "context": "",
  "handled": [
   141182356,
   141182367,
@@ -149,106 +149,5 @@
  "style": "slides",
  "cover_style_idx": 4,
  "last_cover_layout": "parchment_split",
- "scenes": [
-  {
-   "narration": "ഒരു ജില്ലാ ജഡ്ജിക്ക് ബെൻസ് കാർ വാങ്ങാൻ സാധിക്കുമോ? കേരളത്തിലെ ഒരു അഡീഷണൽ ജില്ലാ ജഡ്ജിയുടെ ബെൻസ് കാറിനെ ചൊല്ലി ഇപ്പോൾ സുപ്രീം കോടതി രംഗത്തെത്തിയിരിക്കുകയാണ്.",
-   "keywords": "Supreme Court India",
-   "image_prompt": "Cinematic wide shot of the Supreme Court of India building with a luxury Mercedes Benz car blurred in the foreground.",
-   "wiki_title": "Supreme Court of India",
-   "search_queries": [
-    "Supreme Court of India building",
-    "Mercedes Benz luxury car India"
-   ],
-   "title": "വിവാദം",
-   "points": [
-    "ജഡ്ജിയുടെ ബെൻസ് കാർ",
-    "സുപ്രീം കോടതി ഇടപെടൽ"
-   ]
-  },
-  {
-   "narration": "ജഡ്ജിയുടെ ഔദ്യോഗിക വരുമാനവും ആഡംബര ജീവിതവും തമ്മിലുള്ള പൊരുത്തക്കേടാണ് വലിയ ചർച്ചയായത്. ഇത്രയും വിലകൂടിയ കാർ വാങ്ങാനുള്ള പണം എവിടെ നിന്ന് വന്നു എന്നാണ് കോടതിയുടെ ചോദ്യം.",
-   "keywords": "judge luxury lifestyle",
-   "image_prompt": "A gavel on a wooden table with a set of car keys of a luxury brand nearby, representing judicial scrutiny.",
-   "wiki_title": "Judiciary of India",
-   "search_queries": [
-    "Judge gavel with car keys",
-    "High Court of Kerala building"
-   ],
-   "title": "ചോദ്യം",
-   "points": [
-    "വരുമാനവും ആസ്തിയും",
-    "പണത്തിന്റെ ഉറവിടം"
-   ]
-  },
-  {
-   "narration": "ഈ വിഷയത്തിൽ കേരള ഹൈക്കോടതിയോട് സുപ്രീം കോടതി വിശദീകരണം തേടി. ജഡ്ജിമാരുടെ സ്വത്ത് വിവരങ്ങൾ കൃത്യമായി പരിശോധിക്കുന്നുണ്ടോ എന്ന് സുപ്രീം കോടതി ചോദിച്ചു.",
-   "keywords": "Kerala High Court",
-   "image_prompt": "An architectural view of the Kerala High Court building in Kochi during daytime.",
-   "wiki_title": "High Court of Kerala",
-   "search_queries": [
-    "Kerala High Court Kochi building",
-    "Supreme Court judges bench"
-   ],
-   "title": "അന്വേഷണം",
-   "points": [
-    "ഹൈക്കോടതിയോട് വിശദീകരണം",
-    "സ്വത്ത് വിവര പരിശോധന"
-   ]
-  },
-  {
-   "narration": "ജുഡീഷ്യൽ ഓഫീസർമാർ എല്ലാ വർഷവും തങ്ങളുടെ സ്വത്ത് വിവരങ്ങൾ ഹൈക്കോടതിയെ അറിയിക്കണം. ഇത് ലംഘിക്കുന്നത് ഗുരുതരമായ അച്ചടക്ക ലംഘനമായാണ് കണക്കാക്കുന്നത്.",
-   "keywords": "law books justice",
-   "image_prompt": "Close up of Indian law books and a lady justice statue in a dimly lit office.",
-   "wiki_title": "Constitution of India",
-   "search_queries": [
-    "Indian law books",
-    "Lady Justice statue India"
-   ],
-   "title": "നിയമം",
-   "points": [
-    "വാർഷിക സ്വത്ത് വിവരങ്ങൾ",
-    "അച്ചടക്ക നടപടി"
-   ]
-  },
-  {
-   "narration": "നീതിന്യായ വ്യവസ്ഥയിലുള്ള ജനങ്ങളുടെ വിശ്വാസം നിലനിർത്താനാണ് സുപ്രീം കോടതിയുടെ ഈ കർശന ഇടപെടൽ. അഴിമതിയുടെ ചെറിയ സൂചനകൾ പോലും ഗൗരവമായി കാണണം എന്ന് കോടതി നിർദ്ദേശിച്ചു.",
-   "keywords": "public trust justice",
-   "image_prompt": "A group of common people looking towards a courthouse, symbolizing public trust in the legal system.",
-   "wiki_title": "Corruption in India",
-   "search_queries": [
-    "Indian public at court",
-    "Justice integrity concept"
-   ],
-   "title": "ലക്ഷ്യം",
-   "points": [
-    "ജനങ്ങളുടെ വിശ്വാസം",
-    "അഴിമതിക്കെതിരെ കർശന നിലപാട്"
-   ]
-  },
-  {
-   "narration": "ഇതുപോലെ ഗൗരവകരമായ വാർത്തകൾ ലളിതമായി മനസ്സിലാക്കാൻ കുട്ടേട്ടൻ പേജ് ഇപ്പോൾ തന്നെ ഫോളോ ചെയ്യൂ. ദിവസവും പുതിയ അറിവുകൾ നിങ്ങളിലേക്ക് എത്തും.",
-   "keywords": "follow social media",
-   "image_prompt": "A clean, modern graphic with a 'Follow' button and an icon representing news and information.",
-   "wiki_title": "",
-   "search_queries": [
-    "Follow us on social media graphic",
-    "News explainer background"
-   ],
-   "title": "ഫോളോ ചെയ്യൂ",
-   "points": [
-    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
-    "ദിവസവും പുതിയ അറിവുകൾ"
-   ]
-  }
- ],
- "caption": "ജഡ്ജിയുടെ ബെൻസ് കാർ: സുപ്രീം കോടതിയുടെ ഇടപെടൽ! ⚖️\n\nകേരളത്തിലെ ഒരു അഡീഷണൽ ജില്ലാ ജഡ്ജി ആഡംബര വാഹനമായ ബെൻസ് കാർ ഉപയോഗിക്കുന്നതുമായി ബന്ധപ്പെട്ട് സുപ്രീം കോടതി ഗൗരവകരമായ ഇടപെടൽ നടത്തിയിരിക്കുകയാണ്. ഒരു ജഡ്ജിയുടെ ഔദ്യോഗിക വരുമാനവും അദ്ദേഹം നയിക്കുന്ന ആഡംബര ജീവിതവും തമ്മിൽ വലിയ പൊരുത്തക്കേടുണ്ടെന്ന നിരീക്ഷണമാണ് കോടതി നടത്തിയത്. ഇത്രയും വിലകൂടിയ വാഹനം വാങ്ങാനുള്ള സാമ്പത്തിക സ്രോതസ്സ് എവിടെ നിന്നാണെന്ന ചോദ്യമാണ് ഇപ്പോൾ ഉയരുന്നത്.\n\nഎന്തുകൊണ്ടാണ് സുപ്രീം കോടതി ഇതിൽ ഇടപെട്ടത്? ജുഡീഷ്യൽ ഓഫീസർമാരുടെ പെരുമാറ്റച്ചട്ടങ്ങൾ പ്രകാരം (Judicial Officers Conduct Rules), ഓരോ വർഷവും തങ്ങളുടെയും കുടുംബാംഗങ്ങളുടെയും സ്വത്ത് വിവരങ്ങൾ ഹൈക്കോടതിയിൽ സമർപ്പിക്കേണ്ടതുണ്ട്. ഈ ജഡ്ജിയുടെ കാര്യത്തിൽ അത്തരം പരിശോധനകൾ കൃത്യമായി നടന്നിട്ടുണ്ടോ എന്ന് സുപ്രീം കോടതി കേരള ഹൈക്കോടതിയോട് ചോദിച്ചു. ഹൈക്കോടതിയുടെ ഭരണപരമായ മേൽനോട്ടത്തിൽ വീഴ്ചയുണ്ടായോ എന്ന കാര്യവും കോടതി പരിശോധിക്കുന്നുണ്ട്.\n\nനീതിന്യായ വ്യവസ്ഥയുടെ സുതാര്യതയും ജനങ്ങൾക്കുള്ള വിശ്വാസവുമാണ് ഇവിടെ പ്രധാന വിഷയം. സാധാരണക്കാരുടെ കേസുകളിൽ വിധി പറയുന്ന ജഡ്ജിമാർ അഴിമതിക്ക് അതീതരായിരിക്കണം എന്നതാണ് നിയമം. ആഡംബര ജീവിതം നയിക്കുന്ന ജഡ്ജിമാരുടെ ആസ്തികൾ കൃത്യമായി ഓഡിറ്റ് ചെയ്യപ്പെടണം എന്ന് സുപ്രീം കോടതി വ്യക്തമാക്കി.\n\nമുൻപും ജഡ്ജിമാരുടെ സ്വത്ത് വെളിപ്പെടുത്തലുമായി ബന്ധപ്പെട്ട് നിരവധി ചർച്ചകൾ നടന്നിട്ടുണ്ട്. എന്നാൽ ഒരു സിറ്റിംഗ് ജഡ്ജിയുടെ ആഡംബര വാഹനത്തെ ചൊല്ലി സുപ്രീം കോടതി നേരിട്ട് റിപ്പോർട്ട് തേടുന്നത് ഗൗരവകരമായ നീക്കമാണ്. ഹൈക്കോടതി നൽകുന്ന റിപ്പോർട്ടിന്റെ അടിസ്ഥാനത്തിലായിരിക്കും ജഡ്ജിക്കെതിരെയുള്ള അടുത്ത നടപടികൾ തീരുമാനിക്കുക. അഴിമതി തെളിയിക്കപ്പെട്ടാൽ അത് വലിയ അച്ചടക്ക നടപടികളിലേക്ക് നയിച്ചേക്കാം.\n\nജഡ്ജിമാരുടെ സ്വത്ത് വിവരങ്ങൾ പൊതുജനങ്ങൾക്ക് പരിശോധിക്കാവുന്ന രീതിയിൽ പരസ്യപ്പെടുത്തണം എന്ന് നിങ്ങൾ കരുതുന്നുണ്ടോ? നിങ്ങളുടെ അഭിപ്രായങ്ങൾ താഴെ പങ്കുവെക്കാം.\n\n#KeralaNews #Supreme Court #Judiciary #MercedesBenz #KeralaHighCourt #Justice #Kuttettan #LegalNews\n\nഉറവിടം: Manorama Online, Mathrubhumi News, LiveLaw",
- "cover": {
-  "tag": "ബ്രേക്കിംഗ്",
-  "top": "കേരളത്തിലെ ജഡ്ജി",
-  "big": "ബെൻസ് കാർ",
-  "highlight": "സുപ്രീം കോടതി ഇടപെടൽ",
-  "teaser": "പണം എവിടെ നിന്ന് വന്നു? കോടതി ചോദിക്കുന്",
-  "art_prompt": "A dramatic low-angle shot of a courthouse pillar with a blurred luxury car emblem in the background, cinematic lighting, dark tones, no text."
- },
  "image_mode": "scrape"
 }
