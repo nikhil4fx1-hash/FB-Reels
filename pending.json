@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1797233773.2474382,
+ "status": "waiting_media",
+ "created": 1797234031.0143313,
  "offset": 141182542,
  "topic": "ടച്ച് ദ കാർ ചലഞ്ച്; 32 പേരിൽ ഇനി 5 പേർ മാത്രം",
  "suggested_at": 1797233625.7654834,
@@ -121,33 +121,139 @@
  ],
  "hook": {
   "type": "number",
-  "verbal": "മുപ്പത്തിനാലായിരത്തിലധികം ആളുകൾ ഒരേസമയം പരാതിപ്പെട്ട ഇൻസ്റ്റാഗ്രാം പണിമുടക്കിന്റെ കഥയാണിത്!",
-  "text": "34,000 പേർ ഒരേസമയം പരാതിപ്പെട്ട പണിമുടക്ക്!"
+  "verbal": "ഒമ്പത് ദിവസം കാറിൽ തൊട്ടുനിന്ന് യുവാവ് നേടിയത് പതിനാറ് ലക്ഷത്തിന്റെ കാർ.",
+  "text": "9 ദിവസം കൊണ്ട് 16 ലക്ഷത്തിന്റെ കാർ!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "ആപ്പുകൾ ഓഫായപ്പോൾ നെറ്റ്‌വർക്ക് മാറ്റിയവർക്ക് പറ്റിയ അബദ്ധം!"
+   "text": "കാർ കിട്ടാൻ വെറുതെ നിന്നാൽ പോരാ, ഈ അബദ്ധം പറ്റിയാൽ ഔട്ടാകും."
   },
   {
    "type": "number",
-   "text": "34,000 പേർ ഒരേസമയം പരാതിപ്പെട്ട ഒരു പണിമുടക്ക്!"
+   "text": "ഒമ്പത് ദിവസം കാറിൽ തൊട്ടുനിന്ന് യുവാവ് നേടിയത് പതിനാറ് ലക്ഷത്തിന്റെ കാർ."
   },
   {
    "type": "result",
-   "text": "ഫേസ്ബുക്കും ഇൻസ്റ്റാഗ്രാമും ഒരുമിച്ച് ഡൗൺ; സ്തംഭിച്ചുപോയ മണിക്കൂറുകൾ!"
+   "text": "ഒടുവിൽ വിജയിക്ക് കാർ, തോറ്റയാൾക്ക് അതിലും വലിയ സർപ്രൈസ് സമ്മാനം."
   },
   {
    "type": "question",
-   "text": "മെറ്റായുടെ എല്ലാ ആപ്പുകളും ഒന്നിച്ച് തകരാറിലാകാൻ കാരണമെന്താണ്?"
+   "text": "ഒമ്പത് ദിവസം ഉറക്കമില്ലാതെ കാറിൽ തൊട്ടുനിൽക്കാൻ നിങ്ങൾക്ക് കഴിയുമോ?"
   },
   {
    "type": "secret",
-   "text": "മെറ്റാ ആപ്പുകളുടെ പണിമുടക്കിന് പിന്നിലെ യഥാർത്ഥ കാരണങ്ങൾ!"
+   "text": "ഈ മത്സരത്തിൽ തോറ്റവർക്ക് കിട്ടിയത് പതിനയ്യായിരം രൂപയുടെ ഷോപ്പിംഗ് വൗച്ചറുകൾ."
   }
  ],
  "style": "slides",
  "cover_style_idx": 4,
  "last_cover_layout": "royal_framed_hero",
- "image_mode": "scrape"
+ "scenes": [
+  {
+   "narration": "ഒമ്പത് ദിവസം കാറിൽ തൊട്ടുനിന്ന് യുവാവ് നേടിയത് പതിനാറ് ലക്ഷത്തിന്റെ കാർ. ബീഹാറിലെ മുസാഫർപൂരിലാണ് മുപ്പത്തിരണ്ട് പേർ പങ്കെടുത്ത ഈ വിചിത്രമായ മത്സരം നടന്നത്.",
+   "keywords": "car challenge mall",
+   "image_prompt": "A crowd of people standing around a shiny new SUV in a brightly lit modern shopping mall, each person having one hand touching the car, cinematic lighting.",
+   "wiki_title": "Muzaffarpur",
+   "search_queries": [
+    "Icon Plaza Mall Muzaffarpur Bihar",
+    "Touch the car challenge India"
+   ],
+   "title": "സംഭവം ഇങ്ങനെ",
+   "points": [
+    "16 ലക്ഷത്തിന്റെ കാർ",
+    "32 പേർ പങ്കെടുത്തു",
+    "ബീഹാറിലെ മത്സരം"
+   ]
+  },
+  {
+   "narration": "രണ്ടായിരത്തി ഇരുപത്തിയാറ് ഡിസംബർ അഞ്ചിന് തുടങ്ങിയ മത്സരത്തിൽ പങ്കെടുക്കാൻ മൂവായിരം രൂപയുടെ ഷോപ്പിംഗ് മാത്രമായിരുന്നു യോഗ്യത. എന്നാൽ ദിവസങ്ങൾ നീണ്ടതോടെ നിയമങ്ങൾ കടുപ്പിച്ചു.",
+   "keywords": "shopping mall rules",
+   "image_prompt": "People shopping in a large mall with banners of a car contest, focusing on a Citroen SUV on a podium.",
+   "wiki_title": "Citroën",
+   "search_queries": [
+    "Citroen Basalt SUV India",
+    "shopping mall carnival contest"
+   ],
+   "title": "മത്സരം തുടങ്ങിയത്",
+   "points": [
+    "ഡിസംബർ 5-ന് തുടക്കം",
+    "3000 രൂപയുടെ ഷോപ്പിംഗ്",
+    "സിട്രോൺ ബസാൾട്ട് കാർ"
+   ]
+  },
+  {
+   "narration": "പന്ത്രണ്ട് ഇഞ്ച് ബോക്സിനുള്ളിൽ മാത്രം നിൽക്കണമെന്നും ഇരിക്കാനോ ഫോൺ ഉപയോഗിക്കാനോ പാടില്ലെന്നും നിബന്ധന വന്നു. ഏകാഗ്രത തെറ്റിക്കാൻ കൈയ്യിൽ ഐസ് കട്ടകളും പത്ത് കിലോ ഭാരവും നൽകി.",
+   "keywords": "endurance test challenge",
+   "image_prompt": "Contestants standing inside small marked squares on the floor, holding heavy weights and ice cups while touching a car.",
+   "wiki_title": "",
+   "search_queries": [
+    "endurance competition standing rules",
+    "physical challenge contest mall"
+   ],
+   "title": "കടുത്ത നിയമങ്ങൾ",
+   "points": [
+    "12 ഇഞ്ച് ബോക്സ്",
+    "ഫോൺ ഉപയോഗം വിലക്കി",
+    "10 കിലോ ഭാരം"
+   ]
+  },
+  {
+   "narration": "ഒടുവിൽ സമസ്തിപൂർ സ്വദേശി ശ്യാം കുമാർ വിജയിയായി. തോറ്റെങ്കിലും രണ്ടാം സ്ഥാനക്കാരനായ രാഹുൽ കുമാറിന്റെ പോരാട്ടം കണ്ട് മാൾ ഉടമ അദ്ദേഹത്തിനും ഒരു ലക്ഷ്വറി കാർ സമ്മാനിച്ചു.",
+   "keywords": "winner celebration car",
+   "image_prompt": "A young man celebrating with a car key in front of a white SUV, mall owner standing next to him with another car key.",
+   "wiki_title": "Samastipur",
+   "search_queries": [
+    "car contest winner India",
+    "mall owner gifting car"
+   ],
+   "title": "വിജയികൾ",
+   "points": [
+    "ശ്യാം കുമാർ വിജയി",
+    "രണ്ടാം സ്ഥാനക്കാരനും കാർ",
+    "അപൂർവ്വ സമ്മാനം"
+   ]
+  },
+  {
+   "narration": "എന്നാൽ ആംബുലൻസിനായി മത്സരിച്ച സൈഫ് അലിയെ പുറത്താക്കിയത് വലിയ പ്രതിഷേധത്തിന് കാരണമായി. ആരോഗ്യ വിദഗ്ധരും ഈ അപകടകരമായ മത്സരത്തെ രൂക്ഷമായി വിമർശിച്ചു.",
+   "keywords": "protest controversy mall",
+   "image_prompt": "Angry crowd arguing with mall security near a car display, medical warning signs in the background.",
+   "wiki_title": "Deep vein thrombosis",
+   "search_queries": [
+    "protest at Icon Plaza Mall Bihar",
+    "health risks of long standing"
+   ],
+   "title": "വിവാദം",
+   "points": [
+    "സൈഫ് അലിയുടെ പുറത്താകൽ",
+    "ആരോഗ്യ പ്രശ്നങ്ങൾ",
+    "കടുത്ത വിമർശനം"
+   ]
+  },
+  {
+   "narration": "ഇതുപോലെ ലോകത്തെ കൗതുക വാർത്തകൾ ദിവസവും അറുപത് സെക്കൻഡിൽ ലളിതമായി അറിയാൻ കുട്ടേട്ടൻ പേജ് ഇപ്പോൾത്തന്നെ ഫോളോ ചെയ്യൂ.",
+   "keywords": "follow social media",
+   "image_prompt": "A friendly illustration of a man explaining news to a group of people, warm colors, social media style.",
+   "wiki_title": "Facebook",
+   "search_queries": [
+    "Malayalam news explainer",
+    "social media follow button"
+   ],
+   "title": "ഫോളോ ചെയ്യൂ",
+   "points": [
+    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
+    "ദിവസവും 60 സെക്കൻഡ്",
+    "ലളിതമായ വിശദീകരണം"
+   ]
+  }
+ ],
+ "caption": "ടച്ച് ദ കാർ ചലഞ്ച്: ഒമ്പത് ദിവസം കൊണ്ട് കാർ സ്വന്തമാക്കി ശ്യാം കുമാർ! 🚗\n\nബീഹാറിലെ മുസാഫർപൂരിലെ ഐക്കൺ പ്ലാസ മാളിൽ നടന്ന 'ടച്ച് ദ കാർ' ചലഞ്ച് ഒടുവിൽ സമാപിച്ചു. രണ്ടായിരത്തി ഇരുപത്തിയാറ് ഡിസംബർ അഞ്ചിന് തുടങ്ങിയ മത്സരം ഒമ്പത് ദിവസമാണ് നീണ്ടുനിന്നത്. മുപ്പത്തിരണ്ട് പേരിൽ നിന്ന് തുടങ്ങിയ പോരാട്ടത്തിൽ സമസ്തിപൂർ സ്വദേശിയായ ശ്യാം കുമാർ പതിനാറ് ലക്ഷം രൂപ വിലയുള്ള സിട്രോൺ ബസാൾട്ട് എസ് യു വി സ്വന്തമാക്കി. \n\nമാളിൽ നിന്ന് മൂവായിരം രൂപയുടെ ഷോപ്പിംഗ് നടത്തിയവർക്കാണ് മത്സരത്തിൽ പങ്കെടുക്കാൻ അവസരം ലഭിച്ചത്. ആദ്യ ദിവസങ്ങളിൽ രാവിലെ പതിനൊന്ന് മുതൽ രാത്രി പത്ത് വരെ കാറിൽ തൊട്ടുനിന്നാൽ മതിയായിരുന്നു. എന്നാൽ മത്സരാർത്ഥികൾ വിട്ടുുകൊടുക്കാതെ വന്നതോടെ സംഘാടകർ നിയമങ്ങൾ കടുപ്പിച്ചു. പന്ത്രണ്ട് ഇഞ്ച് ബോക്സിനുള്ളിൽ മാത്രം നിൽക്കുക, ഇരിക്കാതിരിക്കുക, ഫോൺ ഉപയോഗിക്കാതിരിക്കുക തുടങ്ങിയ നിബന്ധനകൾ ഏർപ്പെടുത്തി. \n\nഅവസാന ഘട്ടത്തിൽ ഏകാഗ്രത തെറ്റിക്കാനായി കൈകളിൽ ഐസ് കട്ടകൾ പിടിക്കുക, പത്ത് കിലോ ഭാരം ഉയർത്തുക, ഒരു വിരൽ മാത്രം കാറിൽ കുത്തി നിൽക്കുക തുടങ്ങിയ കഠിനമായ ടാസ്ക്കുകളും നൽകി. ഒടുവിൽ ഡിസംബർ പതിമൂന്നിന് രാത്രി ഏഴ് മണിയോടെയാണ് ശ്യാം കുമാർ വിജയിയായി പ്രഖ്യാപിക്കപ്പെട്ടത്. രണ്ടാം സ്ഥാനത്തെത്തിയ രാഹുൽ കുമാറിന്റെ കഠിനാധ്വാനത്തിൽ ആകൃഷ്ടനായ മാൾ ഉടമ അമർ പാണ്ഡെ അദ്ദേഹത്തിനും ഒരു ലക്ഷ്വറി കാർ സമ്മാനമായി നൽകി.\n\nഎന്നാൽ മത്സരം വിവാദങ്ങൾക്കും വഴിവെച്ചു. താൻ ജയിച്ചാൽ കാർ ആംബുലൻസാക്കി മാറ്റുമെന്ന് പ്രഖ്യാപിച്ച സയ്യിദ് സൈഫ് അലിയെ പുറത്താക്കിയത് വലിയ പ്രതിഷേധത്തിന് കാരണമായി. സംഘാടകർ ചതിച്ചതാണെന്ന് ആരോപിച്ച് ആരാധകർ മാളിൽ ബഹളം വെച്ചു. കൂടാതെ, ദിവസങ്ങളോളം ഉറക്കമില്ലാതെ നിൽക്കുന്നത് ഡീപ് വെയ്ൻ ത്രോംബോസിസ് പോലുള്ള ഗുരുതരമായ ആരോഗ്യപ്രശ്നങ്ങൾക്ക് കാരണമാകുമെന്ന് മെഡിക്കൽ വിദഗ്ധർ മുന്നറിയിപ്പ് നൽകി.\n\nഒരു കാറിനായി ഇത്രയും കഠിനമായ ശാരീരിക പീഡനങ്ങൾ ഏറ്റെടുക്കുന്നത് ശരിയാണോ? ഇത്തരം മത്സരങ്ങളെ നിങ്ങൾ എങ്ങനെ കാണുന്നു? നിങ്ങളുടെ അഭിപ്രായം താഴെ അറിയിക്കൂ.\n\n#Bihar #TouchTheCarChallenge #ViralNews #Kuttettan #MalayalamNews #EnduranceChallenge #IconPlazaMall #TrendingNow\n\nഉറവിടം: Mathrubhumi, India Today, Hindustan Times",
+ "cover": {
+  "tag": "വൈറൽ",
+  "top": "ബീഹാറിലെ സംഭവം",
+  "big": "കാർ ചലഞ്ച്",
+  "highlight": "9 ദിവസം!",
+  "teaser": "ഒടുവിൽ വിജയിയെ പ്രഖ്യാപിച്ചു...",
+  "art_prompt": "A dramatic cinematic shot of a white SUV on a stage with bright spotlights, dark background, metallic reflections, high contrast, 8k resolution, no text or people."
+ }
 }
