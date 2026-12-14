@@ -2725,6 +2725,40 @@ def upload_to_facebook(video_path, caption):
                 }
                 with open(video_path, "rb") as f:
                     res2 = sess.post(upload_url, headers=headers, data=f, timeout=300)
+
+                # Fallback: if binary /video-upload returns 400 ProcessingFailedError, try multipart/form-data on /video_reels
+                if res2.status_code != 200 and "ProcessingFailedError" in (res2.text or ""):
+                    print("   ↪ binary rupload returned 400; trying direct multipart reels upload...")
+                    try:
+                        with open(video_path, "rb") as vf:
+                            mp_res = sess.post(
+                                reels_url,
+                                data={
+                                    "upload_phase": "upload",
+                                    "video_id": video_id,
+                                    "description": caption,
+                                    "access_token": FB_PAGE_ACCESS_TOKEN,
+                                },
+                                files={"video_file": (os.path.basename(video_path), vf, "video/mp4")},
+                                timeout=300,
+                            )
+                        if mp_res.status_code == 200 and mp_res.json().get("success"):
+                            print("🎉 റീൽസ് വിജയകരമായി പോസ്റ്റ് ചെയ്തു! (multipart)")
+                            if LAST_COVER["path"] and os.path.exists(LAST_COVER["path"]):
+                                try:
+                                    with open(LAST_COVER["path"], "rb") as thumb_f:
+                                        th_r = sess.post(
+                                            f"{FB_API}/{video_id}/thumbnails",
+                                            data={"is_preferred": "true", "access_token": FB_PAGE_ACCESS_TOKEN},
+                                            files={"source": thumb_f},
+                                            timeout=90,
+                                        )
+                                    print(f"   thumbnail: {th_r.status_code} {th_r.text[:120]}")
+                                except Exception as te:
+                                    print(f"   thumbnail: {te}")
+                            return video_id
+                    except Exception as mpe:
+                        print(f"   ⚠️ multipart fallback failed: {mpe}")
                 if res2.status_code != 200:
                     print(f"❌ Upload Failed (ശ്രമം {attempt}/4): {res2.status_code} {res2.text[:200]}")
                     last_err = f"HTTP {res2.status_code}"
