@@ -68,7 +68,6 @@
  ],
  "context": "കാർ സ്വന്തമാക്കാനുള്ള വിചിത്രമായ മത്സരത്തിൽ അവസാന ഘട്ടത്തിലേക്ക് മത്സരാർത്ഥികൾ",
  "handled": [
-  141182342,
   141182344,
   141182346,
   141182356,
@@ -117,7 +116,8 @@
   141182534,
   141182535,
   141182536,
-  141182539
+  141182539,
+  141182543
  ],
  "hook": {
   "type": "number",
@@ -255,5 +255,6 @@
   "highlight": "9 ദിവസം!",
   "teaser": "ഒടുവിൽ വിജയിയെ പ്രഖ്യാപിച്ചു...",
   "art_prompt": "A dramatic cinematic shot of a white SUV on a stage with bright spotlights, dark background, metallic reflections, high contrast, 8k resolution, no text or people."
- }
+ },
+ "text_mode": "none"
 }
