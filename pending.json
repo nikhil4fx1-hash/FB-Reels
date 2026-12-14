@@ -1,8 +1,8 @@
 {
- "status": "choosing",
- "created": 1797231148.2476397,
- "offset": 141182540,
- "topic": "മെറ്റാ ആപ്പുകൾ പണിമുടക്കി; ഫേസ്ബുക്കും ഇൻസ്റ്റാഗ്രാമും ഡൗൺ",
+ "status": "planning",
+ "created": 1797233773.2474382,
+ "offset": 141182542,
+ "topic": "ടച്ച് ദ കാർ ചലഞ്ച്; 32 പേരിൽ ഇനി 5 പേർ മാത്രം",
  "suggested_at": 1797233625.7654834,
  "seen_topics": [
   "കാജൽ അഗർവാൾ വീണ്ടും ചർച്ചകളിൽ; ബിഗ് ബോസ് വേദിയിൽ നടന്നത് എന്ത്?",
@@ -66,7 +66,7 @@
   "ബെൻസ് കാറുണ്ടോ? ജഡ്ജിയോട് സുപ്രീം കോടതിയുടെ ചോദ്യം",
   "റെയിൽവേയിലെ കൊളോണിയൽ സലൂൺ കാറുകൾ ഇനി ചരിത്രമാകുന്നു"
  ],
- "context": "ഫേസ്ബുക്ക്, ഇൻസ്റ്റാഗ്രാം, വാട്സ്ആപ്പ് എന്നീ സോഷ്യൽ മീഡിയ ആപ്പുകളുടെ പ്രവർത്തനം ആഗോളതലത്തിൽ തടസ്സപ്പെട്ടു.",
+ "context": "കാർ സ്വന്തമാക്കാനുള്ള വിചിത്രമായ മത്സരത്തിൽ അവസാന ഘട്ടത്തിലേക്ക് മത്സരാർത്ഥികൾ",
  "handled": [
   141182342,
   141182344,
@@ -149,177 +149,5 @@
  "style": "slides",
  "cover_style_idx": 4,
  "last_cover_layout": "royal_framed_hero",
- "scenes": [
-  {
-   "narration": "മുപ്പത്തിനാലായിരത്തിലധികം ആളുകൾ ഒരേസമയം പരാതിപ്പെട്ട ഇൻസ്റ്റാഗ്രാം പണിമുടക്കിന്റെ കഥയാണിത്! രണ്ടായിരത്തി ഇരുപത്തിയാറ് ഡിസംബർ പതിമൂന്ന് ഞായറാഴ്ച രാത്രി ഒൻപതേ മുക്കാലിനാണ് ഫേസ്ബുക്കും ഇൻസ്റ്റാഗ്രാമും വാട്സാപ്പും നിശ്ചലമായത്.",
-   "keywords": "social media downtime",
-   "image_prompt": "A modern smartphone screen showing an Instagram feed that won't load with a loading spinner, dark room background, moody cinematic lighting.",
-   "wiki_title": "Meta Platforms",
-   "search_queries": [
-    "Meta Platforms logo",
-    "Instagram app loading spinner",
-    "smartphone blank feed"
-   ],
-   "title": "തുടക്കം",
-   "points": [
-    "2026 ഡിസംബർ 13-14",
-    "മെറ്റാ ആപ്പുകൾ പണിമുടക്കി",
-    "ആഗോള തലത്തിൽ ബാധിച്ചു"
-   ]
-  },
-  {
-   "narration": "ഡൗൺഡിറ്റക്റ്റർ വെബ്സൈറ്റിൽ ലോകമെമ്പാടുമുള്ള ദശലക്ഷക്കണക്കിന് ഉപയോക്താക്കളാണ് പരാതി നൽകിയത്. അമേരിക്കയിലും ഇന്ത്യയിലും സിംഗപ്പൂരിലും യുണൈറ്റഡ് അറബ് എമിറേറ്റ്സിലും ഉള്ള ആളുകൾക്ക് ആപ്പുകൾ ഉപയോഗിക്കാൻ സാധിച്ചില്ല.",
-   "keywords": "world map connection",
-   "image_prompt": "A stylized digital world map with red disconnected nodes representing a worldwide communication breakdown, high tech look.",
-   "wiki_title": "Downdetector",
-   "search_queries": [
-    "Downdetector chart",
-    "global connection lines on world map",
-    "red network nodes digital"
-   ],
-   "title": "ആഗോള തകരാർ",
-   "points": [
-    "യൂറോപ്പിലും ഏഷ്യയിലും ബാധിച്ചു",
-    "34,630 പരാതികൾ ലഭിച്ചു",
-    "ഇന്ത്യയിലും പ്രവർത്തനം നിലച്ചു"
-   ]
-  },
-  {
-   "narration": "ഇൻസ്റ്റാഗ്രാമിൽ ഫീഡ് പുതുക്കാൻ നോക്കിയവർക്ക് എറർ സ്ക്രീൻ ലഭിച്ചപ്പോൾ വാട്സാപ്പിൽ ചിത്രങ്ങളോ വീഡിയോകളോ അയക്കാൻ കഴിഞ്ഞില്ല. മെസഞ്ചറും ത്രെഡ്സും മ്യൂസ് എ ഐയും പൂർണ്ണമായി തടസ്സപ്പെട്ടു.",
-   "keywords": "app error screen",
-   "image_prompt": "A close up on a smartphone hand-held with 'Something went wrong' error screen, background of blurred city lights.",
-   "wiki_title": "WhatsApp",
-   "search_queries": [
-    "WhatsApp pending message clock icon",
-    "something went wrong phone screen",
-    "unloading social media feed error"
-   ],
-   "title": "പ്രശ്നങ്ങൾ",
-   "points": [
-    "വീഡിയോകൾ അയക്കാനായില്ല",
-    "ക്ലോക്ക് ചിഹ്നം മാത്രം",
-    "ആപ്പുകൾ പൂർണ്ണമായി തടസ്സപ്പെട്ടു"
-   ]
-  },
-  {
-   "narration": "ഈ പണിമുടക്കിന് കൃത്യമായ ഒരു കാരണം മെറ്റാ വെളിപ്പെടുത്തിയിട്ടില്ല. എങ്കിലും പരസ്യങ്ങൾ കൈകാര്യം ചെയ്യുന്ന ഡാഷ്‌ബോർഡിലെ വലിയ തകരാറും ഒപ്പം ഉണ്ടായ മൈക്രോസോഫ്റ്റ് അസൂർ ക്ലൗഡ് പ്രശ്നങ്ങളും ഇതിനെ ബാധിച്ചതായി കരുതപ്പെടുന്നു.",
-   "keywords": "server data center",
-   "image_prompt": "A futuristic dark server room with glowing blue and red lights showing error states, high performance computing center.",
-   "wiki_title": "Microsoft Azure",
-   "search_queries": [
-    "server room error lights",
-    "cloud infrastructure computing",
-    "Microsoft Azure cloud servers"
-   ],
-   "title": "കാരണങ്ങൾ",
-   "points": [
-    "റിപ്പോർട്ടുകൾ പ്രകാരം ക്ലൗഡ് തകരാർ",
-    "പരസ്യ ബോർഡുകൾ നിലച്ചു",
-    "ഡെവലപ്പർ ലോഗുകളിൽ തടസ്സം"
-   ]
-  },
-  {
-   "narration": "മെറ്റാ അടുത്തിടെ അവതരിപ്പിച്ച മ്യൂസ് എന്ന പേഴ്സണൽ എ ഐ അസിസ്റ്റന്റിലെ സുരക്ഷാ തകരാറുകളാണ് കാരണമെന്ന് ഓൺലൈൻ ചർച്ചകൾ ഉയർന്നുവെങ്കിലും ഇതിന് തെളിവുകളില്ല.",
-   "keywords": "artificial intelligence error",
-   "image_prompt": "Abstract digital brain or AI core with fracturing and error lines, high-tech conceptual art.",
-   "wiki_title": "Generative artificial intelligence",
-   "search_queries": [
-    "artificial intelligence server concept",
-    "digital neural network error",
-    "Muse AI logo conceptual representation"
-   ],
-   "title": "അഭ്യൂഹങ്ങൾ",
-   "points": [
-    "റിപ്പോർട്ടുകൾ പ്രകാരം മ്യൂസ് തകരാർ",
-    "ഹാക്കിംഗ് തെളിവുകൾ ഇല്ല",
-    "സുരക്ഷാ മുന്നറിയിപ്പുകൾ ഉണ്ടായിരുന്നു"
-   ]
-  },
-  {
-   "narration": "തിങ്കളാഴ്ച ഉച്ചയോടെയാണ് മെറ്റാ സേവനങ്ങൾ വീണ്ടും സാധാരണ നിലയിലായത്. എങ്കിലും പരസ്യങ്ങളും ബിസിനസ്സും തടസ്സപ്പെട്ടതോടെ ലോകമെമ്പാടുമുള്ള സംരംഭകർക്ക് വലിയ സാമ്പത്തിക നഷ്ടമാണ് ഈ പണിമുടക്ക് ഉണ്ടാക്കിയത്.",
-   "keywords": "business man stress",
-   "image_prompt": "An online business merchant looking stressed in front of a computer showing charts and disconnected social platforms.",
-   "wiki_title": "E-commerce",
-   "search_queries": [
-    "stressed digital marketer computer",
-    "social media manager desk charts",
-    "online business financial charts"
-   ],
-   "title": "സാമ്പത്തിക നഷ്ടം",
-   "points": [
-    "പരസ്യ ക്യാമ്പയിനുകൾ മുടങ്ങി",
-    "ആശയവിനിമയം തടസ്സപ്പെട്ടു",
-    "ലക്ഷക്കണക്കിന് രൂപയുടെ നഷ്ടം"
-   ]
-  },
-  {
-   "narration": "ഇതുപോലെയുള്ള പ്രധാനപ്പെട്ട വാർത്തകളുടെ വിശദീകരണങ്ങൾ ദിവസവും അറുപത് സെക്കൻഡിൽ അറിയാൻ കുട്ടേട്ടൻ ഫേസ്ബുക്ക് പേജ് ഇപ്പോൾത്തന്നെ ഫോളോ ചെയ്യൂ.",
-   "keywords": "follow button press",
-   "image_prompt": "A friendly visual presentation of a finger pressing a follow button on a clean, modern interface, cheerful background.",
-   "wiki_title": "",
-   "search_queries": [
-    "follow button pressing finger",
-    "social media interaction icon",
-    "Keralite friendly content creator mascot"
-   ],
-   "title": "കൂടുതൽ അറിയാൻ",
-   "points": [
-    "കുട്ടേട്ടൻ പേജ് ഫോളോ ചെയ്യൂ",
-    "ദിവസവും 60 സെക്കൻഡിൽ വാർത്തകൾ",
-    "കൃത്യവും വ്യക്തവുമായ വിവരങ്ങൾ"
-   ]
-  }
- ],
- "caption": "മെറ്റാ ആപ്പുകൾ പണിമുടക്കി; ഫേസ്ബുക്കും ഇൻസ്റ്റാഗ്രാമും ഡൗൺ! 🌐📵\n\nകഴിഞ്ഞ ദിവസം രാത്രി സോഷ്യൽ മീഡിയ ഉപയോക്താക്കളെ ഏറെ ആശങ്കയിലാഴ്ത്തിക്കൊണ്ട് മെറ്റായുടെ പ്രധാന ആപ്പുകളെല്ലാം ഒരുമിച്ച് പ്രവർത്തനരഹിതമായി. ഞായറാഴ്ച രാത്രി 11:15 ന് തുടങ്ങി തിങ്കളാഴ്ച രാവിലെയോടെയാണ് ഈ ആഗോള തകരാർ പൂർണ്ണമായി പരിഹരിക്കപ്പെട്ടത്. ഫേസ്ബുക്ക്, ഇൻസ്റ്റാഗ്രാം, വാട്സാപ്പ്, ത്രെഡ്സ് എന്നിവയ്ക്ക് പുറമെ മെറ്റായുടെ പുതിയ എ ഐ ടൂളായ മ്യൂസും ഒരേ സമയം തകരാറിലായി.\n\nഡൗൺഡിറ്റക്ടറിലെ റിപ്പോർട്ടുകൾ പ്രകാരം ഇൻസ്റ്റാഗ്രാമിൽ മാത്രം മുപ്പതിനായിരത്തിലധികം പരാതികളാണ് ചുരുങ്ങിയ സമയത്തിനുള്ളിൽ ലഭിച്ചത്. ഇന്ത്യയിലും യുണൈറ്റഡ് സ്റ്റേറ്റ്സ്, യൂറോപ്പ്, യു.എ.ഇ, സിംഗപ്പൂർ തുടങ്ങിയ രാജ്യങ്ങളിലും ഈ പണിമുടക്ക് വലിയ രീതിയിൽ ബാധിച്ചു. വാട്സാപ്പിൽ മെസ്സേജുകൾ അയക്കാൻ സാധിച്ചിരുന്നെങ്കിലും ഫോട്ടോകളോ വീഡിയോകളോ അയക്കാൻ കഴിഞ്ഞില്ല. പലരുടെയും മെസ്സേജുകൾ പെൻഡിങ് ചിഹ്നത്തിൽ കുടുങ്ങിക്കിടക്കുകയായിരുന്നു.\n\nഈ പണിമുടക്കിന്റെ യഥാർത്ഥ സാങ്കേതിക കാരണം മെറ്റാ ഔദ്യോഗികമായി പുറത്തുവിട്ടിട്ടില്ലെങ്കിലും, ബിസിനസ്സ് പരസ്യങ്ങൾ കൈകാര്യം ചെയ്യുന്ന ഡാഷ്‌ബോർഡുകളിൽ വൻ തടസ്സങ്ങൾ കണ്ടെത്തിയിരുന്നു. അതോടൊപ്പം ഇതേ സമയത്ത് മൈക്രോസോഫ്റ്റ് അസൂർ ക്ലൗഡിനും തകരാർ സംഭവിച്ചിരുന്നു എന്ന് റിപ്പോർട്ടുകൾ പ്രകാരം ചില സൂചനകളുണ്ട്. എങ്കിലും ഇതിനെക്കുറിച്ച് മെറ്റാ ഇതുവരെ സ്ഥിരീകരണം നൽകിയിട്ടില്ല. വാട്സാപ്പ് തടസ്സപ്പെട്ടതോടെ ട്വിറ്ററിൽ #WhatsAppDown എന്ന ഹാഷ്ടാഗ് വളരെ വേഗത്തിൽ ട്രെൻഡിങ് ആയി മാറി.\n\nവാട്സാപ്പ് ബിസിനസ്സും പരസ്യ മാനേജറും നിശ്ചലമായതോടെ ലോകമെമ്പാടുമുള്ള ദശലക്ഷക്കണക്കിന് ചെറുകിട വ്യാപാരികൾക്കും പരസ്യദാതാക്കൾക്കും വലിയ രീതിയിലുള്ള സാമ്പത്തിക നഷ്ടമാണ് ഈ തടസ്സം വരുത്തിവെച്ചത്. നിലവിൽ മെറ്റായുടെ എല്ലാ സേവനങ്ങളും പൂർണ്ണതോതിൽ പുനഃസ്ഥാപിക്കപ്പെട്ടിട്ടുണ്ട്. സോഷ്യൽ മീഡിയ ആപ്പുകൾ ഇത്തരത്തിൽ പെട്ടെന്ന് നിശ്ചലമാകുന്നത് ഒരുപക്ഷേ നമ്മുടെ ദൈനംദിന ജീവിതത്തെയും ബിസിനസ്സുകളെയും എത്രമാത്രം ബാധിക്കുമെന്ന് ഈ സംഭവം വീണ്ടും തെളിയിക്കുന്നു. ഒരു നിമിഷത്തേക്ക് നമ്മുടെ സോഷ്യൽ മീഡിയ ബന്ധങ്ങൾ അറ്റ് പോകുന്നത് നിങ്ങൾക്ക് എത്രത്തോളം ബുദ്ധിമുട്ടുണ്ടാക്കിയിരുന്നു?\n\n#MetaDown #WhatsAppDown #InstagramOutage #FacebookDown #TechNews #MalayalamNews #KuttettanNews #SocialMediaDown\n\nഉറവിടം: NDTV, Euronews, TechRadar",
- "cover": {
-  "tag": "ബ്രേക്കിംഗ്",
-  "top": "മെറ്റാ ആപ്പുകൾ ഡൗൺ",
-  "big": "ആഗോള പണിമുടക്ക്!",
-  "highlight": "6 ആപ്പുകൾ നിശ്ചലമായി",
-  "teaser": "ഫേസ്ബുക്കും വാട്സാപ്പും പണിമുടക്കിയപ്പോൾ",
-  "art_prompt": "A modern futuristic network grid with breaking digital lines, dark blue and vibrant red, abstract connection breakdown, cinematic lighting, text-free background"
- },
- "image_mode": "scrape",
- "suggestions": [
-  {
-   "topic": "അജിത്തിൻ്റെ 'ഡെയർ ഡെവിലിൽ' യോഗി ബാബു; ആരാധകർ ആവേശത്തിൽ",
-   "context": "അജിത്ത് കുമാറിൻ്റെ പുതിയ ചിത്രത്തിൽ യോഗി ബാബു അഭിനയിക്കുന്നു എന്ന വാർത്ത ട്രെൻഡിംഗ് ആണ്",
-   "where": "Google Trends"
-  },
-  {
-   "topic": "തൃഷയുടെ പുതിയ പോസ്റ്റ് വൈറൽ; പ്രായം വെറും സംഖ്യയാണെന്ന് ആരാധകർ",
-   "context": "തൻ്റെ പുതിയ ഫോട്ടോ പങ്കുവെച്ച തൃഷയ്ക്ക് ആരാധകരുടെ പ്രശംസകള쏟രുന്നു",
-   "where": "Google Trends"
-  },
-  {
-   "topic": "ബുംറയും ഭുവ്നേഷ്‌വർ കുമാറും; ഇന്ത്യൻ പേസ് ബൗളിംഗിൻ്റെ കരുത്ത്",
-   "context": "ഡെൽ സ്റ്റെയിൻ ഉൾപ്പെടെയുള്ളവർ ഇന്ത്യൻ ബൗളർമാരുടെ മികവിനെ പ്രശംസിക്കുന്നു",
-   "where": "Google Trends"
-  },
-  {
-   "topic": "ടച്ച് ദ കാർ ചലഞ്ച്; 32 പേരിൽ ഇനി 5 പേർ മാത്രം",
-   "context": "കാർ സ്വന്തമാക്കാനുള്ള വിചിത്രമായ മത്സരത്തിൽ അവസാന ഘട്ടത്തിലേക്ക് മത്സരാർത്ഥികൾ",
-   "where": "news"
-  },
-  {
-   "topic": "കുവൈത്തിൽ വീണ്ടും ഡ്രോൺ ആക്രമണം; വ്യോമപ്രതിരോധ സംവിധാനങ്ങൾ തകർത്തു",
-   "context": "ഇടവേളയ്ക്ക് ശേഷം കുവൈത്തിൽ ഉണ്ടായ ആക്രമണം വലിയ വാർത്തയാകുന്നു",
-   "where": "news"
-  },
-  {
-   "topic": "ഇന്ത്യയുടെ കരുത്ത്; രണ്ട് ആണവ സബ്മറൈനുകൾ വരുന്നു",
-   "context": "ഇന്ത്യൻ നാവികസേനയുടെ പുതിയ ആണവ സബ്മറൈൻ പദ്ധതികൾ നാവിക മേധാവി വെളിപ്പെടുത്തി",
-   "where": "news"
-  },
-  {
-   "topic": "ബെൻസ് കാറുണ്ടോ? ജഡ്ജിയോട് സുപ്രീം കോടതിയുടെ ചോദ്യം",
-   "context": "ചേരാനല്ലൂർ അപകടവുമായി ബന്ധപ്പെട്ട് എംഎസിടി ജഡ്ജിയോട് സുപ്രീം കോടതി ചോദിച്ചു",
-   "where": "news"
-  },
-  {
-   "topic": "റെയിൽവേയിലെ കൊളോണിയൽ സലൂൺ കാറുകൾ ഇനി ചരിത്രമാകുന്നു",
-   "context": "ബ്രിട്ടീഷ് കാലഘട്ടത്തിലെ പ്രത്യേക സലൂൺ കാറുകൾ റെയിൽവേ ഒഴിവാക്കാനുള്ള തീരുമാനം",
-   "where": "news"
-  }
- ]
+ "image_mode": "scrape"
 }
