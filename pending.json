@@ -1,7 +1,7 @@
 {
- "status": "waiting_media",
+ "status": "posted",
  "created": 1797253551.344477,
- "offset": 141182563,
+ "offset": 141182565,
  "topic": "അമൃത മെഡിക്കൽ കോളേജ് റാഗിങ്: 9 വിദ്യാർത്ഥികളെ സസ്‌പെൻഡ് ചെയ്തു",
  "suggested_at": 1797251405.9585245,
  "seen_topics": [
@@ -147,8 +147,8 @@
   }
  ],
  "style": "slides",
- "cover_style_idx": 2,
- "last_cover_layout": "editorial_staggered",
+ "cover_style_idx": 0,
+ "last_cover_layout": "classic_spotlight",
  "scenes": [
   {
    "narration": "അമൃത മെഡിക്കൽ കോളേജിൽ ഒൻപത് വിദ്യാർത്ഥികളെ സസ്പെൻഡ് ചെയ്തതിന് പിന്നിലെന്ത് എന്ന് നോക്കാം. പത്തൊൻപതുകാരനായ രണ്ടാം വർഷ വിദ്യാർത്ഥി അബ്ദുൾ ഹാലിഖിനെ ക്രൂരമായി മർദ്ദിച്ചതിനാണ് നടപടി.",
