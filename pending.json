@@ -1,7 +1,7 @@
 {
- "status": "waiting_media",
+ "status": "posted",
  "created": 1797234031.0143313,
- "offset": 141182542,
+ "offset": 141182551,
  "topic": "ടച്ച് ദ കാർ ചലഞ്ച്; 32 പേരിൽ ഇനി 5 പേർ മാത്രം",
  "suggested_at": 1797233625.7654834,
  "seen_topics": [
@@ -147,8 +147,8 @@
   }
  ],
  "style": "slides",
- "cover_style_idx": 4,
- "last_cover_layout": "royal_framed_hero",
+ "cover_style_idx": 0,
+ "last_cover_layout": "parchment_split",
  "scenes": [
   {
    "narration": "ഒമ്പത് ദിവസം കാറിൽ തൊട്ടുനിന്ന് യുവാവ് നേടിയത് പതിനാറ് ലക്ഷത്തിന്റെ കാർ. ബീഹാറിലെ മുസാഫർപൂരിലാണ് മുപ്പത്തിരണ്ട് പേർ പങ്കെടുത്ത ഈ വിചിത്രമായ മത്സരം നടന്നത്.",
