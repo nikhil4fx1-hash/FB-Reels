@@ -68,7 +68,6 @@
  ],
  "context": "എറണാകുളം-കോട്ടയം റൂട്ടിൽ പുതിയ മെമു സർവീസ് അനുവദിക്കുകയും കോച്ചുകളുടെ എണ്ണം 16 ആയി ഉയർത്തുകയും ചെയ്ത റെയിൽവേ പ്രഖ്യാപനം യാത്രക്കാർക്ക് വലിയ പുതുവർഷ സമ്മാനമായി മാറി.",
  "handled": [
-  141182344,
   141182346,
   141182356,
   141182367,
@@ -117,7 +116,8 @@
   141182535,
   141182536,
   141182539,
-  141182543
+  141182543,
+  141182553
  ],
  "hook": {
   "type": "number",
@@ -271,5 +271,6 @@
   "highlight": "പതിനാറ് കോച്ചുകൾ!",
   "teaser": "അഞ്ച് ജില്ലകൾക്ക് വലിയ പുതുവർഷ സമ്മാനം..",
   "art_prompt": "A modern Indian silver and blue MEMU train speeding on tracks through lush green palm tree fields in Kerala, cinematic dramatic lighting, sunrise sky"
- }
+ },
+ "image_mode": "scrape"
 }
