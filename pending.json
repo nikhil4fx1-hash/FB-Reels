@@ -68,7 +68,6 @@
  ],
  "context": "വീടുകൾക്കായി പുതിയ കമ്പോസിറ്റ് LPG സിലിണ്ടറുകൾ എത്തുന്നു.",
  "handled": [
-  141182372,
   141182374,
   141182376,
   141182378,
@@ -117,7 +116,8 @@
   141182557,
   141182560,
   141182564,
-  141182567
+  141182567,
+  141182570
  ],
  "hook": {
   "type": "question",
@@ -264,5 +264,6 @@
   "highlight": "10 കിലോ മാത്രം!",
   "teaser": "ഗ്യാസ് തീരുന്നത് ഇനി നേരിട്ട് കാണാം...",
   "art_prompt": "A sleek, modern translucent gas cylinder standing in a minimalist high-end kitchen, soft natural light, cinematic depth of field, vibrant colors, no text or people."
- }
+ },
+ "image_mode": "scrape"
 }
