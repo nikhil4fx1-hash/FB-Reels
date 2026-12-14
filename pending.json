@@ -68,7 +68,6 @@
  ],
  "context": "",
  "handled": [
-  141182356,
   141182367,
   141182369,
   141182372,
@@ -117,7 +116,8 @@
   141182539,
   141182543,
   141182553,
-  141182557
+  141182557,
+  141182560
  ],
  "hook": {
   "type": "number",
@@ -271,5 +271,6 @@
   "highlight": "7,982 പേർ കയറി!",
   "teaser": "കാനനപാത വഴി ഭക്തരുടെ പ്രവാഹം...",
   "art_prompt": "An artistic, high contrast cinematic illustration of an ancient hill temple illuminated with soft golden lamps at twilight, misty mountain background, no text."
- }
+ },
+ "image_mode": "scrape"
 }
