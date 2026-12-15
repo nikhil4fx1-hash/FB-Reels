@@ -1,7 +1,7 @@
 {
- "status": "waiting_media",
+ "status": "posted",
  "created": 1797324362.1619408,
- "offset": 141182612,
+ "offset": 141182614,
  "topic": "സീമരേഖ പുനർനിർണ്ണയം: സുപ്രീം കോടതി കേൾക്കും",
  "suggested_at": 1797323600.0312636,
  "seen_topics": [
@@ -147,8 +147,8 @@
   }
  ],
  "style": "slides",
- "cover_style_idx": 1,
- "last_cover_layout": "classic_spotlight",
+ "cover_style_idx": 2,
+ "last_cover_layout": "royal_framed_hero",
  "scenes": [
   {
    "narration": "ആയിരത്തി നാനൂറ്റി അഞ്ച് കോടി രൂപയുടെ അധിക ബാധ്യത വരുത്തുന്ന പുതിയ സീറ്റ് പുനർനിർണ്ണയ നിയമം സുപ്രീം കോടതി പരിശോധിക്കുന്നു!",
