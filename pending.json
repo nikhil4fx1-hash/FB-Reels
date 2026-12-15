@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1797338684.4187863,
+ "status": "waiting_media",
+ "created": 1797339037.912491,
  "offset": 141182624,
  "topic": "വാഹന ഇൻഷുറൻസിൽ പുതിയ നിയമങ്ങൾ നിലവിൽ വന്നു",
  "suggested_at": 1797337945.9434736,
@@ -120,34 +120,134 @@
   141182622
  ],
  "hook": {
-  "type": "number",
-  "verbal": "മൂന്നംഗ വിദഗ്ധ സമിതി പരിശോധിക്കും ചിന്താ ജെറോമിന്റെ വിവാദ പിഎച്ച്ഡി പ്രബന്ധം!",
-  "text": "മൂന്നംഗ സമിതി പരിശോധന!"
+  "type": "question",
+  "verbal": "വാഹന ഇൻഷുറൻസ് നിയമങ്ങൾ മാറിയത് കാർ ബൈക്ക് ഉടമകൾ അറിഞ്ഞോ?",
+  "text": "വാഹന ഇൻഷുറൻസ് പുതിയ നിയമങ്ങൾ!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "പിഎച്ച്ഡി പ്രബന്ധം വീണ്ടും പരിശോധിക്കാൻ കാരണം എന്താണ്?"
+   "text": "കുറഞ്ഞ പ്രീമിയത്തിന് ഐഡിവി കുറച്ചാൽ പിന്നീട് കിട്ടുന്നത് എന്ത്?"
   },
   {
    "type": "number",
-   "text": "മൂന്നംഗ സമിതി പരിശോധിക്കും ചിന്താ ജെറോമിന്റെ പ്രബന്ധം!"
+   "text": "വാഹന ഇൻഷുറൻസിൽ വന്ന പുതിയ മാറ്റങ്ങൾ അറിയാമോ?"
   },
   {
    "type": "result",
-   "text": "ചിന്താ ജെറോമിന്റെ പിഎച്ച്ഡി പ്രബന്ധം പുനഃപരിശോധിക്കാൻ സമിതിയെ വെച്ചു!"
+   "text": "വാഹന ഇൻഷുറൻസ് നിയമം മാറിയതോടെ നഷ്ടപരിഹാരം ഉറപ്പ്!"
   },
   {
    "type": "question",
-   "text": "ചിന്താ ജെറോമിന്റെ പിഎച്ച്ഡി പ്രബന്ധത്തിൽ എന്ത് വിവാദമാണ് ഉണ്ടായത്?"
+   "text": "നിങ്ങളുടെ വാഹന ഇൻഷുറൻസ് നിയമങ്ങൾ മാറിയത് അറിഞ്ഞോ?"
   },
   {
    "type": "secret",
-   "text": "കേരള യൂണിവേഴ്സിറ്റി സിൻഡിക്കേറ്റിന്റെ പുതിയ നീക്കം പുറത്തുവന്നു!"
+   "text": "ഇൻഷുറൻസ് കമ്പനികൾ നിങ്ങളോട് പറയാത്ത പുതിയ നിയമങ്ങൾ"
   }
  ],
  "style": "slides",
  "cover_style_idx": 3,
  "last_cover_layout": "sunburst_stamp",
- "image_mode": "scrape"
+ "scenes": [
+  {
+   "narration": "വാഹന ഇൻഷുറൻസ് നിയമങ്ങൾ മാറിയത് കാർ ബൈക്ക് ഉടമകൾ അറിഞ്ഞോ? ഐആർഡിഎഐയാണ് പുതിയ മാർഗനിർദേശങ്ങൾ കൊണ്ടുവന്നിരിക്കുന്നത്.",
+   "keywords": "car insurance bike policy",
+   "image_prompt": "Cinematic shot of modern cars and bikes on an Indian highway with insurance documents",
+   "wiki_title": "Insurance Regulatory and Development Authority",
+   "search_queries": [
+    "car insurance India regulations",
+    "bike insurance documents IRDAI"
+   ],
+   "title": "പുതിയ നിയമം",
+   "points": [
+    "ഐആർഡിഎഐ പുതിയ നിയമങ്ങൾ",
+    "കാർ ബൈക്ക് ഉടമകൾ ശ്രദ്ധിക്കുക"
+   ]
+  },
+  {
+   "narration": "വാഹനത്തിന്റെ വിപണി മൂല്യം കണക്കാക്കുന്ന ഐഡിവി അതായത് ഇൻഷുർഡ് ഡിക്ലേർഡ് വാല്യൂവിലാണ് പ്രധാന മാറ്റം.",
+   "keywords": "vehicle valuation insurance IDV",
+   "image_prompt": "Close up of vehicle inspection and insurance calculation papers",
+   "wiki_title": "Car insurance",
+   "search_queries": [
+    "vehicle IDV calculation India",
+    "car insurance policy papers"
+   ],
+   "title": "ഐഡിവി മാറ്റം",
+   "points": [
+    "ഐഡിവി കണക്കാക്കുന്ന രീതി മാറി",
+    "യഥാർത്ഥ വിപണി മൂല്യം ഉറപ്പാക്കുന്നു"
+   ]
+  },
+  {
+   "narration": "പലരും കുറഞ്ഞ പ്രീമിയത്തിനായി വാഹനത്തിന്റെ മൂല്യം മനപ്പൂർവ്വം കുറച്ചു കാണിക്കുന്ന രീതിയാണ് ഇപ്പോൾ കർശനമായി നിയന്ത്രിക്കുന്നത്.",
+   "keywords": "insurance premium financial mistake",
+   "image_prompt": "Frustrated car owner looking at insurance bill and policy document",
+   "wiki_title": "Motor insurance in India",
+   "search_queries": [
+    "car insurance premium India",
+    "under insurance vehicle policy"
+   ],
+   "title": "പ്രധാന കാരണം",
+   "points": [
+    "കുറഞ്ഞ പ്രീമിയം തട്ടിപ്പുകൾ തടയും",
+    "അണ്ടർ ഇൻഷുറൻസ് പ്രശ്നത്തിന് പരിഹാരം"
+   ]
+  },
+  {
+   "narration": "അപകടമോ മോഷണമോ ഉണ്ടായാൽ വലിയ തുക നഷ്ടപ്പെടുന്നത് ഒഴിവാക്കാൻ ഈ പുതിയ നിയമം ഉടമകളെ സഹായിക്കും.",
+   "keywords": "accident claim car repair",
+   "image_prompt": "Damaged car being inspected at a service center for insurance claim",
+   "wiki_title": "Insurance claim",
+   "search_queries": [
+    "car insurance accident claim India",
+    "vehicle total loss claim"
+   ],
+   "title": "ഉടമകൾക്ക് നേട്ടം",
+   "points": [
+    "പൂർണ്ണ നഷ്ടത്തിൽ തുക കുറയില്ല",
+    "അപകട നഷ്ടപരിഹാരം സുരക്ഷിതം"
+   ]
+  },
+  {
+   "narration": "മോട്ടോർ വാഹന നിയമപ്രകാരം തേർഡ് പാർട്ടി ഇൻഷുറൻസ് നിർബന്ധമാണെങ്കിലും കോംപ്രിഹെൻസീവ് കവറുകൾക്കാണ് ഇപ്പോൾ കൂടുതൽ പ്രാധാന്യം.",
+   "keywords": "third party insurance comprehensive policy",
+   "image_prompt": "Digital tablet showing insurance policy options and third party cover details",
+   "wiki_title": "Vehicle insurance",
+   "search_queries": [
+    "third party insurance India mandatory",
+    "comprehensive car insurance"
+   ],
+   "title": "നിർബന്ധം",
+   "points": [
+    "തേർഡ് പാർട്ടി ഇൻഷുറൻസ് നിർബന്ധം",
+    "കോംപ്രിഹെൻസീവ് കവർ പ്രധാനം"
+   ]
+  },
+  {
+   "narration": "ദിവസവും ഇതുപോലെ അറുപത് സെക്കൻഡിൽ പ്രധാന വാർത്തകളും നിയമങ്ങളും അറിയാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.",
+   "keywords": "follow us news updates",
+   "image_prompt": "Mobile phone showing social media follow button with modern news graphics",
+   "wiki_title": "",
+   "search_queries": [
+    "social media follow button mobile",
+    "news updates graphic design"
+   ],
+   "title": "കുട്ടേട്ടൻ",
+   "points": [
+    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
+    "ദിവസവും അറുപത് സെക്കൻഡ് വിശദീകരണം"
+   ]
+  }
+ ],
+ "caption": "🚗 വാഹന ഇൻഷുറൻസിൽ നിർണായക പുതിയ നിയമങ്ങൾ നിലവിൽ വന്നു!\n\nഇൻഷുറൻസ് റെഗുലേറ്ററി അതോറിറ്റിയായ ഐആർഡിഎഐയുടെ പുതിയ മാർഗനിർദേശങ്ങൾ രാജ്യവ്യാപകമായി കാർ, ബൈക്ക് ഉടമകളെ നേരിട്ട് ബാധിക്കുന്നതാണ്. വാഹനത്തിന്റെ കൃത്യമായ വിപണി മൂല്യം കണക്കാക്കുന്ന ഇൻഷുർഡ് ഡിക്ലേർഡ് വാല്യൂ അഥവാ ഐഡിവി നിയമങ്ങളാണ് പ്രധാനമായും പരിഷ്കരിച്ചിരിക്കുന്നത്. മോട്ടോർ വാഹന നിയമപ്രകാരം വാഹന ഉടമകൾ നിർബന്ധമായും അറിഞ്ഞിരിക്കേണ്ട സുപ്രധാന മാറ്റങ്ങളാണിത്.\n\nപല വാഹന ഉടമകളും വാർഷിക പ്രീമിയം തുക കുറയ്ക്കുന്നതിനായി കാറിന്റെയോ ബൈക്കിന്റെയോ യഥാർത്ഥ വിപണി മൂല്യം മനപ്പൂർവ്വം കുറച്ചു കാണിക്കുന്ന രീതി പതിവായിരുന്നു. എന്നാൽ വാഹനത്തിന് മോഷണമോ പൂർണ്ണമായ നാശമോ സംഭവിച്ചാൽ ഈ കുറഞ്ഞ ഐഡിവി കാരണം ഉടമകൾക്ക് ലക്ഷങ്ങളുടെ സാമ്പത്തിക നഷ്ടം നേരിടേണ്ടി വരുന്നുണ്ട്. ഈ അണ്ടർ ഇൻഷുറൻസ് പ്രതിസന്ധി തടയാനാണ് ഐആർഡിഎഐ കർശന വ്യവസ്ഥകൾ കൊണ്ടുവന്നിരിക്കുന്നത്.\n\nപുതിയ നിയമപ്രകാരം നിർമ്മാതാക്കളുടെ വിലയും വാഹനത്തിന്റെ പഴക്കവും അടിസ്ഥാനമാക്കിയുള്ള ഡിപ്രീസിയേഷൻ കണക്കാക്കി മാത്രമേ ഐഡിവി നിശ്ചയിക്കാൻ പാടുള്ളൂ. ഇത് ഇൻഷുറൻസ് കമ്പനികൾക്കും ഉപഭോക്താക്കൾക്കും ഇടയിലെ തർക്കങ്ങൾ കുറയ്ക്കാനും സഹായകമാകും. കൂടാതെ സീറോ ഡിപ്രീസിയേഷൻ, എൻജിൻ പ്രൊട്ടക്ഷൻ തുടങ്ങിയ ആഡ്-ഓൺ കവറുകളുടെ വിവരങ്ങൾ ഉപഭോക്താക്കൾക്ക് കൂടുതൽ സുതാര്യമായി ലഭ്യമാക്കാനും നിർദ്ദേശമുണ്ട്.\n\nഇന്ത്യയിൽ ഇൻഷുറൻസ് മേഖലയിൽ ഡിജിറ്റൽവൽക്കരണം ശക്തമാക്കുന്നതിന്റെ ഭാഗമായാണ് ഈ നടപടികൾ. ബിമ സുഗം പോലുള്ള ഡിജിറ്റൽ പ്ലാറ്റ്‌ഫോമുകൾ വഴി ഇൻഷുറൻസ് പോളിസികൾ എടുക്കാനും ക്ലെയിമുകൾ നിരീക്ഷിക്കാനുമുള്ള നടപടികൾ എളുപ്പമാക്കിവരുന്നുണ്ട്. തേർഡ് പാർട്ടി ഇൻഷുറൻസ് നിയമപ്രകാരം ഇപ്പോഴും നിർബന്ധമാണെങ്കിലും സ്വന്തം വാഹനത്തിന്റെ നഷ്ടം കൂടി പരിരക്ഷിക്കുന്ന കോംപ്രിഹെൻസീവ് കവറുകൾ തിരഞ്ഞെടുക്കേണ്ടതിന്റെ ആവശ്യകതയാണ് ഈ നിയമങ്ങൾ ഓർമ്മിപ്പിക്കുന്നത്.\n\nപുതിയ നിയമങ്ങൾ നടപ്പിലാകുന്നതോടെ വാഹന ഇൻഷുറൻസ് പ്രീമിയം തുകകളിൽ ചെറിയ വ്യത്യാസങ്ങൾ വരാൻ സാധ്യതയുണ്ടെങ്കിലും, അത്യാഹിത ഘട്ടങ്ങളിൽ പൂർണ്ണമായ തുക ഉറപ്പാക്കാൻ ഇത് സഹായിക്കുമെന്നാണ് വിദഗ്ദ്ധരുടെ വിലയിരുത്തൽ.\n\nനിങ്ങളുടെ വാഹനത്തിന്റെ നിലവിലെ ഐഡിവി തുക അതിന്റെ യഥാർത്ഥ വിപണി മൂല്യവുമായി ഒത്തുനോക്കിയിട്ടുണ്ടോ? ഇൻഷുറൻസ് പുതുക്കുമ്പോൾ ഇത്തരം കാര്യങ്ങൾ ശ്രദ്ധിക്കാറുണ്ടോ?\n\n#VehicleInsurance #IRDAI #CarInsuranceIndia #BikeInsurance #KeralaNews #KuttettanUpdates #MVDIndia #InsuranceRules",
+ "cover": {
+  "tag": "ബ്രേക്കിംഗ്",
+  "top": "വാഹന ഇൻഷുറൻസ്",
+  "big": "പുതിയ നിയമങ്ങൾ",
+  "highlight": "ഉടമകൾ അറിയാൻ!",
+  "teaser": "ഐഡിവി മാറ്റങ്ങളും നഷ്ടപരിഹാരവും...",
+  "art_prompt": "Cinematic dark background showing modern car dashboard, insurance policy documents, and digital graphs, no people, no text, photorealistic"
+ }
 }
