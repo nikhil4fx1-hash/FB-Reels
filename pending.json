@@ -68,7 +68,6 @@
  ],
  "context": "SBI, BoB ഉൾപ്പെടെയുള്ള ബാങ്കുകൾ നിക്ഷേപ പലിശ നിരക്കുകൾ വർദ്ധിപ്പിച്ചു",
  "handled": [
-  141182420,
   141182423,
   141182426,
   141182429,
@@ -117,7 +116,8 @@
   141182619,
   141182622,
   141182625,
-  141182628
+  141182628,
+  141182631
  ],
  "hook": {
   "type": "number",
@@ -255,5 +255,6 @@
   "highlight": "7.60% വരെ ലാഭം",
   "teaser": "ബാങ്ക് എഫ്ഡികൾ ഇപ്പോൾ മാറ്റാം...",
   "art_prompt": "A polished wooden table with golden coins stacking up next to a digital tablet with finance bar charts, deep blue and gold colors, cinematic lighting."
- }
+ },
+ "image_mode": "scrape"
 }
