@@ -1,8 +1,8 @@
 {
- "status": "choosing",
- "created": 1797259457.0393536,
- "offset": 141182578,
- "topic": "പുതിയ 10 കിലോ LPG സിലിണ്ടർ; അറിയേണ്ടതെല്ലാം!",
+ "status": "planning",
+ "created": 1797297727.8356252,
+ "offset": 141182579,
+ "topic": "മോദി-ട്രംപ് വ്യാപാര കരാറും ട്രംപിന്റെ പിന്തുണയും",
  "suggested_at": 1797297204.657719,
  "seen_topics": [
   "ഇന്ത്യ-യുഎസ് വ്യാപാര കരാർ; മോദിയുടെ വിദേശയാത്ര",
@@ -66,7 +66,7 @@
   "ഇന്ത്യാ സഖ്യ യോഗം புறത്തുനിന്നു വിജയ്‌യുടെ ടിവികെ",
   "മോദിയുമായി സുന്ദർ പിച്ചൈയും ടിം കുക്കും കൂടിക്കാഴ്ച നടത്തി"
  ],
- "context": "വീടുകൾക്കായി പുതിയ കമ്പോസിറ്റ് LPG സിലിണ്ടറുകൾ എത്തുന്നു.",
+ "context": "ഇന്ത്യയും അമേരിക്കയും വ്യാപാര കരാറിൽ ഒപ്പുവെച്ചു; മോദിയുടെ നാലാം തവണത്തെ വിജയത്തിന് ട്രംപ് പിന്തുണ അറിയിച്ചു.",
  "handled": [
   141182374,
   141182376,
@@ -148,163 +148,5 @@
  ],
  "style": "slides",
  "cover_style_idx": 1,
- "last_cover_layout": "classic_spotlight",
- "scenes": [
-  {
-   "narration": "നിങ്ങളുടെ ഗ്യാസ് സിലിണ്ടറിനുള്ളിലെ ഗ്യാസ് ഇനി നേരിട്ട് കാണണോ? പത്ത് കിലോയുടെ പുതിയ കമ്പോസിറ്റ് സിലിണ്ടറുകൾ വിപണിയിലെത്തിക്കഴിഞ്ഞു.",
-   "keywords": "LPG composite cylinder",
-   "image_prompt": "A modern, translucent 10kg composite LPG cylinder in a bright Indian kitchen, showing the liquid level inside clearly, cinematic lighting.",
-   "wiki_title": "Liquefied petroleum gas",
-   "search_queries": [
-    "10kg composite LPG cylinder India",
-    "Indane composite cylinder"
-   ],
-   "title": "പുതിയ മാറ്റം",
-   "points": [
-    "10 കിലോ സിലിണ്ടർ",
-    "ഗ്യാസ് നേരിട്ട് കാണാം"
-   ]
-  },
-  {
-   "narration": "സ്റ്റീലിന് പകരം ഫൈബർ ഗ്ലാസും പോളിമറും ചേർത്താണ് ഇത് നിർമ്മിച്ചിരിക്കുന്നത്. അതുകൊണ്ട് തന്നെ ഇതിന് ഭാരം വളരെ കുറവാണ്.",
-   "keywords": "composite material fiberglass",
-   "image_prompt": "Close up of the composite material texture of a gas cylinder, showing layers of fiberglass and polymer, high tech look.",
-   "wiki_title": "Composite material",
-   "search_queries": [
-    "fiberglass composite cylinder structure",
-    "LPG cylinder manufacturing technology"
-   ],
-   "title": "നിർമ്മാണം",
-   "points": [
-    "ഫൈബർ ഗ്ലാസ് നിർമ്മിതം",
-    "ഭാരം വളരെ കുറവ്"
-   ]
-  },
-  {
-   "narration": "ഈ സിലിണ്ടറുകൾ സുതാര്യമാണ്. പുറത്തുനിന്ന് നോക്കിയാൽ തന്നെ ഗ്യാസ് എത്രത്തോളമുണ്ടെന്ന് നമുക്ക് കൃത്യമായി അറിയാൻ സാധിക്കും.",
-   "keywords": "translucent gas cylinder",
-   "image_prompt": "A person looking at a translucent gas cylinder in a kitchen, pointing at the visible fuel level inside.",
-   "wiki_title": "Indian Oil Corporation",
-   "search_queries": [
-    "translucent LPG cylinder level indicator",
-    "composite cylinder transparency"
-   ],
-   "title": "പ്രത്യേകത",
-   "points": [
-    "സുതാര്യമായ ഡിസൈൻ",
-    "അളവ് കൃത്യമായി അറിയാം"
-   ]
-  },
-  {
-   "narration": "തുരുമ്പ് പിടിക്കില്ല എന്നതാണ് മറ്റൊരു പ്രത്യേകത. കൂടാതെ ആധുനിക സുരക്ഷാ സംവിധാനങ്ങളോടെയാണ് ഇവ നിർമ്മിച്ചിരിക്കുന്നത്.",
-   "keywords": "rust free cylinder",
-   "image_prompt": "A clean, shiny composite cylinder next to an old rusted steel cylinder for comparison, clean kitchen floor.",
-   "wiki_title": "Corrosion",
-   "search_queries": [
-    "rust free composite LPG cylinder",
-    "LPG cylinder safety features"
-   ],
-   "title": "സുരക്ഷ",
-   "points": [
-    "തുരുമ്പ് പിടിക്കില്ല",
-    "കൂടുതൽ സുരക്ഷിതം"
-   ]
-  },
-  {
-   "narration": "ഇൻഡേൻ, ഭാരത് ഗ്യാസ്, എച്ച് പി ഗ്യാസ് എന്നീ കമ്പനികൾ വഴിയാണ് പത്ത് കിലോയുടെ ഈ സിലിണ്ടറുകൾ ലഭ്യമാകുന്നത്.",
-   "keywords": "Indian oil companies",
-   "image_prompt": "Logos of Indian Oil, Bharat Petroleum, and HP Gas displayed on a modern background.",
-   "wiki_title": "Public sector undertakings in India",
-   "search_queries": [
-    "Indane Bharat HP Gas logos",
-    "LPG distributors India"
-   ],
-   "title": "ലഭ്യത",
-   "points": [
-    "പ്രധാന കമ്പനികൾ",
-    "എല്ലായിടത്തും ലഭ്യമാകും"
-   ]
-  },
-  {
-   "narration": "ചെറിയ കുടുംബങ്ങൾക്കും ഫ്ലാറ്റുകളിൽ താമസിക്കുന്നവർക്കും ഇത് വലിയ ഉപകാരമാകും. പഴയ പതിനാല് പോയിന്റ് രണ്ട് കിലോ സിലിണ്ടറുകൾക്ക് പകരമാണിത്.",
-   "keywords": "small family kitchen",
-   "image_prompt": "A small happy family in a modern apartment kitchen using the new compact gas cylinder.",
-   "wiki_title": "Apartment",
-   "search_queries": [
-    "small family kitchen India",
-    "carrying light gas cylinder"
-   ],
-   "title": "ആർക്കുവേണ്ടി?",
-   "points": [
-    "ചെറിയ കുടുംബങ്ങൾക്ക്",
-    "ഫ്ലാറ്റുകൾക്ക് അനുയോജ്യം"
-   ]
-  },
-  {
-   "narration": "ദിവസവും ഇതുപോലെ അറുപത് സെക്കൻഡിൽ വാർത്തകളുടെ വിശദീകരണം കിട്ടാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.",
-   "keywords": "follow button social media",
-   "image_prompt": "A friendly illustration of a person holding a phone with a follow button, Kerala style background.",
-   "wiki_title": "Social media",
-   "search_queries": [
-    "follow for news updates",
-    "Malayalam news explainer"
-   ],
-   "title": "ഫോളോ ചെയ്യൂ",
-   "points": [
-    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
-    "ദിവസവും വിശദീകരണം"
-   ]
-  }
- ],
- "caption": "പുതിയ 10 കിലോ കമ്പോസിറ്റ് സിലിണ്ടർ: അറിയേണ്ടതെല്ലാം! ♨️\n\nനമ്മുടെ അടുക്കളകളിലെ സ്ഥിരം കാഴ്ചയായ ഭാരമേറിയ സ്റ്റീൽ സിലിണ്ടറുകൾക്ക് പകരം ഇനി ഭാരം കുറഞ്ഞ കമ്പോസിറ്റ് സിലിണ്ടറുകൾ എത്തുന്നു. ഇന്ത്യൻ ഓയിൽ കോർപ്പറേഷൻ (Indane), ഭാരത് പെട്രോളിയം (Bharat Gas), ഹിന്ദുസ്ഥാൻ പെട്രോളിയം (HP Gas) എന്നീ കമ്പനികളാണ് പത്ത് കിലോ ശേഷിയുള്ള ഈ പുതിയ സിലിണ്ടറുകൾ വിപണിയിലിറക്കിയിരിക്കുന്നത്. \n\nഎന്താണ് ഇതിന്റെ പ്രത്യേകത? സ്റ്റീലിന് പകരം ഫൈബർ ഗ്ലാസും പോളിമറും ചേർത്ത മൂന്ന് പാളികളായാണ് ഇത് നിർമ്മിച്ചിരിക്കുന്നത്. അതുകൊണ്ട് തന്നെ ഇതിന് ഭാരം വളരെ കുറവാണ്. സാധാരണ സിലിണ്ടറുകൾ കൈകാര്യം ചെയ്യാൻ ബുദ്ധിമുട്ടുന്ന പ്രായമായവർക്കും സ്ത്രീകൾക്കും ഇത് വലിയ ആശ്വാസമാകും. ഇതിന്റെ ഏറ്റവും വലിയ പ്രത്യേകത ഇത് സുതാര്യമാണ് (Translucent) എന്നതാണ്. സിലിണ്ടറിനുള്ളിൽ എത്രത്തോളം ഗ്യാസ് ബാക്കിയുണ്ടെന്ന് നമുക്ക് പുറത്തുനിന്ന് തന്നെ നേരിട്ട് കാണാൻ സാധിക്കും. ഗ്യാസ് പെട്ടെന്ന് തീർന്നുപോകുമോ എന്ന പേടി ഇനി വേണ്ട എന്നർത്ഥം.\n\nസുരക്ഷയുടെ കാര്യത്തിലും ഈ കമ്പോസിറ്റ് സിലിണ്ടറുകൾ മുന്നിലാണ്. ഇവയ്ക്ക് തുരുമ്പ് പിടിക്കില്ല. സ്റ്റീൽ സിലിണ്ടറുകൾ കാലപ്പഴക്കം കൊണ്ട് തുരുമ്പ് പിടിച്ച് തറയിൽ പാടുകൾ ഉണ്ടാക്കാറുണ്ട്, എന്നാൽ പുതിയ സിലിണ്ടറുകൾ ഉപയോഗിക്കുമ്പോൾ ആ പ്രശ്നമില്ല. കൂടാതെ, തീപിടുത്തം പോലുള്ള സാഹചര്യങ്ങളിൽ ഇവ പൊട്ടിത്തെറിക്കാനുള്ള സാധ്യത സ്റ്റീൽ സിലിണ്ടറുകളെ അപേക്ഷിച്ച് വളരെ കുറവാണെന്നാണ് വിദഗ്ധർ പറയുന്നത്.\n\nചെറിയ കുടുംബങ്ങൾക്കും, ഫ്ലാറ്റുകളിൽ താമസിക്കുന്നവർക്കും, ബാച്ചിലേഴ്സിനും ഈ പത്ത് കിലോ സിലിണ്ടർ ഏറെ അനുയോജ്യമാണ്. നിലവിലുള്ള പതിനാല് പോയിന്റ് രണ്ട് കിലോ സിലിണ്ടർ കണക്ഷൻ ഉള്ളവർക്കും സെക്യൂരിറ്റി ഡെപ്പോസിറ്റിൽ മാറ്റം വരുത്തിക്കൊണ്ട് ഈ പുതിയ സിലിണ്ടറിലേക്ക് മാറാൻ സാധിക്കും. കേരളത്തിലെ പ്രധാന നഗരങ്ങളിൽ ഇപ്പോൾ തന്നെ ഇവ ലഭ്യമായി തുടങ്ങിയിട്ടുണ്ട്. നിങ്ങളുടെ ഗ്യാസ് ഏജൻസിയുമായി ബന്ധപ്പെട്ടാൽ കൂടുതൽ വിവരങ്ങൾ അറിയാൻ സാധിക്കും.\n\nഭാരമേറിയ പഴയ സിലിണ്ടറുകൾക്ക് പകരം ഈ പുതിയ ലൈറ്റ് വെയിറ്റ് സിലിണ്ടറുകൾ ഉപയോഗിക്കാൻ നിങ്ങൾ താല്പര്യപ്പെടുന്നുണ്ടോ? നിങ്ങളുടെ അഭിപ്രായങ്ങൾ താഴെ പങ്കുവെക്കുമല്ലോ?\n\n#LPG #CompositeCylinder #Indane #BharatGas #HPGas #KeralaNews #KitchenTips #Kuttettan #MalayalamNews\n\nഉറവിടം: Indian Oil Corporation Limited (IOCL), Bharat Petroleum Corporation Limited (BPCL), The Economic Times, Mathrubhumi News",
- "cover": {
-  "tag": "പുതിയത്",
-  "top": "വീടുകളിലേക്ക് പുതിയ",
-  "big": "കമ്പോസിറ്റ് സിലിണ്ടർ",
-  "highlight": "10 കിലോ മാത്രം!",
-  "teaser": "ഗ്യാസ് തീരുന്നത് ഇനി നേരിട്ട് കാണാം...",
-  "art_prompt": "A sleek, modern translucent gas cylinder standing in a minimalist high-end kitchen, soft natural light, cinematic depth of field, vibrant colors, no text or people."
- },
- "suggestions": [
-  {
-   "topic": "മോദി-ട്രംപ് വ്യാപാര കരാറും ട്രംപിന്റെ പിന്തുണയും",
-   "context": "ഇന്ത്യയും അമേരിക്കയും വ്യാപാര കരാറിൽ ഒപ്പുവെച്ചു; മോദിയുടെ നാലാം തവണത്തെ വിജയത്തിന് ട്രംപ് പിന്തുണ അറിയിച്ചു.",
-   "where": "news"
-  },
-  {
-   "topic": "ഐപിഎൽ 2027 ലേലത്തിന് മുന്നേ റെക്കോർഡ് ട്രേഡുകൾ",
-   "context": "ഗോവയിൽ നടക്കാനിരിക്കുന്ന ലേലത്തിന് മുൻപായി 103 കോടി രൂപയുടെ റെക്കോർഡ് ട്രേഡുകൾ നടന്നു.",
-   "where": "Google Trends"
-  },
-  {
-   "topic": "ഇന്ത്യക്കെതിരെ ശ്രീലങ്കയുടെ വിജയം; കോഹ്‌ലി-രോഹിത് സെഞ്ചുറികൾ പാഴായി",
-   "context": "കോഹ്‌ലിയുടെയും രോഹിത്തിന്റെയും സെഞ്ചുറികൾ ഉണ്ടായിട്ടും ശ്രീലങ്ക ഇന്ത്യയെ തോൽപ്പിച്ചു.",
-   "where": "Google Trends, news"
-  },
-  {
-   "topic": "ഇന്ത്യ-കാനഡ വ്യാപാര കരാർ: എന്തൊക്കെയാണ് നേട്ടങ്ങൾ?",
-   "context": "വർഷങ്ങൾ നീണ്ട ചർച്ചകൾക്കൊടുവിൽ ഇന്ത്യയും കാനഡയും വ്യാപാര കരാറിൽ ഒപ്പുവെച്ചു.",
-   "where": "news"
-  },
-  {
-   "topic": "'ടച്ച് ദി കാർ' ചലഞ്ചിൽ ശ്യാം കുമാറിന് എസ്‌യുവി",
-   "context": "ഒമ്പത് ദിവസം കാറിൽ തൊട്ടുനിന്ന ശ്യാം കുമാറിന് സമ്മാനമായി എസ്‌യുവി ലഭിച്ചു.",
-   "where": "news, Facebook"
-  },
-  {
-   "topic": "മൈക്രോസോഫ്റ്റ് തകരാർ; ഇൻഡിഗോ വിമാനങ്ങൾ റദ്ദാക്കി",
-   "context": "മൈക്രോസോഫ്റ്റ് അസൂർ തകരാർ മൂലം ഇൻഡിഗോ വിമാന സർവീസുകൾ റദ്ദാക്കി.",
-   "where": "news, X"
-  },
-  {
-   "topic": "ഇന്ത്യാ സഖ്യ യോഗം புறത്തുനിന്നു വിജയ്‌യുടെ ടിവികെ",
-   "context": "ഇന്ത്യാ സഖ്യത്തിന്റെ യോഗത്തിൽ പങ്കെടുക്കാതെ വിജയ്‌യുടെ ടിവികെ പാർട്ടി തീരുമാനിച്ചു.",
-   "where": "news"
-  },
-  {
-   "topic": "മോദിയുമായി സുന്ദർ പിച്ചൈയും ടിം കുക്കും കൂടിക്കാഴ്ച നടത്തി",
-   "context": "മിയാമിയിലെ ജി20 യോഗത്തിനിടെ ആപ്പിൾ, ഗൂഗിൾ സിഇഒമാർ പ്രധാനമന്ത്രിയെ കണ്ടുമുട്ടി.",
-   "where": "news"
-  }
- ]
+ "last_cover_layout": "classic_spotlight"
 }
