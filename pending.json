@@ -68,7 +68,6 @@
  ],
  "context": "ശബരിമലയിലെ തീർത്ഥാടക തിരക്ക് വൻതോതിൽ വർദ്ധിച്ചതിനൊപ്പം അരവണ പ്രസാദം പാൻ-ഇന്ത്യൻ തലത്തിലേക്ക് വലിയ ജനപ്രീതി നേടുന്നതായി റിപ്പോർട്ട്.",
  "handled": [
-  141182395,
   141182398,
   141182408,
   141182413,
@@ -117,7 +116,8 @@
   141182595,
   141182599,
   141182609,
-  141182613
+  141182613,
+  141182616
  ],
  "hook": {
   "type": "result",
@@ -255,5 +255,6 @@
   "highlight": "മഹാ റെക്കോർഡ്!",
   "teaser": "തിരുപ്പതിയെ പിന്നിലാക്കി വിൽപന കുതിക്കുന",
   "art_prompt": "Cinematic close-up of a traditional golden metal vessel with holy sweets, warm temple oil lamp glow in background, soft defocus, religious aura, text-free."
- }
+ },
+ "image_mode": "scrape"
 }
