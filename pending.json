@@ -1,8 +1,8 @@
 {
- "status": "choosing",
- "created": 1797334855.0273013,
- "offset": 141182623,
- "topic": "ചിന്താ ജെറോമിന്റെ പിഎച്ച്ഡി പ്രബന്ധം പരിശോധിക്കാൻ സമിതി!",
+ "status": "planning",
+ "created": 1797338684.4187863,
+ "offset": 141182624,
+ "topic": "വാഹന ഇൻഷുറൻസിൽ പുതിയ നിയമങ്ങൾ നിലവിൽ വന്നു",
  "suggested_at": 1797337945.9434736,
  "seen_topics": [
   "150 പവൻ സ്വർണ്ണം മോഷ്ടിക്കാൻ വിചിത്ര വഴി!",
@@ -66,7 +66,7 @@
   "ഇന്ത്യ-ശ്രീലങ്ക 2nd ODI: ജഡേജയ്ക്ക് അവസരമുണ്ടാകുമോ?",
   "2027 സാമ്പത്തിക ഭാവി: ഈ രാശിക്കാർക്ക് ഭാഗ്യകാലം"
  ],
- "context": "ചിന്താ ജെറോമിന്റെ വിവാദമായ പിഎച്ച്ഡി പ്രബന്ധം പുനഃപരിശോധിക്കാൻ മൂന്നംഗ വിദഗ്ധ സമിതിയെ നിയോഗിക്കാൻ കേരള യൂണിവേഴ്സിറ്റി സിൻഡിക്കേറ്റ് തീരുമാനിച്ചു.",
+ "context": "കാർ, ബൈക്ക് ഉടമകൾ നിർബന്ധമായും അറിഞ്ഞിരിക്കേണ്ട പുതിയ ഇൻഷുറൻസ് നിയമങ്ങൾ.",
  "handled": [
   141182413,
   141182417,
@@ -149,133 +149,5 @@
  "style": "slides",
  "cover_style_idx": 3,
  "last_cover_layout": "sunburst_stamp",
- "scenes": [
-  {
-   "narration": "മൂന്നംഗ വിദഗ്ധ സമിതി പരിശോധിക്കും ചിന്താ ജെറോമിന്റെ വിവാദ പിഎച്ച്ഡി പ്രബന്ധം!",
-   "keywords": "kerala university phd thesis investigation",
-   "image_prompt": "A formal university building in Kerala with a document review setting, cinematic lighting, realistic, no text.",
-   "wiki_title": "University of Kerala",
-   "search_queries": [
-    "Kerala University building Thiruvananthapuram",
-    "academic thesis review committee meeting"
-   ],
-   "title": "പ്രധാന തീരുമാനം",
-   "points": [
-    "മൂന്നംഗ വിദഗ്ധ സമിതി",
-    "വിവാദ പിഎച്ച്ഡി പ്രബന്ധം"
-   ]
-  },
-  {
-   "narration": "കേരള യൂണിവേഴ്സിറ്റി സിൻഡിക്കേറ്റ് യോഗത്തിലാണ് ഈ നിർണായക തീരുമാനം എടുത്തത്.",
-   "keywords": "university syndicate meeting decision",
-   "image_prompt": "University syndicate meeting room interior, empty chairs and conference table, professional atmosphere, no text.",
-   "wiki_title": "University of Kerala",
-   "search_queries": [
-    "Kerala University Syndicate meeting hall",
-    "university administration office Kerala"
-   ],
-   "title": "സിൻഡിക്കേറ്റ്",
-   "points": [
-    "യൂണിവേഴ്സിറ്റി സിൻഡിക്കേറ്റ്",
-    "നിർണായക യോഗം"
-   ]
-  },
-  {
-   "narration": "ചിന്താ ജെറോമിന്റെ പിഎച്ച്ഡി പ്രബന്ധത്തിനെതിരെ വ്യാപക പരാതികൾ ഉയർന്നിരുന്നു.",
-   "keywords": "plagiarism allegation research thesis controversy",
-   "image_prompt": "Stack of research papers and academic books on a wooden desk, soft warm lighting, conceptual image, no text.",
-   "wiki_title": "",
-   "search_queries": [
-    "academic research thesis papers book stack",
-    "university research evaluation desk"
-   ],
-   "title": "പരാതികൾ",
-   "points": [
-    "വ്യാപക പരാതികൾ",
-    "ഗവേഷണ പ്രബന്ധം"
-   ]
-  },
-  {
-   "narration": "ഈ പശ്ചാത്തലത്തിലാണ് പ്രബന്ധം ഒറിജിനലാണോ എന്ന് പരിശോധിക്കാൻ സമിതിയെ നിയോഗിച്ചത്.",
-   "keywords": "expert committee reexamination academic integrity",
-   "image_prompt": "A magnifying glass examining academic documents, close up, professional and neutral tone, no text.",
-   "wiki_title": "",
-   "search_queries": [
-    "document review magnifying glass academic",
-    "expert committee verification process"
-   ],
-   "title": "പുനഃപരിശോധന",
-   "points": [
-    "ഒറിജിനാലിറ്റി പരിശോധന",
-    "വിദഗ്ധ സമിതി നിയോഗം"
-   ]
-  },
-  {
-   "narration": "ദിവസവും ഇതുപോലെ കേരളത്തിലെ പ്രധാന വാർത്തകളുടെ ചുരുക്കം 60 സെക്കൻഡിൽ അറിയാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.",
-   "keywords": "kuttettan page news updates follow us",
-   "image_prompt": "A modern smartphone showing a news update feed on social media, clean background, vibrant colors, no text.",
-   "wiki_title": "",
-   "search_queries": [
-    "smartphone social media news feed",
-    "digital news updates screen"
-   ],
-   "title": "കുട്ടേട്ടൻ",
-   "points": [
-    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
-    "ദിവസവും വാർത്തകൾ അറിയാം"
-   ]
-  }
- ],
- "caption": "ചിന്താ ജെറോമിന്റെ പിഎച്ച്ഡി പ്രബന്ധം പരിശോധിക്കാൻ സമിതി! 📚\n\nകേരള യൂണിവേഴ്സിറ്റിയുടെ വിവാദമായ പിഎച്ച്ഡി പ്രബന്ധം പുനഃപരിശോധിക്കാൻ മൂന്നംഗ വിദഗ്ധ സമിതിയെ നിയോഗിക്കാൻ കേരള യൂണിവേഴ്സിറ്റി സിൻഡിക്കേറ്റ് ഔദ്യോഗികമായി തീരുമാനിച്ചു. യൂണിവേഴ്സിറ്റിയുടെ ഏറ്റവും ഉയർന്ന തീരുമാനമെടുക്കുന്ന സമിതിയാണ് ഈ നിർണായക നടപടി സ്വീകരിച്ചിരിക്കുന്നത്.\n\nചിന്താ ജെറോമിന്റെ ഗവേഷണ പ്രബന്ധത്തിന്റെ ആധികാരികത ചോദ്യം ചെയ്ത് മുൻപ് നിരവധി പരാതികൾ ഉയർന്നുവന്നിരുന്നു. പ്രബന്ധത്തിന്റെ ഒറിജിനാലിറ്റിയെക്കുറിച്ചും ഗവേഷണത്തിലെ ക്രമക്കേടുകളെക്കുറിച്ചും അക്കാദമിക സമൂഹത്തിൽ വലിയ ചർച്ചകൾ നടന്നിരുന്നു.\n\nഈ പശ്ചാത്തലത്തിലാണ് പ്രബന്ധം സമഗ്രമായി പുനഃപരിശോധിക്കണമെന്ന ആവശ്യം ശക്തമായത്. പ്രബന്ധം വീണ്ടും പരിശോധിച്ച് റിപ്പോർട്ട് സമർപ്പിക്കാനാണ് മൂന്നംഗ വിദഗ്ധ സമിതിക്ക് ചുമതല നൽകിയിട്ടുള്ളത്.\n\nയൂണിവേഴ്സിറ്റിയുടെ അക്കാദമിക നിലവാരവും സുതാര്യതയും ഉറപ്പുവരുത്തുന്നതിന്റെ ഭാഗമായാണ് ഈ നടപടിയെന്നാണ് വിലയിരുത്തപ്പെടുന്നത്. സമിതിയുടെ പരിശോധനാഫ്രോഡും റിപ്പോർട്ടും പുറത്തുവരുന്നതോടെ വിഷയത്തിൽ കൂടുതൽ വ്യക്തത വരും.\n\nപ്രാഥമിക പരിശോധനയിലെ കണ്ടെത്തലുകൾക്ക് ശേഷം സിൻഡിക്കേറ്റ് തുടർനടപടികൾ സ്വീകരിക്കും. സമിതിയുടെ റിപ്പോർട്ടിന്റെ അടിസ്ഥാനത്തിലായിരിക്കും പ്രബന്ധത്തിന്റെ കാര്യത്തിൽ അന്തിമ തീരുമാനം ഉണ്ടാവുക.\n\nഗവേഷണ പ്രബന്ധങ്ങളിലെ നിലവാരവും സുതാര്യതയും സംബന്ധിച്ച് വലിയ ചർച്ചകളാണ് കേരളത്തിലെ സർവ്വകലാശാലകളിൽ നടക്കുന്നത്. ഈ വിഷയത്തിൽ നിങ്ങളുടെ നിലപാട് എന്താണ്?\n\n#ChinthiaJerome #KeralaUniversity #PhDControversy #KeralaNews #HigherEducation #MalayalamNews #Kuttettan\n\nഉറവിടം: Kerala University Syndicate Reports, Malayalam News Media",
- "cover": {
-  "tag": "ബ്രേക്കിംഗ്",
-  "top": "കേരള യൂണിവേഴ്സിറ്റി",
-  "big": "പിഎച്ച്ഡി സമിതി",
-  "highlight": "മൂന്നംഗ സമിതി!",
-  "teaser": "ചിന്താ ജെറോമിന്റെ പ്രബന്ധം പരിശോധിക്കാൻ ",
-  "art_prompt": "A formal university building exterior with a gavel and official documents, professional cinematic lighting, no text, no people, photorealistic."
- },
- "image_mode": "scrape",
- "suggestions": [
-  {
-   "topic": "വൈഭവ് സൂര്യവംശിയുടെ ലോകറെക്കോർഡ് പ്രകടനം",
-   "context": "13 സിക്സുകളുമായി ലോകറെക്കോർഡ് കുറിച്ച വൈഭവ് സൂര്യവംശിയുടെ ബാറ്റിംഗ് തരംഗം.",
-   "where": "Google Trends"
-  },
-  {
-   "topic": "വൺപ്ലസ് ടർബോ 7 ഡിസംബർ 17-ന് പുറത്തിറങ്ങും",
-   "context": "165Hz ഡിസ്‌പ്ലേയുമായി വൺപ്ലസിന്റെ പുതിയ സ്മാർട്ട്ഫോൺ ഉടൻ എത്തുന്നു.",
-   "where": "Google Trends"
-  },
-  {
-   "topic": "സ്വർണ്ണവിലയിൽ വൻ ഇടിവ്; വാങ്ങാൻ നല്ല സമയമോ?",
-   "context": "സ്വർണ്ണവില കുത്തനെ ഇടിഞ്ഞത് നിക്ഷേപകർക്കും ഉപഭോക്താക്കൾക്കും സന്തോഷവാർത്ത.",
-   "where": "Google Trends"
-  },
-  {
-   "topic": "തിരുവനന്തപുരം സ്ക്വയറും ലൈറ്റ് മെട്രോയും യാഥാർത്ഥ്യമാകുന്നു",
-   "context": "മൃഗശാല മാറ്റും, ലൈറ്റ് മെട്രോയോ സ്കൈ ബസോ അടുത്ത വർഷം എത്തും.",
-   "where": "news"
-  },
-  {
-   "topic": "ഇന്ത്യ-യുഎസ് വ്യാപാര കരാർ: കാർഷിക മേഖലയിൽ ആശങ്ക",
-   "context": "പുതിയ വ്യാപാര കരാറിലെ വ്യവസ്ഥകൾ കാർഷിക കയറ്റുമതിയെ ബാധിച്ചേക്കാം.",
-   "where": "news"
-  },
-  {
-   "topic": "വാഹന ഇൻഷുറൻസിൽ പുതിയ നിയമങ്ങൾ നിലവിൽ വന്നു",
-   "context": "കാർ, ബൈക്ക് ഉടമകൾ നിർബന്ധമായും അറിഞ്ഞിരിക്കേണ്ട പുതിയ ഇൻഷുറൻസ് നിയമങ്ങൾ.",
-   "where": "Google Trends"
-  },
-  {
-   "topic": "ഇന്ത്യ-ശ്രീലങ്ക 2nd ODI: ജഡേജയ്ക്ക് അവസരമുണ്ടാകുമോ?",
-   "context": "രണ്ടാമത്തെ ഏകദിന മത്സരത്തിന്റെ ടീം തിരഞ്ഞെടുപ്പിലെ ചർച്ചകൾ.",
-   "where": "Google Trends"
-  },
-  {
-   "topic": "2027 സാമ്പത്തിക ഭാവി: ഈ രാശിക്കാർക്ക് ഭാഗ്യകാലം",
-   "context": "പുതിയ വർഷത്തിലെ സാമ്പത്തിക സ്ഥിതിയെക്കുറിച്ചുള്ള ജ്യോതിഷ പ്രവചനങ്ങൾ.",
-   "where": "Google Trends"
-  }
- ]
+ "image_mode": "scrape"
 }
