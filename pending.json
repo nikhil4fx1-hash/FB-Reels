@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1797352236.8258753,
+ "status": "waiting_media",
+ "created": 1797352425.7703233,
  "offset": 141182640,
  "topic": "ശബരിമല അരവണ വിതരണത്തിൽ നിയന്ത്രണം",
  "suggested_at": 1797352098.5816267,
@@ -121,32 +121,139 @@
  ],
  "hook": {
   "type": "result",
-  "verbal": "ഇന്ത്യ ഗേറ്റ് ബാസ്മതി അരി വിപണിയിൽ നിന്ന് പിൻവലിക്കാൻ ഭക്ഷ്യസുരക്ഷാ അതോറിറ്റി ഉത്തരവിട്ടു!",
-  "text": "ബാസ്മതി അരി പിൻവലിക്കാൻ ഉത്തരവ്"
+  "verbal": "ശബരിമലയിൽ ഇനി ഒരാൾക്ക് അൻപത് ടിൻ അരവണ മാത്രമേ ലഭിക്കൂ. ട്രാവൻകൂർ ദേവസ്വം ബോർഡിന്റെ പുതിയ നിയന്ത്രണം നിലവിൽ വന്നു.",
+  "text": "അരവണ വിതരണത്തിൽ കർശന നിയന്ത്രണം!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "ഇന്ത്യ ഗേറ്റ് അരി വാങ്ങുമ്പോൾ ഈ ബാച്ച് നമ്പർ പരിശോധിക്കാൻ മറക്കരുത്!"
+   "text": "ഒരുമിച്ച് മൂവായിരം അരവണ വാങ്ങിയ കരിഞ്ചന്തക്കാരെ പൂട്ടാൻ ശബരിമലയിൽ പുതിയ തീരുമാനം."
   },
   {
    "type": "number",
-   "text": "മൂന്ന് ശതമാനം ഓഹരി ഇടിവ്; ഇന്ത്യ ഗേറ്റ് ബാസ്മതി അരിയിൽ വിഷാംശം!"
+   "text": "ശബരിമലയിൽ ഒരാൾക്ക് ഇനി വാങ്ങാവുന്നത് അൻപത് ടിൻ അരവണ മാത്രം."
   },
   {
    "type": "result",
-   "text": "ഇന്ത്യ ഗേറ്റ് ബാസ്മതി അരി വിപണിയിൽ നിന്ന് പിൻവലിക്കാൻ ഭക്ഷ്യസുരക്ഷാ അതോറിറ്റി ഉത്തരവിട്ടു!"
+   "text": "ശബരിമല അരവണ വിതരണത്തിന് ദേവസ്വം ബോർഡ് കർശന നിയന്ത്രണം ഏർപ്പെടുത്തി."
   },
   {
    "type": "question",
-   "text": "ഇന്ത്യ ഗേറ്റ് അരി വിപണിയിൽ നിന്ന് പിൻവലിക്കാൻ ഉത്തരവിട്ടത് എന്തുകൊണ്ട്?"
+   "text": "എന്തുകൊണ്ടാണ് ശബരിമലയിലെ പ്രശസ്തമായ അരവണ വിതരണത്തിന് പെട്ടെന്ന് നിയന്ത്രണം വന്നത്?"
   },
   {
    "type": "secret",
-   "text": "ഇന്ത്യ ഗേറ്റ് ബാസ്മതി അരിയിൽ കണ്ടെത്തിയ രാസവസ്തുക്കളുടെ യഥാർത്ഥ വിവരങ്ങൾ പുറത്ത്!"
+   "text": "റീൽസ് പണിയാനും കരിഞ്ചന്തയ്ക്കും അരവണ കടത്തുന്നത് തടയാൻ പുതിയ നീക്കങ്ങൾ."
   }
  ],
  "style": "slides",
  "cover_style_idx": 4,
- "last_cover_layout": "diagonal_triple_brush"
+ "last_cover_layout": "diagonal_triple_brush",
+ "scenes": [
+  {
+   "narration": "ശബരിമലയിൽ ഇനി ഒരാൾക്ക് അൻപത് ടിൻ അരവണ മാത്രമേ ലഭിക്കൂ. ട്രാവൻകൂർ ദേവസ്വം ബോർഡിന്റെ പുതിയ നിയന്ത്രണം നിലവിൽ വന്നു.",
+   "keywords": "Sabarimala temple prasadam",
+   "image_prompt": "A close up shot of a small round metallic can filled with thick dark brown sweet pudding prasadam known as Aravana from Sabarimala temple, beautifully lit with temple oil lamps in the background.",
+   "wiki_title": "Sabarimala",
+   "search_queries": [
+    "Sabarimala temple Aravana prasadam tin",
+    "Sabarimala Sannidhanam Kerala"
+   ],
+   "title": "പുതിയ നിയന്ത്രണം",
+   "points": [
+    "അരവണ വിതരണം ചുരുക്കി",
+    "ഒരാൾക്ക് പരമാവധി 50 ടിൻ",
+    "യുപിഐ വഴി 5 ടിൻ മാത്രം"
+   ]
+  },
+  {
+   "narration": "ഡിസംബർ രണ്ട് മുതൽ ഒൻപത് വരെ പ്രതിദിനം ഒരു ലക്ഷത്തിലധികം ഭക്തർ എത്തിയതോടെ അരവണ വിൽപന അഞ്ച് ലക്ഷം കടന്നിരുന്നു.",
+   "keywords": "Sabarimala pilgrims crowd",
+   "image_prompt": "A wide angle high density shot of thousands of Hindu pilgrims wearing black traditional attire waiting in a long steel barricaded queue at the Sabarimala Sannidhanam temple complex.",
+   "wiki_title": "Sabarimala",
+   "search_queries": [
+    "Sabarimala temple queue crowd pilgrims",
+    "Sabarimala Sannidhanam long queue"
+   ],
+   "title": "അനിയന്ത്രിത തിരക്ക്",
+   "points": [
+    "ഒരു ലക്ഷം ഭക്തർ പ്രതിദിനം",
+    "അഞ്ച് ലക്ഷം ടിൻ വിൽപന",
+    "സംഭരണശേഖരത്തിൽ കുറവ്"
+   ]
+  },
+  {
+   "narration": "ചിലർ മൂവായിരം ടിൻ വരെ വാങ്ങി കരിഞ്ചന്തയിൽ വിൽക്കുന്നതും, റീൽസ് പണിയാൻ ഉപയോഗിക്കുന്നതും കണ്ടെത്തിയതിനാലാണ് ഈ അടിയന്തര നടപടി.",
+   "keywords": "black market boxes",
+   "image_prompt": "An outdoor market scene at night where boxes of traditional temple food items are stacked and sold illegally next to a tourist bus.",
+   "wiki_title": "Black market",
+   "search_queries": [
+    "Interstate tourist bus Kerala",
+    "Sabarimala pilgrimage vehicles"
+   ],
+   "title": "പ്രധാന കാരണങ്ങൾ",
+   "points": [
+    "കരിഞ്ചന്ത തടയാൻ",
+    "പൂഴ്ത്തിവെപ്പ് ഒഴിവാക്കും",
+    "റീൽസ് നിർമ്മാണം തടയും"
+   ]
+  },
+  {
+   "narration": "ഇതോടെ പ്രതിദിന ഉത്പാദനം നാല് ലക്ഷത്തി ഇരുപത്തയ്യായിരമായി ഉയർത്തി. തൊഴിലാളികളുടെ വേതനം എഴുന്നൂറ്റി അൻപതിൽ നിന്നും എണ്ണൂറ്റി അൻപത് രൂപയാക്കി വർദ്ധിപ്പിച്ചു.",
+   "keywords": "factory workers wages",
+   "image_prompt": "Workers in a clean, large modern automated kitchen preparing and canning traditional sweets under bright electric lights.",
+   "wiki_title": "Sabarimala",
+   "search_queries": [
+    "Sabarimala prasadam production kitchen",
+    "manual packaging factory Kerala"
+   ],
+   "title": "പരിഹാര മാർഗ്ഗങ്ങൾ",
+   "points": [
+    "ഉത്പാദനം വർദ്ധിപ്പിച്ചു",
+    "കൂലി 850 രൂപയാക്കി",
+    "വേഗത്തിൽ ക്ഷാമം തീർക്കും"
+   ]
+  },
+  {
+   "narration": "ഭക്തർ തീരുമാനത്തെ സ്വാഗതം ചെയ്യുമ്പോൾ, ടൂർ ഗ്രൂപ്പുകളായെത്തുന്നവർക്കായി ഒരാൾ മാത്രം ക്യൂ നിൽക്കുന്നത് തടയുന്നത് വലിയ ക്യൂവിന് കാരണമാകുമെന്ന് ആശങ്കയുണ്ട്.",
+   "keywords": "devotees long queue",
+   "image_prompt": "A group of traditional South Indian pilgrims holding travel bags standing in a long outdoor queue under the afternoon sun.",
+   "wiki_title": "Sabarimala",
+   "search_queries": [
+    "Sabarimala pilgrims counters",
+    "Devotees queue outside temple Sannidhanam"
+   ],
+   "title": "ആശങ്കകളും പ്രതികരണങ്ങളും",
+   "points": [
+    "തീരുമാനത്തിന് പൊതുപിന്തുണ",
+    "ക്യൂവിലെ തിരക്ക് കൂടും",
+    "ഗ്രൂപ്പ് ടൂറുകൾക്ക് ബുദ്ധിമുട്ട്"
+   ]
+  },
+  {
+   "narration": "കേരളത്തിലെയും പ്രവാസലോകത്തെയും പ്രധാന വാർത്തകളുടെ കൃത്യമായ വിശകലനങ്ങൾ ദിവസവും മിനിറ്റുകൾക്കുള്ളിൽ അറിയാൻ കുട്ടേട്ടൻ പേജ് ഇപ്പോൾ തന്നെ ഫോളോ ചെയ്യൂ.",
+   "keywords": "smartphone social follow",
+   "image_prompt": "A modern graphic with a green and white follow icon floating above a digital interface displaying short news video reels on a mobile screen.",
+   "wiki_title": "",
+   "search_queries": [
+    "Kerala style news reel presentation",
+    "Malayali watching smartphone"
+   ],
+   "title": "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
+   "points": [
+    "ദിവസവും വാർത്തകൾ അറിയാം",
+    "കൃത്യമായ തത്സമയ വാർത്തകൾ",
+    "കുട്ടേട്ടൻ പേജ് ഫോളോ ചെയ്യൂ"
+   ]
+  }
+ ],
+ "caption": "ശബരിമലയിൽ അരവണ വിതരണത്തിന് പുതിയ നിയന്ത്രണം! 🛕\n\nശബരിമല അയ്യപ്പ ക്ഷേത്രത്തിലെ പ്രശസ്തമായ അരവണ പ്രസാദ വിതരണത്തിന് ട്രാവൻകൂർ ദേവസ്വം ബോർഡ് പുതിയ നിയന്ത്രണങ്ങൾ ഏർപ്പെടുത്തി. രണ്ടായിരത്തി ഇരുപത്തിയാറ് ഡിസംബർ പതിനഞ്ചാം തീയതി ചൊവ്വാഴ്ച മുതൽ ഒരാൾക്ക് കൗണ്ടറുകളിൽ നിന്ന് പരമാവധി വാങ്ങാവുന്ന അരവണയുടെ അളവ് അൻപത് ടിന്നുകളായി പരിമിതപ്പെടുത്തിയിരിക്കുന്നു. സന്നിധാനത്തെ യുപിഐ മെഷീനുകൾ വഴി വാങ്ങുന്നവർക്ക് ഇത് പരമാവധി അഞ്ച് ടിന്നുകൾ മാത്രമായിരിക്കും.\n\nനവംബർ പതിനേഴിന് ആരംഭിച്ച മണ്ഡല-മകരവിളക്ക് തീർത്ഥാടന കാലത്തിനായി അൻപത് ലക്ഷം ടിൻ അരവണ സംഭരിച്ചിരുന്നു. എന്നാൽ, ഡിസംബർ രണ്ട് മുതൽ ഒൻപത് വരെയുള്ള ദിവസങ്ങളിൽ പ്രതിദിനം ഒരു ലക്ഷത്തിലധികം ഭക്തർ എത്തിയതോടെ അരവണയുടെ ആവശ്യം കുതിച്ചുയർന്നു. തുടർച്ചയായ ഒൻപത് ദിവസം പ്രതിദിന വിൽപന അഞ്ച് ലക്ഷത്തിലധികം ടിന്നുകളായി. ഡിസംബർ പതിനാലിന് ശേഖരം പതിമൂന്ന് ലക്ഷത്തിനും ഇരുപത് ലക്ഷത്തിനും ഇടയിലായി കുറഞ്ഞതോടെയാണ് നിയന്ത്രണം ഏർപ്പെടുത്താൻ അധികൃതർ നിർബന്ധിതരായത്.\n\nനിയന്ത്രണത്തിന് പിന്നിൽ ചില പ്രധാന കാരണങ്ങളുണ്ട്. വിപണിയിൽ പൂഴ്ത്തിവെപ്പും കരിഞ്ചന്തയും തടയുകയാണ് പ്രധാന ലക്ഷ്യം. ചില വ്യക്തികൾ ഒറ്റത്തവണ ആയിരം മുതൽ മൂവായിരം ടിന്നുകൾ വരെ വാങ്ങിക്കൊണ്ടുപോയി തമിഴ്‌നാട്, ആന്ധ്രാപ്രദേശ് തുടങ്ങിയ അയൽ സംസ്ഥാനങ്ങളിൽ വലിയ വിലയ്ക്ക് വിൽക്കുന്നതായി കണ്ടെത്തിയിരുന്നു. കൂടാതെ സോഷ്യൽ മീഡിയ റീൽസിന് വേണ്ടി അരവണ ടിന്നുകൾ ഉപയോഗിച്ച് വലിയ ഗോപുരങ്ങൾ പണിയുന്നതും ശ്രദ്ധയിൽപെട്ടതോടെയാണ് കർശന നടപടിയുണ്ടായത്.\n\nപ്രശ്നം പരിഹരിക്കാനായി ഉത്പാദനം പ്രതിദിനം മൂന്ന് ലക്ഷത്തി അൻപതിനായിരത്തിൽ നിന്ന് നാല് ലക്ഷത്തി ഇരുപത്തയ്യായിരമായി ഉയർത്തി. തൊഴിലാളികളുടെ ദിവസക്കൂലി എഴുന്നൂറ്റി അൻപത് രൂപയിൽ നിന്ന് എണ്ണൂറ്റി അൻപത് രൂപയാക്കി വർദ്ധിപ്പിച്ചു. സാധാരണക്കാരായ ഭക്തർ തീരുമാനത്തെ സ്വാഗതം ചെയ്യുമ്പോൾ, ഗ്രൂപ്പുകളായെത്തുന്ന തീർത്ഥാടകർക്കായി ഒരാൾ ക്യൂ നിന്ന് എല്ലാവർക്കും അരവണ വാങ്ങുന്ന പതിവ് ഇല്ലാതാകുന്നത് ക്യൂവിൽ വലിയ തിരക്ക് ഉണ്ടാക്കുമെന്ന് ടൂർ ഓപ്പറേറ്റർമാർ ആശങ്ക പ്രകടിപ്പിച്ചു.\n\nസാധാരണക്കാരായ ഭക്തർക്ക് തടസ്സമില്ലാതെ പ്രസാദം ലഭിക്കാനായി ദേവസ്വം ബോർഡ് എടുത്ത ഈ തീരുമാനത്തെക്കുറിച്ച് നിങ്ങളുടെ അഭിപ്രായം എന്താണ്? കരിഞ്ചന്ത തടയാൻ ഇതൊരു ശാശ്വത പരിഹാരമാകുമോ?\n\n#Sabarimala #AravanaPayasam #KeralaNews #TravancoreDevaswomBoard #SabarimalaPilgrimage #Pathanamthitta #DevasthanamBoard\n\nഉറവിടം: Kerala Kaumudi, Mathrubhumi, Asianet News",
+ "cover": {
+  "tag": "അടിയന്തിരം",
+  "top": "ശബരിമലയിൽ നിന്നും",
+  "big": "അരവണയ്ക്ക്",
+  "highlight": "കർശന നിയന്ത്രണം!",
+  "teaser": "കൂടുതൽ ടിന്നുകൾ കരിഞ്ചന്തയിലേക്ക് പോകുന്",
+  "art_prompt": "A close-up dramatic of a golden glowing temple oil lamp (Nilavilakku) in front of a slightly blurred traditional Kerala temple entrance at night, with a soft warm atmosphere, no text, no people."
+ }
 }
