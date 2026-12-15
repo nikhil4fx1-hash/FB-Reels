@@ -1,8 +1,8 @@
 {
- "status": "posted",
- "created": 1797345463.6283915,
- "offset": 141182632,
- "topic": "ബാങ്ക് FD നിരക്കുകൾ വർധിക്കുന്നു; കൂടുതൽ ലാഭം എവിടെ?",
+ "status": "planning",
+ "created": 1797346948.068314,
+ "offset": 141182633,
+ "topic": "ഇന്ത്യ ഗേറ്റ് ബാസ്മതി അരിയിൽ വിഷാംശം; FSSAI മുന്നറിയിപ്പ്!\n   ↳ രാസവസ്തുക്കൾ കണ്ടെത്തിയതിനെത്തുടർന്ന് ബാസ്മതി അരിയുടെ ബാച്ചുകൾ വിപണിയിൽ നിന്ന് പിൻവലിക്കാൻ ഉത്തരവ്.",
  "suggested_at": 1797345223.31975,
  "seen_topics": [
   "'അവഞ്ചേഴ്സ്: ഡൂംസ്ഡേ' വേൾഡ് പ്രീമിയർ ഡിസ്നി പ്ലസിൽ ലൈവായി എത്തി",
@@ -66,7 +66,7 @@
   "ഇന്ത്യ-EU നാവിക കരാർ: പ്രതിരോധ മേഖലയിലെ പുതിയ ചുവടുവെപ്പ്",
   "സിഎം കമൽ യോജന 2026: രജിസ്‌ട്രേഷൻ ആരംഭിച്ചു"
  ],
- "context": "SBI, BoB ഉൾപ്പെടെയുള്ള ബാങ്കുകൾ നിക്ഷേപ പലിശ നിരക്കുകൾ വർദ്ധിപ്പിച്ചു",
+ "context": "",
  "handled": [
   141182423,
   141182426,
@@ -149,112 +149,5 @@
  "style": "slides",
  "cover_style_idx": 1,
  "last_cover_layout": "royal_framed_hero",
- "scenes": [
-  {
-   "narration": "വെറും മുപ്പതിനായിരം കോടിയായി ലിക്വിഡിറ്റി കുറഞ്ഞു, ഇതാണ് ബാങ്കുകൾ പലിശ കൂട്ടാൻ കാരണം. ബാങ്കിങ് മേഖലയിലെ പണലഭ്യത കുറഞ്ഞതോടെ എസ്ബിഐയും ബാങ്ക് ഓഫ് ബറോഡയും പലിശ നിരക്കുകൾ ഉയർത്തിയിരിക്കുകയാണ്.",
-   "keywords": "SBI Bank Baroda",
-   "image_prompt": "A modern Indian bank branch office with employees helping customers, warm cinematic lighting, realistic finance atmosphere.",
-   "wiki_title": "State Bank of India",
-   "search_queries": [
-    "State Bank of India branch",
-    "Bank of Baroda"
-   ],
-   "title": "പലിശ നിരക്കുകൾ",
-   "points": [
-    "ലിക്വിഡിറ്റി കുറഞ്ഞു",
-    "എഫ്ഡി പലിശ കൂട്ടി",
-    "പ്രമുഖ ബാങ്കുകളിൽ മാറ്റം"
-   ]
-  },
-  {
-   "narration": "റിസർവ് ബാങ്ക് റീപ്പോ നിരക്ക് ആറ് ശതമാനമായി ഉയർത്തിയതും ബാങ്കുകളിലെ വായ്പാവളർച്ച നിക്ഷേപത്തേക്കാൾ കൂടിയതുമാണ് ഈ പലിശ പോരാട്ടത്തിന് പ്രധാന കാരണം.",
-   "keywords": "RBI Reserve Bank",
-   "image_prompt": "The Reserve Bank of India headquarters building in Mumbai, dramatic architectural photography.",
-   "wiki_title": "Reserve Bank of India",
-   "search_queries": [
-    "Reserve Bank of India building Mumbai",
-    "RBI Sanjay Malhotra"
-   ],
-   "title": "കാരണങ്ങൾ",
-   "points": [
-    "റീപ്പോ നിരക്ക് 6.00%",
-    "വായ്പയെടുക്കൽ കൂടി",
-    "ഡെപ്പോസിറ്റ് കുറഞ്ഞു"
-   ]
-  },
-  {
-   "narration": "എസ്ബിഐയുടെ പുതിയ സപ്തനിധി എഴുനൂറ്റി എഴുപത്തിയേഴ് ദിവസത്തെ സ്കീമിലൂടെ ജനറൽ വിഭാഗത്തിന് ആറ് ദശാംശം ഏഴ് അഞ്ച് ശതമാനവും സൂപ്പർ സീനിയർ സിറ്റിസൺസിന് ഏഴ് ദശാംശം മൂന്ന് അഞ്ച് ശതമാനവും പലിശ ലഭിക്കും.",
-   "keywords": "Fixed Deposit SBI",
-   "image_prompt": "Close-up of a high-tech tablet showing compound interest graphs and deposit statistics, professional setup.",
-   "wiki_title": "State Bank of India",
-   "search_queries": [
-    "State Bank of India FD",
-    "fixed deposit India"
-   ],
-   "title": "എസ്ബിഐ നിരക്കുകൾ",
-   "points": [
-    "സപ്തനിധി 777 സ്കീം",
-    "പരമാവധി 7.35% പലിശ",
-    "അമൃത് വൃഷ്ടി 444 ദിവസം"
-   ]
-  },
-  {
-   "narration": "ബാങ്ക് ഓഫ് ബറോഡയുടെ അഞ്ഞൂറ്റി അമ്പത്തിയഞ്ച് ദിവസത്തെ ഗോൾഡൻ ഗോൾ സ്കീമിൽ നോൺ-കോളബിൾ ഡെപ്പോസിറ്റുകൾക്ക് സൂപ്പർ സീനിയർ പൗരന്മാർക്ക് ഏഴ് ദശാംശം ആറ് പൂജ്യം ശതമാനം വരെ ഉയർന്ന പലിശ ലഭിക്കുന്നതാണ്.",
-   "keywords": "Bank of Baroda",
-   "image_prompt": "An elderly Indian couple looking happy while reviewing financial documents on a table in a modern house.",
-   "wiki_title": "Bank of Baroda",
-   "search_queries": [
-    "Bank of Baroda office",
-    "elderly Indian couple home finance"
-   ],
-   "title": "ബാങ്ക് ഓഫ് ബറോഡ",
-   "points": [
-    "ഗോൾഡൻ ഗോൾ സ്കീം",
-    "അഞ്ഞൂറ്റി അമ്പത്തിയഞ്ച് ദിവസം",
-    "പരമാവധി 7.60% പലിശ"
-   ]
-  },
-  {
-   "narration": "എന്നാൽ എഫ്ഡി പലിശ കൂടിയപ്പോൾ ഒപ്പം വായ്പകളുടെ പലിശനിരക്കും ഉയർന്നു. എസ്ബിഐ തങ്ങളുടെ എംസിഎൽആർ വർദ്ധിപ്പിച്ചത് ഭവന, വാഹന വായ്പകളുടെ ഇഎംഐ കൂട്ടും.",
-   "keywords": "Home Loan EMI",
-   "image_prompt": "An Indian man looking thoughtful in his apartment holding loan papers, soft natural light.",
-   "wiki_title": "",
-   "search_queries": [
-    "Indian man holding home keys and loan document",
-    "personal finance home loan India"
-   ],
-   "title": "മറുവശം",
-   "points": [
-    "വായ്പാനിരക്കുകൾ കൂടും",
-    "ഇഎംഐ വർദ്ധിക്കും",
-    "ലോണുകൾക്ക് ചിലവേറും"
-   ]
-  },
-  {
-   "narration": "ഇതുപോലുള്ള ധനകാര്യ വാർത്തകളും രാഷ്ട്രീയ വാർത്തകളും ലളിതമായി ദിവസവും മനസ്സിലാക്കാൻ കുട്ടേട്ടൻ ഫേസ്ബുക്ക് പേജ് ഇപ്പോൾത്തന്നെ ഫോളോ ചെയ്യൂ.",
-   "keywords": "Follow Page",
-   "image_prompt": "A modern graphic of a smartphone display with a minimalist profile icon and a follow button, artistic presentation.",
-   "wiki_title": "",
-   "search_queries": [
-    "minimalist mobile graphics corporate",
-    "social media follow action"
-   ],
-   "title": "കുട്ടേട്ടൻ",
-   "points": [
-    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
-    "ലളിതമായ വിശദീകരണങ്ങൾ",
-    "നിക്ഷേപ വാർത്തകൾ ദിവസവും"
-   ]
-  }
- ],
- "caption": "സ്ഥിരനിക്ഷേപങ്ങളുടെ പലിശനിരക്ക് ഉയർത്തി പ്രമുഖ ബാങ്കുകൾ! 💰\n\nബാങ്കിങ് മേഖലയിൽ വലിയ മാറ്റങ്ങളുമായി രണ്ടായിരത്തി ഇരുപത്തിയാറ് ഡിസംബർ പകുതിയോടെ സ്റ്റേറ്റ് ബാങ്ക് ഓഫ് ഇന്ത്യയും ബാങ്ക് ഓഫ് ബറോഡയും തങ്ങളുടെ സ്ഥിരനിക്ഷേപ പലിശനിരക്കുകൾ ഉയർത്തിയിരിക്കുകയാണ്. ആർബിഐയുടെ റീപ്പോ നിരക്ക് വർദ്ധനവിന് പിന്നാലെയാണ് ബാങ്കുകൾ തങ്ങളുടെ റീട്ടെയിൽ ഡൊമസ്റ്റിക് ഡെപ്പോസിറ്റുകളുടെ പലിശനിരക്ക് മുപ്പത്തിയഞ്ച് ബേസിസ് പോയിൻറ് വരെ വർദ്ധിപ്പിച്ചത്.\n\nഇതിനു പിന്നിൽ പ്രധാനമായും രണ്ട് കാരണങ്ങളാണുള്ളത്. ആദ്യത്തേത് ആർബിഐ ഗവർണർ സഞ്ജയ് മൽഹോത്രയുടെ നേതൃത്വത്തിലുള്ള മോണിറ്ററി പോളിസി കമ്മിറ്റി റീപ്പോ നിരക്ക് അൻപത് ബേസിസ് പോയിൻറ് ഉയർത്തി ആറ് ശതമാനമാക്കിയതാണ്. രണ്ടാമത്തേത്, ബാങ്കുകളിലെ ക്രെഡിറ്റ് വളർച്ചയും നിക്ഷേപ വളർച്ചയും തമ്മിലുള്ള വലിയ വ്യത്യാസമാണ്. ബാങ്കുകളിലെ വായ്പയെടുക്കൽ നിരക്ക് ഇരുപത് ദശാംശം മൂന്ന് ശതമാനം ഉയർന്നപ്പോൾ നിക്ഷേപ വളർച്ച വെറും പതിനാറ് ദശാംശം എട്ട് ശതമാനം മാത്രമായിരുന്നു. ലിക്വിഡിറ്റി തുക നാല് ദശാംശം ഒൻപത് ലക്ഷം കോടി രൂപയിൽ നിന്നും വെറും മുപ്പതിനായിരം കോടിയായി കുറഞ്ഞതോടെയാണ് ബാങ്കുകൾ പലിശ ഉയർത്തി ജനങ്ങളെ ആകർഷിക്കാൻ തുടങ്ങിയത്.\n\nഎസ്ബിഐ അവതരിപ്പിച്ച സപ്തനിധി- എഴുനൂറ്റി എഴുപത്തിയേഴ് സ്പെഷ്യൽ സ്കീമിൽ പൊതുജനങ്ങൾക്ക് ആറ് ദശാംശം ഏഴ് അഞ്ച് ശതമാനവും, മുതിർന്ന പൗരന്മാർക്ക് ഏഴ് ദശാംശം രണ്ട് അഞ്ച് ശതമാനവും പലിശ ലഭിക്കും. ബാങ്ക് ഓഫ് ബറോഡയുടെ അഞ്ഞൂറ്റി അമ്പത്തിയഞ്ച് ദിവസത്തെ ഗോൾഡൻ ഗോൾ സ്കീമിൽ നോൺ-കോളബിൾ വിഭാഗത്തിൽ സൂപ്പർ സീനിയർ പൗരന്മാർക്ക് ഏഴ് ദശാംശം ആറ് പൂജ്യം ശതമാനം വരെ ഉയർന്ന പലിശ ലഭിക്കും.\n\nഎന്നാൽ നിക്ഷേപകർക്ക് ഈ മാറ്റം ലാഭകരമാണെങ്കിലും, വായ്പയെടുത്തവർക്ക് ഇത് തിരിച്ചടിയാണ്. എസ്ബിഐ തങ്ങളുടെ എംസിഎൽആർ നിരക്കുകൾ ഉയർത്തിയതോടെ ഭവന, വാഹന വായ്പകളുടെ പലിശ നിരക്കും ഒപ്പം ഇഎംഐയും വർദ്ധിക്കും.\n\nവർദ്ധിച്ചുവരുന്ന ഈ പലിശ നിരക്കുകളുടെ പശ്ചാത്തലത്തിൽ, നിങ്ങളുടെ നിലവിലുള്ള പണം ഏതെങ്കിലും പ്രത്യേക സ്കീമുകളിലേക്ക് മാറ്റാൻ നിങ്ങൾ ആലോചിക്കുന്നുണ്ടോ, അതോ വായ്പകളുടെ പലിശ കൂടുന്നത് ആശങ്കപ്പെടുത്തുന്നുണ്ടോ?\n\n#FixedDeposit #SBI #BankOfBaroda #FDInterestRates #BankingNews #FinanceKerala #Kuttettan #MalayalamNews\n\nഉറവിടം: The Economic Times, Business Standard, Outlook Money",
- "cover": {
-  "tag": "ബാങ്കിങ്",
-  "top": "ബാങ്കുകളിൽ വൻ മാറ്റം",
-  "big": "പലിശ കൂടി!",
-  "highlight": "7.60% വരെ ലാഭം",
-  "teaser": "ബാങ്ക് എഫ്ഡികൾ ഇപ്പോൾ മാറ്റാം...",
-  "art_prompt": "A polished wooden table with golden coins stacking up next to a digital tablet with finance bar charts, deep blue and gold colors, cinematic lighting."
- },
  "image_mode": "scrape"
 }
