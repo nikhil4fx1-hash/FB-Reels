@@ -68,7 +68,6 @@
  ],
  "context": "സർക്കാർ ആനുകൂല്യങ്ങളും സബ്‌സിഡികളും സുതാര്യമാക്കാൻ ആധാർ ലിങ്ക് ചെയ്ത പുതിയ 'സിംഗിൾ ഐഡന്റിറ്റി' കാർഡ് പദ്ധതിയുമായി തമിഴ്‌നാട് സർക്കാർ [1.2].",
  "handled": [
-  141182387,
   141182389,
   141182395,
   141182398,
@@ -117,7 +116,8 @@
   141182589,
   141182591,
   141182595,
-  141182599
+  141182599,
+  141182609
  ],
  "hook": {
   "type": "result",
@@ -255,5 +255,6 @@
   "highlight": "ആനുകൂല്യങ്ങൾ ഒരിടത്തേക്ക്",
   "teaser": "വിജയ് സർക്കാരിന്റെ വൻ തീരുമാനം...",
   "art_prompt": "A modern futuristic digital smart card glowing with high-tech blue lines and circuit patterns on a dark blue tech background, no people, no text."
- }
+ },
+ "image_mode": "scrape"
 }
