@@ -68,7 +68,6 @@
  ],
  "context": "ചിന്താ ജെറോമിന്റെ വിവാദമായ പിഎച്ച്ഡി പ്രബന്ധം പുനഃപരിശോധിക്കാൻ മൂന്നംഗ വിദഗ്ധ സമിതിയെ നിയോഗിക്കാൻ കേരള യൂണിവേഴ്സിറ്റി സിൻഡിക്കേറ്റ് തീരുമാനിച്ചു.",
  "handled": [
-  141182408,
   141182413,
   141182417,
   141182420,
@@ -117,7 +116,8 @@
   141182609,
   141182613,
   141182616,
-  141182619
+  141182619,
+  141182622
  ],
  "hook": {
   "type": "number",
@@ -234,5 +234,6 @@
   "highlight": "മൂന്നംഗ സമിതി!",
   "teaser": "ചിന്താ ജെറോമിന്റെ പ്രബന്ധം പരിശോധിക്കാൻ ",
   "art_prompt": "A formal university building exterior with a gavel and official documents, professional cinematic lighting, no text, no people, photorealistic."
- }
+ },
+ "image_mode": "scrape"
 }
