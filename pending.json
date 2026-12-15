@@ -1,8 +1,8 @@
 {
- "status": "choosing",
- "created": 1797305942.2154112,
- "offset": 141182590,
- "topic": "51 രൂപയ്ക്ക് അൺലിമിറ്റഡ് ഡാറ്റ; പുതിയ വമ്പൻ ഓഫറുമായി വി",
+ "status": "planning",
+ "created": 1797309216.7793782,
+ "offset": 141182591,
+ "topic": "ഐപിഎൽ 2027: വിദേശ താരങ്ങളുടെ ശമ്പളം മാറുമോ?",
  "suggested_at": 1797309150.0017157,
  "seen_topics": [
   "മോദി-ട്രംപ് കൂടിക്കാഴ്ച: ഇന്ത്യ-യുഎസ് വ്യാപാര കരാർ ചർച്ചകളിൽ",
@@ -66,7 +66,7 @@
   "വനിതാ ക്രിക്കറ്റ്: ശ്രീലങ്ക - ഓസ്‌ട്രേലിയ പോരാട്ടം",
   "കിം ജോങ് ഉന്നിന്റെ ആണവ ഭീഷണി"
  ],
- "context": "കുറഞ്ഞ നിരക്കിൽ അൺലിമിറ്റഡ് ഡാറ്റ ഉപയോഗിക്കാൻ സാധിക്കുന്ന പുതിയ റീചാർജ് പ്ലാൻ വോഡഫോൺ ഐഡിയ അവതരിപ്പിച്ചു.",
+ "context": "വിദേശ താരങ്ങളുടെ പണപ്പൊലിമ തടയാൻ ഐപിഎൽ പുതിയ നിയമങ്ങൾ പരിഗണിക്കുന്നു",
  "handled": [
   141182380,
   141182383,
@@ -149,154 +149,5 @@
  "style": "slides",
  "cover_style_idx": 1,
  "last_cover_layout": "diagonal_triple_brush",
- "scenes": [
-  {
-   "narration": "അൻപത്തിയൊന്ന് രൂപയ്ക്ക് ഇരുപത്തിയെട്ട് ദിവസം അൺലിമിറ്റഡ് ഡാറ്റ നൽകി വി പുതിയ പ്ലാൻ അവതരിപ്പിച്ചു. രാത്രി പന്ത്രണ്ട് മുതൽ രാവിലെ ആറ് വരെയാണ് ഇതിന്റെ സമയം.",
-   "keywords": "mobile data internet",
-   "image_prompt": "A modern smartphone displaying a glowing 5G signal icon next to a clock pointing to midnight, high-speed connectivity theme",
-   "wiki_title": "Vodafone Idea",
-   "search_queries": [
-    "Vodafone Idea office India",
-    "smartphone with 5G connection"
-   ],
-   "title": "പുതിയ ഓഫർ",
-   "points": [
-    "വി പുതിയ പ്ലാൻ",
-    "വില വെറും 51 രൂപ",
-    "28 ദിവസം വാലിഡിറ്റി"
-   ]
-  },
-  {
-   "narration": "ജിയോ നൽകുന്ന അഞ്ച് മണിക്കൂറിന് പകരമായി ആറ് മണിക്കൂർ രാത്രി ഡാറ്റയാണ് അൻപത്തിയൊന്ന് രൂപയ്ക്ക് വി നൽകുന്നത്.",
-   "keywords": "telecom network competition",
-   "image_prompt": "Two symbolic telecommunication towers glowing in blue and red/yellow colors, representing intense brand competition at night",
-   "wiki_title": "Reliance Jio",
-   "search_queries": [
-    "Reliance Jio towers India",
-    "telecom towers at night"
-   ],
-   "title": "ജിയോയുമായി യുദ്ധം",
-   "points": [
-    "ജിയോ ഓഫറിനെതിരെ നീക്കം",
-    "ഒരു മണിക്കൂർ കൂടുതൽ ലഭിക്കും",
-    "രാത്രി 12 മുതൽ രാവിലെ 6 വരെ"
-   ]
-  },
-  {
-   "narration": "മുന്നൂറ് ജിബി വരെയുള്ള ഉപയോഗത്തിന് ശേഷം ഈ പ്ലാനിന്റെ വേഗത കുറയും എന്ന നിബന്ധനയുമുണ്ട്.",
-   "keywords": "internet data limit",
-   "image_prompt": "A conceptual illustration showing a digital storage meter capped at 300 gigabytes with a warning sign",
-   "wiki_title": "",
-   "search_queries": [
-    "data limit symbol on phone screen",
-    "gigabyte speed throttling concept"
-   ],
-   "title": "പ്രധാന നിബന്ധന",
-   "points": [
-    "300 GB ഉപയോഗ പരിധി",
-    "പരിധി കഴിഞ്ഞാൽ വേഗത കുറയും",
-    "വാണിജ്യ ഉപയോഗം തടയാൻ"
-   ]
-  },
-  {
-   "narration": "കൂടാതെ അൻപത്തിരണ്ട് രൂപയ്ക്ക് ശനി, ഞായർ ദിവസങ്ങളിൽ മാത്രം ഉപയോഗിക്കാൻ കഴിയുന്ന മറ്റൊരു പ്ലാനും ലഭ്യമാണ്.",
-   "keywords": "weekend holiday mobile",
-   "image_prompt": "A person relaxing on a couch on Saturday morning, holding a glowing smartphone with digital weekend icons",
-   "wiki_title": "",
-   "search_queries": [
-    "person using phone on weekend relaxed",
-    "saturday sunday weekend calendar icon"
-   ],
-   "title": "വീക്കെൻഡ് പ്ലാൻ",
-   "points": [
-    "52 രൂപയുടെ മറ്റൊരു പ്ലാൻ",
-    "ശനി, ഞായർ മാത്രം ലഭിക്കും",
-    "7 ദിവസത്തെ വാലിഡിറ്റി"
-   ]
-  },
-  {
-   "narration": "നിങ്ങൾക്ക് നിലവിൽ ഒരു ബേസ് റീചാർജ് പ്ലാൻ ഉണ്ടെങ്കിൽ മാത്രമേ ഈ ഡാറ്റ ആഡ്ഓൺ ഉപയോഗിക്കാൻ സാധിക്കൂ.",
-   "keywords": "mobile recharge card",
-   "image_prompt": "A digital mock-up of an active mobile subscription recharge receipt showing active validity status",
-   "wiki_title": "",
-   "search_queries": [
-    "mobile recharge active plan screen",
-    "prepaid mobile voucher card"
-   ],
-   "title": "പ്രവർത്തിക്കുന്ന രീതി",
-   "points": [
-    "ആക്ടീവ് ബേസ് പ്ലാൻ വേണം",
-    "ഇത് ഡാറ്റ ആഡ്-ഓൺ പ്ലാൻ",
-    "ശബ്ദ കോളുകൾ ലഭ്യമല്ല"
-   ]
-  },
-  {
-   "narration": "ഇതുപോലുള്ള പ്രധാന വാർത്തകൾ ദിവസവും അറുപത് സെക്കൻഡിൽ ലളിതമായി മനസ്സിലാക്കാൻ കുട്ടേട്ടൻ പേജ് ഇപ്പോൾ തന്നെ ഫോളോ ചെയ്യൂ.",
-   "keywords": "follow social media",
-   "image_prompt": "A stylish abstract background with a prominent follow button icon glowing in 3D",
-   "wiki_title": "",
-   "search_queries": [
-    "follow button illustration",
-    "social media engagement graphic"
-   ],
-   "title": "കുട്ടേട്ടൻ",
-   "points": [
-    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
-    "ദിവസവും പ്രധാന വാർത്തകൾ",
-    "വെറും 60 സെക്കൻഡിൽ"
-   ]
-  }
- ],
- "caption": "വെറും 51 രൂപയ്ക്ക് അൺലിമിറ്റഡ് രാത്രി ഡാറ്റയുമായി വി!\n\nവോഡഫോൺ ഐഡിയ (വി) വെറും 51 രൂപയ്ക്ക് 28 ദിവസത്തെ വാലിഡിറ്റിയോടെ പുതിയ അൺലിമിറ്റഡ് നൈറ്റ് ഡാറ്റാ പ്ലാൻ അവതരിപ്പിച്ചിരിക്കുകയാണ്. 2026 ഡിസംബർ പകുതിയോടെയാണ് വി ഈ പുതിയ ഓഫർ തങ്ങളുടെ പ്രീപെയ്ഡ് ഉപഭോക്താക്കൾക്കായി രാജ്യത്താകെ പുറത്തിറക്കിയത്. രാത്രി 12 മണി മുതൽ രാവിലെ 6 മണി വരെയുള്ള ആറ് മണിക്കൂർ സമയത്ത് ഉപഭോക്താക്കൾക്ക് യാതൊരുവിധ വേഗത പരിധിയുമില്ലാതെ അൺലിമിറ്റഡ് 4G അല്ലെങ്കിൽ 5G ഹൈ-സ്പീഡ് ഡാറ്റ ഉപയോഗിക്കാൻ സാധിക്കും.\n\nതങ്ങളുടെ പ്രധാന എതിരാളികളായ റിലയൻസ് ജിയോ നവംബറിൽ അവതരിപ്പിച്ച 50 രൂപയുടെ അൺലിമിറ്റഡ് നൈറ്റ് ഡാറ്റാ പ്ലാനിനുള്ള നേരിട്ടുള്ള വെല്ലുവിളിയാണ് വി നൽകിയിരിക്കുന്നത്. ജിയോ രാത്രി 12 മുതൽ പുലർച്ചെ 5 മണി വരെ അഞ്ച് മണിക്കൂർ നൽകുമ്പോൾ, വി വെറും ഒരു രൂപ മാത്രം അധികം വാങ്ങി രാവിലെ 6 മണി വരെ ഡാറ്റ നൽകുന്നു. ഈ അധിക ഒരു മണിക്കൂർ വി-യുടെ പ്ലാനിനെ വിപണിയിൽ കൂടുതൽ ശക്തമാക്കുന്നു.\n\nഇതൊരു ഡാറ്റാ ബൂസ്റ്റർ അഥവാ ആഡ്-ഓൺ പ്ലാനാണ്. ഇതിൽ വോയ്‌സ് കോളിംഗോ എസ്എംഎസോ ലഭിക്കില്ല. ഈ ഓഫർ ഉപയോഗിക്കാൻ ഉപഭോക്താവിന് നിലവിൽ ഒരു ആക്ടീവ് ബേസ് റീചാർജ് പ്ലാൻ ഉണ്ടായിരിക്കണം. വി-യുടെ 'ഹീറോ അൺലിമിറ്റഡ്' അല്ലെങ്കിൽ 'സൂപ്പർ ഹീറോ' പോലെയുള്ള പ്രീമിയം പ്ലാനുകൾ ഇതിനകം ഉള്ളവർക്ക് ഈ ഡാറ്റാ ബൂസ്റ്ററുകൾ ഉപയോഗിക്കാൻ കഴിയില്ല. കൂടാതെ, വാണിജ്യപരമായ ദുരുപയോഗം തടയാൻ 300 ജിബി എന്ന ന്യായമായ ഉപയോഗ പരിധി (FUP) നിശ്ചയിച്ചിട്ടുണ്ട്. ഇതിനുശേഷം വേഗത കുറയും.\n\nഇതിനോടൊപ്പം തന്നെ വി 52 രൂപയ്ക്ക് മറ്റൊരു പുതിയ വാരാന്ത്യ ഡാറ്റാ പ്ലാനും അവതരിപ്പിച്ചിട്ടുണ്ട്. ശനി, ഞായർ ദിവസങ്ങളിൽ മാത്രം ഉപയോഗിക്കാവുന്ന ഇതിന് 7 ദിവസത്തെ വാലിഡിറ്റിയാണ് നൽകിയിട്ടുള്ളത്. 2024-ൽ ഉണ്ടായ താരിഫ് വർദ്ധനവിനെ തുടർന്ന് ഭാരത് സഞ്ചാർ നിഗം ലിമിറ്റഡ് (BSNL) കുറഞ്ഞ നിരക്കിലുള്ള പ്രൊമോഷനുകളുമായി രംഗത്തെത്തിയതും ഇത്തരമൊരു നീക്കത്തിന് കമ്പനികളെ പ്രേരിപ്പിച്ചു.\n\nരാത്രികാലങ്ങളിൽ കൂടുതൽ ഡാറ്റ ലഭിക്കുന്നത് നിങ്ങളുടെ റീചാർജ് ചിലവുകൾ കുറയ്ക്കാൻ സഹായിക്കുമോ? ഏത് പ്ലാനാണ് നിങ്ങൾക്ക് കൂടുതൽ അനുയോജ്യമായി തോന്നുന്നത്?\n\n#VodafoneIdea #Jio #TelecomWar #MalayalamNews #Infotainment #KeralaTelecom #ViPlan #BSNL\n\nഉറവിടം: TelecomTalk, Gizbot Malayalam, MediaOne Online",
- "cover": {
-  "tag": "ബ്രേക്കിംഗ്",
-  "top": "പുതിയ വലിയ പ്ലാൻ",
-  "big": "വി പ്ലാൻ",
-  "highlight": "വെറും 51 രൂപ!",
-  "teaser": "28 ദിവസത്തേക്ക് അൺലിമിറ്റഡ് ഡാറ്റ...",
-  "art_prompt": "A neon-lit futuristic city at midnight with massive digital data streams and signals rising into the night sky, highly cinematic, atmospheric"
- },
- "image_mode": "scrape",
- "suggestions": [
-  {
-   "topic": "ഐപിഎൽ 2027: വിദേശ താരങ്ങളുടെ ശമ്പളം മാറുമോ?",
-   "context": "വിദേശ താരങ്ങളുടെ പണപ്പൊലിമ തടയാൻ ഐപിഎൽ പുതിയ നിയമങ്ങൾ പരിഗണിക്കുന്നു",
-   "where": "Google Trends"
-  },
-  {
-   "topic": "ആറ്റംബെർഗ് ഐപിഒ: നിക്ഷേപകർ ശ്രദ്ധിക്കാൻ",
-   "context": "ആറ്റംബെർഗ് ടെക്നോളജി ഐപിഒ നിക്ഷേപകർക്ക് മികച്ച വളർച്ച നൽകുമോ?",
-   "where": "Google Trends"
-  },
-  {
-   "topic": "കമൽ ഹാസനുമെതിരെ പ്രകാശ് രാജിന്റെ പ്രസ്താവന",
-   "context": "രാഷ്ട്രീയ വിഷയങ്ങളിൽ ഡിഎംകെയ്ക്കും കമൽ ഹാസനുമെതിരെ പ്രകാശ് രാജ്",
-   "where": "news"
-  },
-  {
-   "topic": "യുഎസ് വ്യാപാര കരാർ: രാഹുൽ ഗാന്ധിയുടെ ചോദ്യങ്ങൾ",
-   "context": "ഇന്ത്യയുടെ ഭാവി പണയപ്പെടുത്തുകയാണോ എന്ന് രാഹുൽ ഗാന്ധി ചോദിക്കുന്നു",
-   "where": "news"
-  },
-  {
-   "topic": "150 പവൻ സ്വർണ്ണം മോഷ്ടിക്കാൻ വിചിത്ര വഴി!",
-   "context": "വിചിത്രമായ രീതിയിൽ 150 പവൻ സ്വർണ്ണം കവർന്ന കേസ് ചർച്ചയാകുന്നു",
-   "where": "news"
-  },
-  {
-   "topic": "അവന്തി ഫീഡ്‌സ് ഓഹരിയിൽ വൻ കുതിപ്പ്",
-   "context": "ട്രംപിന്റെ പ്രസ്താവനയെത്തുടർന്ന് അവന്തി ഫീഡ്‌സ് ഓഹരിയിൽ വലിയ മാറ്റം",
-   "where": "Google Trends"
-  },
-  {
-   "topic": "വനിതാ ക്രിക്കറ്റ്: ശ്രീലങ്ക - ഓസ്‌ട്രേലിയ പോരാട്ടം",
-   "context": "ശ്രീലങ്ക - ഓസ്‌ട്രേലിയ വനിതാ ഏകദിന പരമ്പര ആരംഭിക്കുന്നു",
-   "where": "Google Trends"
-  },
-  {
-   "topic": "കിം ജോങ് ഉന്നിന്റെ ആണവ ഭീഷണി",
-   "context": "ആണവായുധ ശേഖരം ഇരട്ടിയാക്കി ലോക ശക്തികളെ വെല്ലുവിളിച്ചുകൊണ്ട് കിം",
-   "where": "news"
-  }
- ]
+ "image_mode": "scrape"
 }
