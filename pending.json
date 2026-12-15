@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1797313338.5325751,
+ "status": "waiting_media",
+ "created": 1797313505.8368473,
  "offset": 141182594,
  "topic": "ശബരിമല ദർശന സ്ലോട്ടുകളിൽ ക്രമക്കേട്",
  "suggested_at": 1797312735.73905,
@@ -120,34 +120,139 @@
   141182591
  ],
  "hook": {
-  "type": "result",
-  "verbal": "ലേലത്തിൽ ഇരുപത്തഞ്ച് കോടി വിളിച്ചാലും വിദേശ താരത്തിന് കിട്ടുക പതിനെട്ട് കോടി മാത്രം!",
-  "text": "വിദേശ താരങ്ങൾക്ക് പുതിയ ശമ്പള പരിധി!"
+  "type": "number",
+  "verbal": "മുപ്പത്തിമൂന്ന് ലക്ഷം സ്ലോട്ടുകൾ പരിശോധിച്ച് പോലീസ് കണ്ടെത്തിയത് ശബരിമല വിർച്വൽ ക്യൂവിലെ വൻ തട്ടിപ്പാണ്.",
+  "text": "33 ലക്ഷം സ്ലോട്ടുകളിൽ വൻ തട്ടിപ്പ്!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "വിദേശ താരങ്ങളെ കോടികൾ കൊടുത്ത് വാങ്ങുമ്പോൾ ഐപിഎൽ ടീമുകൾക്ക് പറ്റുന്ന പിഴവ്!"
+   "text": "സൗജന്യ ശബരിമല സ്ലോട്ടുകൾക്ക് പണം നൽകി ഭക്തർ പറ്റിക്കപ്പെട്ടത് ഇങ്ങനെ!"
   },
   {
    "type": "number",
-   "text": "പതിനെട്ട് കോടി രൂപ! വിദേശ താരങ്ങളുടെ ശമ്പളത്തിന് ബിസിസിഐ പുതിയ പൂട്ടിട്ടു!"
+   "text": "മുപ്പത്തിമൂന്ന് ലക്ഷം സ്ലോട്ടുകളിൽ വൻ തട്ടിപ്പ്; ശബരിമലയിൽ നടന്നത് ഇതാണ്!"
   },
   {
    "type": "result",
-   "text": "ലേലത്തിൽ ഇരുപത്തഞ്ച് കോടി വിളിച്ചാലും വിദേശ താരത്തിന് കിട്ടുക പതിനെട്ട് കോടി മാത്രം!"
+   "text": "ശബരിമല വിർച്വൽ ക്യൂവിൽ വൻ ക്രമക്കേട്; ഇടനിലക്കാർ പണം തട്ടിയത് ഇങ്ങനെ!"
   },
   {
    "type": "question",
-   "text": "ഐപിഎൽ ലേലത്തിൽ വിദേശ താരങ്ങൾക്ക് ശമ്പള പരിധി വെച്ചത് എന്തിനാണ്?"
+   "text": "സൗജന്യമായി ലഭിക്കേണ്ട ശബരിമല ദർശന സ്ലോട്ടുകൾ എങ്ങനെ തട്ടിപ്പുകാരുടെ കൈയിലായി?"
   },
   {
    "type": "secret",
-   "text": "ബാക്കി വരുന്ന കോടികൾ എങ്ങോട്ട് പോകും? ഐപിഎല്ലിലെ വിദേശ ശമ്പള രഹസ്യം!"
+   "text": "അർദ്ധരാത്രിയിലെ ക്യാൻസലേഷനും റീബുക്കിംഗും; ശബരിമലയിലെ വൻ തട്ടിപ്പ് പുറത്ത്!"
   }
  ],
  "style": "slides",
  "cover_style_idx": 3,
  "last_cover_layout": "royal_framed_hero",
- "image_mode": "scrape"
+ "scenes": [
+  {
+   "narration": "മുപ്പത്തിമൂന്ന് ലക്ഷം സ്ലോട്ടുകൾ പരിശോധിച്ച് പോലീസ് കണ്ടെത്തിയത് ശബരിമല വിർച്വൽ ക്യൂവിലെ വൻ തട്ടിപ്പാണ്.",
+   "keywords": "cyber police computer",
+   "image_prompt": "A modern computer screen showing analytical logs and charts of digital data, with a soft silhouette of a cyber investigator in a professional setting, dramatic lighting.",
+   "wiki_title": "Sabarimala",
+   "search_queries": [
+    "Sabarimala Temple Kerala pilgrimage",
+    "cyber police investigation computer room"
+   ],
+   "title": "വൻ തട്ടിപ്പ്",
+   "points": [
+    "33 ലക്ഷം സ്ലോട്ടുകൾ",
+    "സൈബർ പോലീസ് പരിശോധിച്ചു",
+    "വൻ തട്ടിപ്പ് കണ്ടെത്തി"
+   ]
+  },
+  {
+   "narration": "അർദ്ധരാത്രിയിൽ ഡമ്മി ബുക്കിങ് റദ്ദാക്കി, അത് ഉടൻ തന്നെ ഭക്തരുടെ പേരിൽ മാറ്റി രജിസ്റ്റർ ചെയ്താണ് തട്ടിപ്പ് നടത്തിയത്.",
+   "keywords": "booking travel agent",
+   "image_prompt": "A close-up of hands typing quickly on a laptop keyboard late at night in a dimly lit travel agency office.",
+   "wiki_title": "Sabarimala",
+   "search_queries": [
+    "travel agent computer keyboard night",
+    "online ticket booking computer screen"
+   ],
+   "title": "തട്ടിപ്പ് രീതി",
+   "points": [
+    "അർദ്ധരാത്രിയിലെ റദ്ദാക്കൽ",
+    "ഉടൻ തന്നെ റീ-ബുക്കിങ്",
+    "ഭക്തരെ ചൂഷണം ചെയ്തു"
+   ]
+  },
+  {
+   "narration": "വ്യാജ രേഖകൾ വെച്ച് വെബ്സൈറ്റിൽ അക്കൗണ്ട് ഉണ്ടാക്കി, പിഡിഎഫ് എഡിറ്റ് ചെയ്ത് പാസുകൾ വിറ്റതായും കണ്ടെത്തിയിട്ടുണ്ട്.",
+   "keywords": "document editing laptop",
+   "image_prompt": "A split screen showing digital document editing software on a screen with blurred details, illustrating security modifications on a ticket pass.",
+   "wiki_title": "Travancore Devaswom Board",
+   "search_queries": [
+    "laptop screen editing document photo",
+    "digital identity card on computer screen"
+   ],
+   "title": "വ്യാജ പാസുകൾ",
+   "points": [
+    "വ്യാജ രേഖകൾ ഉപയോഗിച്ചു",
+    "പിഡിഎഫ് എഡിറ്റ് ചെയ്തു",
+    "വ്യാജ പാസുകൾ നിർമ്മിച്ചു"
+   ]
+  },
+  {
+   "narration": "ഇതിനായി മുന്നൂറ് മുതൽ അഞ്ഞൂറ് രൂപ വരെയാണ് ഭക്തരിൽ നിന്നും ട്രാവൽ ഏജൻസികൾ ഈടാക്കിയിരുന്നത്.",
+   "keywords": "indian rupees paying",
+   "image_prompt": "A close-up shot of hand-to-hand exchange of Indian Rupee notes in an office setting, warm lighting.",
+   "wiki_title": "Travancore Devaswom Board",
+   "search_queries": [
+    "Indian rupee notes hands transfer",
+    "paying cash office desk"
+   ],
+   "title": "വൻ ചൂഷണം",
+   "points": [
+    "300 മുതൽ 500 രൂപ",
+    "ഭക്തരിൽ നിന്ന് ഈടാക്കി",
+    "സൗജന്യ സ്ലോട്ടുകൾ വിറ്റു"
+   ]
+  },
+  {
+   "narration": "ഇപ്പോൾ റദ്ദാക്കുന്ന സ്ലോട്ടുകൾ എട്ട് മണിക്കൂർ കഴിഞ്ഞേ റീബുക്ക് ചെയ്യാനാകൂ എന്ന മാറ്റത്തോടെ ദേവസ്വം ബോർഡ് ഇത് തടഞ്ഞു.",
+   "keywords": "digital security patch",
+   "image_prompt": "An artistic representation of a digital countdown clock with an eight hour locked symbol over a stylized security platform, non-textual.",
+   "wiki_title": "Travancore Devaswom Board",
+   "search_queries": [
+    "security lock system database screen",
+    "Sabarimala virtual queue website"
+   ],
+   "title": "പുതിയ നിയമം",
+   "points": [
+    "8 മണിക്കൂർ താമസം",
+    "തട്ടിപ്പ് തടയാൻ പുതിയ നിയമം",
+    "ദിവസേന 90,000 സ്ലോട്ടുകൾ"
+   ]
+  },
+  {
+   "narration": "ഇതുപോലുള്ള പ്രധാന വാർത്തകൾ ലളിതമായി വേഗത്തിൽ അറിയാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ!",
+   "keywords": "follow button update",
+   "image_prompt": "A stylized flat vector graphic of a hand clicking on a follow button with notification icons around it, clean studio background.",
+   "wiki_title": "",
+   "search_queries": [
+    "social media follow icon design",
+    "mobile screen interface vector graphic"
+   ],
+   "title": "ഫോളോ ചെയ്യൂ",
+   "points": [
+    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
+    "ദിവസവും 60 സെക്കൻഡിൽ വിവരങ്ങൾ"
+   ]
+  }
+ ],
+ "caption": "ശബരിമല വിർച്വൽ ക്യൂവിൽ വൻ തട്ടിപ്പ്! 🛑\n\nരണ്ടായിരത്തി ഇരുപത്തിയാറ് നവംബർ, ഡിസംബർ മാസങ്ങളിലായി ശബരിമലയിലെ സൗജന്യ വിർച്വൽ ക്യൂ ബുക്കിംഗിൽ വൻ ക്രമക്കേടും തട്ടിപ്പും നടന്നതായി സൈബർ വിഭാഗം നടത്തിയ അന്വേഷണത്തിൽ കണ്ടെത്തി. ശബരിമല സ്പെഷ്യൽ കമ്മീഷണർ ആർ. ജയകൃഷ്ണൻ നൽകിയ റിപ്പോർട്ടിന്റെ അടിസ്ഥാനത്തിലാണ് ഹൈക്കോടതി നിർദ്ദേശപ്രകാരം പോലീസ് അന്വേഷണം നടത്തിയത്. മുപ്പത്തിമൂന്ന് ലക്ഷത്തിലധികം സ്ലോട്ടുകളാണ് അന്വേഷണസംഘം പരിശോധിച്ചത്. തമിഴ്നാട്ടിലെയും കേരളത്തിലെയും ചില ട്രാവൽ ഏജൻസികളും ഓൺലൈൻ സേവന കേന്ദ്രങ്ങളുമാണ് ഈ വൻ തട്ടിപ്പിന് പിന്നിൽ പ്രവർത്തിച്ചിരുന്നതെന്ന് അന്വേഷണത്തിൽ വ്യക്തമായി.\n\nഎങ്ങനെയാണ് ഈ തട്ടിപ്പ് നടന്നതെന്നത് വളരെ ആസൂത്രിതമാണ്. ട്രാവൽ ഏജൻസികൾ വ്യാജ വിവരങ്ങൾ നൽകി വിർച്വൽ ക്യൂ സ്ലോട്ടുകൾ വലിയ തോതിൽ മുൻകൂട്ടി ബുക്ക് ചെയ്ത് വെക്കും. പിന്നീട് യഥാർത്ഥ തീർത്ഥാടകർ ഇവരെ സമീപിക്കുമ്പോൾ, അർദ്ധരാത്രിയിൽ ഈ ഡമ്മി ബുക്കിംഗ് റദ്ദാക്കും. സോഫ്റ്റ്‌വെയറിലെ ചില പ്രത്യേകതകൾ കാരണം ഇങ്ങനെ റദ്ദാക്കുന്ന സ്ലോട്ടുകൾ ഉടൻ തന്നെ റീ-ബുക്കിംഗിനായി ലഭ്യമായിരുന്നു. ഈ അവസരം മുതലെടുത്ത് ട്രാവൽ ഏജൻസികൾ പണം നൽകുന്ന തീർത്ഥാടകരുടെ വിവരങ്ങൾ വെച്ച് അത് ഉടൻ തന്നെ വീണ്ടും ബുക്ക് ചെയ്തെടുക്കും. ഒരു വ്യക്തിക്ക് മുന്നൂറ് മുതൽ അഞ്ഞൂറ് രൂപ വരെയാണ് ഇതിനായി ഇവർ ഈടാക്കിയിരുന്നത്.\n\nമറ്റൊരു പ്രധാന തട്ടിപ്പ് രീതി വ്യാജ പാസുകൾ നിർമ്മിക്കലായിരുന്നു. മലപ്പുറം പരപ്പനങ്ങാടിയിലെ സിറിക്സ് ഐടി സൊലൂഷൻസ് എന്ന സ്ഥാപനത്തിൽ ദേവസ്വം വിജിലൻസ് നടത്തിയ റെയ്ഡിൽ ഇത്തരം നാൽപ്പത്തിനാല് വ്യാജ പാസുകൾ പിടിച്ചെടുത്തു. വ്യാജ പേരുകളിൽ എടുത്ത ബുക്കിംഗ് പാസുകളിലെ ഫോട്ടോയും പേരും ഐഡി കാർഡ് വിവരങ്ങളും പിഡിഎഫ് എഡിറ്റിംഗ് ടൂളുകൾ വഴി മാറ്റിയെഴുതിയാണ് ഇവർ ഭക്തർക്ക് വിറ്റിരുന്നത്. ഇതിനായി ഇരുന്നൂറ് രൂപ വീതമാണ് ഇവർ ഈടാക്കിയത്. ഈ വൻ തട്ടിപ്പുകൾ കാരണം യഥാർത്ഥ ഭക്തർക്ക് ദർശന സ്ലോട്ടുകൾ ലഭിക്കാതെ വരികയും വലിയ ബുദ്ധിമുട്ടുകൾ നേരിടേണ്ടി വരികയും ചെയ്തു.\n\nഇതിനെതിരെ തിരുവിതാംകൂർ ദേവസ്വം ബോർഡ് ശക്തമായ നടപടികളാണ് സ്വീകരിച്ചിരിക്കുന്നത്. സിസ്റ്റത്തിലെ ഈ ലൂപ്പ്ഹോൾ പരിഹരിക്കുന്നതിനായി റദ്ദാക്കുന്ന സ്ലോട്ടുകൾ എട്ട് മണിക്കൂറിന് ശേഷം മാത്രമേ പുതിയ ബുക്കിംഗിനായി ലഭ്യമാകൂ എന്ന രീതിയിൽ സോഫ്റ്റ്‌വെയർ ക്രമീകരിച്ചു. ഇതോടെ അടിയന്തിര റീ-ബുക്കിംഗ് വഴി തട്ടിപ്പ് നടത്തുന്നത് തടയാനായി. കൂടാതെ ദർശന സ്ലോട്ടുകളുടെ എണ്ണം ദിവസേന എൺപതിനായിരത്തിൽ നിന്നും തൊണ്ണൂറായിരമായി ഉയർത്തുകയും ചെയ്തിട്ടുണ്ട്. സൈബർ വിഭാഗം ദക്ഷിണേന്ത്യയിലെ വിവിധ സംസ്ഥാനങ്ങളിലെ തട്ടിപ്പുകാരെ കേന്ദ്രീകരിച്ച് ഇപ്പോഴും അന്വേഷണം തുടരുകയാണ്. ശബരിമലയിലെ സൗജന്യ ബുക്കിംഗ് സംവിധാനത്തെ ചൂഷണം ചെയ്യുന്ന ഇത്തരം മാഫിയകളെ പൂർണ്ണമായും തുരത്താൻ കർശന നടപടികൾ തന്നെയാണ് ഭക്തർ പ്രതീക്ഷിക്കുന്നത്.\n\nഭക്തർക്ക് പൂർണ്ണമായും സൗജന്യമായി ലഭിക്കേണ്ട വിർച്വൽ ക്യൂ ബുക്കിംഗ് സംവിധാനം ഇത്തരത്തിൽ ദുരുപയോഗം ചെയ്തതിനെക്കുറിച്ച് നിങ്ങളുടെ അഭിപ്രായം എന്താണ്? കമന്റ് ബോക്സിൽ പങ്കുവെക്കൂ.\n\n#Sabarimala #SabarimalaNews #SabarimalaVirtualQueue #KeralaNews #TravancoreDevaswomBoard #CyberInvestigation #KuttettanNews",
+ "cover": {
+  "tag": "അന്വേഷണം",
+  "top": "ശബരിമല വിർച്വൽ ക്യൂ",
+  "big": "വൻ തട്ടിപ്പ്!",
+  "highlight": "33 ലക്ഷം പരിശോധിച്ചു",
+  "teaser": "ഇങ്ങനെയാണ് തട്ടിപ്പ് നടത്തിയത്...",
+  "art_prompt": "A cinematic digital abstract illustration featuring a computer lock mechanism overlaid on stylized traditional temple festival sparks, orange and dark-blue glowing color palette, zero text."
+ }
 }
