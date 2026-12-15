@@ -68,7 +68,6 @@
  ],
  "context": "വിദേശ താരങ്ങളുടെ പണപ്പൊലിമ തടയാൻ ഐപിഎൽ പുതിയ നിയമങ്ങൾ പരിഗണിക്കുന്നു",
  "handled": [
-  141182380,
   141182383,
   141182385,
   141182387,
@@ -117,7 +116,8 @@
   141182570,
   141182580,
   141182583,
-  141182589
+  141182589,
+  141182591
  ],
  "hook": {
   "type": "result",
@@ -271,5 +271,6 @@
   "highlight": "18 കോടി പരിധി!",
   "teaser": "വിദേശ താരങ്ങൾക്ക് പുതിയ നിയന്ത്രണം വരുന്",
   "art_prompt": "A cinematic presentation of a golden cricket trophy standing on a sleek black podium with neon blue laser borders and an out of focus modern stadium background, no text, no people."
- }
+ },
+ "image_mode": "scrape"
 }
