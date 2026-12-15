@@ -1,7 +1,7 @@
 {
- "status": "waiting_media",
+ "status": "posted",
  "created": 1797334855.0273013,
- "offset": 141182621,
+ "offset": 141182623,
  "topic": "ചിന്താ ജെറോമിന്റെ പിഎച്ച്ഡി പ്രബന്ധം പരിശോധിക്കാൻ സമിതി!",
  "suggested_at": 1797334284.5386739,
  "seen_topics": [
@@ -147,8 +147,8 @@
   }
  ],
  "style": "slides",
- "cover_style_idx": 4,
- "last_cover_layout": "parchment_split",
+ "cover_style_idx": 3,
+ "last_cover_layout": "sunburst_stamp",
  "scenes": [
   {
    "narration": "മൂന്നംഗ വിദഗ്ധ സമിതി പരിശോധിക്കും ചിന്താ ജെറോമിന്റെ വിവാദ പിഎച്ച്ഡി പ്രബന്ധം!",
