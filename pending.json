@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1797334517.126806,
+ "status": "waiting_media",
+ "created": 1797334855.0273013,
  "offset": 141182621,
  "topic": "ചിന്താ ജെറോമിന്റെ പിഎച്ച്ഡി പ്രബന്ധം പരിശോധിക്കാൻ സമിതി!",
  "suggested_at": 1797334284.5386739,
@@ -120,34 +120,119 @@
   141182619
  ],
  "hook": {
-  "type": "question",
-  "verbal": "മുപ്പതിനായിരം അടി ഉയരത്തിൽ വിമാനത്തിനുള്ളിൽ ചൂട് നാൽപ്പത് ഡിഗ്രി കടന്നാൽ എന്തുചെയ്യും?",
-  "text": "ആകാശത്ത് വെച്ച് ചൂട് 40 ഡിഗ്രി കടന്നു!"
+  "type": "number",
+  "verbal": "മൂന്നംഗ വിദഗ്ധ സമിതി പരിശോധിക്കും ചിന്താ ജെറോമിന്റെ വിവാദ പിഎച്ച്ഡി പ്രബന്ധം!",
+  "text": "മൂന്നംഗ സമിതി പരിശോധന!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "മന്ത്രിയുടെ വിമാന യാത്ര മുടക്കിയ ആ ഒരു സാങ്കേതിക തകരാർ!"
+   "text": "പിഎച്ച്ഡി പ്രബന്ധം വീണ്ടും പരിശോധിക്കാൻ കാരണം എന്താണ്?"
   },
   {
    "type": "number",
-   "text": "ആറുപേരുടെ ജീവൻ അപകടത്തിലാക്കി മുപ്പതിനായിരം അടി ഉയരത്തിലെ ആ സംഭവം!"
+   "text": "മൂന്നംഗ സമിതി പരിശോധിക്കും ചിന്താ ജെറോമിന്റെ പ്രബന്ധം!"
   },
   {
    "type": "result",
-   "text": "വ്യോമയാന മന്ത്രി സഞ്ചരിച്ച വിമാനം ആകാശത്ത് വെച്ച് അടിയന്തരമായി നിലത്തിറക്കി!"
+   "text": "ചിന്താ ജെറോമിന്റെ പിഎച്ച്ഡി പ്രബന്ധം പുനഃപരിശോധിക്കാൻ സമിതിയെ വെച്ചു!"
   },
   {
    "type": "question",
-   "text": "മുപ്പതിനായിരം അടി ഉയരത്തിൽ വിമാനത്തിനുള്ളിൽ ചൂട് നാൽപ്പത് ഡിഗ്രി കടന്നാൽ എന്തുചെയ്യും?"
+   "text": "ചിന്താ ജെറോമിന്റെ പിഎച്ച്ഡി പ്രബന്ധത്തിൽ എന്ത് വിവാദമാണ് ഉണ്ടായത്?"
   },
   {
    "type": "secret",
-   "text": "മന്ത്രിയുടെ വിമാനത്തിൽ ആവി പറന്ന ആ പതിനഞ്ച് മിനിറ്റുകൾ!"
+   "text": "കേരള യൂണിവേഴ്സിറ്റി സിൻഡിക്കേറ്റിന്റെ പുതിയ നീക്കം പുറത്തുവന്നു!"
   }
  ],
  "style": "slides",
  "cover_style_idx": 4,
  "last_cover_layout": "parchment_split",
- "image_mode": "scrape"
+ "scenes": [
+  {
+   "narration": "മൂന്നംഗ വിദഗ്ധ സമിതി പരിശോധിക്കും ചിന്താ ജെറോമിന്റെ വിവാദ പിഎച്ച്ഡി പ്രബന്ധം!",
+   "keywords": "kerala university phd thesis investigation",
+   "image_prompt": "A formal university building in Kerala with a document review setting, cinematic lighting, realistic, no text.",
+   "wiki_title": "University of Kerala",
+   "search_queries": [
+    "Kerala University building Thiruvananthapuram",
+    "academic thesis review committee meeting"
+   ],
+   "title": "പ്രധാന തീരുമാനം",
+   "points": [
+    "മൂന്നംഗ വിദഗ്ധ സമിതി",
+    "വിവാദ പിഎച്ച്ഡി പ്രബന്ധം"
+   ]
+  },
+  {
+   "narration": "കേരള യൂണിവേഴ്സിറ്റി സിൻഡിക്കേറ്റ് യോഗത്തിലാണ് ഈ നിർണായക തീരുമാനം എടുത്തത്.",
+   "keywords": "university syndicate meeting decision",
+   "image_prompt": "University syndicate meeting room interior, empty chairs and conference table, professional atmosphere, no text.",
+   "wiki_title": "University of Kerala",
+   "search_queries": [
+    "Kerala University Syndicate meeting hall",
+    "university administration office Kerala"
+   ],
+   "title": "സിൻഡിക്കേറ്റ്",
+   "points": [
+    "യൂണിവേഴ്സിറ്റി സിൻഡിക്കേറ്റ്",
+    "നിർണായക യോഗം"
+   ]
+  },
+  {
+   "narration": "ചിന്താ ജെറോമിന്റെ പിഎച്ച്ഡി പ്രബന്ധത്തിനെതിരെ വ്യാപക പരാതികൾ ഉയർന്നിരുന്നു.",
+   "keywords": "plagiarism allegation research thesis controversy",
+   "image_prompt": "Stack of research papers and academic books on a wooden desk, soft warm lighting, conceptual image, no text.",
+   "wiki_title": "",
+   "search_queries": [
+    "academic research thesis papers book stack",
+    "university research evaluation desk"
+   ],
+   "title": "പരാതികൾ",
+   "points": [
+    "വ്യാപക പരാതികൾ",
+    "ഗവേഷണ പ്രബന്ധം"
+   ]
+  },
+  {
+   "narration": "ഈ പശ്ചാത്തലത്തിലാണ് പ്രബന്ധം ഒറിജിനലാണോ എന്ന് പരിശോധിക്കാൻ സമിതിയെ നിയോഗിച്ചത്.",
+   "keywords": "expert committee reexamination academic integrity",
+   "image_prompt": "A magnifying glass examining academic documents, close up, professional and neutral tone, no text.",
+   "wiki_title": "",
+   "search_queries": [
+    "document review magnifying glass academic",
+    "expert committee verification process"
+   ],
+   "title": "പുനഃപരിശോധന",
+   "points": [
+    "ഒറിജിനാലിറ്റി പരിശോധന",
+    "വിദഗ്ധ സമിതി നിയോഗം"
+   ]
+  },
+  {
+   "narration": "ദിവസവും ഇതുപോലെ കേരളത്തിലെ പ്രധാന വാർത്തകളുടെ ചുരുക്കം 60 സെക്കൻഡിൽ അറിയാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.",
+   "keywords": "kuttettan page news updates follow us",
+   "image_prompt": "A modern smartphone showing a news update feed on social media, clean background, vibrant colors, no text.",
+   "wiki_title": "",
+   "search_queries": [
+    "smartphone social media news feed",
+    "digital news updates screen"
+   ],
+   "title": "കുട്ടേട്ടൻ",
+   "points": [
+    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
+    "ദിവസവും വാർത്തകൾ അറിയാം"
+   ]
+  }
+ ],
+ "caption": "ചിന്താ ജെറോമിന്റെ പിഎച്ച്ഡി പ്രബന്ധം പരിശോധിക്കാൻ സമിതി! 📚\n\nകേരള യൂണിവേഴ്സിറ്റിയുടെ വിവാദമായ പിഎച്ച്ഡി പ്രബന്ധം പുനഃപരിശോധിക്കാൻ മൂന്നംഗ വിദഗ്ധ സമിതിയെ നിയോഗിക്കാൻ കേരള യൂണിവേഴ്സിറ്റി സിൻഡിക്കേറ്റ് ഔദ്യോഗികമായി തീരുമാനിച്ചു. യൂണിവേഴ്സിറ്റിയുടെ ഏറ്റവും ഉയർന്ന തീരുമാനമെടുക്കുന്ന സമിതിയാണ് ഈ നിർണായക നടപടി സ്വീകരിച്ചിരിക്കുന്നത്.\n\nചിന്താ ജെറോമിന്റെ ഗവേഷണ പ്രബന്ധത്തിന്റെ ആധികാരികത ചോദ്യം ചെയ്ത് മുൻപ് നിരവധി പരാതികൾ ഉയർന്നുവന്നിരുന്നു. പ്രബന്ധത്തിന്റെ ഒറിജിനാലിറ്റിയെക്കുറിച്ചും ഗവേഷണത്തിലെ ക്രമക്കേടുകളെക്കുറിച്ചും അക്കാദമിക സമൂഹത്തിൽ വലിയ ചർച്ചകൾ നടന്നിരുന്നു.\n\nഈ പശ്ചാത്തലത്തിലാണ് പ്രബന്ധം സമഗ്രമായി പുനഃപരിശോധിക്കണമെന്ന ആവശ്യം ശക്തമായത്. പ്രബന്ധം വീണ്ടും പരിശോധിച്ച് റിപ്പോർട്ട് സമർപ്പിക്കാനാണ് മൂന്നംഗ വിദഗ്ധ സമിതിക്ക് ചുമതല നൽകിയിട്ടുള്ളത്.\n\nയൂണിവേഴ്സിറ്റിയുടെ അക്കാദമിക നിലവാരവും സുതാര്യതയും ഉറപ്പുവരുത്തുന്നതിന്റെ ഭാഗമായാണ് ഈ നടപടിയെന്നാണ് വിലയിരുത്തപ്പെടുന്നത്. സമിതിയുടെ പരിശോധനാഫ്രോഡും റിപ്പോർട്ടും പുറത്തുവരുന്നതോടെ വിഷയത്തിൽ കൂടുതൽ വ്യക്തത വരും.\n\nപ്രാഥമിക പരിശോധനയിലെ കണ്ടെത്തലുകൾക്ക് ശേഷം സിൻഡിക്കേറ്റ് തുടർനടപടികൾ സ്വീകരിക്കും. സമിതിയുടെ റിപ്പോർട്ടിന്റെ അടിസ്ഥാനത്തിലായിരിക്കും പ്രബന്ധത്തിന്റെ കാര്യത്തിൽ അന്തിമ തീരുമാനം ഉണ്ടാവുക.\n\nഗവേഷണ പ്രബന്ധങ്ങളിലെ നിലവാരവും സുതാര്യതയും സംബന്ധിച്ച് വലിയ ചർച്ചകളാണ് കേരളത്തിലെ സർവ്വകലാശാലകളിൽ നടക്കുന്നത്. ഈ വിഷയത്തിൽ നിങ്ങളുടെ നിലപാട് എന്താണ്?\n\n#ChinthiaJerome #KeralaUniversity #PhDControversy #KeralaNews #HigherEducation #MalayalamNews #Kuttettan\n\nഉറവിടം: Kerala University Syndicate Reports, Malayalam News Media",
+ "cover": {
+  "tag": "ബ്രേക്കിംഗ്",
+  "top": "കേരള യൂണിവേഴ്സിറ്റി",
+  "big": "പിഎച്ച്ഡി സമിതി",
+  "highlight": "മൂന്നംഗ സമിതി!",
+  "teaser": "ചിന്താ ജെറോമിന്റെ പ്രബന്ധം പരിശോധിക്കാൻ ",
+  "art_prompt": "A formal university building exterior with a gavel and official documents, professional cinematic lighting, no text, no people, photorealistic."
+ }
 }
