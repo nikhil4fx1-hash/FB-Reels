@@ -1,7 +1,7 @@
 {
- "status": "waiting_media",
+ "status": "posted",
  "created": 1797313505.8368473,
- "offset": 141182594,
+ "offset": 141182596,
  "topic": "ശബരിമല ദർശന സ്ലോട്ടുകളിൽ ക്രമക്കേട്",
  "suggested_at": 1797312735.73905,
  "seen_topics": [
@@ -148,7 +148,7 @@
  ],
  "style": "slides",
  "cover_style_idx": 3,
- "last_cover_layout": "royal_framed_hero",
+ "last_cover_layout": "editorial_staggered",
  "scenes": [
   {
    "narration": "മുപ്പത്തിമൂന്ന് ലക്ഷം സ്ലോട്ടുകൾ പരിശോധിച്ച് പോലീസ് കണ്ടെത്തിയത് ശബരിമല വിർച്വൽ ക്യൂവിലെ വൻ തട്ടിപ്പാണ്.",
