@@ -68,7 +68,6 @@
  ],
  "context": "ഒരു വ്യക്തിക്ക് വാങ്ങാവുന്ന അരവണയുടെ അളവ് 50 ടിന്നായി ട്രാവൻകൂർ ദേവസ്വം ബോർഡ് പരിമിതപ്പെടുത്തി.",
  "handled": [
-  141182426,
   141182429,
   141182432,
   141182435,
@@ -117,7 +116,8 @@
   141182625,
   141182628,
   141182631,
-  141182634
+  141182634,
+  141182641
  ],
  "hook": {
   "type": "result",
@@ -255,5 +255,6 @@
   "highlight": "കർശന നിയന്ത്രണം!",
   "teaser": "കൂടുതൽ ടിന്നുകൾ കരിഞ്ചന്തയിലേക്ക് പോകുന്",
   "art_prompt": "A close-up dramatic of a golden glowing temple oil lamp (Nilavilakku) in front of a slightly blurred traditional Kerala temple entrance at night, with a soft warm atmosphere, no text, no people."
- }
+ },
+ "image_mode": "scrape"
 }
