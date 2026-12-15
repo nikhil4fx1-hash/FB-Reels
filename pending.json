@@ -68,7 +68,6 @@
  ],
  "context": "നഷ്ടം ഒഴിവാക്കി സമ്പാദ്യം വർദ്ധിപ്പിക്കാൻ വಾರೆൻ ബഫറ്റ് നൽകുന്ന നിക്ഷേപ പാഠങ്ങൾ ട്രെൻഡിങ്.",
  "handled": [
-  141182417,
   141182420,
   141182423,
   141182426,
@@ -117,7 +116,8 @@
   141182616,
   141182619,
   141182622,
-  141182625
+  141182625,
+  141182628
  ],
  "hook": {
   "type": "number",
@@ -255,5 +255,6 @@
   "highlight": "3 വലിയ നിയമങ്ങൾ!",
   "teaser": "സമ്പാദ്യം വളർത്താൻ ബഫറ്റ് തന്ന വഴികൾ...",
   "art_prompt": "A dramatic, cinematic, high-contrast illustration of a gold coin stacking structure and a rising abstract financial graph, deep blue and gold tones, glowing light effects, no people, no text"
- }
+ },
+ "image_mode": "scrape"
 }
