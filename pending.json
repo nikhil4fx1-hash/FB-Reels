@@ -68,7 +68,6 @@
  ],
  "context": "",
  "handled": [
-  141182423,
   141182426,
   141182429,
   141182432,
@@ -117,7 +116,8 @@
   141182622,
   141182625,
   141182628,
-  141182631
+  141182631,
+  141182634
  ],
  "hook": {
   "type": "result",
@@ -255,5 +255,6 @@
   "highlight": "ബാച്ച് പിൻവലിക്കാൻ",
   "teaser": "ഇന്ത്യ ഗേറ്റ് അരി വാങ്ങിയവർ സൂക്ഷിക്കുക.",
   "art_prompt": "A single raw wooden bowl filled with high quality basmati rice sitting on a dark dark reflective surface, dramatic studio lighting, rich shadows, high contrast, clean, textless"
- }
+ },
+ "image_mode": "scrape"
 }
