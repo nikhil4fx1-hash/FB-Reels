@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1797302586.957864,
+ "status": "waiting_media",
+ "created": 1797302703.9107254,
  "offset": 141182582,
  "topic": "ശബരിമല പതിനെട്ടാംപടിയിൽ പോലീസിനെതിരെ വ്യാജപ്രചാരണം നടത്തിയവർക്കെതിരെ കേസെടുത്തു",
  "suggested_at": 1797301516.3274589,
@@ -121,33 +121,148 @@
  ],
  "hook": {
   "type": "number",
-  "verbal": "അഞ്ഞൂറ് ബില്യൺ ഡോളറിന്റെ വമ്പൻ വ്യാപാരക്കരാറിൽ ഒപ്പുവെച്ച് ഇന്ത്യയും അമേരിക്കയും ചരിത്രം കുറിച്ചു.",
-  "text": "500 ബില്യൺ ഡോളറിന്റെ യു.എസ്. കരാർ!"
+  "verbal": "എഴുപത് പേർ ഒരു മിനിറ്റിൽ; ശബരിമലയിലെ ആ കണക്ക് ഇങ്ങനെ!",
+  "text": "മിനിറ്റിൽ 70 പേർ!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "റഷ്യൻ എണ്ണ വാങ്ങിയതിന് ട്രംപ് നൽകിയ ശിക്ഷാനികുതി വെട്ടിമാറ്റി പുതിയ കരാർ!"
+   "text": "ശബരിമലയിലെ ആൾക്കൂട്ട നിയന്ത്രണത്തെപ്പറ്റി നിങ്ങൾ തെറ്റിദ്ധരിച്ചോ?"
   },
   {
    "type": "number",
-   "text": "അഞ്ഞൂറ് ബില്യൺ ഡോളറിന്റെ വമ്പൻ വ്യാപാരക്കരാറിൽ ഒപ്പുവെച്ച് ഇന്ത്യയും അമേരിക്കയും!"
+   "text": "എഴുപത് പേർ ഒരു മിനിറ്റിൽ; ശബരിമലയിലെ ആ കണക്ക് ഇങ്ങനെ!"
   },
   {
    "type": "result",
-   "text": "അമേരിക്കൻ വിപണി കീഴടക്കാൻ ഇന്ത്യൻ ഉൽപ്പന്നങ്ങൾക്ക് ട്രംപ് നൽകിയ നികുതിയിളവ്!"
+   "text": "ശബരിമല പതിനെട്ടാംപടിയിലെ വ്യാജ വീഡിയോ; ഒടുവിൽ പോലീസ് കേസെടുത്തു!"
   },
   {
    "type": "question",
-   "text": "മോദിയുടെ നാലാം ഊഴത്തിന് ട്രംപ് പിന്തുണ പ്രഖ്യാപിച്ചതിന് പിന്നിലെ കാരണമെന്ത്?"
+   "text": "പതിനെട്ടാംപടിയിൽ പോലീസ് ഭക്തരെ വലിച്ച് കയറ്റുന്നത് എന്തുകൊണ്ടാണ്?"
   },
   {
    "type": "secret",
-   "text": "ചൈനയേക്കാൾ കുറഞ്ഞ നികുതിയിൽ ഇന്ത്യൻ ഉൽപ്പന്നങ്ങൾ ഇനി അമേരിക്കൻ വിപണിയിലേക്ക്!"
+   "text": "പോലീസിന്റെ സഹായമില്ലെങ്കിൽ ശബരിമലയിൽ വലിയ ദുരന്തമുണ്ടായേക്കാം!"
   }
  ],
  "style": "slides",
  "cover_style_idx": 4,
  "last_cover_layout": "royal_framed_hero",
- "image_mode": "scrape"
+ "scenes": [
+  {
+   "narration": "എഴുപത് പേർ ഒരു മിനിറ്റിൽ; ശബരിമലയിലെ ആ കണക്ക് ഇങ്ങനെ! പതിനെട്ടാംപടിയിൽ മിനിറ്റിൽ എഴുപത് പേരെ കയറ്റുന്ന പോലീസിന്റെ ദൃശ്യങ്ങൾ വെച്ച് വ്യാജപ്രചാരണം നടത്തിയ ആൾക്കെതിരെ കേസ്.",
+   "keywords": "Sabarimala steps police",
+   "image_prompt": "A continuous flow of many pilgrims climbing up temple steps helped by police, wide-angle cinematic shot",
+   "wiki_title": "Sabarimala",
+   "search_queries": [
+    "Sabarimala Temple 18 steps",
+    "Sabarimala pilgrims climbing Pathinettampadi"
+   ],
+   "title": "കേസ് ഇങ്ങനെ",
+   "points": [
+    "പതിനെട്ടാംപടിയിലെ ദൃശ്യം",
+    "വ്യാജ വീഡിയോയ്ക്കെതിരെ കേസ്"
+   ]
+  },
+  {
+   "narration": "രണ്ടായിരത്തി ഇരുപത്തിയാറ് ഡിസംബർ ആറിന് ചിത്രീകരിച്ച വീഡിയോ എഡിറ്റ് ചെയ്ത് പ്രചരിപ്പിച്ച ആലപ്പുഴ സ്വദേശി സച്ചിനെതിരെയാണ് സന്നിധാനം പോലീസ് കേസെടുത്തത്.",
+   "keywords": "cyber police computer",
+   "image_prompt": "A close up of hands typing on a modern keyboard, screen displaying a video monitoring dashboard, realistic",
+   "wiki_title": "Kerala Police",
+   "search_queries": [
+    "Kerala Police cyber wing",
+    "Kerala Cyber Police station"
+   ],
+   "title": "പ്രതിക്കെതിരെ കേസ്",
+   "points": [
+    "പ്രതി ആലപ്പുഴ സ്വദേശി",
+    "സച്ചിനെതിരെ എഫ്ഐആർ"
+   ]
+  },
+  {
+   "narration": "പ്രതിദിനം തൊണ്ണൂറായിരത്തിലധികം ഭക്തരെത്തുന്ന സന്നിധാനത്ത് വലിയ തിരക്ക് നിയന്ത്രിക്കാൻ മിനിറ്റിൽ എഴുപത് പേരെ വീതം പോലീസ് പിടിച്ചു കയറ്റണം.",
+   "keywords": "crowd control temple",
+   "image_prompt": "A very large, organized crowd of pilgrims queueing patiently in a hill temple zone during evening",
+   "wiki_title": "Sabarimala",
+   "search_queries": [
+    "Sabarimala queue complexes",
+    "Sabarimala Sannidhanam crowd control"
+   ],
+   "title": "തിരക്ക് നിയന്ത്രണം",
+   "points": [
+    "തൊണ്ണൂറായിരത്തിലധികം ഭക്തർ",
+    "മിനിറ്റിൽ എഴുപത് പേർ"
+   ]
+  },
+  {
+   "narration": "പോലീസിന്റെ ഈ സഹായമില്ലെങ്കിൽ ദിവസവും അൻപത്തയ്യായിരം പേർക്ക് മാത്രമേ ദർശനം ലഭിക്കൂ. ഇത് കിലോമീറ്ററുകളോളം നീളുന്ന വലിയ ക്യൂവിന് കാരണമാകും.",
+   "keywords": "long queue forest",
+   "image_prompt": "A long winding queue of people waiting in the forest queue shelter at dusk, dramatic lighting",
+   "wiki_title": "Sabarimala",
+   "search_queries": [
+    "Sabarimala queue lines in forest",
+    "Sabarimala Pampa queue"
+   ],
+   "title": "ആശങ്ക ഒഴിവാക്കാൻ",
+   "points": [
+    "പോലീസ് സഹായിച്ചില്ലെങ്കിൽ",
+    "നീണ്ട ക്യൂവും തിക്കും"
+   ]
+  },
+  {
+   "narration": "മൂന്ന് ഷിഫ്റ്റുകളിലായി അതികഠിനമായി ജോലി ചെയ്യുന്ന ഉദ്യോഗസ്ഥരെ അപകീർത്തിപ്പെടുത്താൻ എഐ എഡിറ്റിംഗ് ഉൾപ്പെടെയുള്ള ദൃശ്യങ്ങൾ ഉപയോഗിച്ചു എന്ന് എഡിജിപി വിജയൻ പറഞ്ഞു.",
+   "keywords": "police officer press",
+   "image_prompt": "An Indian senior police officer in official uniform speaking calmly at a press conference, microphone stand",
+   "wiki_title": "Kerala Police",
+   "search_queries": [
+    "Kerala Police ADGP press meet",
+    "Indian Police Officer uniform briefing"
+   ],
+   "title": "വ്യാജ വീഡിയോ",
+   "points": [
+    "മൂന്ന് ഷിഫ്റ്റുകളിൽ ഡ്യൂട്ടി",
+    "എഐ എഡിറ്റിംഗ് തടയും"
+   ]
+  },
+  {
+   "narration": "ഇത്തരം വ്യാജ വീഡിയോകളും തെറ്റായ വിവരങ്ങളും പ്രചരിപ്പിക്കുന്നത് തീർത്ഥാടകരിൽ അനാവശ്യ ആശങ്ക ഉണ്ടാക്കും. ഔദ്യോഗിക വിവരങ്ങൾ മാത്രം വിശ്വസിക്കുക.",
+   "keywords": "temple background morning",
+   "image_prompt": "A serene view of Sabarimala temple golden roof shining under early morning sky, mist rising from mountains",
+   "wiki_title": "Sabarimala",
+   "search_queries": [
+    "Sabarimala temple golden roof",
+    "Sannidhanam temple complex"
+   ],
+   "title": "ശ്രദ്ധിക്കുക",
+   "points": [
+    "വ്യാജവാർത്തകൾ തള്ളുക",
+    "തീർത്ഥാടകർക്ക് ആശങ്ക"
+   ]
+  },
+  {
+   "narration": "ദിവസവും ഇതുപോലെ അറുപത് സെക്കൻഡിൽ വസ്തുതാപരമായ വാർത്താ വിശകലനങ്ങൾ ലഭിക്കാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.",
+   "keywords": "kerala nature background",
+   "image_prompt": "A peaceful green landscape of Kerala with coconut trees and a gentle river flowing, cinematic",
+   "wiki_title": "Kerala",
+   "search_queries": [
+    "Kerala landscape coconut tree river",
+    "Kerala village nature scenery"
+   ],
+   "title": "ഫോളോ ചെയ്യൂ",
+   "points": [
+    "വ്യാജ വാർത്തകൾ തിരിച്ചറിയാം",
+    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ"
+   ]
+  }
+ ],
+ "caption": "തലക്കെട്ട്: ശബരിമല പതിനെട്ടാംപടിയിൽ പോലീസിനെതിരെ വ്യാജപ്രചാരണം; ഒടുവിൽ കേസെടുത്തു! 🚨\n\nരണ്ടായിരത്തി ഇരുപത്തിയാറ് ഡിസംബർ പന്ത്രണ്ടിന് ശബരിമല സന്നിധാനം പോലീസ് പതിനെട്ടാംപടിയിലെ പോലീസ് ഡ്യൂട്ടിയെക്കുറിച്ച് വ്യാജ വീഡിയോ നിർമ്മിച്ച് പ്രചരിപ്പിച്ച ആൾക്കെതിരെ കേസെടുത്തു. ഡിസംബർ ആറിന് ആലപ്പുഴ സ്വദേശിയായ സച്ചിൻ എന്ന മുപ്പത്തിയഞ്ചുകാരനാണ് ഈ ദൃശ്യങ്ങൾ ചിത്രീകരിച്ചത്. പതിനെട്ടാംപടിയിൽ ഡ്യൂട്ടിയിലുണ്ടായിരുന്ന പോലീസ് ഉദ്യോഗസ്ഥർ ഭക്തരെ വലിച്ച് കയറ്റുന്നത് ക്രൂരമായ രീതിയിലാണ് എന്ന തരത്തിലാണ് ഈ വീഡിയോ പ്രചരിച്ചത്. ഇതിനെതിരെ തൃശൂർ ഐആർബി വിഭാഗത്തിലെ കോൺസ്റ്റബിൾ മനോജ് കുമാർ പരാതി നൽകിയതോടെയാണ് സന്നിധാനം പോലീസ് പ്രതിക്കെതിരെ കേസ് രജിസ്റ്റർ ചെയ്തത്.\n\nഎന്നാൽ ഈ ആരോപണങ്ങൾ തീർത്തും അടിസ്ഥാനരഹിതമാണെന്ന് എഡിജിപി പി. വിജയൻ വ്യക്തമാക്കി. പ്രതിദിനം തൊണ്ണൂറായിരത്തിലധികം ഭക്തരെത്തുന്ന സന്നിധാനത്ത് വലിയ രീതിയിലുള്ള തിരക്ക് ഒഴിവാക്കാൻ ശാസ്ത്രീയമായ ആൾക്കൂട്ട നിയന്ത്രണ സംവിധാനമാണ് പോലീസ് നടപ്പിലാക്കുന്നത്. പതിനെട്ടാംപടിയിലെ കുത്തനെയുള്ള കയറ്റം വഴി മിനിറ്റിൽ എഴുപത് പേരെ വീതം പോലീസ് ഉദ്യോഗസ്ഥർ പിടിച്ചു കയറ്റുന്നുണ്ട്. ദിവസവും പതിനെട്ട് മണിക്കൂറോളം ക്ഷേത്രം തുറന്നിരിക്കുമ്പോൾ ഇങ്ങനെ ചെയ്താൽ മാത്രമേ ഇത്രയധികം തീർത്ഥാടകരെ മല കയറ്റാൻ സാധിക്കുകയുള്ളൂ.\n\nഈ സഹായമില്ലെങ്കിൽ ദിവസത്തിൽ അൻപത്തയ്യായിരം പേർക്ക് മാത്രമേ സന്നിധാനത്തേക്ക് പ്രവേശിക്കാൻ സാധിക്കൂ. ഇത് കിലോമീറ്ററുകളോളം വലിയ ക്യൂവിനും വലിയ രീതിയിലുള്ള തിക്കും തിരക്കിനും വഴി വെക്കും. മുൻപ് രണ്ടായിരത്തി ഇരുപത്തിനാല് ജനുവരിയിൽ രാജേഷ് എന്ന ഇൻസ്റ്റാഗ്രാം ഉപയോക്താവ് യുവതികൾ പതിനെട്ടാംപടിക്ക് സമീപം നിൽക്കുന്നു എന്ന രീതിയിൽ ഒരു വ്യാജ സെൽഫി വീഡിയോ നിർമ്മിച്ച് പ്രചരിപ്പിച്ച സംഭവത്തിലും കേസെടുത്തിരുന്നു. ഇത്തരത്തിൽ എഐ എഡിറ്റിംഗ് ഉൾപ്പെടെയുള്ള സംവിധാനങ്ങൾ ഉപയോഗിച്ച് തെറ്റായ പ്രചാരണം നടത്തുന്നവർക്കെതിരെ കർശന നടപടി ഉണ്ടാകും. വ്യാജ വീഡിയോകളിൽ വീണുപോകാതെയും സത്യാവസ്ഥ മനസ്സിലാക്കിയും മാത്രം പ്രതികരിക്കുക.\n\nവ്യാജ വാർത്തകളുടെയും എഡിറ്റ് ചെയ്ത ദൃശ്യങ്ങളുടെയും പിന്നിലെ സത്യം തിരിച്ചറിയാൻ സാധാരണക്കാരായ നമുക്ക് എങ്ങനെ സാധിക്കും? നിങ്ങളുടെ നിർദ്ദേശങ്ങൾ താഴെ പങ്കുവെക്കൂ.\n\n#Sabarimala #KeralaPolice #FakeNews #SabarimalaPilgrimage #FactCheck #KeralaCyberPolice #KuttettanNews #Pathinettampadi\n\nഉറവിടം: Deccan Chronicle, Mathrubhumi, The Print, Asianet News Malayalam",
+ "cover": {
+  "tag": "വസ്തുത",
+  "top": "ശബരിമലയിലെ",
+  "big": "സത്യം",
+  "highlight": "കേസെടുത്തു!",
+  "teaser": "പതിനെട്ടാംപടിയിലെ വിവാദത്തിന്റെ വസ്തുത..",
+  "art_prompt": "A beautiful epic long shot of a traditional south Indian hill temple nestled in high mountains, golden lights glowing during mist dawn, completely empty of people, cinematic lighting"
+ }
 }
