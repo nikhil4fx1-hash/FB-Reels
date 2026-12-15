@@ -68,7 +68,6 @@
  ],
  "context": "വ്യോമയാന മന്ത്രി സഞ്ചരിച്ച വിമാനം അടിയന്തരമായി നിലത്തിറക്കി",
  "handled": [
-  141182398,
   141182408,
   141182413,
   141182417,
@@ -117,7 +116,8 @@
   141182599,
   141182609,
   141182613,
-  141182616
+  141182616,
+  141182619
  ],
  "hook": {
   "type": "question",
@@ -255,5 +255,6 @@
   "highlight": "ചൂട് 40 ഡിഗ്രി!",
   "teaser": "മന്ത്രിയുടെ വിമാനത്തിൽ സംഭവിച്ചത്...",
   "art_prompt": "A modern small private jet flying through heavy storm clouds, cinematic dynamic high-angle shot, ultra realistic, no text, no logos."
- }
+ },
+ "image_mode": "scrape"
 }
