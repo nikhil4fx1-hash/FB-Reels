@@ -68,7 +68,6 @@
  ],
  "context": "പ്രോക്സി ബുക്കിംഗ് നടന്നതായി അന്വേഷണത്തിൽ കണ്ടെത്തി; ദേവസ്വം ബോർഡിന്റെ നടപടി.",
  "handled": [
-  141182383,
   141182385,
   141182387,
   141182389,
@@ -117,7 +116,8 @@
   141182580,
   141182583,
   141182589,
-  141182591
+  141182591,
+  141182595
  ],
  "hook": {
   "type": "number",
@@ -254,5 +254,6 @@
   "highlight": "33 ലക്ഷം പരിശോധിച്ചു",
   "teaser": "ഇങ്ങനെയാണ് തട്ടിപ്പ് നടത്തിയത്...",
   "art_prompt": "A cinematic digital abstract illustration featuring a computer lock mechanism overlaid on stylized traditional temple festival sparks, orange and dark-blue glowing color palette, zero text."
- }
+ },
+ "image_mode": "scrape"
 }
