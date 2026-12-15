@@ -1,7 +1,7 @@
 {
- "status": "waiting_media",
+ "status": "posted",
  "created": 1797331091.8739269,
- "offset": 141182618,
+ "offset": 141182620,
  "topic": "മന്ത്രി സഞ്ചരിച്ച വിമാനത്തിന് സാങ്കേതിക തകരാർ",
  "suggested_at": 1797330778.1843226,
  "seen_topics": [
@@ -147,8 +147,8 @@
   }
  ],
  "style": "slides",
- "cover_style_idx": 3,
- "last_cover_layout": "editorial_staggered",
+ "cover_style_idx": 4,
+ "last_cover_layout": "parchment_split",
  "scenes": [
   {
    "narration": "മുപ്പതിനായിരം അടി ഉയരത്തിൽ വിമാനത്തിനുള്ളിൽ ചൂട് നാൽപ്പത് ഡിഗ്രി കടന്നാൽ എന്തുചെയ്യും? കേന്ദ്ര വ്യോമയാന സഹമന്ത്രി മുരളീധർ മോഹോൾ സഞ്ചരിച്ച സ്വകാര്യ വിമാനത്തിലാണ് ഈ അടിയന്തര സംഭവം ഉണ്ടായത്.",
