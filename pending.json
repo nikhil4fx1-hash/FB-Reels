@@ -68,7 +68,6 @@
  ],
  "context": "",
  "handled": [
-  141182385,
   141182387,
   141182389,
   141182395,
@@ -117,7 +116,8 @@
   141182583,
   141182589,
   141182591,
-  141182595
+  141182595,
+  141182599
  ],
  "hook": {
   "type": "result",
@@ -254,5 +254,6 @@
   "highlight": "മരിച്ച നിലയിൽ",
   "teaser": "ടീം പല്ലി താരത്തിന്റെ വിയോഗം...",
   "art_prompt": "A dramatic low-angle shot of a railway track disappearing into distance under a heavy, overcast sky at dawn, cinematic lighting, moody and somber atmosphere, high contrast."
- }
+ },
+ "text_mode": "none"
 }
