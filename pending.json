@@ -1,7 +1,7 @@
 {
- "status": "waiting_media",
+ "status": "posted",
  "created": 1797341802.633932,
- "offset": 141182627,
+ "offset": 141182629,
  "topic": "സമ്പത്ത് വളർത്താൻ വಾರೆൻ ബഫറ്റിന്റെ 3 ഇൻവെസ്റ്റ്‌മെന്റ് ടിപ്‌സ്!",
  "suggested_at": 1797341546.5416045,
  "seen_topics": [
@@ -148,7 +148,7 @@
  ],
  "style": "slides",
  "cover_style_idx": 1,
- "last_cover_layout": "classic_spotlight",
+ "last_cover_layout": "diagonal_triple_brush",
  "scenes": [
   {
    "narration": "ബഫറ്റ് നൽകുന്ന മൂന്ന് നിയമങ്ങൾ ഉപയോഗിച്ച് സമ്പാദ്യം എങ്ങനെ വളർത്താം എന്ന് നോക്കാം. തൊണ്ണൂറ്റാറാം വയസ്സിൽ അന്തരിച്ച നിക്ഷേപ ഇതിഹാസം വാരൻ ബഫറ്റിന്റെ നിക്ഷേപ പാഠങ്ങൾ ഇപ്പോൾ വലിയ രീതിയിൽ ചർച്ചയാകുന്നു.",
