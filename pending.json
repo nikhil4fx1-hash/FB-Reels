@@ -1,7 +1,7 @@
 {
- "status": "waiting_media",
+ "status": "posted",
  "created": 1797305942.2154112,
- "offset": 141182588,
+ "offset": 141182590,
  "topic": "51 രൂപയ്ക്ക് അൺലിമിറ്റഡ് ഡാറ്റ; പുതിയ വമ്പൻ ഓഫറുമായി വി",
  "suggested_at": 1797305502.1444142,
  "seen_topics": [
@@ -147,8 +147,8 @@
   }
  ],
  "style": "slides",
- "cover_style_idx": 0,
- "last_cover_layout": "sunburst_stamp",
+ "cover_style_idx": 1,
+ "last_cover_layout": "diagonal_triple_brush",
  "scenes": [
   {
    "narration": "അൻപത്തിയൊന്ന് രൂപയ്ക്ക് ഇരുപത്തിയെട്ട് ദിവസം അൺലിമിറ്റഡ് ഡാറ്റ നൽകി വി പുതിയ പ്ലാൻ അവതരിപ്പിച്ചു. രാത്രി പന്ത്രണ്ട് മുതൽ രാവിലെ ആറ് വരെയാണ് ഇതിന്റെ സമയം.",
