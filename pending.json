@@ -68,7 +68,6 @@
  ],
  "context": "കുറഞ്ഞ നിരക്കിൽ അൺലിമിറ്റഡ് ഡാറ്റ ഉപയോഗിക്കാൻ സാധിക്കുന്ന പുതിയ റീചാർജ് പ്ലാൻ വോഡഫോൺ ഐഡിയ അവതരിപ്പിച്ചു.",
  "handled": [
-  141182378,
   141182380,
   141182383,
   141182385,
@@ -117,7 +116,8 @@
   141182567,
   141182570,
   141182580,
-  141182583
+  141182583,
+  141182589
  ],
  "hook": {
   "type": "number",
@@ -255,5 +255,6 @@
   "highlight": "വെറും 51 രൂപ!",
   "teaser": "28 ദിവസത്തേക്ക് അൺലിമിറ്റഡ് ഡാറ്റ...",
   "art_prompt": "A neon-lit futuristic city at midnight with massive digital data streams and signals rising into the night sky, highly cinematic, atmospheric"
- }
+ },
+ "image_mode": "scrape"
 }
