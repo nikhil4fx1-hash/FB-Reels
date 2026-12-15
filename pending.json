@@ -1,7 +1,7 @@
 {
- "status": "waiting_media",
+ "status": "posted",
  "created": 1797339037.912491,
- "offset": 141182624,
+ "offset": 141182626,
  "topic": "വാഹന ഇൻഷുറൻസിൽ പുതിയ നിയമങ്ങൾ നിലവിൽ വന്നു",
  "suggested_at": 1797337945.9434736,
  "seen_topics": [
@@ -147,8 +147,8 @@
   }
  ],
  "style": "slides",
- "cover_style_idx": 3,
- "last_cover_layout": "sunburst_stamp",
+ "cover_style_idx": 1,
+ "last_cover_layout": "classic_spotlight",
  "scenes": [
   {
    "narration": "വാഹന ഇൻഷുറൻസ് നിയമങ്ങൾ മാറിയത് കാർ ബൈക്ക് ഉടമകൾ അറിഞ്ഞോ? ഐആർഡിഎഐയാണ് പുതിയ മാർഗനിർദേശങ്ങൾ കൊണ്ടുവന്നിരിക്കുന്നത്.",
