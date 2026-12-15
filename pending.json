@@ -68,7 +68,6 @@
  ],
  "context": "തീർത്ഥാടകരെ പോലീസ് മോശമായി കൈകാര്യം ചെയ്യുന്നുവെന്ന് പഴയ ദൃശ്യങ്ങൾ വെച്ച് വ്യാജപ്രചാരണം നടത്തിയവർക്കെതിരെ സൈബർ പോലീസ് കർശന നടപടി എടുത്തു.",
  "handled": [
-  141182376,
   141182378,
   141182380,
   141182383,
@@ -117,7 +116,8 @@
   141182564,
   141182567,
   141182570,
-  141182580
+  141182580,
+  141182583
  ],
  "hook": {
   "type": "number",
@@ -264,5 +264,6 @@
   "highlight": "കേസെടുത്തു!",
   "teaser": "പതിനെട്ടാംപടിയിലെ വിവാദത്തിന്റെ വസ്തുത..",
   "art_prompt": "A beautiful epic long shot of a traditional south Indian hill temple nestled in high mountains, golden lights glowing during mist dawn, completely empty of people, cinematic lighting"
- }
+ },
+ "image_mode": "scrape"
 }
