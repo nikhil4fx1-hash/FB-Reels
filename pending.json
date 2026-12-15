@@ -68,7 +68,6 @@
  ],
  "context": "കാർ, ബൈക്ക് ഉടമകൾ നിർബന്ധമായും അറിഞ്ഞിരിക്കേണ്ട പുതിയ ഇൻഷുറൻസ് നിയമങ്ങൾ.",
  "handled": [
-  141182413,
   141182417,
   141182420,
   141182423,
@@ -117,7 +116,8 @@
   141182613,
   141182616,
   141182619,
-  141182622
+  141182622,
+  141182625
  ],
  "hook": {
   "type": "question",
@@ -249,5 +249,6 @@
   "highlight": "ഉടമകൾ അറിയാൻ!",
   "teaser": "ഐഡിവി മാറ്റങ്ങളും നഷ്ടപരിഹാരവും...",
   "art_prompt": "Cinematic dark background showing modern car dashboard, insurance policy documents, and digital graphs, no people, no text, photorealistic"
- }
+ },
+ "image_mode": "scrape"
 }
