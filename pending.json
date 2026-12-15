@@ -1,8 +1,8 @@
 {
- "status": "choosing",
- "created": 1797319993.2470474,
- "offset": 141182611,
- "topic": "തമിഴ്‌നാട്ടിൽ എല്ലാ സർക്കാർ ആനുകൂല്യങ്ങളും ഇനി ഒരൊറ്റ ഐഡി നമ്പറിലേക്ക്",
+ "status": "planning",
+ "created": 1797324166.7941165,
+ "offset": 141182612,
+ "topic": "സീമരേഖ പുനർനിർണ്ണയം: സുപ്രീം കോടതി കേൾക്കും",
  "suggested_at": 1797323600.0312636,
  "seen_topics": [
   "'ടച്ച് ദി കാർ' ചലഞ്ചിൽ ശ്യാം കുമാറിന് എസ്‌യുവി",
@@ -66,7 +66,7 @@
   "അണ്ടർ-19 വനിതാ ഏഷ്യ കപ്പ്",
   "സീമരേഖ പുനർനിർണ്ണയം: സുപ്രീം കോടതി കേൾക്കും"
  ],
- "context": "സർക്കാർ ആനുകൂല്യങ്ങളും സബ്‌സിഡികളും സുതാര്യമാക്കാൻ ആധാർ ലിങ്ക് ചെയ്ത പുതിയ 'സിംഗിൾ ഐഡന്റിറ്റി' കാർഡ് പദ്ധതിയുമായി തമിഴ്‌നാട് സർക്കാർ [1.2].",
+ "context": "ഡിലിമിറ്റേഷൻ നിയമത്തിലെ വെല്ലുവിളികൾ ജനുവരി 6-ന് കോടതി പരിശോധിക്കും",
  "handled": [
   141182389,
   141182395,
@@ -149,154 +149,5 @@
  "style": "slides",
  "cover_style_idx": 1,
  "last_cover_layout": "classic_spotlight",
- "scenes": [
-  {
-   "narration": "എല്ലാ സർക്കാർ ആനുകൂല്യങ്ങളും ഒരൊറ്റ ഐഡി നമ്പറിലേക്ക് മാറ്റി തമിഴ്‌നാട് സർക്കാർ പുതിയ പദ്ധതി പ്രഖ്യാപിച്ചു.",
-   "keywords": "tamil nadu technology",
-   "image_prompt": "A digital graphic of the state of Tamil Nadu with glowing blue network connections merging into one central node, representation of unity and digital integration, text-free.",
-   "wiki_title": "Tamil Nadu",
-   "search_queries": [
-    "Tamil Nadu map network graphics",
-    "digital India government schemes"
-   ],
-   "title": "പുതിയ വിപ്ലവം",
-   "points": [
-    "ആനുകൂല്യങ്ങൾ ഒരൊറ്റ ഐഡിയിലേക്ക്",
-    "തമിഴ്നാട് സർക്കാരിന്റെ തീരുമാനം",
-    "സുതാര്യത ഉറപ്പാക്കാൻ പദ്ധതി"
-   ]
-  },
-  {
-   "narration": "ഇ-സേവൈ സെന്ററുകൾ വഴി വ്യക്തികൾക്ക് ഒന്നിലധികം സിറ്റിസൺ ആക്സസ് നമ്പറുകൾ ലഭിക്കുന്നത് വഴിയുള്ള തട്ടിപ്പ് തടയാനാണ് ഈ പുതിയ നീക്കം.",
-   "keywords": "identity card duplicate",
-   "image_prompt": "Graphic representation of duplicate identity profiles with error symbols, transitioning into a single verified folder, representing the elimination of multiple citizen numbers, text-free.",
-   "wiki_title": "E-governance",
-   "search_queries": [
-    "duplicate identity documents illustration",
-    "e-governance database concepts"
-   ],
-   "title": "ലക്ഷ്യം ഇത്",
-   "points": [
-    "വ്യാജ പ്രൊഫൈലുകൾ തടയും",
-    "അനർഹമായ ആനുകൂല്യങ്ങൾ ഇല്ലാതാക്കും",
-    "ഇ സേവൈ കേന്ദ്രങ്ങളിൽ മാറ്റം"
-   ]
-  },
-  {
-   "narration": "രണ്ടായിരത്തി ഇരുപത്തിയാറ് നവംബറിൽ മുഖ്യമന്ത്രി ജോസഫ് വിജയന്റെ കീഴിലുള്ള സർക്കാർ ഈ വിവരങ്ങൾ ആധാറുമായി ലിങ്ക് ചെയ്യാൻ ഉത്തരവിറക്കി.",
-   "keywords": "vijay tamil nadu",
-   "image_prompt": "A formal government office in Tamil Nadu, with clean setup, modern e-governance systems on computer screens, representative look without real faces, text-free.",
-   "wiki_title": "Vijay (actor)",
-   "search_queries": [
-    "Vijay Tamil Nadu politician office",
-    "government order release event"
-   ],
-   "title": "സർക്കാർ നീക്കം",
-   "points": [
-    "മുഖ്യമന്ത്രി ജോസഫ് വിജയ്",
-    "ആധാറുമായി ലിങ്ക് ചെയ്യാൻ ജി ഒ",
-    "തമിഴ്നാട് ഇ ഗവേണൻസ് ഏജൻസി"
-   ]
-  },
-  {
-   "narration": "ആധാർ ലിങ്കിംഗ് പൂർണ്ണമായും പൗരന്മാരുടെ താല്പര്യപ്രകാരം മാത്രമാണ്. ഇത് ചെയ്യാത്തവർക്ക് റേഷൻ കാർഡോ വോട്ടർ ഐഡിയോ ബദലായി ഉപയോഗിക്കാം.",
-   "keywords": "identity documents cards",
-   "image_prompt": "A cluster of standard alternative identity documents like ration card, voter ID, driving license, and bank passbook arranged neatly on a wooden desk, text-free.",
-   "wiki_title": "Aadhaar",
-   "search_queries": [
-    "Indian voter ID card and ration card",
-    "identity documents alternative options"
-   ],
-   "title": "പൂർണ്ണമായും സ്വമേധയാ",
-   "points": [
-    "ആധാർ ലിങ്കിംഗ് നിർബന്ധമല്ല",
-    "ബദൽ രേഖകൾ ഉപയോഗിക്കാം",
-    "ആനുകൂല്യങ്ങൾ തടയില്ല"
-   ]
-  },
-  {
-   "narration": "നേരത്തെ സ്റ്റാലിൻ സർക്കാരിന്റെ മക്കൾ ഐഡിയെ ഡാറ്റാ സുരക്ഷാ കാരണങ്ങൾ ചൂണ്ടിക്കാട്ടി ബിജെപി അടക്കമുള്ള പ്രതിപക്ഷം എതിർത്തിരുന്നു.",
-   "keywords": "political assembly discussion",
-   "image_prompt": "An abstract illustration of a public political debate with symbols representing digital security concerns and taxpayer money discussions, high-tech secure shield background, text-free.",
-   "wiki_title": "M. K. Stalin",
-   "search_queries": [
-    "Tamil Nadu political debates assembly",
-    "cybersecurity database protection icons"
-   ],
-   "title": "പശ്ചാത്തലം",
-   "points": [
-    "മക്കൾ ഐഡിയെ മുൻപ് എതിർത്തു",
-    "ഡാറ്റാ സുരക്ഷ പ്രധാന ചർച്ച",
-    "സുപ്രീം കോടതി നിർദ്ദേശപ്രകാരം പദ്ധതി"
-   ]
-  },
-  {
-   "narration": "ഇത്തരം വലിയ വാർത്തകളുടെ ലളിതമായ വിശദീകരണങ്ങൾ ദിവസവും അറുപത് സെക്കൻഡിൽ ലഭിക്കാൻ കുട്ടേട്ടൻ ഫേസ്ബുക്ക് പേജ് ഇപ്പോൾത്തന്നെ ഫോളോ ചെയ്യൂ.",
-   "keywords": "social media follow",
-   "image_prompt": "A modern graphic presenting a cartoonish helpful character with a checklist next to a clean follow button on a vibrant phone screen, text-free.",
-   "wiki_title": "",
-   "search_queries": [
-    "social media follow graphic elements",
-    "knowledge updates daily channel"
-   ],
-   "title": "കുട്ടേട്ടൻ",
-   "points": [
-    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
-    "ദിവസവും അറുപത് സെക്കൻഡിൽ വിശദീകരണം",
-    "പ്രധാന വാർത്തകൾ വേഗത്തിൽ അറിയാം"
-   ]
-  }
- ],
- "caption": "ഒരൊറ്റ ഐഡി നമ്പർ! തമിഴ്നാട്ടിൽ വൻ വിപ്ലവം 💥\n\nതമിഴ്‌നാട് സർക്കാർ തങ്ങളുടെ സംസ്ഥാനത്ത് വിതരണം ചെയ്യുന്ന എല്ലാ സർക്കാർ ആനുകൂല്യങ്ങളും സബ്‌സിഡികളും ഒരൊറ്റ ഐഡി നമ്പറിലേക്ക് ഒരുമിപ്പിക്കാൻ തീരുമാനിച്ചിരിക്കുകയാണ്. ഇതിന്റെ ഭാഗമായി ഓരോ പൗരന്റെയും സിറ്റിസൺ ആക്‌സസ് നമ്പർ (CAN) അവരുടെ ആധാർ നമ്പറുമായി ബന്ധിപ്പിക്കാൻ തമിഴ്‌നാട് സർക്കാർ അനുമതി നൽകി. രണ്ടായിരത്തി ഇരുപത്തിയാറ് മേയ് പത്തിന് മുഖ്യമന്ത്രിയായി അധികാരമേറ്റ സി ജോസഫ് വിജയന്റെ നേതൃത്വത്തിലുള്ള ഭരണകൂടം കൂടുതൽ സുതാര്യവും സാങ്കേതികവിദ്യാധിഷ്ഠിതവുമായ ജനസേവനം ഉറപ്പാക്കുന്നതിന്റെ ഭാഗമായാണ് ഈ നടപടി സ്വീകരിച്ചിരിക്കുന്നത്. രണ്ടായിരത്തി ഇരുപത്തിയാറ് നവംബർ പത്തിന് ഐടി വകുപ്പ് പുറപ്പെടുവിച്ച ജിഒ നമ്പർ ഇരുപത്തിയെട്ട് ഡിസംബർ രണ്ടിന് ഔദ്യോഗിക ഗസറ്റിൽ പ്രസിദ്ധീകരിച്ചു.\n\nഎന്തുകൊണ്ടാണ് ഈ നീക്കം? നിലവിൽ തമിഴ്‌നാട്ടിൽ കമ്മ്യൂണിറ്റി, വരുമാന സർട്ടിഫിക്കറ്റുകൾക്കായി ഇ-സേവൈ കേന്ദ്രങ്ങൾ വഴി അപേക്ഷിക്കുമ്പോഴാണ് പൗരന്മാർക്ക് സിറ്റിസൺ ആക്‌സസ് നമ്പർ ലഭിക്കുന്നത്. എന്നാൽ പേര് തെറ്റായി എഴുതുകയോ വിലാസം മാറുകയോ ചെയ്യുമ്പോൾ ഒരാൾക്ക് തന്നെ ഒന്നിലധികം സിറ്റിസൺ നമ്പറുകൾ ലഭിക്കുന്ന സാഹചര്യമുണ്ടായി. ഇത് വഴി ചിലർ ഒരേ ക്ഷേമപദ്ധതികളിൽ നിന്ന് പലതവണ ആനുകൂല്യങ്ങൾ തട്ടിയെടുക്കാനും വ്യാജ രേഖകൾ ചമയ്ക്കാനും ഇടയാക്കി. ഈ പ്രതിസന്ധിക്ക് പരിഹാരമാണ് പുതിയ തീരുമാനം.\n\nഇത് എങ്ങനെ പ്രവർത്തിക്കുന്നു? തമിഴ്‌നാട് ഇ-ഗവേണൻസ് ഏജൻസിക്കാണ് ഇതിന്റെ ചുമതല. ആധാർ ഉപയോഗിച്ചുള്ള ഇ-കെവൈസി വഴിയാണ് ലിങ്കിംഗ് നടക്കുന്നത്. എന്നാൽ ഇത് പൂർണ്ണമായും സ്വമേധയാ ചെയ്യേണ്ടതാണ്. ആധാർ ലിങ്ക് ചെയ്തില്ലെന്ന കാരണത്താൽ ആർക്കും ആനുകൂല്യങ്ങൾ നിഷേധിക്കില്ല. ബാങ്ക് പാസ്‌ബുക്ക്, പാൻ കാർഡ്, പാസ്‌പോർട്ട്, റേഷൻ കാർഡ്, വോട്ടർ ഐഡി, കിസാൻ കാർഡ്, ഡ്രൈവിംഗ് ലൈസൻസ് എന്നിവ ബദലായി ഉപയോഗിക്കാം. രണ്ടായിരത്തി പത്തൊൻപതിൽ അണ്ണാ ഡിഎംകെ സർക്കാർ മക്കൾ നമ്പറും, രണ്ടായിരത്തി ഇരുപത്തിരണ്ടിൽ സ്റ്റാലിൻ സർക്കാർ മക്കൾ ഐഡിയും മുൻപ് കൊണ്ടുവന്നിരുന്നു. അന്ന് ബിജെപി ഇതിനെ എതിർത്തിരുന്നു. സർക്കാർ പദ്ധതികളിലെ അഴിമതി തടയാൻ പുതിയ നീക്കം സഹായിക്കുമെന്ന് അനുകൂലിക്കുന്നവർ പറയുമ്പോൾ, സുരക്ഷാ ആശങ്കകളാണ് വിമർശകർ ഉയർത്തുന്നത്. തമിഴ്നാട് സർക്കാരിന്റെ ഈ പുതിയ നീക്കത്തെ നിങ്ങൾ എങ്ങനെ കാണുന്നു? നിങ്ങളുടെ അഭിപ്രായങ്ങൾ താഴെ പങ്കുവെക്കൂ.\n\n#TamilNadu #Vijay #TVK #Aadhaar #Kuttettan #KeralaPolitics #ReelsNews #TrendingNews\n\nഉറവിടം: shanmugamiasacademy.in, thehansindia.com, newindianexpress.com, tn.gov.in",
- "cover": {
-  "tag": "ബ്രേക്കിംഗ്",
-  "top": "തമിഴ്‌നാട്ടിൽ പുതിയ മാറ്റം",
-  "big": "ഒരൊറ്റ ഐഡി!",
-  "highlight": "ആനുകൂല്യങ്ങൾ ഒരിടത്തേക്ക്",
-  "teaser": "വിജയ് സർക്കാരിന്റെ വൻ തീരുമാനം...",
-  "art_prompt": "A modern futuristic digital smart card glowing with high-tech blue lines and circuit patterns on a dark blue tech background, no people, no text."
- },
- "image_mode": "scrape",
- "suggestions": [
-  {
-   "topic": "8 വർഷം ഒളിവിൽ; വീരപ്പൻ സന്തോഷ് പിടിയിൽ",
-   "context": "മുപ്പതോളം പൊലീസുകാർ ചേർന്ന് കുപ്രസിദ്ധ ഗുണ്ടയെ വലയം ചെയ്ത് പിടികൂടി",
-   "where": "news"
-  },
-  {
-   "topic": "മൃഗശാല മാറ്റും; മുഖ്യമന്ത്രി ഉറപ്പിച്ചു",
-   "context": "വിവാദമായെങ്കിലും മൃഗശാല മാറ്റാനുള്ള തീരുമാനം മുഖ്യമന്ത്രി മുന്നോട്ടുവെച്ചു",
-   "where": "news"
-  },
-  {
-   "topic": "ക്രിക്കറ്റിൽ പുതിയ റെക്കോർഡ്; വൈഭവ് സൂര്യവംശി",
-   "context": "ലിസ്റ്റ്-എ ക്രിക്കറ്റിലെ ഏറ്റവും പ്രായം കുറഞ്ഞ ക്യാപ്റ്റനായി വൈഭവ് സൂര്യവംശി",
-   "where": "Google Trends"
-  },
-  {
-   "topic": "സിഎംആർഎൽ കേസ്: പിണറായി വിജയന് സ്റ്റേ",
-   "context": "സിംഗിൾ ബെഞ്ച് ഉത്തരവിനുള്ള സ്റ്റേ ഹൈക്കോടതി നീട്ടി",
-   "where": "Google Trends"
-  },
-  {
-   "topic": "സോണിയ ഗാന്ധി വോട്ടർ പട്ടിക കേസ്",
-   "context": "വോട്ടർ പട്ടികയിലെ ക്രമക്കേടുകളിൽ എഫ്ഐആർ രജിസ്റ്റർ ചെയ്യാത്തതിൽ കോടതി ചോദ്യം",
-   "where": "news"
-  },
-  {
-   "topic": "ബിബിഎൽ: ബ്രിസ്‌ബെയ്ൻ ഹീറ്റ് ക്യാപ്റ്റൻ മാറി",
-   "context": "ഉസ്മാൻ ഖവാജയ്ക്ക് പകരം നാഥൻ മക്സ്വീനി ക്യാപ്റ്റനായി ചുമതലയേറ്റു",
-   "where": "Google Trends"
-  },
-  {
-   "topic": "അണ്ടർ-19 വനിതാ ഏഷ്യ കപ്പ്",
-   "context": "ലോകകപ്പിനായി ദക്ഷിണാഫ്രിക്ക ടീം തയ്യാറെടുത്തു",
-   "where": "Google Trends"
-  },
-  {
-   "topic": "സീമരേഖ പുനർനിർണ്ണയം: സുപ്രീം കോടതി കേൾക്കും",
-   "context": "ഡിലിമിറ്റേഷൻ നിയമത്തിലെ വെല്ലുവിളികൾ ജനുവരി 6-ന് കോടതി പരിശോധിക്കും",
-   "where": "news"
-  }
- ]
+ "image_mode": "scrape"
 }
