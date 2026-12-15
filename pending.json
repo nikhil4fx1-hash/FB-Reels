@@ -68,7 +68,6 @@
  ],
  "context": "ഡിലിമിറ്റേഷൻ നിയമത്തിലെ വെല്ലുവിളികൾ ജനുവരി 6-ന് കോടതി പരിശോധിക്കും",
  "handled": [
-  141182389,
   141182395,
   141182398,
   141182408,
@@ -117,7 +116,8 @@
   141182591,
   141182595,
   141182599,
-  141182609
+  141182609,
+  141182613
  ],
  "hook": {
   "type": "number",
@@ -271,5 +271,6 @@
   "highlight": "₹1405 കോടി!",
   "teaser": "വനിതാ സംവരണത്തിലെ പുതിയ ട്വിസ്റ്റ്...",
   "art_prompt": "An empty grand parliamentary chamber with green seats, dynamic dramatic shadows and lighting, representing major decisions and judicial reviews, high-quality cinematic look"
- }
+ },
+ "image_mode": "scrape"
 }
