@@ -68,7 +68,6 @@
  ],
  "context": "ഇന്ത്യയും അമേരിക്കയും വ്യാപാര കരാറിൽ ഒപ്പുവെച്ചു; മോദിയുടെ നാലാം തവണത്തെ വിജയത്തിന് ട്രംപ് പിന്തുണ അറിയിച്ചു.",
  "handled": [
-  141182374,
   141182376,
   141182378,
   141182380,
@@ -117,7 +116,8 @@
   141182560,
   141182564,
   141182567,
-  141182570
+  141182570,
+  141182580
  ],
  "hook": {
   "type": "number",
@@ -271,5 +271,6 @@
   "highlight": "500 ബില്യൺ ഡോളർ!",
   "teaser": "മോദിയുടെ നാലാം ഊഴത്തിന് പിന്തുണ നൽകി ട്ര",
   "art_prompt": "Cinematic visual depicting international trade and diplomacy, featuring high quality elements representing trade ships and technology hubs with warm glow, dramatic and clean texture, text-free background."
- }
+ },
+ "image_mode": "scrape"
 }
