@@ -1,7 +1,7 @@
 {
- "status": "posting",
+ "status": "cancelled",
  "created": 1797352425.7703233,
- "offset": 141182640,
+ "offset": 141182643,
  "topic": "ശബരിമല അരവണ വിതരണത്തിൽ നിയന്ത്രണം",
  "suggested_at": 1797352098.5816267,
  "seen_topics": [
@@ -255,6 +255,5 @@
   "highlight": "കർശന നിയന്ത്രണം!",
   "teaser": "കൂടുതൽ ടിന്നുകൾ കരിഞ്ചന്തയിലേക്ക് പോകുന്",
   "art_prompt": "A close-up dramatic of a golden glowing temple oil lamp (Nilavilakku) in front of a slightly blurred traditional Kerala temple entrance at night, with a soft warm atmosphere, no text, no people."
- },
- "image_mode": "scrape"
+ }
 }
