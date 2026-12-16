@@ -68,7 +68,6 @@
  ],
  "context": "മിഡിൽ ഈസ്റ്റിൽ തൊഴിലവസരങ്ങളുമായി ലുലു ഗ്രൂപ്പ് ഇന്റർവ്യൂ നടത്തുന്നു.",
  "handled": [
-  141182432,
   141182435,
   141182438,
   141182441,
@@ -117,7 +116,8 @@
   141182631,
   141182634,
   141182641,
-  141182648
+  141182648,
+  141182652
  ],
  "hook": {
   "type": "result",
@@ -249,5 +249,6 @@
   "highlight": "പ്രധാന അറിയിപ്പ്",
   "teaser": "ഇന്റർവ്യൂ വിവരങ്ങൾ അറിയൂ...",
   "art_prompt": "A futuristic glowing retail hypermarket building under a night sky in Dubai, cinematic professional lighting, no people, no text"
- }
+ },
+ "image_mode": "scrape"
 }
