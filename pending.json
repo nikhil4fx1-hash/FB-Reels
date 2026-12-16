@@ -1,7 +1,7 @@
 {
- "status": "waiting_media",
+ "status": "posted",
  "created": 1797393408.0163033,
- "offset": 141182657,
+ "offset": 141182659,
  "topic": "കൊച്ചി മെട്രോ പിങ്ക് ലൈൻ: കാക്കനാട് ഇനി കലൂരിലേക്ക് 22 മിനിറ്റ്!",
  "suggested_at": 1797391931.930412,
  "seen_topics": [
@@ -148,7 +148,7 @@
  ],
  "style": "slides",
  "cover_style_idx": 4,
- "last_cover_layout": "parchment_split",
+ "last_cover_layout": "royal_framed_hero",
  "scenes": [
   {
    "narration": "കാക്കനാട് നിന്ന് കലൂരിലേക്ക് ഇനി ഇരുപത്തിരണ്ട് മിനിറ്റിൽ എത്താം! കൊച്ചി മെട്രോയുടെ പിങ്ക് ലൈൻ യാഥാർത്ഥ്യമാകുന്നു.",
