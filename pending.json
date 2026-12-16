@@ -1,7 +1,7 @@
 {
- "status": "waiting_media",
+ "status": "posted",
  "created": 1797385160.5422103,
- "offset": 141182651,
+ "offset": 141182653,
  "topic": "മിഡിൽ ഈസ്റ്റിൽ ജോലി ആഗ്രഹിക്കുന്നവർ ശ്രദ്ധിക്കുക; ലുലു ഗ്രൂപ്പിന്റെ അറിയിപ്പ്",
  "suggested_at": 1797384536.6775188,
  "seen_topics": [
@@ -147,8 +147,8 @@
   }
  ],
  "style": "slides",
- "cover_style_idx": 2,
- "last_cover_layout": "classic_spotlight",
+ "cover_style_idx": 4,
+ "last_cover_layout": "royal_framed_hero",
  "scenes": [
   {
    "narration": "ലുലു ഗ്രൂപ്പ് മിഡിൽ ഈസ്റ്റിലേക്ക് പുതിയ തൊഴിലവസരങ്ങൾ പ്രഖ്യാപിച്ചു! മധ്യപൂർവദേശത്ത് ജോലി ആഗ്രഹിക്കുന്നവർക്ക് ഇതൊരു വലിയ അവസരമാണ്.",
