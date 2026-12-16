@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1797393176.589347,
+ "status": "waiting_media",
+ "created": 1797393408.0163033,
  "offset": 141182657,
  "topic": "കൊച്ചി മെട്രോ പിങ്ക് ലൈൻ: കാക്കനാട് ഇനി കലൂരിലേക്ക് 22 മിനിറ്റ്!",
  "suggested_at": 1797391931.930412,
@@ -120,34 +120,134 @@
   141182655
  ],
  "hook": {
-  "type": "result",
-  "verbal": "പോളണ്ടിൽ ഹിറ്റായ കേരളത്തിന്റെ ചാരായം ഇനി ഗൾഫിലേക്ക്!",
-  "text": "പോളണ്ടിൽ ഹിറ്റായ ചാരായം ഇനി ഗൾഫിലേക്ക്!"
+  "type": "number",
+  "verbal": "കാക്കനാട് നിന്ന് കലൂരിലേക്ക് ഇരുപത്തിരണ്ട് മിനിറ്റിൽ എത്താം!",
+  "text": "കാക്കനാട് കലൂർ ഇരുപത്തിരണ്ട് മിനിറ്റ്!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "ചാരായം നിരോധിച്ചതുകൊണ്ട് അത് ഇല്ലാതായി എന്ന് കരുതരുത്"
+   "text": "കാക്കനാട് നിന്ന് കലൂരിലേക്ക് റോഡിൽ സമയം കളയുന്നത് എന്തിന്?"
   },
   {
    "type": "number",
-   "text": "മുപ്പത് വർഷത്തിന് ശേഷം ചാരായം തിരിച്ചുവരുന്നു"
+   "text": "കാക്കനാട് മുതൽ കലൂർ വരെ ഇരുപത്തിരണ്ട് മിനിറ്റ് മാത്രം!"
   },
   {
    "type": "result",
-   "text": "പോളണ്ടിൽ ഹിറ്റായ കേരളത്തിന്റെ ചാരായം ഇനി ഗൾഫിലേക്ക്!"
+   "text": "കൊച്ചി മെട്രോ പിങ്ക് ലൈൻ യാഥാർത്ഥ്യമാകുമ്പോൾ യാത്രാസമയം കുത്തനെ കുറയും!"
   },
   {
    "type": "question",
-   "text": "കേരളത്തിൽ നിരോധിച്ച ചാരായം എങ്ങനെ പോളണ്ടിൽ ഹിറ്റായി?"
+   "text": "ഐടി ജീവനക്കാരുടെ യാത്രാ ദുരിതത്തിന് അറുതിയാകുന്നത് എപ്പോൾ?"
   },
   {
    "type": "secret",
-   "text": "പോളണ്ടിൽ വിറ്റഴിക്കുന്ന ഈ ചാരായം കേരളത്തിന്റേതാണ്!"
+   "text": "കൊച്ചി മെട്രോ പിങ്ക് ലൈൻ യാഥാർത്ഥ്യമാകുന്നതിലെ പ്രധാന രഹസ്യം ഇതാണ്"
   }
  ],
  "style": "slides",
  "cover_style_idx": 4,
  "last_cover_layout": "parchment_split",
- "image_mode": "scrape"
+ "scenes": [
+  {
+   "narration": "കാക്കനാട് നിന്ന് കലൂരിലേക്ക് ഇനി ഇരുപത്തിരണ്ട് മിനിറ്റിൽ എത്താം! കൊച്ചി മെട്രോയുടെ പിങ്ക് ലൈൻ യാഥാർത്ഥ്യമാകുന്നു.",
+   "keywords": "Kochi metro Pink line Kakkanad travel",
+   "image_prompt": "A modern elevated metro train running through Kochi city skyline during daylight, photorealistic",
+   "wiki_title": "Kochi Metro",
+   "search_queries": [
+    "Kochi metro train exterior",
+    "Kochi metro track elevated"
+   ],
+   "title": "പിങ്ക് ലൈൻ",
+   "points": [
+    "കാക്കനാട് കലൂർ ഇരുപത്തിരണ്ട് മിനിറ്റ്",
+    "പിങ്ക് ലൈൻ യാഥാർത്ഥ്യമാകുന്നു"
+   ]
+  },
+  {
+   "narration": "കലാശ്ശേരി മുതൽ കാക്കനാട് ഇൻഫോപാർക്ക് വരെയാണ് പതിനൊന്ന് കിലോമീറ്റർ ദൂരത്തിൽ പുതിയ പാത വരുന്നത്.",
+   "keywords": "Infopark Kochi Kalamassery metro Metro route",
+   "image_prompt": "An architectural blueprint and aerial view of IT park in Kakkanad Kochi",
+   "wiki_title": "Infopark, Kochi",
+   "search_queries": [
+    "Infopark Kochi aerial view",
+    "Kalamassery metro station"
+   ],
+   "title": "പുതിയ പാത",
+   "points": [
+    "പതിനൊന്ന് കിലോമീറ്റർ ദൂരം",
+    "ഇൻഫോപാർക്ക് കണക്റ്റിവിറ്റി"
+   ]
+  },
+  {
+   "narration": "സീപോർട്ട് എയർപോർട്ട് റോഡിലെ രൂക്ഷമായ ഗതാഗതക്കുരുക്കിന് പരിഹാരമായാണ് കൊച്ചി മെട്രോയുടെ പിങ്ക് ലൈൻ വിഭാവനം ചെയ്തിരിക്കുന്നത്.",
+   "keywords": "Seaport Airport Road Traffic congestion Kochi Metro project",
+   "image_prompt": "Heavy traffic congestion on a modern Indian highway during peak hours, realistic",
+   "wiki_title": "Seaport-Airport Road",
+   "search_queries": [
+    "Seaport Airport Road Kochi traffic",
+    "Kakkanad road traffic"
+   ],
+   "title": "കാരണം",
+   "points": [
+    "ഗതാഗതക്കുരുക്കിന് പരിഹാരം",
+    "റോഡ് യാത്രാ ദുരിതം തീരുന്നു"
+   ]
+  },
+  {
+   "narration": "നിലവിലുള്ള ബ്ലൂ ലൈനുമായി ഈ പാത ബന്ധിപ്പിക്കും. ഐടി ജീവനക്കാർക്കും സാധാരണക്കാർക്കും ഇത് വലിയ ആശ്വാസമാകും.",
+   "keywords": "Blue line metro Kochi metro network IT employees",
+   "image_prompt": "Commuters walking inside a modern clean Kochi metro station, bright lighting",
+   "wiki_title": "Kochi Metro",
+   "search_queries": [
+    "Kochi metro station interior",
+    "Metro passengers Kerala"
+   ],
+   "title": "ഗുണങ്ങൾ",
+   "points": [
+    "ബ്ലൂ ലൈനുമായി ബന്ധിപ്പിക്കുന്നു",
+    "ഐടി ജീവനക്കാർക്ക് ആശ്വാസം"
+   ]
+  },
+  {
+   "narration": "നാടൻ യാത്രാസമയം കുറയ്ക്കുന്നതിനൊപ്പം നഗരത്തിലെ വായു മലിനീകരണവും ഈ പദ്ധതിയിലൂടെ ഗണ്യമായി കുറയ്ക്കാൻ സാധിക്കും.",
+   "keywords": "Eco friendly transport Urban development Kochi city",
+   "image_prompt": "Sustainable green urban transit system with modern train and trees, cinematic lighting",
+   "wiki_title": "Urban rail transit",
+   "search_queries": [
+    "Sustainable urban transit India",
+    "Eco friendly metro train"
+   ],
+   "title": "നേട്ടങ്ങൾ",
+   "points": [
+    "മലിനീകരണം കുറയുന്നു",
+    "വേഗതയേറിയ യാത്ര"
+   ]
+  },
+  {
+   "narration": "ദിവസവും ഇതുപോലെ അറുപത് സെക്കൻഡിൽ വാർത്തകളും വിവരങ്ങളും അറിയാൻ കുട്ടേട്ടൻ പേജ് ഇപ്പോൾ തന്നെ ഫോളോ ചെയ്യൂ.",
+   "keywords": "Kuttettan page Follow us News updates",
+   "image_prompt": "Social media follow icon glowing on a digital smartphone screen with clean background",
+   "wiki_title": "",
+   "search_queries": [
+    "social media follow button digital",
+    "smartphone notification screen"
+   ],
+   "title": "ഫോളോ ചെയ്യൂ",
+   "points": [
+    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
+    "ദിവസവും അറുപത് സെക്കൻഡ് വിവരങ്ങൾ"
+   ]
+  }
+ ],
+ "caption": "കൊച്ചി മെട്രോ പിങ്ക് ലൈൻ: കാക്കനാട് ഇനി കലൂരിലേക്ക് ഇരുപത്തിരണ്ട് മിനിറ്റ്! 🚇\n\nകൊച്ചി മെട്രോ റെയിൽ ലിമിറ്റഡിന്റെ നേതൃത്വത്തിൽ നഗരവാസികൾ ഏറെ പ്രതീക്ഷയോടെ കാത്തിരിക്കുന്ന കൊച്ചി മെട്രോ പിങ്ക് ലൈൻ യാഥാർത്ഥ്യമാകുന്നു. കലാശ്ശേരി മുതൽ കാക്കനാട് ഇൻഫോപാർക്ക് വരെയുള്ള പതിനൊന്ന് കിലോമീറ്റർ ദൂരമാണ് ഈ പുതിയ പാതയിലൂടെ ബന്ധിപ്പിക്കുന്നത്. യാത്രാസമയം ഗണ്യമായി കുറയ്ക്കുന്ന ഈ പദ്ധതി കൊച്ചി നഗരത്തിന്റെ ഗതാഗത ചരിത്രത്തിലെ വലിയൊരു നാഴികക്കല്ലായി മാറും.\n\nകാക്കനാട് ഇൻഫോപാർക്കിലേക്കും സ്മാർട്ട് സിറ്റിയിലേക്കും ദിവസേന ലക്ഷക്കണക്കിന് ആളുകളാണ് ജോലിക്ക് വന്നുപോകുന്നത്. എന്നാൽ സീപോർട്ട് എയർപോർട്ട് റോഡിലെ രൂക്ഷമായ ഗതാഗതക്കുരുക്ക് കാരണം നിലവിൽ റോഡ് മാർഗ്ഗം സഞ്ചരിക്കാൻ നാൽപ്പത് മുതൽ എഴുപത്തഞ്ച് മിനിറ്റ് വരെ സമയമെടുക്കാറുണ്ട്. ഈ യാത്രാ ദുരിതത്തിന് ശാശ്വതമായ പരിഹാരം കാണുക എന്നതാണ് പിങ്ക് ലൈൻ പദ്ധതിയുടെ പ്രധാന ലക്ഷ്യം.\n\nഎലവേറ്റഡ് മെട്രോ പാതയായി നിർമ്മിക്കുന്ന ഈ സംവിധാനം നിലവിലുള്ള ബ്ലൂ ലൈനുമായി ബന്ധിപ്പിക്കും. ഇത് വഴി യാത്രക്കാർക്ക് യാതൊരു തടസ്സവുമില്ലാതെ നഗരത്തിന്റെ വിവിധ ഭാഗങ്ങളിൽ നിന്ന് ഐടി ഇടനാടിലേക്ക് എത്തിച്ചേരാൻ സാധിക്കും. ഡിപിആർ തയ്യാറാക്കലും ഭൂമി ഏറ്റെടുക്കൽ നടപടികളും ഉൾപ്പെടെയുള്ള പ്രാരംഘട്ട പ്രവർത്തനങ്ങൾ ഇതിനോടകം പുരോഗമിച്ചുവരികയാണ്.\n\nകൊച്ചി മെട്രോയുടെ ആദ്യ ഘട്ട വിപുലീകരണങ്ങളുടെ ഭാഗമായാണ് ഈ പദ്ധതി വിഭാവനം ചെയ്തത്. നഗരത്തിലെ ഗതാഗത കുരുക്കിന് പുറമെ കാർബൺ ബഹിർഗമനം കുറയ്ക്കാനും പരിസ്ഥിതി സൗഹൃദമായ പൊതുഗതാഗതം പ്രോത്സാഹിപ്പിക്കാനും ഈ പദ്ധതി സഹായിക്കുമെന്ന് വിദഗ്ധർ വിലയിരുത്തുന്നു. ഐടി ജീവനക്കാരും പ്രദേശവാസികളും ഏറെ ആവേശത്തോടെയാണ് ഈ പദ്ധതിയെ സ്വാഗതം ചെയ്യുന്നത്.\n\nനിങ്ങളുടെ ഓഫീസ് യാത്രാവേളകളിൽ ഏറ്റവും കൂടുതൽ സമയം നഷ്ടപ്പെടുന്നത് എപ്പോഴാണ്? കമന്റിൽ പങ്കുവെക്കൂ.\n\n#KochiMetro #PinkLine #Kakkanad #KochiNews #Infopark #KeralaNews #Kuttettan\n\nഉറവിടം: Kochi Metro Rail Limited official briefs, Regional urban development reports, Local news portals",
+ "cover": {
+  "tag": "ബ്രേക്കിംഗ്",
+  "top": "കൊച്ചി മെട്രോ",
+  "big": "പിങ്ക് ലൈൻ",
+  "highlight": "22 മിനിറ്റ്!",
+  "teaser": "കാക്കനാട് നിന്ന് കലൂരിലേക്ക്...",
+  "art_prompt": "A modern elevated metro train crossing a bustling city junction in Kerala, futuristic and cinematic lighting, no text, photorealistic"
+ }
 }
