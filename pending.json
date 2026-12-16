@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1797384853.7403383,
+ "status": "waiting_media",
+ "created": 1797385160.5422103,
  "offset": 141182651,
  "topic": "മിഡിൽ ഈസ്റ്റിൽ ജോലി ആഗ്രഹിക്കുന്നവർ ശ്രദ്ധിക്കുക; ലുലു ഗ്രൂപ്പിന്റെ അറിയിപ്പ്",
  "suggested_at": 1797384536.6775188,
@@ -120,34 +120,134 @@
   141182648
  ],
  "hook": {
-  "type": "number",
-  "verbal": "അൻപത് ടിന്നുകളിൽ കൂടുതൽ ഇനി ശബരിമലയിൽ അരവണ കിട്ടില്ല",
-  "text": "അരവണ വിതരണത്തിന് നിയന്ത്രണം"
+  "type": "result",
+  "verbal": "ലുലു ഗ്രൂപ്പ് മിഡിൽ ഈസ്റ്റിലേക്ക് പുതിയ തൊഴിലവസരങ്ങൾ പ്രഖ്യാപിച്ചു!",
+  "text": "ലുലു തൊഴിലവസരങ്ങൾ"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "റീൽസിനായി അരവണ വാങ്ങി കൂട്ടിയവർക്ക് പണി കിട്ടി"
+   "text": "വ്യാജ ഏജൻസികളിൽ പണം കൊടുത്ത് പണി വാങ്ങരുത്!"
   },
   {
    "type": "number",
-   "text": "അൻപത് ടിന്നുകളിൽ കൂടുതൽ ഇനി ശബരിമലയിൽ കിട്ടില്ല"
+   "text": "മിഡിൽ ഈസ്റ്റിൽ ജോലി ആഗ്രഹിക്കുന്നവർ ഉടൻ അറിയുക!"
   },
   {
    "type": "result",
-   "text": "ശബരിമല അരവണ വിതരണത്തിന് കർശന നിയന്ത്രണം ഏർപ്പെടുത്തി"
+   "text": "ലുലു ഗ്രൂപ്പ് മിഡിൽ ഈസ്റ്റിലേക്ക് പുതിയ തൊഴിലവസരങ്ങൾ പ്രഖ്യാപിച്ചു!"
   },
   {
    "type": "question",
-   "text": "ശബരിമലയിൽ ഒരാൾക്ക് എത്ര അരവണ ടിൻ വരെ കിട്ടും?"
+   "text": "ഗൾഫിൽ ലുലുവിൽ ജോലി ആഗ്രഹിക്കുന്നുണ്ടോ?"
   },
   {
    "type": "secret",
-   "text": "അയൽ സംസ്ഥാനങ്ങളിലെ കരിഞ്ചന്ത തടയാൻ പുതിയ നിയന്ത്രണം വന്നു"
+   "text": "ലുലു ഗ്രൂപ്പ് ഇന്റർവ്യൂവിന്റെ യഥാർത്ഥ രഹസ്യം ഇതാണ്!"
   }
  ],
  "style": "slides",
  "cover_style_idx": 2,
  "last_cover_layout": "classic_spotlight",
- "image_mode": "scrape"
+ "scenes": [
+  {
+   "narration": "ലുലു ഗ്രൂപ്പ് മിഡിൽ ഈസ്റ്റിലേക്ക് പുതിയ തൊഴിലവസരങ്ങൾ പ്രഖ്യാപിച്ചു! മധ്യപൂർവദേശത്ത് ജോലി ആഗ്രഹിക്കുന്നവർക്ക് ഇതൊരു വലിയ അവസരമാണ്.",
+   "keywords": "Lulu Group Middle East jobs",
+   "image_prompt": "A modern Lulu hypermarket building in Dubai with bright lights and shoppers, cinematic lighting",
+   "wiki_title": "Lulu Group International",
+   "search_queries": [
+    "Lulu hypermarket Dubai exterior",
+    "Lulu Group International store UAE"
+   ],
+   "title": "പ്രഖ്യാപനം",
+   "points": [
+    "ലുലു ഗ്രൂപ്പ് ജോലി",
+    "മിഡിൽ ഈസ്റ്റ് അവസരങ്ങൾ"
+   ]
+  },
+  {
+   "narration": "യൂസഫ് അലിയുടെ നേതൃത്വത്തിലുള്ള ലുലു ഗ്രൂപ്പ്, സൗദി അറേബ്യയും യുഎഇയും ഉൾപ്പെടെയുള്ള ജിസിസി രാജ്യങ്ങളിലാണ് പുതിയ നിയമനങ്ങൾ നടത്തുന്നത്.",
+   "keywords": "Yusuff Ali Lulu Group",
+   "image_prompt": "Yusuff Ali MA portrait or in a corporate meeting in Gulf region, professional lighting",
+   "wiki_title": "Yusuff Ali M.A.",
+   "search_queries": [
+    "Yusuff Ali Lulu Group chairman",
+    "Lulu Group Saudi Arabia hypermarket"
+   ],
+   "title": "ലൊക്കേഷൻ",
+   "points": [
+    "സൗദിയിലും യുഎഇയിലും",
+    "യൂസഫ് അലിയുടെ നേതൃത്വം"
+   ]
+  },
+  {
+   "narration": "സെയിൽസ് അസോസിയേറ്റ്, കാഷ്യർ, ഗ്രോസറി, ബേക്കറി, ഡെലി വിഭാഗങ്ങളിലും ലോജിസ്റ്റിക്സ് മേഖലയിലുമാണ് പ്രധാനമായും ഒഴിവുകൾ വന്നിട്ടുള്ളത്.",
+   "keywords": "retail staff supermarket jobs",
+   "image_prompt": "Supermarket retail workers arranging grocery shelves in a clean modern hypermarket",
+   "wiki_title": "Retail",
+   "search_queries": [
+    "supermarket cashier retail staff",
+    "Lulu hypermarket inside aisles"
+   ],
+   "title": "തസ്തികകൾ",
+   "points": [
+    "സെയിൽസ് അസോസിയേറ്റ്",
+    "കാഷ്യർ ഒഴിവുകൾ"
+   ]
+  },
+  {
+   "narration": "ജിസിസി രാജ്യങ്ങളിലെ റീട്ടെയിൽ രംഗത്തെ അതിവേഗ വളർച്ചയും പുതിയ ഹൈപ്പർമാർക്കറ്റുകളുടെ തുടക്കവുമാണ് ഇത്രയധികം തൊഴിലവസരങ്ങൾ സൃഷ്ടിക്കുന്നത്.",
+   "keywords": "Gulf retail expansion business",
+   "image_prompt": "Construction and expansion of a large shopping mall in Middle East desert city",
+   "wiki_title": "Economy of the United Arab Emirates",
+   "search_queries": [
+    "Middle East retail expansion",
+    "Lulu hypermarket new branch opening"
+   ],
+   "title": "കാരണം",
+   "points": [
+    "റീട്ടെയിൽ വികസനം",
+    "പുതിയ ഹൈപ്പർമാർക്കറ്റുകൾ"
+   ]
+  },
+  {
+   "narration": "കേരളത്തിൽ അടക്കം അംഗീകൃത ഏജൻസികൾ വഴിയാണ് ഇന്റർവ്യൂകൾ നടക്കുന്നത്. വ്യാജ റിക്രൂട്ട്മെന്റ് തട്ടിപ്പുകളിൽ വീഴാതെ ഔദ്യോഗിക ചാനലുകൾ മാത്രം ആശ്രയിക്കുക.",
+   "keywords": "job interview verification agency",
+   "image_prompt": "People attending a professional job interview in an office setting in Kerala",
+   "wiki_title": "Employment agency",
+   "search_queries": [
+    "job interview recruitment drive India",
+    "Lulu Group career portal recruitment"
+   ],
+   "title": "ശ്രദ്ധിക്കുക",
+   "points": [
+    "അംഗീകൃത ഏജൻസികൾ മാത്രം",
+    "തട്ടിപ്പുകളിൽ ജാഗ്രത"
+   ]
+  },
+  {
+   "narration": "ഗൾഫിൽ ജോലി എന്ന നിങ്ങളുടെ സ്വപ്നം യാഥാർത്ഥ്യമാക്കാൻ ദിവസവും ഇതുപോലെ അപ്ഡേറ്റുകൾ അറിയാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.",
+   "keywords": "follow media button mobile",
+   "image_prompt": "Smartphone showing a social media follow button with warm engaging background lighting",
+   "wiki_title": "",
+   "search_queries": [
+    "social media follow icon mobile screen",
+    "digital news update concept"
+   ],
+   "title": "കുട്ടേട്ടൻ",
+   "points": [
+    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
+    "ദിവസവും 60 സെക്കൻഡ് വിശദീകരണം"
+   ]
+  }
+ ],
+ "caption": "എല്ലാ മിഡിൽ ഈസ്റ്റ് ജോലി ആഗ്രഹിക്കുന്നവരും ശ്രദ്ധിക്കുക; ലുലു ഗ്രൂപ്പിന്റെ പ്രധാന അറിയിപ്പ് വന്നു! 🛒✨\n\nമിഡിൽ ഈസ്റ്റിലെ വിവിധ രാജ്യങ്ങളിലേക്ക് തൊഴിലവസരങ്ങളുമായി പ്രമുഖ റീട്ടെയിൽ ശൃംഖലയായ ലുലു ഗ്രൂപ്പ് രംഗത്ത് എത്തിയിരിക്കുന്നു. യുണൈറ്റഡ് അറബ് എമിറേറ്റ്സ്, സൗദി അറേബ്യ, ഖത്തർ, ഒമാൻ, കുവൈറ്റ് തുടങ്ങിയ ജിസിസി രാജ്യങ്ങളിലെ ലുലുവിന്റെ സ്ഥാപനങ്ങളിലേക്കാണ് പുതിയ നിയമനങ്ങൾ നടക്കുന്നത്. സെയിൽസ് അസോസിയേറ്റ്, കാഷ്യർ, ഗ്രോസറി സ്റ്റാഫ്, ബേക്കറി, ഡെലി വിഭാഗങ്ങൾ കൂടാതെ ലോജിസ്റ്റിക്സ് രംഗത്തും ഒട്ടനവധി ഒഴിവുകളാണ് റിപ്പോർട്ട് ചെയ്തിരിക്കുന്നത്.\n\nജിസിസി രാജ്യങ്ങളിൽ ലുലു ഗ്രൂപ്പ് നടത്തുന്ന അതിവേഗ ബിസിനസ് വിപുലീകരണവും പുതിയ ഹൈപ്പർമാർക്കറ്റുകളുടെ തുടക്കവുമാണ് ഈ പുതിയ തൊഴിലവസരങ്ങൾക്ക് കാരണം. യൂസഫ് അലിയുടെ നേതൃത്വത്തിലുള്ള ലുലു ഗ്രൂപ്പ് മിഡിൽ ഈസ്റ്റിൽ തങ്ങളുടെ സാന്നിധ്യം ശക്തമാക്കുന്നതിന്റെ ഭാഗമായാണ് വലിയ തോതിലുള്ള റിക്രൂട്ട്മെന്റ് ഡ്രൈവുകൾ സംഘടിപ്പിക്കുന്നത്. ഈ വളർച്ച ഉപഭോക്തൃ സേവന മേഖലയിൽ കൂടുതൽ ഉദ്യോഗാർത്ഥികൾക്ക് അവസരങ്ങൾ തുറന്നു നൽകുന്നു.\n\nകേരളത്തിലെ കൊച്ചിയും കോഴിക്കോടും ഉൾപ്പെടെയുള്ള പ്രധാന നഗരങ്ങളിൽ ലുലു ഗ്രൂപ്പിന്റെ ഇന്റർവ്യൂകൾ നടക്കാറുണ്ട്. ഔദ്യോഗികമായി അംഗീകരിക്കപ്പെട്ട റിക്രൂട്ട്മെന്റ് ഏജൻസികൾ വഴിയോ അല്ലെങ്കിൽ ലുലുവിന്റെ ഔദ്യോഗിക വെബ്സൈറ്റ് വഴിയോ മാത്രമാണ് ഈ നിയമനങ്ങൾ നടക്കുന്നത് എന്നത് ഉദ്യോഗാർത്ഥികൾ നിർബന്ധമായും അറിഞ്ഞിരിക്കേണ്ട കാര്യമാണ്.\n\nഎന്നാൽ ലുലു ഗ്രൂപ്പിന്റെ പേരിൽ വ്യാജ പരസ്യങ്ങൾ നൽകി പണം തട്ടിയെടുക്കുന്ന തട്ടിപ്പ് സംഘങ്ങൾ സജീവമാണെന്ന് മാധ്യമങ്ങളും വിദഗ്ധരും നിരന്തരം മുന്നറിയിപ്പ് നൽകാറുണ്ട്. പ്രോസസ്സിംഗ് ഫീസിന്റെ പേരിൽ വ്യാജ ഏജൻസികൾക്ക് പണം നൽകി വഞ്ചിക്കപ്പെടാതിരിക്കാൻ ഉദ്യോഗാർത്ഥികൾ അതീവ ജാഗ്രത പാലിക്കേണ്ടതുണ്ട്. ഔദ്യോഗിക അറിയിപ്പുകൾ മാത്രം പരിശോധിച്ച് അപേക്ഷിക്കാൻ പ്രത്യേകം ശ്രദ്ധിക്കുക.\n\nഗൾഫ് രാജ്യങ്ങളിൽ ജോലി നേടി ജീവിതം കെട്ടിപ്പടുക്കാൻ ആഗ്രഹിക്കുന്നവർക്ക് ഇതൊരു സുവർണ്ണാവസരമാണ്. ഔദ്യോഗിക ചാനലുകൾ വഴി മാത്രം ഇന്റർവ്യൂകളിൽ പങ്കെടുക്കുക.\n\nനിങ്ങൾ എപ്പോഴെങ്കിലും ഗൾഫ് ജോലികൾക്കായി ഇതുപോലെ ഏജൻസികളെ സമീപിച്ചിട്ടുണ്ടോ? നിങ്ങളുടെ അനുഭവം എന്താണ്?\n\n#LuluGroup #MiddleEastJobs #GulfJobs #LuluRecruitment #YusuffAli #JobOpportunities #GulfNews #Kuttettan\n\nഉറവിടം: Lulu Group International Official Corporate Announcements, Malayalam News Portals, Regional Employment News Reports",
+ "cover": {
+  "tag": "ബ്രേക്കിംഗ്",
+  "top": "മിഡിൽ ഈസ്റ്റ് ജോലി",
+  "big": "ലുലു ഗ്രൂപ്പ്",
+  "highlight": "പ്രധാന അറിയിപ്പ്",
+  "teaser": "ഇന്റർവ്യൂ വിവരങ്ങൾ അറിയൂ...",
+  "art_prompt": "A futuristic glowing retail hypermarket building under a night sky in Dubai, cinematic professional lighting, no people, no text"
+ }
 }
