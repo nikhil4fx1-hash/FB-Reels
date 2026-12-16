@@ -1,8 +1,8 @@
 {
- "status": "choosing",
- "created": 1797390048.8879614,
- "offset": 141182656,
- "topic": "കേരളത്തിന്റെ സ്വന്തം 'ചാരായം' ഇനി ഗൾഫിലേക്ക്; പോളണ്ടിൽ വൻ ഹിറ്റ്!",
+ "status": "planning",
+ "created": 1797393176.589347,
+ "offset": 141182657,
+ "topic": "കൊച്ചി മെട്രോ പിങ്ക് ലൈൻ: കാക്കനാട് ഇനി കലൂരിലേക്ക് 22 മിനിറ്റ്!",
  "suggested_at": 1797391931.930412,
  "seen_topics": [
   "നിയമസഭയിലേക്ക് ഇരച്ചുകയറി ആദിവാസികൾ; ഛത്തീസ്ഗഢിൽ വൻ നാശനഷ്ടം!",
@@ -66,7 +66,7 @@
   "ആയിരം വർഷത്തെ ചരിത്രം; ആനന്ദ് മഹീന്ദ്രയെ അമ്പരപ്പിച്ച ക്ഷേത്രം!",
   "പ്രവർത്തകരോട് ധാർഷ്ട്യം കാണിക്കരുത്; യുപി ബിജെപിക്ക് അമിത് ഷായുടെ മുന്നറിയിപ്പ്!"
  ],
- "context": "കേരളത്തിൽ നിരോധിച്ച ചാരായം പോളണ്ടിൽ നിർമ്മിച്ച് വൻ വിജയമാക്കിയതിന് പിന്നാലെ ഇനി ഗൾഫ് നാടുകളിലേക്ക് വിപണി വ്യാപിപ്പിക്കുന്നു.",
+ "context": "കൊച്ചി മെട്രോയുടെ പിങ്ക് ലൈൻ യാഥാർത്ഥ്യമാകുന്നു; യാത്ര സമയം ഗണ്യമായി കുറയും.",
  "handled": [
   141182438,
   141182441,
@@ -149,163 +149,5 @@
  "style": "slides",
  "cover_style_idx": 4,
  "last_cover_layout": "parchment_split",
- "scenes": [
-  {
-   "narration": "പോളണ്ടിൽ ഹിറ്റായ കേരളത്തിന്റെ ചാരായം ഇനി ഗൾഫിലേക്ക്! മുപ്പത് വർഷത്തെ നിരോധനത്തിന് ശേഷം ചാരായം ആഗോള വിപണിയിലേക്ക് തിരിച്ചുവരികയാണ്.",
-   "keywords": "arrack bottle Poland",
-   "image_prompt": "A cinematic close-up of a premium glass bottle with amber liquid, styled with a nostalgic Indian aesthetic, set against a modern European background, high quality, 8k.",
-   "wiki_title": "Poland",
-   "search_queries": [
-    "traditional arrack bottle",
-    "Poland city skyline night"
-   ],
-   "title": "തിരിച്ചുവരവ്",
-   "points": [
-    "30 വർഷത്തെ നിരോധനം മാറി",
-    "ആഗോള വിപണിയിലേക്ക്"
-   ]
-  },
-  {
-   "narration": "ആയിരത്തി തൊണ്ണൂറ്റി ആറായിട്ടാണ് കേരള സർക്കാർ ചാരായം പൂർണ്ണമായും നിരോധിച്ചത്. ഇത് പതിരണ്ടായിരത്തി അഞ്ഞൂറിലധികം ആളുകളുടെ ജോലി നഷ്ടപ്പെടുത്തി.",
-   "keywords": "1996 Kerala news",
-   "image_prompt": "A black and white nostalgic photo of a traditional Indian distillery from the 1990s, slightly grainy, historical feel.",
-   "wiki_title": "Kerala",
-   "search_queries": [
-    "Kerala 1990s street scene",
-    "old distillery factory"
-   ],
-   "title": "പശ്ചാത്തലം",
-   "points": [
-    "1996-ലെ നിരോധനം",
-    "12,500 പേർക്ക് ജോലി നഷ്ടം"
-   ]
-  },
-  {
-   "narration": "തൃശൂർ സ്വദേശിയായ മിഥുൻ മോഹൻ പോളണ്ടിൽ വെച്ചാണ് ഈ ബ്രാൻഡ് പുനർനിർമ്മിച്ചത്. കരിമ്പ് ശർക്കര ഉപയോഗിച്ച് പഴയ അതേ രുചി അദ്ദേഹം കണ്ടെത്തി.",
-   "keywords": "entrepreneur making drink",
-   "image_prompt": "A professional Malayali entrepreneur in a modern laboratory or distillery setting in Poland, inspecting a bottle, cinematic lighting.",
-   "wiki_title": "Thrissur",
-   "search_queries": [
-    "distillery production process",
-    "molasses pouring into vat"
-   ],
-   "title": "പുതിയ തുടക്കം",
-   "points": [
-    "മിഥുൻ മോഹൻ എന്ന സംരംഭകൻ",
-    "പഴയ അതേ രുചി"
-   ]
-  },
-  {
-   "narration": "മുപ്പത്തിമൂന്ന് ശതമാനം ആൽക്കഹോൾ അടങ്ങിയ ഈ പാനീയം തൊണ്ണൂറ് മില്ലിയുടെ പൊടി കുപ്പികളിലും ലഭ്യമാണ്.",
-   "keywords": "small bottle packaging",
-   "image_prompt": "A collection of small 90ml glass bottles and a large 1 liter bottle arranged elegantly on a wooden table, warm lighting.",
-   "wiki_title": "",
-   "search_queries": [
-    "small glass liquor bottles",
-    "miniature bottle collection"
-   ],
-   "title": "പ്രത്യേകതകൾ",
-   "points": [
-    "33% ആൽക്കഹോൾ",
-    "90ml പൊടി കുപ്പികൾ"
-   ]
-  },
-  {
-   "narration": "ഗൾഫിലെ മലയാളി പ്രവാസികളെ ലക്ഷ്യമിട്ടാണ് യുഎഇയിലേക്ക് ഇത് എത്തിക്കുന്നത്. പോളണ്ടിലെ വിജയത്തിന് പിന്നാലെയാണ് ഈ നീക്കം.",
-   "keywords": "Dubai skyline UAE",
-   "image_prompt": "A beautiful sunset view of the Dubai skyline with skyscrapers, high-end luxury feel.",
-   "wiki_title": "United Arab Emirates",
-   "search_queries": [
-    "Dubai skyline sunset",
-    "UAE luxury lifestyle"
-   ],
-   "title": "ഇനി എന്ത്?",
-   "points": [
-    "യുഎഇ വിപണി ലക്ഷ്യം",
-    "പ്രവാസികൾക്കായി"
-   ]
-  },
-  {
-   "narration": "കേരളത്തിൽ ഇത് നിർമ്മിക്കാൻ നിയമപരമായി കഴിയില്ലെന്ന് സർക്കാർ പറയുന്നുണ്ടെങ്കിലും പ്രവാസികൾ ഇതിനെ വലിയ ആവേശത്തോടെയാണ് സ്വീകരിക്കുന്നത്.",
-   "keywords": "people celebrating",
-   "image_prompt": "A group of diverse people in a modern restaurant setting, smiling and celebrating, warm and joyful atmosphere.",
-   "wiki_title": "Kerala",
-   "search_queries": [
-    "people celebrating party",
-    "Malayali diaspora gathering"
-   ],
-   "title": "പ്രതികരണങ്ങൾ",
-   "points": [
-    "സർക്കാർ നിലപാട്",
-    "പ്രവാസികളുടെ ആവേശം"
-   ]
-  },
-  {
-   "narration": "ദിവസവും ഇതുപോലെയുള്ള വാർത്തകൾ അറിഞ്ഞ് മുന്നേറാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.",
-   "keywords": "follow button",
-   "image_prompt": "A clean, minimal background with a subtle 'follow' icon animation effect, professional look.",
-   "wiki_title": "",
-   "search_queries": [
-    "social media follow icon",
-    "minimalist background"
-   ],
-   "title": "ഫോളോ ചെയ്യൂ",
-   "points": [
-    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
-    "ദിവസവും 60 സെക്കൻഡ് വിശദീകരണം"
-   ]
-  }
- ],
- "caption": "പോളണ്ടിൽ ഹിറ്റായ കേരളത്തിന്റെ ചാരായം ഇനി ഗൾഫിലേക്ക്! 🥃\n\nമുപ്പത് വർഷത്തെ നീണ്ട കാത്തിരിപ്പിന് ശേഷം കേരളത്തിന്റെ തനത് പാനീയമായ ചാരായം ആഗോള വിപണിയിലേക്ക് തിരിച്ചുവരുന്നു. തൃശൂർ സ്വദേശിയും മുൻ മാധ്യമപ്രവർത്തകനുമായ മിഥുൻ മോഹൻ പോളണ്ടിൽ വെച്ചാണ് 'ചാരായം' എന്ന ബ്രാൻഡ് വിജയകരമായി പുനർനിർമ്മിച്ചത്. പോളണ്ടിലെ സ്പിരിറ്റ് മത്സരങ്ങളിൽ സുവർണ്ണ മെഡൽ നേടിയ ഈ ബ്രാൻഡ് ഇപ്പോൾ യുഎഇ ഉൾപ്പെടെയുള്ള ഗൾഫ് രാജ്യങ്ങളിലേക്ക് വിപണി വ്യാപിപ്പിക്കാൻ തയ്യാറെടുക്കുകയാണ്.\n\nഎന്തുകൊണ്ടാണ് ഇത് ഇത്ര വലിയ ചർച്ചയാകുന്നത്? ആയിരത്തി തൊണ്ണൂറ്റി ആറ്-ൽ കേരള സർക്കാർ ചാരായം പൂർണ്ണമായും നിരോധിച്ചതോടെ പതിരണ്ടായിരത്തി അഞ്ഞൂറിലധികം ആളുകൾക്ക് തൊഴിൽ നഷ്ടപ്പെട്ടിരുന്നു. ആരോഗ്യ പ്രശ്നങ്ങളും സാമൂഹിക പ്രശ്നങ്ങളും മുൻനിർത്തിയാണ് അന്നത്തെ സർക്കാർ ഈ തീരുമാനമെടുത്തത്. എന്നാൽ പോളണ്ടിൽ വെച്ച് മിഥുൻ മോഹൻ പഴയ അതേ രുചി കണ്ടെത്താൻ കരിമ്പ് ശർക്കര ഉപയോഗിച്ച് പ്രത്യേക രീതിയിൽ പാനീയം നിർമ്മിച്ചു.\n\nഈ ബ്രാൻഡ് പ്രധാനമായും രണ്ട് രീതിയിലാണ് വിപണിയിലെത്തുന്നത്. മുപ്പത്തിമൂന്ന് ശതമാനം ആൽക്കഹോൾ അടങ്ങിയ വലിയ കുപ്പികളും, പ്രവാസികൾക്ക് എളുപ്പത്തിൽ കൊണ്ടുപോകാൻ സാധിക്കുന്ന തൊണ്ണൂറ് മില്ലിയുടെ 'പൊടി കുപ്പികളും' ഇതിന്റെ പ്രത്യേകതയാണ്. ഗൾഫിലെ മലയാളി പ്രവാസികളെ ലക്ഷ്യമിട്ടാണ് ഈ ചെറിയ കുപ്പികൾ വിപണിയിൽ എത്തിക്കുന്നത്.\n\nകേരളത്തിൽ ഇത് നിർമ്മിക്കാൻ നിലവിൽ നിയമപരമായ തടസ്സങ്ങളുണ്ട്. അബ്കാരി നിയമപ്രകാരം ചാരായം നിർമ്മാണത്തിന് അനുമതിയില്ലെന്ന് എക്സൈസ് ഉദ്യോഗസ്ഥർ വ്യക്തമാക്കുന്നു. എന്നാൽ പ്രവാസികൾക്കിടയിൽ ഈ ബ്രാൻഡ് വലിയ തരംഗമായി മാറിക്കഴിഞ്ഞു.\n\nകേരളത്തിന്റെ തനതായ ഈ പാനീയം വിദേശത്ത് ഇത്ര വലിയ വിജയമാകുന്നതിനെക്കുറിച്ച് നിങ്ങളുടെ അഭിപ്രായം എന്താണ്? പ്രവാസികൾക്കിടയിൽ ഇത് വലിയ മാറ്റമുണ്ടാക്കുമോ?\n\n#Charayam #KeralaNews #MalayaliDiaspora #Poland #UAE #MidhunMohan #KeralaHistory #TrendingNews #Kuttettan\n\nഉറവിടം: Onmanorama, The Hindu, Mathrubhumi",
- "cover": {
-  "tag": "ബ്രേക്കിംഗ്",
-  "top": "പോളണ്ടിൽ ഹിറ്റായ",
-  "big": "ചാരായം",
-  "highlight": "ഇനി ഗൾഫിലേക്ക്!",
-  "teaser": "30 വർഷത്തെ നിരോധനം മാറി...",
-  "art_prompt": "A dramatic, cinematic close-up of an amber liquid splashing in a glass, dark moody background, golden lighting, no text, no people."
- },
- "image_mode": "scrape",
- "suggestions": [
-  {
-   "topic": "കൊച്ചി മെട്രോ പിങ്ക് ലൈൻ: കാക്കനാട് ഇനി കലൂരിലേക്ക് 22 മിനിറ്റ്!",
-   "context": "കൊച്ചി മെട്രോയുടെ പിങ്ക് ലൈൻ യാഥാർത്ഥ്യമാകുന്നു; യാത്ര സമയം ഗണ്യമായി കുറയും.",
-   "where": "Google Trends, news"
-  },
-  {
-   "topic": "ഐപിഎൽ 2027 ലേലം: വമ്പൻ താരങ്ങൾക്കായി ടീമുകൾ മത്സരിക്കും!",
-   "context": "2027-ലെ ഐപിഎൽ പ്ലെയർ ഓക്ഷനെക്കുറിച്ചുള്ള വിവരങ്ങൾ പുറത്തുവരുന്നു.",
-   "where": "Google Trends"
-  },
-  {
-   "topic": "പാകിസ്ഥാനും ശ്രീലങ്കയും ശ്രദ്ധിക്കുക; ഇന്ത്യയുടെ പുതിയ നീക്കം!",
-   "context": "പാകിസ്ഥാനും ശ്രീലങ്കയ്ക്കും തിരിച്ചടിയാകുന്ന റിപ്പോർട്ടുകൾ പുറത്തുവരുന്നതായി മന്ത്രി.",
-   "where": "news"
-  },
-  {
-   "topic": "ഓപ്പറേഷൻ തിയേറ്ററിൽ വാക്കേറ്റം; ആലപ്പുഴയിൽ ഡോക്ടറെ സസ്പെൻഡ് ചെയ്തു!",
-   "context": "ശസ്ത്രക്രിയയ്ക്കിടെ ഡോക്ടർമാർ തമ്മിലുണ്ടായ തർക്കത്തെത്തുടർന്ന് നടപടി.",
-   "where": "news"
-  },
-  {
-   "topic": "ഗ്രീൻലാൻഡ് നമ്മുടേതാണ്; ട്രംപിന്റെ വിചിത്രമായ അവകാശവാദം!",
-   "context": "ഗ്രീൻലാൻഡ് സ്വന്തമാക്കി എന്ന ട്രംപിന്റെ പ്രസ്താവന സോഷ്യൽ മീഡിയയിൽ ചർച്ചയാകുന്നു.",
-   "where": "news, X"
-  },
-  {
-   "topic": "ഗുരുमीत രാം റഹീമിന് തിരിച്ചടി; 20 വർഷത്തെ ശിക്ഷ തുടരും!",
-   "context": "ശിക്ഷാ കാലാവധി നീട്ടിക്കിട്ടണമെന്ന രാം റഹീമിന്റെ ഹർജി ഹൈക്കോടതി തള്ളി.",
-   "where": "news"
-  },
-  {
-   "topic": "ആയിരം വർഷത്തെ ചരിത്രം; ആനന്ദ് മഹീന്ദ്രയെ അമ്പരപ്പിച്ച ക്ഷേത്രം!",
-   "context": "അപൂർവ്വമായ നിർമ്മാണശൈലിയുള്ള ക്ഷേത്രത്തിന്റെ വീഡിയോ മഹീന്ദ്ര പങ്കുവെച്ചു.",
-   "where": "Google Trends, X"
-  },
-  {
-   "topic": "പ്രവർത്തകരോട് ധാർഷ്ട്യം കാണിക്കരുത്; യുപി ബിജെപിക്ക് അമിത് ഷായുടെ മുന്നറിയിപ്പ്!",
-   "context": "സാധാരണ പ്രവർത്തകരെ അവഗണിക്കരുതെന്ന് എംഎൽഎമാരുടെ യോഗത്തിൽ അമിത് ഷാ.",
-   "where": "news"
-  }
- ]
+ "image_mode": "scrape"
 }
