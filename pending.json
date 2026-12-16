@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1797389547.7598298,
+ "status": "waiting_media",
+ "created": 1797390048.8879614,
  "offset": 141182654,
  "topic": "കേരളത്തിന്റെ സ്വന്തം 'ചാരായം' ഇനി ഗൾഫിലേക്ക്; പോളണ്ടിൽ വൻ ഹിറ്റ്!",
  "suggested_at": 1797388425.4452577,
@@ -121,33 +121,148 @@
  ],
  "hook": {
   "type": "result",
-  "verbal": "ലുലു ഗ്രൂപ്പ് മിഡിൽ ഈസ്റ്റിലേക്ക് പുതിയ തൊഴിലവസരങ്ങൾ പ്രഖ്യാപിച്ചു!",
-  "text": "ലുലു തൊഴിലവസരങ്ങൾ"
+  "verbal": "പോളണ്ടിൽ ഹിറ്റായ കേരളത്തിന്റെ ചാരായം ഇനി ഗൾഫിലേക്ക്!",
+  "text": "പോളണ്ടിൽ ഹിറ്റായ ചാരായം ഇനി ഗൾഫിലേക്ക്!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "വ്യാജ ഏജൻസികളിൽ പണം കൊടുത്ത് പണി വാങ്ങരുത്!"
+   "text": "ചാരായം നിരോധിച്ചതുകൊണ്ട് അത് ഇല്ലാതായി എന്ന് കരുതരുത്"
   },
   {
    "type": "number",
-   "text": "മിഡിൽ ഈസ്റ്റിൽ ജോലി ആഗ്രഹിക്കുന്നവർ ഉടൻ അറിയുക!"
+   "text": "മുപ്പത് വർഷത്തിന് ശേഷം ചാരായം തിരിച്ചുവരുന്നു"
   },
   {
    "type": "result",
-   "text": "ലുലു ഗ്രൂപ്പ് മിഡിൽ ഈസ്റ്റിലേക്ക് പുതിയ തൊഴിലവസരങ്ങൾ പ്രഖ്യാപിച്ചു!"
+   "text": "പോളണ്ടിൽ ഹിറ്റായ കേരളത്തിന്റെ ചാരായം ഇനി ഗൾഫിലേക്ക്!"
   },
   {
    "type": "question",
-   "text": "ഗൾഫിൽ ലുലുവിൽ ജോലി ആഗ്രഹിക്കുന്നുണ്ടോ?"
+   "text": "കേരളത്തിൽ നിരോധിച്ച ചാരായം എങ്ങനെ പോളണ്ടിൽ ഹിറ്റായി?"
   },
   {
    "type": "secret",
-   "text": "ലുലു ഗ്രൂപ്പ് ഇന്റർവ്യൂവിന്റെ യഥാർത്ഥ രഹസ്യം ഇതാണ്!"
+   "text": "പോളണ്ടിൽ വിറ്റഴിക്കുന്ന ഈ ചാരായം കേരളത്തിന്റേതാണ്!"
   }
  ],
  "style": "slides",
  "cover_style_idx": 4,
  "last_cover_layout": "royal_framed_hero",
- "image_mode": "scrape"
+ "scenes": [
+  {
+   "narration": "പോളണ്ടിൽ ഹിറ്റായ കേരളത്തിന്റെ ചാരായം ഇനി ഗൾഫിലേക്ക്! മുപ്പത് വർഷത്തെ നിരോധനത്തിന് ശേഷം ചാരായം ആഗോള വിപണിയിലേക്ക് തിരിച്ചുവരികയാണ്.",
+   "keywords": "arrack bottle Poland",
+   "image_prompt": "A cinematic close-up of a premium glass bottle with amber liquid, styled with a nostalgic Indian aesthetic, set against a modern European background, high quality, 8k.",
+   "wiki_title": "Poland",
+   "search_queries": [
+    "traditional arrack bottle",
+    "Poland city skyline night"
+   ],
+   "title": "തിരിച്ചുവരവ്",
+   "points": [
+    "30 വർഷത്തെ നിരോധനം മാറി",
+    "ആഗോള വിപണിയിലേക്ക്"
+   ]
+  },
+  {
+   "narration": "ആയിരത്തി തൊണ്ണൂറ്റി ആറായിട്ടാണ് കേരള സർക്കാർ ചാരായം പൂർണ്ണമായും നിരോധിച്ചത്. ഇത് പതിരണ്ടായിരത്തി അഞ്ഞൂറിലധികം ആളുകളുടെ ജോലി നഷ്ടപ്പെടുത്തി.",
+   "keywords": "1996 Kerala news",
+   "image_prompt": "A black and white nostalgic photo of a traditional Indian distillery from the 1990s, slightly grainy, historical feel.",
+   "wiki_title": "Kerala",
+   "search_queries": [
+    "Kerala 1990s street scene",
+    "old distillery factory"
+   ],
+   "title": "പശ്ചാത്തലം",
+   "points": [
+    "1996-ലെ നിരോധനം",
+    "12,500 പേർക്ക് ജോലി നഷ്ടം"
+   ]
+  },
+  {
+   "narration": "തൃശൂർ സ്വദേശിയായ മിഥുൻ മോഹൻ പോളണ്ടിൽ വെച്ചാണ് ഈ ബ്രാൻഡ് പുനർനിർമ്മിച്ചത്. കരിമ്പ് ശർക്കര ഉപയോഗിച്ച് പഴയ അതേ രുചി അദ്ദേഹം കണ്ടെത്തി.",
+   "keywords": "entrepreneur making drink",
+   "image_prompt": "A professional Malayali entrepreneur in a modern laboratory or distillery setting in Poland, inspecting a bottle, cinematic lighting.",
+   "wiki_title": "Thrissur",
+   "search_queries": [
+    "distillery production process",
+    "molasses pouring into vat"
+   ],
+   "title": "പുതിയ തുടക്കം",
+   "points": [
+    "മിഥുൻ മോഹൻ എന്ന സംരംഭകൻ",
+    "പഴയ അതേ രുചി"
+   ]
+  },
+  {
+   "narration": "മുപ്പത്തിമൂന്ന് ശതമാനം ആൽക്കഹോൾ അടങ്ങിയ ഈ പാനീയം തൊണ്ണൂറ് മില്ലിയുടെ പൊടി കുപ്പികളിലും ലഭ്യമാണ്.",
+   "keywords": "small bottle packaging",
+   "image_prompt": "A collection of small 90ml glass bottles and a large 1 liter bottle arranged elegantly on a wooden table, warm lighting.",
+   "wiki_title": "",
+   "search_queries": [
+    "small glass liquor bottles",
+    "miniature bottle collection"
+   ],
+   "title": "പ്രത്യേകതകൾ",
+   "points": [
+    "33% ആൽക്കഹോൾ",
+    "90ml പൊടി കുപ്പികൾ"
+   ]
+  },
+  {
+   "narration": "ഗൾഫിലെ മലയാളി പ്രവാസികളെ ലക്ഷ്യമിട്ടാണ് യുഎഇയിലേക്ക് ഇത് എത്തിക്കുന്നത്. പോളണ്ടിലെ വിജയത്തിന് പിന്നാലെയാണ് ഈ നീക്കം.",
+   "keywords": "Dubai skyline UAE",
+   "image_prompt": "A beautiful sunset view of the Dubai skyline with skyscrapers, high-end luxury feel.",
+   "wiki_title": "United Arab Emirates",
+   "search_queries": [
+    "Dubai skyline sunset",
+    "UAE luxury lifestyle"
+   ],
+   "title": "ഇനി എന്ത്?",
+   "points": [
+    "യുഎഇ വിപണി ലക്ഷ്യം",
+    "പ്രവാസികൾക്കായി"
+   ]
+  },
+  {
+   "narration": "കേരളത്തിൽ ഇത് നിർമ്മിക്കാൻ നിയമപരമായി കഴിയില്ലെന്ന് സർക്കാർ പറയുന്നുണ്ടെങ്കിലും പ്രവാസികൾ ഇതിനെ വലിയ ആവേശത്തോടെയാണ് സ്വീകരിക്കുന്നത്.",
+   "keywords": "people celebrating",
+   "image_prompt": "A group of diverse people in a modern restaurant setting, smiling and celebrating, warm and joyful atmosphere.",
+   "wiki_title": "Kerala",
+   "search_queries": [
+    "people celebrating party",
+    "Malayali diaspora gathering"
+   ],
+   "title": "പ്രതികരണങ്ങൾ",
+   "points": [
+    "സർക്കാർ നിലപാട്",
+    "പ്രവാസികളുടെ ആവേശം"
+   ]
+  },
+  {
+   "narration": "ദിവസവും ഇതുപോലെയുള്ള വാർത്തകൾ അറിഞ്ഞ് മുന്നേറാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.",
+   "keywords": "follow button",
+   "image_prompt": "A clean, minimal background with a subtle 'follow' icon animation effect, professional look.",
+   "wiki_title": "",
+   "search_queries": [
+    "social media follow icon",
+    "minimalist background"
+   ],
+   "title": "ഫോളോ ചെയ്യൂ",
+   "points": [
+    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
+    "ദിവസവും 60 സെക്കൻഡ് വിശദീകരണം"
+   ]
+  }
+ ],
+ "caption": "പോളണ്ടിൽ ഹിറ്റായ കേരളത്തിന്റെ ചാരായം ഇനി ഗൾഫിലേക്ക്! 🥃\n\nമുപ്പത് വർഷത്തെ നീണ്ട കാത്തിരിപ്പിന് ശേഷം കേരളത്തിന്റെ തനത് പാനീയമായ ചാരായം ആഗോള വിപണിയിലേക്ക് തിരിച്ചുവരുന്നു. തൃശൂർ സ്വദേശിയും മുൻ മാധ്യമപ്രവർത്തകനുമായ മിഥുൻ മോഹൻ പോളണ്ടിൽ വെച്ചാണ് 'ചാരായം' എന്ന ബ്രാൻഡ് വിജയകരമായി പുനർനിർമ്മിച്ചത്. പോളണ്ടിലെ സ്പിരിറ്റ് മത്സരങ്ങളിൽ സുവർണ്ണ മെഡൽ നേടിയ ഈ ബ്രാൻഡ് ഇപ്പോൾ യുഎഇ ഉൾപ്പെടെയുള്ള ഗൾഫ് രാജ്യങ്ങളിലേക്ക് വിപണി വ്യാപിപ്പിക്കാൻ തയ്യാറെടുക്കുകയാണ്.\n\nഎന്തുകൊണ്ടാണ് ഇത് ഇത്ര വലിയ ചർച്ചയാകുന്നത്? ആയിരത്തി തൊണ്ണൂറ്റി ആറ്-ൽ കേരള സർക്കാർ ചാരായം പൂർണ്ണമായും നിരോധിച്ചതോടെ പതിരണ്ടായിരത്തി അഞ്ഞൂറിലധികം ആളുകൾക്ക് തൊഴിൽ നഷ്ടപ്പെട്ടിരുന്നു. ആരോഗ്യ പ്രശ്നങ്ങളും സാമൂഹിക പ്രശ്നങ്ങളും മുൻനിർത്തിയാണ് അന്നത്തെ സർക്കാർ ഈ തീരുമാനമെടുത്തത്. എന്നാൽ പോളണ്ടിൽ വെച്ച് മിഥുൻ മോഹൻ പഴയ അതേ രുചി കണ്ടെത്താൻ കരിമ്പ് ശർക്കര ഉപയോഗിച്ച് പ്രത്യേക രീതിയിൽ പാനീയം നിർമ്മിച്ചു.\n\nഈ ബ്രാൻഡ് പ്രധാനമായും രണ്ട് രീതിയിലാണ് വിപണിയിലെത്തുന്നത്. മുപ്പത്തിമൂന്ന് ശതമാനം ആൽക്കഹോൾ അടങ്ങിയ വലിയ കുപ്പികളും, പ്രവാസികൾക്ക് എളുപ്പത്തിൽ കൊണ്ടുപോകാൻ സാധിക്കുന്ന തൊണ്ണൂറ് മില്ലിയുടെ 'പൊടി കുപ്പികളും' ഇതിന്റെ പ്രത്യേകതയാണ്. ഗൾഫിലെ മലയാളി പ്രവാസികളെ ലക്ഷ്യമിട്ടാണ് ഈ ചെറിയ കുപ്പികൾ വിപണിയിൽ എത്തിക്കുന്നത്.\n\nകേരളത്തിൽ ഇത് നിർമ്മിക്കാൻ നിലവിൽ നിയമപരമായ തടസ്സങ്ങളുണ്ട്. അബ്കാരി നിയമപ്രകാരം ചാരായം നിർമ്മാണത്തിന് അനുമതിയില്ലെന്ന് എക്സൈസ് ഉദ്യോഗസ്ഥർ വ്യക്തമാക്കുന്നു. എന്നാൽ പ്രവാസികൾക്കിടയിൽ ഈ ബ്രാൻഡ് വലിയ തരംഗമായി മാറിക്കഴിഞ്ഞു.\n\nകേരളത്തിന്റെ തനതായ ഈ പാനീയം വിദേശത്ത് ഇത്ര വലിയ വിജയമാകുന്നതിനെക്കുറിച്ച് നിങ്ങളുടെ അഭിപ്രായം എന്താണ്? പ്രവാസികൾക്കിടയിൽ ഇത് വലിയ മാറ്റമുണ്ടാക്കുമോ?\n\n#Charayam #KeralaNews #MalayaliDiaspora #Poland #UAE #MidhunMohan #KeralaHistory #TrendingNews #Kuttettan\n\nഉറവിടം: Onmanorama, The Hindu, Mathrubhumi",
+ "cover": {
+  "tag": "ബ്രേക്കിംഗ്",
+  "top": "പോളണ്ടിൽ ഹിറ്റായ",
+  "big": "ചാരായം",
+  "highlight": "ഇനി ഗൾഫിലേക്ക്!",
+  "teaser": "30 വർഷത്തെ നിരോധനം മാറി...",
+  "art_prompt": "A dramatic, cinematic close-up of an amber liquid splashing in a glass, dark moody background, golden lighting, no text, no people."
+ }
 }
