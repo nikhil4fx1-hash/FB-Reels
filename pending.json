@@ -1,8 +1,8 @@
 {
- "status": "posted",
- "created": 1797411216.0158446,
- "offset": 141182666,
- "topic": "ലേലത്തിൽ റെക്കോർഡ് തുക; 28 കോടിക്ക് പതിരാനയെ വാങ്ങി മുംബൈ ഇന്ത്യൻസ്\n   ↳ ഐപിഎൽ താരലേലത്തിൽ ചരിത്രത്തിലെ ഏറ്റവും ഉയർന്ന തുകയായ 28 കോടി രൂപയ്ക്കാണ് മതീഷ പതിരാനയെ മുംബൈ സ്വന്തമാക്കിയത്.",
+ "status": "planning",
+ "created": 1797411962.6814961,
+ "offset": 141182667,
+ "topic": "കേരളത്തിൽ സോളാർ വ്യാപകമാകുന്നു; കെ.എസ്.ഇ.ബിക്ക് വൈദ്യുതി വിൽപ്പനയിൽ ഇടിവ്\n   ↳ ഗാർഹിക ആവശ്യങ്ങൾക്കായി കൂടുതൽ ആളുകൾ റൂഫ്ടോപ്പ് സോളാറിലേക്ക് തിരിഞ്ഞതോടെ കെഎസ്ഇബിയിൽ നിന്നുള്ള പവർ ഉപയോഗത്തിൽ കുറവുണ്ടായി.",
  "suggested_at": 1797409755.6893485,
  "seen_topics": [
   "കെപിസിസിയുടെ മാപ്പപേക്ഷ തള്ളി സുപ്രീം കോടതി",
@@ -149,111 +149,5 @@
  "style": "slides",
  "cover_style_idx": 2,
  "last_cover_layout": "editorial_staggered",
- "scenes": [
-  {
-   "narration": "ഇരുപത്തിയെട്ട് കോടി രൂപയ്ക്ക് ലേലം ഉറപ്പിച്ചെങ്കിലും മതീഷ പതിരാനയുടെ കൈയ്യിൽ കിട്ടുന്നത് വെറും പതിനെട്ട് കോടി രൂപ മാത്രമാണ്. രണ്ടായിരത്തി ഇരുപത്തിയേഴ് ഐപിഎൽ ലേലത്തിലാണ് ഈ ചരിത്ര നേട്ടം.",
-   "keywords": "Pathirana auction celebration",
-   "image_prompt": "A dramatic low angle shot of a young Sri Lankan fast bowler with a slinging action, wearing a blue jersey, standing in a stadium under bright spotlights.",
-   "wiki_title": "Matheesha Pathirana",
-   "search_queries": [
-    "Matheesha Pathirana bowling action",
-    "IPL auction 2027 Goa venue"
-   ],
-   "title": "ചരിത്ര ലേലം",
-   "points": [
-    "28 കോടിയുടെ റെക്കോർഡ്",
-    "പതിരാന മുംബൈയിലേക്ക്",
-    "ഐപിഎൽ ചരിത്രത്തിലെ ടോപ്"
-   ]
-  },
-  {
-   "narration": "രണ്ട് കോടി അടിസ്ഥാന വിലയുണ്ടായിരുന്ന താരത്തിനായി ചെന്നൈ സൂപ്പർ കിങ്‌സും പഞ്ചാബും ഡൽഹിയും കടുത്ത പോരാട്ടം നടത്തി. ഒടുവിൽ ഇരുപത്തിയെട്ട് കോടിക്ക് മുംബൈ ലേലം ഉറപ്പിച്ചു.",
-   "keywords": "IPL auction bidding",
-   "image_prompt": "A high-stakes auction room with team owners holding up paddles, intense faces, and digital screens showing price rising rapidly.",
-   "wiki_title": "Mumbai Indians",
-   "search_queries": [
-    "IPL auction bidding war",
-    "Mumbai Indians table IPL auction"
-   ],
-   "title": "വാശിയേറിയ ലേലം",
-   "points": [
-    "4 ടീമുകൾ രംഗത്ത്",
-    "പഞ്ചാബും ഡൽഹിയും പൊരുതി",
-    "മുംബൈയുടെ ഫൈനൽ ബിഡ്"
-   ]
-  },
-  {
-   "narration": "ബേബി മലിംഗ എന്നറിയപ്പെടുന്ന പതിരാനയെ മുംബൈ വാങ്ങിയത് ബുംറയ്ക്കും അർഷ്ദീപിനും ഒപ്പം ചേർക്കാനാണ്. ഐപിഎല്ലിലെ തന്നെ ഏറ്റവും മാരകമായ ബൗളിംഗ് നിരയായിരിക്കും ഇത്.",
-   "keywords": "Bumrah Pathirana Arshdeep",
-   "image_prompt": "A montage of three world-class fast bowlers in action, focusing on their intense expressions and bowling grips.",
-   "wiki_title": "Jasprit Bumrah",
-   "search_queries": [
-    "Jasprit Bumrah and Arshdeep Singh",
-    "Matheesha Pathirana yorker"
-   ],
-   "title": "മുംബൈയുടെ തന്ത്രം",
-   "points": [
-    "ബുംറ-അർഷ്ദീപ്-പതിരാന",
-    "മാരക ബൗളിംഗ് നിര",
-    "ഡെത്ത് ഓവർ സ്പെഷ്യലിസ്റ്റ്"
-   ]
-  },
-  {
-   "narration": "എന്നാൽ ഈ നീക്കം വലിയ റിസ്കാണെന്നും വിമർശനമുണ്ട്. കഴിഞ്ഞ സീസണിൽ പരിക്കു കാരണം കൊൽക്കത്തയ്ക്കായി ഒരു മത്സരം മാത്രമാണ് പതിരാന കളിച്ചത്.",
-   "keywords": "Pathirana injury concern",
-   "image_prompt": "A close up of a cricketer sitting on the grass looking disappointed, holding his leg, with a blurred stadium background.",
-   "wiki_title": "Kolkata Knight Riders",
-   "search_queries": [
-    "Matheesha Pathirana injury IPL",
-    "cricket injury recovery"
-   ],
-   "title": "വലിയ റിസ്ക്?",
-   "points": [
-    "പരിക്കിന്റെ ചരിത്രം",
-    "കഴിഞ്ഞ തവണ 1 കളി മാത്രം",
-    "വിമർശനവുമായി വിദഗ്ധർ"
-   ]
-  },
-  {
-   "narration": "വിദേശ താരങ്ങളുടെ ശമ്പള പരിധി നിയമം കാരണമാണ് പതിരാനയ്ക്ക് പതിനെട്ട് കോടി മാത്രം ലഭിക്കുന്നത്. ബാക്കി പത്ത് കോടി രൂപ ബിസിസിഐയുടെ പ്ലെയർ വെൽഫെയർ ഫണ്ടിലേക്ക് പോകും.",
-   "keywords": "BCCI salary rules",
-   "image_prompt": "A 3D illustration of a pile of gold coins being split into two parts, one larger than the other, with a BCCI logo in the background.",
-   "wiki_title": "Board of Control for Cricket in India",
-   "search_queries": [
-    "BCCI logo official",
-    "IPL overseas player salary cap rule"
-   ],
-   "title": "പണം എങ്ങോട്ട്?",
-   "points": [
-    "ശമ്പളം 18 കോടി മാത്രം",
-    "10 കോടി ബിസിസിഐയ്ക്ക്",
-    "വിദേശ താരങ്ങൾക്ക് നിയമം"
-   ]
-  },
-  {
-   "narration": "ഇതുപോലെ ട്രെൻഡിംഗ് വാർത്തകളുടെ കൃത്യമായ വിശകലനങ്ങൾ ദിവസവും അറുപത് സെക്കൻഡിൽ ലഭിക്കാൻ കുട്ടേട്ടൻ ഫേസ്ബുക്ക് പേജ് ഇപ്പോൾ തന്നെ ഫോളോ ചെയ്യൂ.",
-   "keywords": "follow social media",
-   "image_prompt": "A friendly Kerala man smiling and pointing towards a 'Follow' button on a stylized smartphone screen.",
-   "wiki_title": "Facebook",
-   "search_queries": [
-    "social media follow icon",
-    "Malayalam news reader illustration"
-   ],
-   "title": "ഫോളോ ചെയ്യൂ",
-   "points": [
-    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
-    "ദിവസവും 60 സെക്കൻഡ് വാർത്തകൾ"
-   ]
-  }
- ],
- "caption": "ഐപിഎൽ ചരിത്രം തിരുത്തി മതീഷ പതിരാന! 28 കോടിയുടെ റെക്കോർഡ് ലേലം 🏏\n\nരണ്ടായിരത്തി ഇരുപത്തിയേഴ് ഐപിഎൽ മിനി ലേലത്തിൽ ക്രിക്കറ്റ് ലോകത്തെ ഞെട്ടിച്ചുകൊണ്ട് ശ്രീലങ്കൻ യുവ പേസർ മതീഷ പതിരാന ചരിത്രം കുറിച്ചിരിക്കുകയാണ്. ഗോവയിൽ നടന്ന ലേലത്തിൽ ഇരുപത്തിയെട്ട് കോടി രൂപയ്ക്കാണ് മുംബൈ ഇന്ത്യൻസ് താരത്തെ സ്വന്തമാക്കിയത്. ഇതോടെ ഐപിഎൽ ചരിത്രത്തിലെ ഏറ്റവും വിലപിടിപ്പുള്ള താരമായി ഇരുപത്തിമൂന്നുകാരനായ പതിരാന മാറി. രണ്ടായിരത്തി ഇരുപത്തിയഞ്ചിൽ റിഷഭ് പന്തിന് ലഭിച്ച ഇരുപത്തിയേഴ് കോടി രൂപയുടെ റെക്കോർഡാണ് ഇതോടെ തകർന്നത്.\n\nഎന്തിനാണ് മുംബൈ ഇത്രയും വലിയ തുക പതിരാനയ്ക്കായി ചിലവാക്കിയത്? ഡെത്ത് ഓവറുകളിലെ കൃത്യതയാർന്ന യോർക്കറുകളും ലസിത് മലിംഗയെ ഓർമ്മിപ്പിക്കുന്ന ബൗളിംഗ് ആക്ഷനുമാണ് പതിരാനയെ പ്രിയങ്കരനാക്കുന്നത്. ജസ്പ്രീത് ബുംറ, അർഷ്ദീപ് സിംഗ് എന്നിവർക്കൊപ്പം പതിരാന കൂടി എത്തുന്നതോടെ ഐപിഎല്ലിലെ ഏറ്റവും കരുത്തുറ്റ ബൗളിംഗ് നിരയായി മുംബൈ ഇന്ത്യൻസ് മാറും. ചെന്നൈ സൂപ്പർ കിങ്‌സ്, പഞ്ചാബ് കിങ്‌സ്, ഡൽഹി ക്യാപിറ്റൽസ് എന്നീ ടീമുകളുമായി കടുത്ത പോരാട്ടം നടത്തിയാണ് മുംബൈ ലേലം ജയിച്ചത്.\n\nഎന്നാൽ ലേലത്തുക ഇരുപത്തിയെട്ട് കോടിയാണെങ്കിലും പതിരാനയുടെ കൈയ്യിൽ കിട്ടുന്നത് പതിനെട്ട് കോടി രൂപ മാത്രമാണ്. ബിസിസിഐയുടെ പുതിയ നിയമപ്രകാരം മിനി ലേലത്തിൽ വിദേശ താരങ്ങളുടെ ശമ്പളത്തിന് പരിധിയുണ്ട്. ഉയർന്ന ലേലത്തുകയുടെ ബാക്കി വരുന്ന പത്ത് കോടി രൂപ ബിസിസിഐയുടെ പ്ലെയർ വെൽഫെയർ ഫണ്ടിലേക്കാണ് പോകുക. ഇന്ത്യൻ താരങ്ങൾക്ക് ഈ നിയമം ബാധകമല്ല.\n\nപതിരാനയുടെ ഈ റെക്കോർഡ് നേട്ടത്തിന് പിന്നിൽ വലിയൊരു റിസ്ക് കൂടി മുംബൈ എടുക്കുന്നുണ്ട്. കഴിഞ്ഞ സീസണിൽ കൊൽക്കത്ത നൈറ്റ് റൈഡേഴ്സ് പതിനെട്ട് കോടിക്ക് വാങ്ങിയെങ്കിലും പരിക്കു കാരണം ഒരു മത്സരം മാത്രമാണ് പതിരാന കളിച്ചത്. അതിനുശേഷം മത്സരരംഗത്ത് സജീവമല്ലാത്ത താരത്തിനായി ഇത്രയും തുക മുടക്കിയത് ശരിയായ തീരുമാനമാണോ എന്ന ചർച്ച ക്രിക്കറ്റ് ലോകത്ത് സജീവമാണ്.\n\nശ്രീലങ്കയിലെ കാൻഡിയിൽ ജനിച്ച പതിരാന, എംഎസ് ധോണിയുടെ കീഴിൽ ചെന്നൈയിലൂടെയാണ് വളർന്നത്. പാകിസ്ഥാൻ സൂപ്പർ ലീഗിൽ നിന്നുള്ള വലിയ ഓഫറുകൾ വേണ്ടെന്നു വെച്ച് ഐപിഎൽ ലേലത്തിന് വന്ന പതിരാനയുടെ തീരുമാനം നൂറു ശതമാനം ശരിയാണെന്ന് ഈ ലേലം തെളിയിക്കുന്നു. പരിക്കില്ലാതെ സീസൺ മുഴുവൻ കളിക്കാൻ പതിരാനയ്ക്ക് സാധിച്ചാൽ മുംബൈയ്ക്ക് അത് വലിയ നേട്ടമാകും.\n\nപരിക്കിന്റെ വലിയ ചരിത്രമുള്ള ഒരു താരത്തിന് ഇരുപത്തിയെട്ട് കോടി രൂപ നൽകുന്നത് മുംബൈ ഇന്ത്യൻസിന്റെ ഭാഗത്തുനിന്നുള്ള വലിയൊരു ചൂതാട്ടമാണോ? അതോ ബുംറയും പതിരാനയും ചേരുന്നത് മുംബൈയെ കിരീടത്തിലേക്ക് നയിക്കുമോ? നിങ്ങളുടെ അഭിപ്രായം എന്താണ്?\n\n#IPL2027 #Matheesha Pathirana #MumbaiIndians #IPLRecord #CricketNews #Kuttettan #MalayalamNews #BCCI",
- "cover": {
-  "tag": "ബ്രേക്കിംഗ്",
-  "top": "പതിരാനയ്ക്ക് 28 കോടി!",
-  "big": "റെക്കോർഡ്",
-  "highlight": "ചരിത്രം തിരുത്തി!",
-  "teaser": "പക്ഷേ കൈയ്യിൽ കിട്ടുന്നത് 18 കോടി മാത്രം",
-  "art_prompt": "A cinematic close-up of a cricket ball hitting the stumps with sparks flying, dark blue stadium background with dramatic lighting, no text or people."
- },
  "image_mode": "scrape"
 }
