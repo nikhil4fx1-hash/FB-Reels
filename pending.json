@@ -1,7 +1,7 @@
 {
- "status": "waiting_media",
+ "status": "posted",
  "created": 1797436117.8426337,
- "offset": 141182683,
+ "offset": 141182685,
  "topic": "കൂടത്തായി കേസ് പശ്ചാത്തലമാക്കിയ 'അണലി' സീരീസിന് ഹൈക്കോടതിയുടെ പച്ചക്കൊടി!",
  "suggested_at": 1797435328.6824865,
  "seen_topics": [
@@ -147,8 +147,8 @@
   }
  ],
  "style": "slides",
- "cover_style_idx": 0,
- "last_cover_layout": "sunburst_stamp",
+ "cover_style_idx": 2,
+ "last_cover_layout": "royal_framed_hero",
  "scenes": [
   {
    "narration": "കൂടത്തായി കേസ് ആസ്പദമാക്കിയ അണലി സീരീസിന്റെ വിലക്ക് ഹൈക്കോടതി നീക്കി! വിവാദമായ കൂടത്തായി കൊലപാതക പരമ്പര പശ്ചാത്തലമാക്കിയ വെബ് സീരീസിന്റെ റിലീസിനാണ് കോടതി പച്ചക്കൊടി കാട്ടിയത്.",
