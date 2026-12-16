@@ -68,7 +68,6 @@
  ],
  "context": "കേരളത്തിൽ നിരോധിച്ച ചാരായം പോളണ്ടിൽ നിർമ്മിച്ച് വൻ വിജയമാക്കിയതിന് പിന്നാലെ ഇനി ഗൾഫ് നാടുകളിലേക്ക് വിപണി വ്യാപിപ്പിക്കുന്നു.",
  "handled": [
-  141182435,
   141182438,
   141182441,
   141182445,
@@ -117,7 +116,8 @@
   141182634,
   141182641,
   141182648,
-  141182652
+  141182652,
+  141182655
  ],
  "hook": {
   "type": "result",
@@ -264,5 +264,6 @@
   "highlight": "ഇനി ഗൾഫിലേക്ക്!",
   "teaser": "30 വർഷത്തെ നിരോധനം മാറി...",
   "art_prompt": "A dramatic, cinematic close-up of an amber liquid splashing in a glass, dark moody background, golden lighting, no text, no people."
- }
+ },
+ "image_mode": "scrape"
 }
