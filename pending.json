@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1797435774.7031326,
+ "status": "waiting_media",
+ "created": 1797436117.8426337,
  "offset": 141182683,
  "topic": "കൂടത്തായി കേസ് പശ്ചാത്തലമാക്കിയ 'അണലി' സീരീസിന് ഹൈക്കോടതിയുടെ പച്ചക്കൊടി!",
  "suggested_at": 1797435328.6824865,
@@ -120,34 +120,140 @@
   141182680
  ],
  "hook": {
-  "type": "number",
-  "verbal": "ഡിസംബർ മുപ്പത്തിയൊന്നിന് മുമ്പ് നിങ്ങൾ തീർക്കേണ്ട മൂന്ന് പ്രധാന സാമ്പത്തിക കാര്യങ്ങൾ ഇതാ.",
-  "text": "ഡിസംബർ 31: 3 പ്രധാന മാറ്റങ്ങൾ!"
+  "type": "result",
+  "verbal": "കൂടത്തായി കേസ് ആസ്പദമാക്കിയ അണലി സീരീസിന്റെ വിലക്ക് ഹൈക്കോടതി നീക്കി!",
+  "text": "അണലി സീരീസിന് അനുമതി!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "ഡിസംബർ മുപ്പത്തിയൊന്നിന് മുമ്പ് ഇത് ചെയ്തില്ലെങ്കിൽ പണി പാളും!"
+   "text": "കൂടത്തായി കേസ് സീരീസ് കോടതി വിലക്കുമെന്ന് കരുതിയവർക്ക് തെറ്റി!"
   },
   {
    "type": "number",
-   "text": "ഡിസംബർ മുപ്പത്തിയൊന്നിന് മുമ്പ് തീർക്കേണ്ട മൂന്ന് പ്രധാന സാമ്പത്തിക കാര്യങ്ങൾ."
+   "text": "കൂടത്തായി പശ്ചാത്തലമാക്കിയ അണലി സീരീസിന് ഹൈക്കോടതിയുടെ ഗ്രീൻ സിഗ്നൽ!"
   },
   {
    "type": "result",
-   "text": "നിങ്ങളുടെ ബാങ്ക് അക്കൗണ്ട് മരവിപ്പിച്ചേക്കാം, ഈ മാറ്റങ്ങൾ ശ്രദ്ധിച്ചില്ലെങ്കിൽ."
+   "text": "കൂടത്തായി കേസ് ആസ്പദമാക്കിയ അണലി സീരീസിന്റെ വിലക്ക് ഹൈക്കോടതി നീക്കി!"
   },
   {
    "type": "question",
-   "text": "ആധാർ സൗജന്യമായി അപ്ഡേറ്റ് ചെയ്യാനുള്ള അവസാന തീയതി അറിയാമോ?"
+   "text": "കൂടത്തായി കൊലപാതകങ്ങൾ പറയുന്ന അണലി സീരീസ് റിലീസ് തടയാതിരുന്നത് എന്തുകൊണ്ട്?"
   },
   {
    "type": "secret",
-   "text": "ഡിസംബർ മുപ്പത്തിയൊന്നിന് മുമ്പ് ഈ രേഖകൾ പുതുക്കിയില്ലെങ്കിൽ പിഴ ഉറപ്പാണ്."
+   "text": "അണലി സീരീസിന് ഹൈക്കോടതി അനുമതി നൽകിയതിന് പിന്നിലെ നിയമപരമായ കാരണം!"
   }
  ],
  "style": "slides",
  "cover_style_idx": 0,
  "last_cover_layout": "sunburst_stamp",
- "image_mode": "scrape"
+ "scenes": [
+  {
+   "narration": "കൂടത്തായി കേസ് ആസ്പദമാക്കിയ അണലി സീരീസിന്റെ വിലക്ക് ഹൈക്കോടതി നീക്കി! വിവാദമായ കൂടത്തായി കൊലപാതക പരമ്പര പശ്ചാത്തലമാക്കിയ വെബ് സീരീസിന്റെ റിലീസിനാണ് കോടതി പച്ചക്കൊടി കാട്ടിയത്.",
+   "keywords": "kerala high court",
+   "image_prompt": "Exterior view of Kerala High Court building under a clear sky, cinematic establishing shot, professional news photography style",
+   "wiki_title": "High Court of Kerala",
+   "search_queries": [
+    "Kerala High Court building Kochi",
+    "High Court of Kerala Ernakulam"
+   ],
+   "title": "കോടതി വിധി",
+   "points": [
+    "അണലി സീരീസിന് അനുമതി",
+    "ഹൈക്കോടതി പച്ചക്കൊടി",
+    "കൂടത്തായി പശ്ചാത്തലം"
+   ]
+  },
+  {
+   "narration": "ഇരകളുടെ കുടുംബത്തിന് ഇത് വീണ്ടും മാനസിക ആഘാതമുണ്ടാക്കുമെന്നും സ്വകാര്യത ലംഘിക്കപ്പെടുമെന്നും ചൂണ്ടിക്കാട്ടിയാണ് റിലീസ് തടയണമെന്ന് ആവശ്യപ്പെട്ട് ഹർജിക്കാർ ഹൈക്കോടതിയെ സമീപിച്ചത്.",
+   "keywords": "legal petition justice",
+   "image_prompt": "Legal paperwork on a dark wooden lawyer desk with a judge gavel and balance scale, dramatic cinematic lighting",
+   "wiki_title": "Right to privacy",
+   "search_queries": [
+    "law court justice gavel scales",
+    "legal petition documents table"
+   ],
+   "title": "ഹർജിക്കാരുടെ വാദം",
+   "points": [
+    "റിലീസിനെതിരെ ഹർജി",
+    "സ്വകാര്യതാലംഘന പരാതി",
+    "കുടുംബങ്ങൾക്ക് വിഷമം"
+   ]
+  },
+  {
+   "narration": "എന്നാൽ സംഭവം പൊതുരേഖകളുടെ ഭാഗമാണെന്നും തങ്ങൾക്ക് ആവിഷ്കാര സ്വാതന്ത്ര്യമുണ്ടെന്നുമാണ് നിർമ്മാതാക്കൾ വാദിച്ചത്. രണ്ടായിരത്തി പതിനഞ്ച് മുതൽ പതിനേഴ് വരെ കോഴിക്കോട് കൂടത്തായിയിൽ നടന്ന കൊലപാതകങ്ങളാണ് ഇതിന്റെ പ്രമേയം.",
+   "keywords": "film production set",
+   "image_prompt": "A professional video camera on a tripod in a dimly lit studio setting, dramatic moody lighting, true-crime production aesthetic",
+   "wiki_title": "Koodathayi",
+   "search_queries": [
+    "Kozhikode rural landscape Kerala",
+    "cinema camera studio lighting"
+   ],
+   "title": "നിർമ്മാതാക്കളുടെ വാദം",
+   "points": [
+    "ആവിഷ്കാര സ്വാതന്ത്ര്യം",
+    "പൊതുരേഖകളുടെ ഭാഗം",
+    "2015-17 സംഭവങ്ങൾ"
+   ]
+  },
+  {
+   "narration": "ആവിഷ്കാര സ്വാതന്ത്ര്യവും ഇരകളുടെ കുടുംബങ്ങളുടെ സ്വകാര്യതയ്ക്കുള്ള അവകാശവും സന്തുലിതമാക്കിക്കൊണ്ട്, ജീവിച്ചിരിക്കുന്നവർക്ക് ദോഷം വരാത്ത രീതിയിൽ സീരീസ് റിലീസ് ചെയ്യാമെന്ന് കോടതി വ്യക്തമാക്കി.",
+   "keywords": "justice balance scale",
+   "image_prompt": "Bronze scales of justice illuminated against a dark courtroom background, shallow depth of field, high quality legal imagery",
+   "wiki_title": "Freedom of expression",
+   "search_queries": [
+    "scales of justice courtroom Kerala",
+    "court bench judge hammer justice"
+   ],
+   "title": "കോടതി നിരീക്ഷണം",
+   "points": [
+    "സന്തുലിത വിധി",
+    "അന്തസ്സ് സംരക്ഷിക്കണം",
+    "കർശന നിർദ്ദേശങ്ങൾ"
+   ]
+  },
+  {
+   "narration": "ട്രൂ ക്രൈം സീരീസുകൾ നിർമ്മിക്കുമ്പോൾ വ്യക്തികളുടെ സ്വകാര്യതയും മാനസികാവസ്ഥയും പരിഗണിക്കണമെന്ന വലിയ സന്ദേശമാണ് ഈ വിധി നൽകുന്നത്. നിയമതടസ്സങ്ങൾ നീങ്ങിയതോടെ അണലി സീരീസ് ഉടൻ ഒടിടിയിൽ എത്തും.",
+   "keywords": "digital streaming screen",
+   "image_prompt": "A television screen in a modern dark living room displaying a digital video interface, atmospheric ambient glow",
+   "wiki_title": "Web series",
+   "search_queries": [
+    "OTT streaming television home",
+    "digital video screen interior"
+   ],
+   "title": "സ്വാധീനം",
+   "points": [
+    "ട്രൂ ക്രൈം ഉള്ളടക്കം",
+    "മാർഗ്ഗരേഖയായി വിധി",
+    "റിലീസ് ഉടൻ"
+   ]
+  },
+  {
+   "narration": "പ്രധാന കോടതി വിധികളും പുതിയ വാർത്തകളും കൃത്യമായി ലളിതമായി മനസ്സിലാക്കാൻ ഇപ്പോൾ തന്നെ കുട്ടേട്ടൻ പേജ് ഫോളോ ചെയ്യൂ.",
+   "keywords": "news updates smartphone",
+   "image_prompt": "A smartphone resting on a minimalist table displaying clean news application graphics, modern warm lighting",
+   "wiki_title": "",
+   "search_queries": [
+    "smartphone social media screen Malayalam",
+    "digital daily news mobile app"
+   ],
+   "title": "കുട്ടേട്ടൻ",
+   "points": [
+    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
+    "നിയമ വാർത്തകൾ ലളിതമായി",
+    "ദിവസേന പുതിയ അറിവുകൾ"
+   ]
+  }
+ ],
+ "caption": "അണലി സീരീസിന് അനുമതി! ⚖️\n\nകേരളത്തെ നടുക്കിയ കൂടത്തായി കൊലപാതക പരമ്പരയെ ആസ്പദമാക്കി ഒരുക്കിയ 'അണലി' എന്ന വെബ് സീരീസിന്റെ റിലീസിനുള്ള നിയമതടസ്സങ്ങൾ നീങ്ങി. സീരീസിന്റെ സംപ്രേഷണം തടയണമെന്ന് ആവശ്യപ്പെട്ട് സമർപ്പിക്കപ്പെട്ട ഹർജി പരിഗണിച്ച കേരള ഹൈക്കോടതിയാണ് നിർമ്മാതാക്കൾക്ക് അനുകൂലമായ നിലപാടെടുത്തത്.\n\nകോഴിക്കോട് ജില്ലയിലെ കൂടത്തായിയിൽ 2015 മുതൽ 2017 വരെയുള്ള കാലയളവിൽ ഒരു കുടുംബത്തിലെ നിരവധി അംഗങ്ങൾ ദുരൂഹസാഹചര്യത്തിൽ മരിച്ച കേസ് കേരളത്തിൽ വലിയ ചർച്ചയായിരുന്നു. ഈ സംഭവങ്ങൾ പ്രമേയമാക്കി നിർമ്മിച്ച സീരീസ് പുറത്തിറങ്ങുന്നത് ഇരകളുടെ കുടുംബങ്ങൾക്ക് വീണ്ടും കടുത്ത മാനസിക വ്യഥയ്ക്കും ആഘാതത്തിനും കാരണമാകുമെന്നായിരുന്നു ഹർജിക്കാരുടെ പ്രധാന വാദം. അതോടൊപ്പം ജീവിച്ചിരിക്കുന്നവരുടെ സ്വകാര്യത ലംഘിക്കപ്പെടുമെന്നും അവർ കോടതിയിൽ വാദിച്ചു.\n\nഎന്നാൽ ഭരണഘടന ഉറപ്പുനൽകുന്ന അഭിപ്രായ സ്വാതന്ത്ര്യവും ആവിഷ്കാര സ്വാതന്ത്ര്യവും സംരക്ഷിക്കപ്പെടേണ്ടതുണ്ടെന്ന് നിർമ്മാതാക്കൾ വ്യക്തമാക്കി. കൂടാതെ ഈ കുറ്റകൃത്യം ഇതിനകം തന്നെ പൊതുസമൂഹത്തിന്റെ മുന്നിലുള്ള വസ്തുതയാണെന്നും ഔദ്യോഗിക രേഖകളുടെ അടിസ്ഥാനത്തിലാണ് അവതരിപ്പിക്കുന്നതെന്നും അവർ വാദിച്ചു. ഇരുവിഭാഗത്തിന്റെയും വാദങ്ങൾ വിശദമായി പരിശോധിച്ച കോടതി, കലാസൃഷ്ടി പൂർണ്ണമായി തടയുന്നത് ശരിയല്ലെന്ന് വ്യക്തമാക്കി പച്ചക്കൊടി കാട്ടുകയായിരുന്നു.\n\nഎങ്കിലും ആവിഷ്കാര സ്വാതന്ത്ര്യം ഉപയോഗിക്കുമ്പോൾ തന്നെ വ്യക്തികളുടെ സ്വകാര്യതയും അന്തസ്സും ഹനിക്കപ്പെടരുതെന്ന കർശനമായ സന്ദേശവും കോടതി നൽകുന്നുണ്ട്. ജീവിച്ചിരിക്കുന്നവരെ വ്യക്തിഹത്യ നടത്തുന്ന തരത്തിലോ അനുചിതമായ വിധത്തിലോ ചിത്രീകരിക്കാൻ പാടില്ല. ട്രൂ ക്രൈം സ്വഭാവമുള്ള ഉള്ളടക്കങ്ങൾ നിർമ്മിക്കുമ്പോൾ പാലിക്കേണ്ട അതിർവരമ്പുകൾ വ്യക്തമാക്കുന്നതാണ് ഈ വിധി.\n\nയഥാർത്ഥ കുറ്റകൃത്യങ്ങളും അതിലെ ഇരകളുടെ വേദനകളും ഇത്തരത്തിൽ വിനോദ മാധ്യമങ്ങളിലൂടെ പുനരാവിഷ്കരിക്കപ്പെടുമ്പോൾ, അത് ആവിഷ്കാര സ്വാതന്ത്ര്യമായി കാണണമോ അതോ ബാധിക്കപ്പെട്ട കുടുംബങ്ങളുടെ സ്വകാര്യതയ്ക്ക് മുൻഗണന നൽകണമോ?\n\n#Koodathayi #AnaliWebSeries #KeralaHighCourt #KeralaNews #CinemaNews #LegalNews #TrueCrimeKerala\n\nഉറവിടം: Kerala High Court Official Records, The Hindu, Mathrubhumi, Manorama Online",
+ "cover": {
+  "tag": "ബ്രേക്കിംഗ്",
+  "top": "കേരള ഹൈക്കോടതി ഉത്തരവ്",
+  "big": "അണലി സീരീസ്",
+  "highlight": "റിലീസിന് പച്ചക്കൊടി!",
+  "teaser": "കൂടത്തായി കേസ് സീരീസിന് കോടതി അനുമതി...",
+  "art_prompt": "Cinematic visual of a wooden judge gavel resting on an ancient legal book with subtle mist in the background, dramatic shadows and warm cinematic lighting, text-free"
+ }
 }
