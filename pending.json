@@ -68,7 +68,6 @@
  ],
  "context": "കൊച്ചി മെട്രോയുടെ പിങ്ക് ലൈൻ യാഥാർത്ഥ്യമാകുന്നു; യാത്ര സമയം ഗണ്യമായി കുറയും.",
  "handled": [
-  141182438,
   141182441,
   141182445,
   141182451,
@@ -117,7 +116,8 @@
   141182641,
   141182648,
   141182652,
-  141182655
+  141182655,
+  141182658
  ],
  "hook": {
   "type": "number",
@@ -249,5 +249,6 @@
   "highlight": "22 മിനിറ്റ്!",
   "teaser": "കാക്കനാട് നിന്ന് കലൂരിലേക്ക്...",
   "art_prompt": "A modern elevated metro train crossing a bustling city junction in Kerala, futuristic and cinematic lighting, no text, photorealistic"
- }
+ },
+ "image_mode": "scrape"
 }
