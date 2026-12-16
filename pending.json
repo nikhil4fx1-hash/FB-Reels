@@ -68,7 +68,6 @@
  ],
  "context": "",
  "handled": [
-  141182429,
   141182432,
   141182435,
   141182438,
@@ -117,7 +116,8 @@
   141182628,
   141182631,
   141182634,
-  141182641
+  141182641,
+  141182648
  ],
  "hook": {
   "type": "number",
@@ -264,5 +264,6 @@
   "highlight": "പരമാവധി 50 ടിൻ!",
   "teaser": "കരിഞ്ചന്ത തടയാൻ ദേവസ്വം ബോർഡിന്റെ നീക്കം",
   "art_prompt": "Cinematic dark background of traditional South Indian temple prasadam counters with gold tins and dramatic lighting, no text, no faces."
- }
+ },
+ "image_mode": "scrape"
 }
