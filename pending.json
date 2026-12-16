@@ -68,7 +68,6 @@
  ],
  "context": "വിവാദമായ കൂടത്തായി കൊലപാതക പരമ്പര അടിസ്ഥാനമാക്കിയുള്ള 'അണലി' വെബ് സീരീസിന്റെ റിലീസിനുള്ള തടസ്സങ്ങൾ കേരള ഹൈക്കോടതി നീക്കി.",
  "handled": [
-  141182486,
   141182489,
   141182497,
   141182515,
@@ -117,7 +116,8 @@
   141182674,
   141182676,
   141182679,
-  141182680
+  141182680,
+  141182683
  ],
  "hook": {
   "type": "result",
@@ -255,5 +255,6 @@
   "highlight": "റിലീസിന് പച്ചക്കൊടി!",
   "teaser": "കൂടത്തായി കേസ് സീരീസിന് കോടതി അനുമതി...",
   "art_prompt": "Cinematic visual of a wooden judge gavel resting on an ancient legal book with subtle mist in the background, dramatic shadows and warm cinematic lighting, text-free"
- }
+ },
+ "image_mode": "scrape"
 }
