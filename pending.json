@@ -68,7 +68,6 @@
  ],
  "context": "മറിച്ചുവിൽപനയും റീൽസ് വഴിയുള്ള ദുരുപയോഗവും തടയാൻ ശബരിമലയിൽ അരവണ വിതരണത്തിന് ദേവസ്വം ബോർഡ് പുതിയ നിയന്ത്രണം കൊണ്ടുവന്നു.",
  "handled": [
-  141182441,
   141182445,
   141182451,
   141182462,
@@ -117,7 +116,8 @@
   141182648,
   141182652,
   141182655,
-  141182658
+  141182658,
+  141182662
  ],
  "hook": {
   "type": "number",
@@ -249,5 +249,6 @@
   "highlight": "30 ടിൻ മാത്രം!",
   "teaser": "കാരണങ്ങൾ അറിയാം...",
   "art_prompt": "Cinematic, dramatic close-up of a traditional golden temple lamp (Nilavilakku) with a blurred temple background, warm glowing light, no text, no people."
- }
+ },
+ "image_mode": "scrape"
 }
