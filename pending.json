@@ -68,7 +68,6 @@
  ],
  "context": "കൊച്ചി അന്താരാഷ്ട്ര വിമാനത്താവളത്തിലെ യൂസർ ഫീസും ലാൻഡിങ് ചാർജും ഉൾപ്പെടെയുള്ള നിരക്കുകൾ സിയാൽ കുറച്ചു.",
  "handled": [
-  141182489,
   141182497,
   141182515,
   141182526,
@@ -117,7 +116,8 @@
   141182676,
   141182679,
   141182680,
-  141182683
+  141182683,
+  141182688
  ],
  "hook": {
   "type": "result",
@@ -271,5 +271,6 @@
   "highlight": "വൻ ലാഭം!",
   "teaser": "യാത്രക്കാർക്ക് ഇനി പണം ലാഭിക്കാം...",
   "art_prompt": "A modern airport terminal interior with soft sunlight, blurred airplanes in the background through large glass windows, clean and professional atmosphere, cinematic lighting."
- }
+ },
+ "image_mode": "scrape"
 }
