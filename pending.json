@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1797430532.9826913,
+ "status": "waiting_media",
+ "created": 1797430802.3810253,
  "offset": 141182678,
  "topic": "ഡിസംബർ 31-ന് മുമ്പ് പൂർത്തിയാക്കണം; ശ്രദ്ധിക്കേണ്ട സാമ്പത്തിക മാറ്റങ്ങൾ!",
  "suggested_at": 1797424464.8056605,
@@ -120,34 +120,149 @@
   141182676
  ],
  "hook": {
-  "type": "result",
-  "verbal": "ഹലോ അയച്ചാൽ രണ്ട് ദിവസം കഴിഞ്ഞ് മറുപടി കിട്ടുന്ന ദൂരത്ത് മനുഷ്യന്റെ വോയേജർ വൺ എത്തിക്കഴിഞ്ഞു.",
-  "text": "ഭൂമിയിൽ നിന്നും 1 ലൈറ്റ്-ഡേ അകലെ വോയേജർ!"
+  "type": "number",
+  "verbal": "ഡിസംബർ മുപ്പത്തിയൊന്നിന് മുമ്പ് നിങ്ങൾ തീർക്കേണ്ട മൂന്ന് പ്രധാന സാമ്പത്തിക കാര്യങ്ങൾ ഇതാ.",
+  "text": "ഡിസംബർ 31: 3 പ്രധാന മാറ്റങ്ങൾ!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "വോയേജറിലേക്ക് സന്ദേശങ്ങൾ പെട്ടെന്ന് എത്തുമെന്ന് കരുതരുത്, രണ്ട് ദിവസമെടുക്കും!"
+   "text": "ഡിസംബർ മുപ്പത്തിയൊന്നിന് മുമ്പ് ഇത് ചെയ്തില്ലെങ്കിൽ പണി പാളും!"
   },
   {
    "type": "number",
-   "text": "2,590 കോടി കിലോമീറ്റർ അകലെയെത്തി മനുഷ്യൻ വിക്ഷേപിച്ച വോയേജർ!"
+   "text": "ഡിസംബർ മുപ്പത്തിയൊന്നിന് മുമ്പ് തീർക്കേണ്ട മൂന്ന് പ്രധാന സാമ്പത്തിക കാര്യങ്ങൾ."
   },
   {
    "type": "result",
-   "text": "ഹലോ അയച്ചാൽ രണ്ട് ദിവസം കഴിഞ്ഞ് മറുപടി കിട്ടുന്ന ദൂരത്ത് മനുഷ്യന്റെ വോയേജർ എത്തി!"
+   "text": "നിങ്ങളുടെ ബാങ്ക് അക്കൗണ്ട് മരവിപ്പിച്ചേക്കാം, ഈ മാറ്റങ്ങൾ ശ്രദ്ധിച്ചില്ലെങ്കിൽ."
   },
   {
    "type": "question",
-   "text": "പ്രകാശത്തിന് സഞ്ചരിക്കാൻ ഒരു ദിവസം വേണ്ട ദൂരത്ത് എന്ത് വസ്തുവാണുള്ളത്?"
+   "text": "ആധാർ സൗജന്യമായി അപ്ഡേറ്റ് ചെയ്യാനുള്ള അവസാന തീയതി അറിയാമോ?"
   },
   {
    "type": "secret",
-   "text": "വെറും 70 കെബി മെമ്മറിയുള്ള വോയേജർ ഒരു ലൈറ്റ്-ഡേ ദൂരം പിന്നിട്ടു!"
+   "text": "ഡിസംബർ മുപ്പത്തിയൊന്നിന് മുമ്പ് ഈ രേഖകൾ പുതുക്കിയില്ലെങ്കിൽ പിഴ ഉറപ്പാണ്."
   }
  ],
  "style": "slides",
  "cover_style_idx": 0,
  "last_cover_layout": "classic_spotlight",
- "image_mode": "scrape"
+ "scenes": [
+  {
+   "narration": "ഡിസംബർ മുപ്പത്തിയൊന്നിന് മുമ്പ് നിങ്ങൾ തീർക്കേണ്ട മൂന്ന് പ്രധാന സാമ്പത്തിക കാര്യങ്ങൾ ഇതാ. ഇതിൽ ആദ്യത്തേത് ആധാർ കാർഡിലെ വിവരങ്ങൾ സൗജന്യമായി പുതുക്കാനുള്ള അവസരമാണ്.",
+   "keywords": "Aadhaar card India",
+   "image_prompt": "A close-up of an Aadhaar card on a wooden table with a calendar in the background showing December 31 marked in red.",
+   "wiki_title": "Aadhaar",
+   "search_queries": [
+    "Aadhaar card India official",
+    "UIDAI logo India"
+   ],
+   "title": "കാര്യം 1",
+   "points": [
+    "ആധാർ സൗജന്യമായി പുതുക്കാം",
+    "അവസാന തീയതി ഡിസംബർ 31"
+   ]
+  },
+  {
+   "narration": "പേര്, വിലാസം, ജനനത്തീയതി എന്നിവ മൈ ആധാർ പോർട്ടൽ വഴി ഓൺലൈനായി ഇപ്പോൾ സൗജന്യമായി മാറ്റാം. എന്നാൽ ബയോമെട്രിക് വിവരങ്ങൾ മാറ്റാൻ അക്ഷയ കേന്ദ്രങ്ങളിൽ നേരിട്ട് പോകണം.",
+   "keywords": "Online portal laptop",
+   "image_prompt": "A person using a laptop to access a government website portal, clean and professional setting.",
+   "wiki_title": "Unique Identification Authority of India",
+   "search_queries": [
+    "UIDAI myAadhaar portal online",
+    "person using laptop India"
+   ],
+   "title": "എങ്ങനെ ചെയ്യാം?",
+   "points": [
+    "മൈ ആധാർ പോർട്ടൽ വഴി ചെയ്യാം",
+    "ഓൺലൈൻ അപ്ഡേറ്റ് സൗജന്യം"
+   ]
+  },
+  {
+   "narration": "രണ്ടാമതായി, പഴയ നികുതി വ്യവസ്ഥയിലുള്ളവർ എൺപത് സി, എൺപത് ഡി എന്നിവ പ്രകാരമുള്ള നികുതി ഇളവ് നിക്ഷേപങ്ങൾ ഈ മാസം തന്നെ പൂർത്തിയാക്കാൻ ശ്രദ്ധിക്കണം.",
+   "keywords": "Income tax savings",
+   "image_prompt": "A calculator, a pen, and some Indian rupee notes on a desk with tax forms.",
+   "wiki_title": "Income tax in India",
+   "search_queries": [
+    "Income tax saving India 80C",
+    "Indian rupee notes and calculator"
+   ],
+   "title": "കാര്യം 2",
+   "points": [
+    "നികുതി ഇളവ് നിക്ഷേപങ്ങൾ",
+    "സെക്ഷൻ 80C, 80D ശ്രദ്ധിക്കുക"
+   ]
+  },
+  {
+   "narration": "മാർച്ച് മുപ്പത്തിയൊന്ന് വരെ സമയമുണ്ടെങ്കിലും അവസാന നിമിഷത്തെ തിരക്കും സാങ്കേതിക തകരാറുകളും ഒഴിവാക്കാൻ ഡിസംബർ മുപ്പത്തിയൊന്ന് തന്നെ പൂർത്തിയാക്കാൻ വിദഗ്ധർ നിർദ്ദേശിക്കുന്നു.",
+   "keywords": "Calendar deadline rush",
+   "image_prompt": "A digital clock showing 11:59 and a calendar page being flipped, dramatic lighting.",
+   "wiki_title": "",
+   "search_queries": [
+    "deadline concept clock calendar",
+    "financial planning stress"
+   ],
+   "title": "എന്തിന് ഇപ്പോൾ?",
+   "points": [
+    "അവസാന നിമിഷത്തെ തിരക്ക് ഒഴിവാക്കാം",
+    "സാങ്കേതിക തകരാറുകൾ പേടിക്കണ്ട"
+   ]
+  },
+  {
+   "narration": "മൂന്നാമതായി, ബാങ്കിലെ കെ വൈ സി വിവരങ്ങൾ പുതുക്കിയില്ലെങ്കിൽ അക്കൗണ്ടുകൾ മരവിപ്പിക്കാൻ സാധ്യതയുണ്ട്. ആർ ബി ഐ നിർദ്ദേശപ്രകാരം ആവശ്യമായ രേഖകൾ ബാങ്കിൽ നൽകണം.",
+   "keywords": "Bank KYC documents",
+   "image_prompt": "A bank official checking documents of a customer in a modern Indian bank branch.",
+   "wiki_title": "Know your customer",
+   "search_queries": [
+    "Bank KYC update India",
+    "Reserve Bank of India guidelines"
+   ],
+   "title": "കാര്യം 3",
+   "points": [
+    "ബാങ്ക് കെ വൈ സി പുതുക്കുക",
+    "അക്കൗണ്ട് മരവിപ്പിക്കൽ ഒഴിവാക്കാം"
+   ]
+  },
+  {
+   "narration": "കൃത്യസമയത്ത് ഈ കാര്യങ്ങൾ പൂർത്തിയാക്കിയാൽ പിഴയും സേവന തടസ്സങ്ങളും ഒഴിവാക്കാം. നിങ്ങളുടെ ആധാർ വിവരങ്ങൾ പത്ത് വർഷത്തിനിടെ പുതുക്കിയിട്ടുണ്ടോ എന്ന് പരിശോധിക്കൂ.",
+   "keywords": "Financial security check",
+   "image_prompt": "A satisfied person looking at their smartphone with a green checkmark icon on the screen.",
+   "wiki_title": "",
+   "search_queries": [
+    "financial peace of mind",
+    "person checking phone happy"
+   ],
+   "title": "ഇനി എന്ത്?",
+   "points": [
+    "പിഴയും തടസ്സങ്ങളും ഒഴിവാക്കാം",
+    "രേഖകൾ ഇന്ന് തന്നെ പരിശോധിക്കൂ"
+   ]
+  },
+  {
+   "narration": "ദിവസവും ഇതുപോലെ അറുപത് സെക്കൻഡിൽ പ്രധാന വാർത്തകളുടെ ലളിതമായ വിശദീകരണം ലഭിക്കാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.",
+   "keywords": "Social media follow",
+   "image_prompt": "A clean graphic with a 'Follow' button and the name 'Kuttettan' in Malayalam script.",
+   "wiki_title": "",
+   "search_queries": [
+    "follow button social media",
+    "news explainer concept"
+   ],
+   "title": "കൂടുതൽ അറിയാൻ",
+   "points": [
+    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
+    "ദിവസവും 60 സെക്കൻഡ് വിശദീകരണം"
+   ]
+  }
+ ],
+ "caption": "ഡിസംബർ 31-നകം തീർക്കേണ്ട പ്രധാന സാമ്പത്തിക കാര്യങ്ങൾ! ⏳\n\nഈ വർഷം അവസാനിക്കാൻ ഇനി ദിവസങ്ങൾ മാത്രം ബാക്കി നിൽക്കെ, സാധാരണക്കാർ ശ്രദ്ധിക്കേണ്ട ചില സുപ്രധാന സാമ്പത്തിക മാറ്റങ്ങൾ വിദഗ്ദ്ധർ ഓർമ്മിപ്പിക്കുന്നു. ഇതിൽ ഏറ്റവും പ്രധാനപ്പെട്ടത് ആധാർ കാർഡിലെ വിവരങ്ങൾ സൗജന്യമായി പുതുക്കാനുള്ള അവസരമാണ്. യു ഐ ഡി എ ഐ (UIDAI) നൽകുന്ന ഈ സൗകര്യം ഡിസംബർ 31-ഓടെ അവസാനിക്കും. നിങ്ങളുടെ പേര്, വിലാസം, ജനനത്തീയതി തുടങ്ങിയ ഡെമോഗ്രാഫിക് വിവരങ്ങൾ മൈ ആധാർ (myAadhaar) പോർട്ടൽ വഴി ഓൺലൈനായി ഇപ്പോൾ സൗജന്യമായി മാറ്റാവുന്നതാണ്. എന്നാൽ ബയോമെട്രിക് വിവരങ്ങൾ പുതുക്കാൻ അക്ഷയ കേന്ദ്രങ്ങളിലോ ആധാർ എൻറോൾമെന്റ് സെന്ററുകളിലോ നേരിട്ട് എത്തണം.\n\nമറ്റൊരു പ്രധാന കാര്യം നികുതി ആസൂത്രണമാണ്. പഴയ നികുതി വ്യവസ്ഥ (Old Tax Regime) തിരഞ്ഞെടുത്തിട്ടുള്ള വ്യക്തികൾ സെക്ഷൻ 80C, 80D എന്നിവ പ്രകാരമുള്ള നികുതി ഇളവ് ലഭിക്കുന്ന നിക്ഷേപങ്ങൾ ഈ മാസം തന്നെ പൂർത്തിയാക്കുന്നത് നന്നായിരിക്കും. പി പി എഫ്, എൽ ഐ സി പ്രീമിയം, സ്കൂൾ ഫീസ്, മെഡിക്കൽ ഇൻഷുറൻസ് തുടങ്ങിയവ ഇതിൽ ഉൾപ്പെടുന്നു. സാമ്പത്തിക വർഷം അവസാനിക്കാൻ മാർച്ച് 31 വരെ സമയമുണ്ടെങ്കിലും, അവസാന നിമിഷത്തെ തിരക്കും ബാങ്കിംഗ് പോർട്ടലുകളിലെ സാങ്കേതിക തകരാറുകളും ഒഴിവാക്കാനാണ് ഡിസംബർ 31-നകം ഇത് ചെയ്യാൻ വിദഗ്ദ്ധർ നിർദ്ദേശിക്കുന്നത്.\n\nബാങ്ക് അക്കൗണ്ടുകളിലെ കെ വൈ സി (KYC) അപ്‌ഡേഷനാണ് മൂന്നാമത്തെ കാര്യം. ആർ ബി ഐ നിർദ്ദേശപ്രകാരം കൃത്യമായ ഇടവേളകളിൽ കെ വൈ സി പുതുക്കാത്ത അക്കൗണ്ടുകൾ മരവിപ്പിക്കാൻ ബാങ്കുകൾക്ക് അധികാരമുണ്ട്. നിങ്ങളുടെ തിരിച്ചറിയൽ രേഖകളും വിലാസവും ബാങ്കിൽ അപ്‌ഡേറ്റ് ചെയ്തിട്ടുണ്ടെന്ന് ഉറപ്പുവരുത്തുക. പത്ത് വർഷത്തിലൊരിക്കലെങ്കിലും ആധാർ വിവരങ്ങൾ പുതുക്കണമെന്നത് നിർബന്ധമാണ്. ഈ മാറ്റങ്ങൾ കൃത്യസമയത്ത് ശ്രദ്ധിച്ചില്ലെങ്കിൽ വരും മാസങ്ങളിൽ സാമ്പത്തിക ഇടപാടുകൾ തടസ്സപ്പെടാനോ പിഴ നൽകേണ്ടി വരാനോ സാധ്യതയുണ്ട്.\n\nനിങ്ങൾ അവസാനമായി എപ്പോഴാണ് നിങ്ങളുടെ ആധാർ വിവരങ്ങൾ അല്ലെങ്കിൽ ബാങ്ക് കെ വൈ സി പുതുക്കിയത്? ഇത്തരം കാര്യങ്ങൾ അവസാന നിമിഷത്തേക്ക് മാറ്റിവെക്കുന്ന ശീലമുണ്ടോ? നിങ്ങളുടെ അനുഭവങ്ങൾ താഴെ കമന്റ് ചെയ്യൂ!\n\n#Kuttettan #FinancialUpdate #AadhaarFreeUpdate #IncomeTaxIndia #BankKYC #KeralaNews #MoneyMatters #FinancialPlanning\n\nഉറവിടം: UIDAI Official Portal, Income Tax Department of India, Reserve Bank of India Guidelines, Manorama Online Financial News",
+ "cover": {
+  "tag": "അറിഞ്ഞിരിക്കുക",
+  "top": "സാമ്പത്തിക മാറ്റങ്ങൾ",
+  "big": "ഡിസംബർ 31",
+  "highlight": "ശ്രദ്ധിച്ചില്ലെങ്കിൽ പണി കിട്ടും!",
+  "teaser": "ആധാർ, നികുതി, ബാങ്ക് അക്കൗണ്ട്...",
+  "art_prompt": "A dramatic cinematic close-up of a calendar page for December being torn off to reveal the number 31 in bold red, with soft focus on a stack of Indian Rupee notes and a pen in the background."
+ }
 }
