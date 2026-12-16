@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1797442509.9354887,
+ "status": "waiting_media",
+ "created": 1797442780.7992017,
  "offset": 141182687,
  "topic": "യാത്രക്കാർക്ക് ആശ്വാസം; കൊച്ചി എയർപോർട്ട് നിരക്കുകൾ കുറച്ചു!",
  "suggested_at": 1797442379.113819,
@@ -121,32 +121,155 @@
  ],
  "hook": {
   "type": "result",
-  "verbal": "കൂടത്തായി കേസ് ആസ്പദമാക്കിയ അണലി സീരീസിന്റെ വിലക്ക് ഹൈക്കോടതി നീക്കി!",
-  "text": "അണലി സീരീസിന് അനുമതി!"
+  "verbal": "യാത്രക്കാർക്ക് വൻ ലാഭം; കൊച്ചി എയർപോർട്ടിലെ യൂസർ ഫീസും ലാൻഡിങ് ചാർജും സിയാൽ പകുതിയിലധികം കുറച്ചു.",
+  "text": "യാത്രക്കാർക്ക് വൻ ലാഭം; നിരക്കുകൾ കുറച്ചു!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "കൂടത്തായി കേസ് സീരീസ് കോടതി വിലക്കുമെന്ന് കരുതിയവർക്ക് തെറ്റി!"
+   "text": "വിമാന ടിക്കറ്റ് വില കുറയില്ലെന്ന് കരുതിയോ? കൊച്ചിയിൽ മാറ്റം വരുന്നു!"
   },
   {
    "type": "number",
-   "text": "കൂടത്തായി പശ്ചാത്തലമാക്കിയ അണലി സീരീസിന് ഹൈക്കോടതിയുടെ ഗ്രീൻ സിഗ്നൽ!"
+   "text": "വെറും തൊണ്ണൂറ് രൂപ; കൊച്ചി എയർപോർട്ടിലെ പുതിയ നിരക്കുകൾ ഇങ്ങനെ!"
   },
   {
    "type": "result",
-   "text": "കൂടത്തായി കേസ് ആസ്പദമാക്കിയ അണലി സീരീസിന്റെ വിലക്ക് ഹൈക്കോടതി നീക്കി!"
+   "text": "യാത്രക്കാർക്ക് വൻ ലാഭം; കൊച്ചി എയർപോർട്ട് നിരക്കുകൾ പകുതിയിലധികം കുറച്ചു!"
   },
   {
    "type": "question",
-   "text": "കൂടത്തായി കൊലപാതകങ്ങൾ പറയുന്ന അണലി സീരീസ് റിലീസ് തടയാതിരുന്നത് എന്തുകൊണ്ട്?"
+   "text": "വിമാനയാത്രക്കാർക്ക് എങ്ങനെ മുന്നൂറ് രൂപ വരെ ലാഭിക്കാം?"
   },
   {
    "type": "secret",
-   "text": "അണലി സീരീസിന് ഹൈക്കോടതി അനുമതി നൽകിയതിന് പിന്നിലെ നിയമപരമായ കാരണം!"
+   "text": "മറ്റ് എയർപോർട്ടുകളേക്കാൾ കുറഞ്ഞ നിരക്ക്; സിയാൽ കൊണ്ടുവന്ന വൻ മാറ്റം!"
   }
  ],
  "style": "slides",
  "cover_style_idx": 2,
- "last_cover_layout": "royal_framed_hero"
+ "last_cover_layout": "royal_framed_hero",
+ "scenes": [
+  {
+   "narration": "യാത്രക്കാർക്ക് വൻ ലാഭം; കൊച്ചി എയർപോർട്ടിലെ യൂസർ ഫീസും ലാൻഡിങ് ചാർജും സിയാൽ പകുതിയിലധികം കുറച്ചു. രണ്ടായിരത്തി ഇരുപത്തിയാറ് ഡിസംബർ പതിനാറ് ബുധനാഴ്ച മുതലാണ് പുതിയ നിരക്കുകൾ നിലവിൽ വന്നത്.",
+   "keywords": "Kochi Airport CIAL",
+   "image_prompt": "Cinematic wide shot of Cochin International Airport terminal building with traditional Kerala architecture elements during sunset.",
+   "wiki_title": "Cochin International Airport",
+   "search_queries": [
+    "Cochin International Airport terminal building",
+    "CIAL Kochi airport exterior"
+   ],
+   "title": "വൻ ഇളവ്",
+   "points": [
+    "നിരക്കുകൾ കുറച്ചു",
+    "സിയാലിന്റെ വൻ തീരുമാനം",
+    "ഡിസംബർ 16 മുതൽ"
+   ]
+  },
+  {
+   "narration": "ഇനി മുതൽ ഡൊമസ്റ്റിക് യാത്രക്കാർക്ക് തൊണ്ണൂറ് രൂപയും ഇന്റർനാഷണൽ യാത്രക്കാർക്ക് ഇരുനൂറ് രൂപയും മാത്രം യൂസർ ഫീ നൽകിയാൽ മതി. നേരത്തെ ഇത് യഥാക്രമം ഇരുനൂറ്റി എഴുപത് രൂപയും അഞ്ഞൂറ്റി എഴുപത് രൂപയുമായിരുന്നു.",
+   "keywords": "Airport check-in counter",
+   "image_prompt": "A close-up of an airline boarding pass and a passport on a wooden surface with soft airport lighting in the background.",
+   "wiki_title": "User development fee",
+   "search_queries": [
+    "Airport check-in counter India",
+    "passenger boarding pass passport"
+   ],
+   "title": "യൂസർ ഫീ",
+   "points": [
+    "ഡൊമസ്റ്റിക്: ₹90",
+    "ഇന്റർനാഷണൽ: ₹200",
+    "പകുതിയിലധികം കുറവ്"
+   ]
+  },
+  {
+   "narration": "പുതിയതായി ഡൊമസ്റ്റിക് അറൈവൽ ഫീ മുപ്പത് രൂപയും ഇന്റർനാഷണൽ അറൈവൽ ഫീ എഴുപത് രൂപയും ഏർപ്പെടുത്തിയിട്ടുണ്ട്. എങ്കിലും ഒരു റൗണ്ട് ട്രിപ്പിൽ മുന്നൂറ് രൂപ വരെ നിങ്ങൾക്ക് ലാഭിക്കാം.",
+   "keywords": "Airport arrival gate",
+   "image_prompt": "Passengers walking through an airport arrival gate with luggage, blurred motion effect.",
+   "wiki_title": "Cochin International Airport",
+   "search_queries": [
+    "Kochi airport arrival terminal",
+    "passengers with luggage airport"
+   ],
+   "title": "നിങ്ങളുടെ ലാഭം",
+   "points": [
+    "അറൈവൽ ഫീ വന്നു",
+    "റൗണ്ട് ട്രിപ്പിൽ ലാഭം",
+    "₹300 വരെ ലാഭിക്കാം"
+   ]
+  },
+  {
+   "narration": "വിമാനങ്ങളുടെ ലാൻഡിങ് ചാർജ് പകുതിയോളം കുറച്ചതിനൊപ്പം ഏറോബ്രിഡ്ജ് ഉപയോഗിക്കുന്നതിനുള്ള ഫീസും സിയാൽ പൂർണ്ണമായും ഒഴിവാക്കി. ഇത് വിമാനക്കമ്പനികൾക്ക് വലിയ ആശ്വാസമാണ്.",
+   "keywords": "Airplane landing runway",
+   "image_prompt": "An airplane landing on a runway with the airport control tower in the distance, dramatic sky.",
+   "wiki_title": "Landing charges",
+   "search_queries": [
+    "Airplane landing Kochi airport",
+    "Airport aerobridge docking"
+   ],
+   "title": "വിമാനങ്ങൾക്ക്",
+   "points": [
+    "ലാൻഡിങ് ചാർജ് കുറച്ചു",
+    "ഏറോബ്രിഡ്ജ് ഫീ ഇല്ല",
+    "കമ്പനികൾക്ക് ലാഭം"
+   ]
+  },
+  {
+   "narration": "തിരുവനന്തപുരം എയർപോർട്ടിലെ നിരക്കിനേക്കാൾ വളരെ കുറവാണിത്. കൂടുതൽ വിമാനങ്ങളെ കൊച്ചിയിലേക്ക് ആകർഷിക്കാനും കണക്റ്റിവിറ്റി വർദ്ധിപ്പിക്കാനുമാണ് സിയാൽ ഈ റിസ്ക് എടുക്കുന്നത്.",
+   "keywords": "Kerala airports map",
+   "image_prompt": "A stylized digital map of Kerala showing Kochi and Thiruvananthapuram airports with connecting flight paths.",
+   "wiki_title": "Thiruvananthapuram International Airport",
+   "search_queries": [
+    "Thiruvananthapuram Airport terminal",
+    "Kochi vs Trivandrum connectivity"
+   ],
+   "title": "എന്തുകൊണ്ട്?",
+   "points": [
+    "മറ്റ് എയർപോർട്ടുകളേക്കാൾ കുറവ്",
+    "കൂടുതൽ വിമാനങ്ങൾ വരും",
+    "കണക്റ്റിവിറ്റി കൂടും"
+   ]
+  },
+  {
+   "narration": "വിമാനക്കമ്പനികൾ ഈ ആനുകൂല്യം കൈമാറിയാൽ വരും ദിവസങ്ങളിൽ ടിക്കറ്റ് നിരക്കിലും കുറവുണ്ടായേക്കാം. പ്രവാസികൾക്കും നാട്ടുകാർക്കും ഇത് വലിയൊരു ആശ്വാസവാർത്ത തന്നെയാണ്.",
+   "keywords": "Happy traveler airport",
+   "image_prompt": "A happy Indian family at the airport terminal looking at the flight information display board.",
+   "wiki_title": "Airfare",
+   "search_queries": [
+    "Indian family at airport",
+    "happy traveler with luggage"
+   ],
+   "title": "ഇനി എന്ത്?",
+   "points": [
+    "ടിക്കറ്റ് വില കുറയാം",
+    "പ്രവാസികൾക്ക് ആശ്വാസം",
+    "യാത്ര സുഗമമാകും"
+   ]
+  },
+  {
+   "narration": "ഇതുപോലെ പ്രവാസികൾക്കും നാട്ടുകാർക്കും ഉപകാരപ്പെടുന്ന വാർത്തകൾ കൃത്യമായി അറുപത് സെക്കൻഡിൽ അറിയാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.",
+   "keywords": "Social media follow",
+   "image_prompt": "A friendly illustration of a person holding a smartphone showing a news feed, clean and modern style.",
+   "wiki_title": "Facebook",
+   "search_queries": [
+    "smartphone news app interface",
+    "social media follow icon"
+   ],
+   "title": "ഫോളോ ചെയ്യൂ",
+   "points": [
+    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
+    "ദിവസവും വാർത്തകൾ",
+    "60 സെക്കൻഡ് വിശദീകരണം"
+   ]
+  }
+ ],
+ "caption": "യാത്രക്കാർക്ക് വൻ ലാഭം; കൊച്ചി എയർപോർട്ട് നിരക്കുകൾ കുറച്ചു! ✈️\n\nകൊച്ചി അന്താരാഷ്ട്ര വിമാനത്താവളത്തിൽ (CIAL) യാത്രക്കാർക്കും വിമാനക്കമ്പനികൾക്കും ഒരുപോലെ ആശ്വാസം നൽകുന്ന നിരക്ക് കുറയ്ക്കൽ പ്രാബല്യത്തിൽ വന്നു. യൂസർ ഡെവലപ്‌മെന്റ് ഫീ (UDF), വിമാനങ്ങളുടെ ലാൻഡിങ് ചാർജ് എന്നിവയിലാണ് സിയാൽ വൻ കുറവ് വരുത്തിയത്. 2026 ഡിസംബർ 16 ബുധനാഴ്ച മുതലാണ് ഈ മാറ്റങ്ങൾ നിലവിൽ വന്നത്. \n\nപുതുക്കിയ നിരക്കുകൾ പ്രകാരം ഡൊമസ്റ്റിക് യാത്രക്കാരുടെ യൂസർ ഫീ 270 രൂപയിൽ നിന്ന് വെറും 90 രൂപയായും, ഇന്റർനാഷണൽ യാത്രക്കാരുടേത് 570 രൂപയിൽ നിന്ന് 200 രൂപയായും കുറഞ്ഞു. എന്നാൽ പുതിയതായി അറൈവൽ ഫീ ഏർപ്പെടുത്തിയിട്ടുണ്ട്. ഡൊമസ്റ്റിക് യാത്രക്കാർക്ക് 30 രൂപയും ഇന്റർനാഷണൽ യാത്രക്കാർക്ക് 70 രൂപയുമാണ് അറൈവൽ ഫീ. എങ്കിലും ഇവയെല്ലാം കണക്കുകൂട്ടി നോക്കിയാൽ ഒരു ഇന്റർനാഷണൽ റൗണ്ട് ട്രിപ്പിൽ യാത്രക്കാരന് 300 രൂപ വരെ ലാഭിക്കാൻ സാധിക്കും.\n\nവിമാനക്കമ്പനികൾക്ക് നൽകുന്ന ഇളവുകളാണ് മറ്റൊരു പ്രധാന ആകർഷണം. ലാൻഡിങ് ചാർജ് പകുതിയോളം കുറച്ചതിന് പുറമെ, വിമാനങ്ങൾ ഏറോബ്രിഡ്ജ് ഉപയോഗിക്കുന്നതിനുള്ള ഫീസും സിയാൽ പൂർണ്ണമായും ഒഴിവാക്കി. എക്സ്-റേ സ്ക്രീനിങ് ചാർജുകളും ലഘൂകരിച്ചിട്ടുണ്ട്. കൊച്ചിയിൽ വിമാനങ്ങൾ ഇറക്കുന്നതിനുള്ള ചിലവ് കുറയുന്നതോടെ കൂടുതൽ വിമാനക്കമ്പനികളെ ഇവിടേക്ക് ആകർഷിക്കാൻ കഴിയുമെന്നാണ് സിയാലിന്റെ പ്രതീക്ഷ.\n\nതിരുവനന്തപുരം ഉൾപ്പെടെയുള്ള മറ്റ് പ്രധാന വിമാനത്താവളങ്ങളുമായി താരതമ്യം ചെയ്യുമ്പോൾ കൊച്ചിയിലെ നിരക്കുകൾ ഇപ്പോൾ വളരെ കുറവാണ്. തിരുവനന്തപുരത്ത് ഡൊമസ്റ്റിക് യാത്രക്കാർക്ക് 910 രൂപയും ഇന്റർനാഷണൽ യാത്രക്കാർക്ക് 1820 രൂപയുമാണ് യൂസർ ഫീ. ഈ സാഹചര്യത്തിൽ കൊച്ചിയിലെ ഇളവുകൾ യാത്രക്കാർക്ക് വലിയ നേട്ടമാകും. യൂസർ ഫീ ഇനത്തിൽ മാത്രം സിയാലിന് പ്രതിവർഷം 260 കോടി രൂപയുടെ വരുമാന നഷ്ടം ഉണ്ടാകുമെങ്കിലും, ദീർഘകാലാടിസ്ഥാനത്തിൽ കൂടുതൽ സർവീസുകൾ വരുന്നത് ഗുണകരമാകുമെന്നാണ് വിലയിരുത്തൽ.\n\nവിമാനക്കമ്പനികൾക്ക് പ്രവർത്തന ചിലവ് കുറയുന്നതോടെ അതിന്റെ ഗുണം ടിക്കറ്റ് നിരക്കിലും പ്രതിഫലിക്കുമെന്നാണ് യാത്രക്കാരുടെ പ്രതീക്ഷ. ഗൾഫ് നാടുകളിലേക്കും മറ്റും യാത്ര ചെയ്യുന്ന പ്രവാസികൾക്ക് ഇത് വലിയൊരു ആശ്വാസമായി മാറും. വരും ദിവസങ്ങളിൽ കൂടുതൽ പുതിയ സർവീസുകൾ കൊച്ചിയിൽ നിന്ന് ആരംഭിക്കാനും ഈ തീരുമാനം വഴിയൊരുക്കും.\n\nഎയർപോർട്ട് നിരക്കുകൾ കുറഞ്ഞതോടെ ടിക്കറ്റ് വിലയിലും വിമാനക്കമ്പനികൾ ഈ കുറവ് വരുത്തുമെന്ന് നിങ്ങൾ കരുതുന്നുണ്ടോ? അതോ ലാഭം കമ്പനികൾ തന്നെ കൊണ്ടുപോകുമോ? നിങ്ങളുടെ അഭിപ്രായങ്ങൾ പങ്കുവെക്കൂ.\n\n#KochiAirport #CIAL #TravelNews #KeralaNews #Airfare #Kochi #MalayalamNews #Kuttettan",
+ "cover": {
+  "tag": "ബ്രേക്കിംഗ്",
+  "top": "കൊച്ചി എയർപോർട്ട്‌",
+  "big": "നിരക്ക് കുറച്ചു",
+  "highlight": "വൻ ലാഭം!",
+  "teaser": "യാത്രക്കാർക്ക് ഇനി പണം ലാഭിക്കാം...",
+  "art_prompt": "A modern airport terminal interior with soft sunlight, blurred airplanes in the background through large glass windows, clean and professional atmosphere, cinematic lighting."
+ }
 }
