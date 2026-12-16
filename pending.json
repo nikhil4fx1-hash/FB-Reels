@@ -68,7 +68,6 @@
  ],
  "context": "",
  "handled": [
-  141182445,
   141182451,
   141182462,
   141182465,
@@ -117,7 +116,8 @@
   141182652,
   141182655,
   141182658,
-  141182662
+  141182662,
+  141182665
  ],
  "hook": {
   "type": "mistake",
@@ -254,5 +254,6 @@
   "highlight": "ചരിത്രം തിരുത്തി!",
   "teaser": "പക്ഷേ കൈയ്യിൽ കിട്ടുന്നത് 18 കോടി മാത്രം",
   "art_prompt": "A cinematic close-up of a cricket ball hitting the stumps with sparks flying, dark blue stadium background with dramatic lighting, no text or people."
- }
+ },
+ "image_mode": "scrape"
 }
