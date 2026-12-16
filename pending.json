@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1797409958.9904492,
+ "status": "waiting_media",
+ "created": 1797410250.9163625,
  "offset": 141182661,
  "topic": "ശബരിമലയിൽ അരവണയ്ക്ക് നിയന്ത്രണം; ഒരാൾക്ക് പരമാവധി 30 ടിൻ മാത്രം",
  "suggested_at": 1797409755.6893485,
@@ -121,33 +121,133 @@
  ],
  "hook": {
   "type": "number",
-  "verbal": "കാക്കനാട് നിന്ന് കലൂരിലേക്ക് ഇരുപത്തിരണ്ട് മിനിറ്റിൽ എത്താം!",
-  "text": "കാക്കനാട് കലൂർ ഇരുപത്തിരണ്ട് മിനിറ്റ്!"
+  "verbal": "ഒരാൾക്ക് പരമാവധി മുപ്പത് ടിൻ അരവണ മാത്രം. ശബരിമലയിൽ അരവണ വിതരണത്തിന് ദേവസ്വം ബോർഡ് പുതിയ നിയന്ത്രണം കൊണ്ടുവന്നു.",
+  "text": "ഒരാൾക്ക് 30 ടിൻ മാത്രം!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "കാക്കനാട് നിന്ന് കലൂരിലേക്ക് റോഡിൽ സമയം കളയുന്നത് എന്തിന്?"
+   "text": "അരവണ വിതരണത്തിൽ വലിയ തെറ്റ് സംഭവിക്കുന്നു."
   },
   {
    "type": "number",
-   "text": "കാക്കനാട് മുതൽ കലൂർ വരെ ഇരുപത്തിരണ്ട് മിനിറ്റ് മാത്രം!"
+   "text": "ഒരാൾക്ക് പരമാവധി മുപ്പത് ടിൻ അരവണ മാത്രം."
   },
   {
    "type": "result",
-   "text": "കൊച്ചി മെട്രോ പിങ്ക് ലൈൻ യാഥാർത്ഥ്യമാകുമ്പോൾ യാത്രാസമയം കുത്തനെ കുറയും!"
+   "text": "ശബരിമലയിൽ അരവണ വിതരണത്തിന് കർശന നിയന്ത്രണം."
   },
   {
    "type": "question",
-   "text": "ഐടി ജീവനക്കാരുടെ യാത്രാ ദുരിതത്തിന് അറുതിയാകുന്നത് എപ്പോൾ?"
+   "text": "ശബരിമലയിൽ അരവണ വാങ്ങാൻ ഇനി പരിധി വരുമോ?"
   },
   {
    "type": "secret",
-   "text": "കൊച്ചി മെട്രോ പിങ്ക് ലൈൻ യാഥാർത്ഥ്യമാകുന്നതിലെ പ്രധാന രഹസ്യം ഇതാണ്"
+   "text": "അരവണ വിതരണത്തിന് പിന്നിലെ യഥാർത്ഥ കാരണം ഇതാണ്."
   }
  ],
  "style": "slides",
  "cover_style_idx": 4,
  "last_cover_layout": "royal_framed_hero",
- "image_mode": "scrape"
+ "scenes": [
+  {
+   "narration": "ഒരാൾക്ക് പരമാവധി മുപ്പത് ടിൻ അരവണ മാത്രം. ശബരിമലയിൽ അരവണ വിതരണത്തിന് ദേവസ്വം ബോർഡ് പുതിയ നിയന്ത്രണം കൊണ്ടുവന്നു.",
+   "keywords": "Sabarimala temple, Aravana prasadam",
+   "image_prompt": "Cinematic close up of traditional Aravana prasadam in a tin, golden lighting, temple background blurred",
+   "wiki_title": "Sabarimala",
+   "search_queries": [
+    "Sabarimala temple Kerala",
+    "Aravana prasadam Sabarimala"
+   ],
+   "title": "പുതിയ നിയന്ത്രണം",
+   "points": [
+    "ഒരാൾക്ക് 30 ടിൻ മാത്രം",
+    "പരിധി 50-ൽ നിന്ന് 30-ലേക്ക്"
+   ]
+  },
+  {
+   "narration": "റീൽസിനായി അരവണ ഐസ്ക്രീമിനൊപ്പം ചേർക്കുന്നതും കരിഞ്ചന്തയിൽ വിൽക്കുന്നതും തടയാനാണ് ഈ നടപടി.",
+   "keywords": "Social media reels, black market",
+   "image_prompt": "A smartphone screen showing a blurry video of food being mixed, dark atmosphere representing grey market",
+   "wiki_title": "",
+   "search_queries": [
+    "Social media influencer filming food",
+    "Black market illegal trade concept"
+   ],
+   "title": "കാരണം 1",
+   "points": [
+    "റീൽസ് ദുരുപയോഗം തടയാൻ",
+    "കരിഞ്ചന്തയിലെ വിൽപന നിയന്ത്രിക്കാൻ"
+   ]
+  },
+  {
+   "narration": "തൊഴിലാളികളുടെ സമരം കാരണം ഉൽപ്പാദനത്തിൽ ഒന്നര ലക്ഷം ടിൻ കുറവുണ്ടായിട്ടുണ്ട്.",
+   "keywords": "Labor strike, factory production",
+   "image_prompt": "Empty industrial kitchen or food processing unit, dim lighting, sense of disruption",
+   "wiki_title": "",
+   "search_queries": [
+    "Food factory production line empty",
+    "Labor strike protest concept"
+   ],
+   "title": "കാരണം 2",
+   "points": [
+    "തൊഴിലാളി സമരം",
+    "1.5 ലക്ഷം ടിൻ കുറവ്"
+   ]
+  },
+  {
+   "narration": "ഡിസംബർ ഒൻപതിന് അഞ്ച് ലക്ഷത്തി അറുപത്തിരണ്ടായിരം ടിൻ വിറ്റ റെക്കോർഡ് ഇവിടെ ഉണ്ടായിട്ടുണ്ട്.",
+   "keywords": "Record breaking sales, crowd",
+   "image_prompt": "Massive crowd of pilgrims at a temple, bright daylight, high energy",
+   "wiki_title": "Sabarimala",
+   "search_queries": [
+    "Sabarimala pilgrims crowd",
+    "Temple festival crowd Kerala"
+   ],
+   "title": "റെക്കോർഡ് വിൽപന",
+   "points": [
+    "5.62 ലക്ഷം ടിൻ വിൽപന",
+    "റെക്കോർഡ് നേട്ടം"
+   ]
+  },
+  {
+   "narration": "കൂടുതൽ അരവണ വേണമെങ്കിൽ പോസ്റ്റൽ ബുക്കിംഗ് വഴി നേരിട്ട് വീട്ടിലെത്തിക്കാൻ സാധിക്കും.",
+   "keywords": "India Post, parcel delivery",
+   "image_prompt": "A postman delivering a parcel to a house, warm sunlight, reliable feeling",
+   "wiki_title": "India Post",
+   "search_queries": [
+    "India Post delivery man",
+    "Postal parcel delivery home"
+   ],
+   "title": "ഇനി എന്ത്?",
+   "points": [
+    "പോസ്റ്റൽ ബുക്കിംഗ് ലഭ്യമാണ്",
+    "നേരിട്ട് വീട്ടിലെത്തും"
+   ]
+  },
+  {
+   "narration": "ദിവസവും ഇതുപോലെ വാർത്തകൾ അറിഞ്ഞു തുടങ്ങാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.",
+   "keywords": "Follow button, news update",
+   "image_prompt": "Clean minimalist background with a subtle 'Follow' icon animation",
+   "wiki_title": "",
+   "search_queries": [
+    "Follow button animation",
+    "News update graphic"
+   ],
+   "title": "ഫോളോ ചെയ്യൂ",
+   "points": [
+    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
+    "60 സെക്കൻഡ് വാർത്തകൾ"
+   ]
+  }
+ ],
+ "caption": "ശബരിമലയിൽ അരവണയ്ക്ക് നിയന്ത്രണം! 🛑\n\nശബരിമലയിൽ അരവണ പ്രസാദം വാങ്ങുന്നതിന് ദേവസ്വം ബോർഡ് പുതിയ നിയന്ത്രണം ഏർപ്പെടുത്തി. ഡിസംബർ പതിനാറിന് പ്രാബല്യത്തിൽ വന്ന ഈ നിയമപ്രകാരം ഒരാൾക്ക് പരമാവധി മുപ്പത് ടിൻ അരവണ മാത്രമേ വാങ്ങാൻ സാധിക്കൂ. നേരത്തെ അൻപത് ടിൻ ആയിരുന്നു പരിധി.\n\nറീൽസിനായി അരവണ ഐസ്ക്രീമിനൊപ്പം ചേർത്ത് ഉപയോഗിക്കുന്നതും, കരിഞ്ചന്തയിൽ ലാഭമുണ്ടാക്കാൻ വലിയ അളവിൽ വാങ്ങി വിൽക്കുന്നതും തടയാനാണ് ഈ നീക്കം. കൂടാതെ, തൊഴിലാളികളുടെ സമരം കാരണം ഉൽപ്പാദനത്തിൽ ഒന്നര ലക്ഷം ടിൻ കുറവുണ്ടായതും സ്റ്റോക്ക് കുറയാൻ കാരണമായി.\n\nകൂടുതൽ അരവണ വേണമെന്നുണ്ടെങ്കിൽ ഭക്തർക്ക് പോസ്റ്റൽ ബുക്കിംഗ് സംവിധാനം ഉപയോഗിക്കാം. ഇന്ത്യ പോസ്റ്റുമായി സഹകരിച്ച് നടത്തുന്ന ഈ സംവിധാനത്തിലൂടെ അരവണ നേരിട്ട് വീട്ടിലെത്തിക്കാൻ സാധിക്കും.\n\nഡിസംബർ ഒൻപതിന് അഞ്ച് ലക്ഷത്തി അറുപത്തിരണ്ടായിരം ടിൻ വിറ്റ റെക്കോർഡ് ശബരിമലയിൽ ഉണ്ടായിട്ടുണ്ട്. ഈ സീസണിൽ മാത്രം അറുപത്തിരണ്ട് കോടി രൂപയുടെ അരവണ വിൽപനയാണ് നടന്നത്.\n\nഭക്തിയോടെ ഉപയോഗിക്കേണ്ട പ്രസാദത്തെ സോഷ്യൽ മീഡിയ റീൽസിനായി ഉപയോഗിക്കുന്നത് ശരിയാണോ? അതോ ഭക്തർക്ക് ഇത് ബുദ്ധിമുട്ടുണ്ടാക്കുമോ? നിങ്ങളുടെ അഭിപ്രായം താഴെ പറയൂ.\n\n#Sabarimala #Aravana #DevaswomBoard #KeralaNews #SabarimalaPilgrimage #BreakingNews #Kuttettan #MalayalamNews\n\nഉറവിടം: Manorama News, The Hindu, Kerala Kaumudi",
+ "cover": {
+  "tag": "ബ്രേക്കിംഗ്",
+  "top": "ശബരിമലയിൽ",
+  "big": "അരവണ നിയന്ത്രണം",
+  "highlight": "30 ടിൻ മാത്രം!",
+  "teaser": "കാരണങ്ങൾ അറിയാം...",
+  "art_prompt": "Cinematic, dramatic close-up of a traditional golden temple lamp (Nilavilakku) with a blurred temple background, warm glowing light, no text, no people."
+ }
 }
