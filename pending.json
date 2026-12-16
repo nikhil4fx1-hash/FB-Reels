@@ -68,7 +68,6 @@
  ],
  "context": "",
  "handled": [
-  141182451,
   141182462,
   141182465,
   141182468,
@@ -117,7 +116,8 @@
   141182655,
   141182658,
   141182662,
-  141182665
+  141182665,
+  141182668
  ],
  "hook": {
   "type": "result",
@@ -249,5 +249,6 @@
   "highlight": "വരുമാന ഇടിവ്!",
   "teaser": "വൈദ്യുതി ഉപയോഗം കുറയാൻ കാരണം...",
   "art_prompt": "Cinematic 3D illustration of modern Kerala houses with rooftop solar panels connected to a smart electrical grid, clean blue sky, no text, no people."
- }
+ },
+ "image_mode": "scrape"
 }
