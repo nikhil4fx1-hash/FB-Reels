@@ -68,7 +68,6 @@
  ],
  "context": "",
  "handled": [
-  141182462,
   141182465,
   141182468,
   141182473,
@@ -117,7 +116,8 @@
   141182658,
   141182662,
   141182665,
-  141182668
+  141182668,
+  141182674
  ],
  "hook": {
   "type": "result",
@@ -255,5 +255,6 @@
   "highlight": "ചരിത്ര നേട്ടം!",
   "teaser": "ഭൂമിയിൽ നിന്നും 1 ലൈറ്റ്-ഡേ അകലെ...",
   "art_prompt": "Cinematic illustration of the NASA Voyager 1 spacecraft as a tiny speck of light in the vast, dark, silent interstellar medium of deep space, with distant twinkling stars."
- }
+ },
+ "image_mode": "scrape"
 }
