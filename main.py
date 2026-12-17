@@ -267,27 +267,27 @@ RULES FOR THE NEWS CONTENT
   If something is unconfirmed say "റിപ്പോർട്ടുകൾ പ്രകാരം". Keep facts separate from opinions. Be fair and non-defamatory.
 - The news must be COMPLETE: who, what, when, where, every number, ALL the reasons (why) and how it works,
   background, reactions of each side, what happens next. A reader must understand the whole story from the post alone.
-- NEVER tease or ask a "why/how" question inside the news without answering it immediately in the same scene or
-  paragraph. No cliffhangers, no vague filler such as "വലിയ ചർച്ചയായി" without saying what exactly was discussed.
+- No vague filler such as "വലിയ ചർച്ചയായി" without saying what exactly was discussed.
+- NEVER ask "why", "who", or "how" questions in the narration or hook (no "എന്തുകൊണ്ട്?", "ആര്?", "എങ്ങനെ?" asked by the narrator). Instead, state a hidden/curious statement so the VIEWER naturally wonders inside their own mind ("ഏത് സാധനം?", "അതെന്താ?").
 
 THE HOOK (the first 3 seconds decide whether anyone watches; most people scroll away at once)
 First write 5 candidate hooks in Malayalam, one of each type, each at most 12 words, NO greeting or intro
-(never "ഹായ് ഗയ്സ്", "ഇന്ന് നമ്മൾ പറയാൻ പോകുന്നത്"):
-  1. mistake: what people get wrong, or a mistake someone made
+(never "ഹായ് ഗയ്സ്", "ഇന്ന് നമ്മൾ പറയാൻ പോകുന്നത്"), and NEVER ask "why", "who", or "how":
+  1. mistake: what people get wrong, or a mistake someone made (stated as a bold reveal, not a question)
   2. number: a specific number or count ("3 കാരണങ്ങൾ", a figure from the facts)
   3. result: the shocking outcome / result first, the explanation after
-  4. question: one sharp question that this reel then answers
+  4. hidden_item: state that specific items/benefits/details are available or hidden, while withholding the exact name/detail so viewers ask themselves "ഏത് സാധനം / അതെന്താ?"
   5. secret: what most people do not know about this story
 Then choose the ONE strongest hook for this story. It must be TRUE to the facts, specific (a name or number),
-create curiosity that is PAID OFF inside this reel, and be speakable in about 3 seconds.
+hide or tease the key item/detail so the viewer feels curiosity ("ഏത് സാധനം / അതെന്താ?") that is PAID OFF later in the reel, and be speakable in about 3 seconds.
 The reel uses three hooks together: the verbal hook (first spoken sentence = the chosen hook), the text hook
 (the headline on the cover poster, same promise as the verbal hook) and the visual hook (the most striking real
 photo for the first frame).
 
 STRUCTURE (HOOK -> VALUE -> SOLUTION -> CTA)
-- Scene 1 = the HOOK (the chosen verbal hook, immediately followed by the key fact).
-- Middle scenes = VALUE: what happened, the reasons, the numbers. Every scene brings a NEW fact, no filler.
-  Short spoken sentences of 8 to 16 words. Keep the curiosity from the hook alive and pay it off before the end.
+- Scene 1 = the HOOK (the chosen verbal hook that hides/teases the exact item or core detail so the viewer wonders "ഏത് സാധനം / അതെന്താ?" without the narrator asking why/who/how).
+- Middle scenes = VALUE: reveal the hidden item/detail and what happened, the reasons, the numbers. Every scene brings a NEW fact, no filler.
+  Short spoken sentences of 8 to 16 words. Pay off the viewer's curiosity in the middle scenes before the end.
 - Second last scene = SOLUTION / TAKEAWAY: what this means for the viewer or what to understand from it.
 - Last scene = CTA (see the rules below).
 - Length: 5 to 7 scenes, about 35 to 50 seconds of speech in total (shorter reels are watched to the end more often).
@@ -2790,6 +2790,7 @@ def upload_to_facebook(video_path, caption):
                     time.sleep(5 * attempt)
                     continue
 
+                ai_disclosure_enabled = (os.environ.get("FB_AI_LABEL", "1").strip().lower() not in ("0", "false", "no", "off"))
                 payload = {
                     "upload_phase": "finish",
                     "video_id": video_id,
@@ -2797,9 +2798,27 @@ def upload_to_facebook(video_path, caption):
                     "description": caption,
                     "access_token": FB_PAGE_ACCESS_TOKEN,
                 }
+                if ai_disclosure_enabled:
+                    # Meta Graph API AI-generated content disclosure / label parameter
+                    payload["ai_generated_content"] = "true"
+                    payload["is_ai_generated"] = "true"
                 res3 = sess.post(reels_url, data=payload, timeout=60).json()
                 if res3.get("success"):
                     print("🎉 റീൽസ് വിജയകരമായി പോസ്റ്റ് ചെയ്തു!")
+                    if ai_disclosure_enabled:
+                        try:
+                            ai_upd = sess.post(
+                                f"{FB_API}/{video_id}",
+                                data={
+                                    "ai_generated_content": "true",
+                                    "is_ai_generated": "true",
+                                    "access_token": FB_PAGE_ACCESS_TOKEN,
+                                },
+                                timeout=45,
+                            ).json()
+                            print(f"   ai_label: {str(ai_upd)[:120]}")
+                        except Exception as aie:
+                            print(f"   ai_label: {aie}")
                     if LAST_COVER["path"] and os.path.exists(LAST_COVER["path"]):
                         try:
                             with open(LAST_COVER["path"], "rb") as thumb_f:
