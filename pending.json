@@ -1,7 +1,7 @@
 {
- "status": "waiting_media",
+ "status": "posted",
  "created": 1797515833.7259877,
- "offset": 141182726,
+ "offset": 141182727,
  "topic": "എന്താണ് ഡോറൽ ഡിക്ലറേഷൻ? ജി-20 ഉച്ചകോടി വിശേഷങ്ങൾ",
  "suggested_at": 1797515582.5930798,
  "seen_topics": [
@@ -147,8 +147,8 @@
   }
  ],
  "style": "slides",
- "cover_style_idx": 2,
- "last_cover_layout": "royal_framed_hero",
+ "cover_style_idx": 3,
+ "last_cover_layout": "diagonal_triple_brush",
  "scenes": [
   {
    "narration": "ഇത്തവണത്തെ ജി-20 പ്രഖ്യാപനത്തിൽ ആർട്ടിഫിഷ്യൽ ഇന്റലിജൻസ് എന്ന വാക്കിന് പകരം അമേരിക്ക പുതിയൊരു വാക്ക് ഉപയോഗിച്ചു.",
