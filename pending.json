@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1797490567.4342875,
+ "status": "waiting_media",
+ "created": 1797490804.860064,
  "offset": 141182704,
  "topic": "പ്രായപൂർത്തിയായ മകൾക്ക് സ്വന്തം ജീവിതം തിരഞ്ഞെടുക്കാം; മാതാപിതാക്കളുടെ ആശങ്കകളെ മാനിക്കണമെന്ന് ഹൈക്കോടതി!\n   ↳ സ്വന്തം ഇഷ്ടപ്രകാരം ജീവിക്കാൻ പ്രായപൂർത്തിയായ മകൾക്ക് അവകാശമുണ്ടെന്നും എന്നാൽ മാതാപിതാക്കളുടെ ആശങ്കകൾ മാനിക്കുന്നത് ഒരു ധാർമ്മിക ഉത്തരവാദിത്തമാണെന്നും കേരള ഹൈക്കോടതി.",
  "suggested_at": 1797489143.1504207,
@@ -121,33 +121,148 @@
  ],
  "hook": {
   "type": "number",
-  "verbal": "മുപ്പത് ടിൻ മാത്രം! ശബരിമല അരവണ വിതരണത്തിൽ കടുത്ത നിയന്ത്രണം.",
-  "text": "അരവണയ്ക്ക് പൂട്ട് വീണു"
+  "verbal": "രണ്ട് വർഷം യുകെയിൽ വിവരമില്ലാതിരുന്ന മകളുടെ കേസിൽ ഹൈക്കോടതി വിധി!",
+  "text": "2 വർഷം മകളെ കാണാനില്ല!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "ശബരിമല അരവണ കൊണ്ട് റീൽസ് ചെയ്തവർക്ക് കിട്ടിയത് വലിയ പണി!"
+   "text": "മക്കൾക്ക് സ്വന്തം ഇഷ്ടമാകാം, പക്ഷേ മാതാപിതാക്കളെ അവഗണിക്കുന്നത് നിയമപരമല്ലേ?"
   },
   {
    "type": "number",
-   "text": "മുപ്പത് ടിൻ മാത്രം! ശബരിമല അരവണ വിതരണത്തിൽ കടുത്ത നിയന്ത്രണം."
+   "text": "രണ്ട് വർഷം യുകെയിൽ വിവരമില്ലാതിരുന്ന മകളുടെ കേസിൽ ഹൈക്കോടതി വിധി!"
   },
   {
    "type": "result",
-   "text": "അരവണയും ഐസ്ക്രീമും ചേർത്ത് റീൽസ് പിടിച്ചവർക്ക് എട്ടിന്റെ പണി കിട്ടി!"
+   "text": "യുകെയിലുള്ള മകളോട് മലയാളത്തിൽ സുഖമാണോ എന്ന് ചോദിക്കാൻ ഹൈക്കോടതി വിധി!"
   },
   {
    "type": "question",
-   "text": "ശബരിമല അരവണ വിതരണത്തിൽ പെട്ടെന്ന് ഇത്രയും വലിയ നിയന്ത്രണം വന്നത് എന്തുകൊണ്ട്?"
+   "text": "പ്രായപൂർത്തിയായ മകൾക്ക് സ്വന്തം ജീവിതം തിരഞ്ഞെടുക്കാൻ എത്രമാത്രം അവകാശമുണ്ട്?"
   },
   {
    "type": "secret",
-   "text": "നിങ്ങൾ അറിയാത്ത ശബരിമല അരവണ റേഷൻ വിവാദത്തിന് പിന്നിലെ സത്യാവസ്ഥ!"
+   "text": "മാതാപിതാക്കളുടെ ആശങ്കകളെ മാനിക്കുന്നത് ധാർമ്മിക ഉത്തരവാദിത്തമെന്ന് ഹൈക്കോടതി വിധി!"
   }
  ],
  "style": "slides",
  "cover_style_idx": 0,
  "last_cover_layout": "editorial_staggered",
- "image_mode": "scrape"
+ "scenes": [
+  {
+   "narration": "രണ്ട് വർഷം യുകെയിൽ വിവരമില്ലാതിരുന്ന മകളുടെ കേസിൽ ഹൈക്കോടതി വിധി! ലണ്ടനിൽ പഠിക്കാൻ പോയ ശേഷം വീട്ടുകാരുമായി യാതൊരു ബന്ധവുമില്ലാതിരുന്ന മകളുടെ കേസ് തീർപ്പാക്കിക്കൊണ്ടാണ് ഹൈക്കോടതിയുടെ ഈ അസാധാരണ വിധി വന്നിരിക്കുന്നത്.",
+   "keywords": "court gavel scale",
+   "image_prompt": "A modern and dramatic visual of a courtroom gavel resting on a wooden table, out of focus high court emblem in the background, warm corporate lighting.",
+   "wiki_title": "High Court of Kerala",
+   "search_queries": [
+    "Kerala High Court building Kochi",
+    "courtroom gavel justice"
+   ],
+   "title": "അസാധാരണ വിധി",
+   "points": [
+    "മാതാപിതാക്കളുടെ ഹർജി",
+    "ഹൈക്കോടതിയുടെ അസാധാരണ വിധി"
+   ]
+  },
+  {
+   "narration": "കോഴിക്കോട് സ്വദേശിനിയായ ഫാത്തിമ ലുഹ മുണ്ടോളി രണ്ടായിരത്തി ഇരുപത്തിനാലിൽ എംബിഎ പഠനത്തിനായി യുകെയിലേക്ക് പോയതായിരുന്നു. എന്നാൽ അവിടെയെത്തിയ ശേഷം വീട്ടുകാരുമായി അവൾ യാതൊരു ബന്ധവും പുലർത്തിയില്ല.",
+   "keywords": "student packing travel",
+   "image_prompt": "An Indian female student holding a passport and luggage standing in front of a modern airport terminal, with UK flag in the background.",
+   "wiki_title": "Kozhikode",
+   "search_queries": [
+    "Indian female student traveling",
+    "Kozhikode city aerial view"
+   ],
+   "title": "പശ്ചാത്തലം",
+   "points": [
+    "എംബിഎ പഠനത്തിനായി യുകെയിൽ",
+    "2 വർഷത്തോളം ബന്ധമില്ലാതെ മകൾ"
+   ]
+  },
+  {
+   "narration": "ഹർഷ്ദീപ് സിംഗ് എന്ന യുവാവിനൊപ്പമാണ് മകൾ കഴിയുന്നതെന്ന് അറിഞ്ഞ മാതാപിതാക്കളുടെ പരാതിയിലാണ് ഹൈക്കോടതി അന്വേഷണം നടത്തിയത്. അവൾ സുരക്ഷിതയാണെന്നും സ്വന്തം ഇഷ്ടപ്രകാരമാണ് കഴിയുന്നതെന്നും യുകെ പൊലീസ് സ്ഥിരീകരിച്ചു.",
+   "keywords": "police investigation report",
+   "image_prompt": "Essex Police officer standing next to a police car in a street in the United Kingdom, professional photograph.",
+   "wiki_title": "Anglia Ruskin University",
+   "search_queries": [
+    "Essex Police car United Kingdom",
+    "London street police officer"
+   ],
+   "title": "അന്വേഷണം",
+   "points": [
+    "യുകെ പൊലീസിന്റെ റിപ്പോർട്ട്",
+    "സ്വന്തം ഇഷ്ടപ്രകാരം താമസം"
+   ]
+  },
+  {
+   "narration": "പ്രായപൂർത്തിയായ ഒരാൾക്ക് സ്വന്തം പങ്കാളിയെ തിരഞ്ഞെടുക്കാനും ജീവിക്കാനും നിയമപരമായി പൂർണ്ണ അവകാശമുണ്ട്. എന്നാൽ നിയമത്തിന് അപ്പുറം മാതാപിതാക്കളുടെ ആശങ്ക മാനിക്കേണ്ടത് ധാർമ്മിക ഉത്തരവാദിത്തമാണെന്ന് കോടതി ഓർമ്മിപ്പിച്ചു.",
+   "keywords": "rights justice balance",
+   "image_prompt": "A modern conceptual image representing law versus empathy, showing a legal book on one side and a glowing heart symbol on the other.",
+   "wiki_title": "High Court of Kerala",
+   "search_queries": [
+    "Indian constitution book on table",
+    "justice balance scales of law"
+   ],
+   "title": "നിയമവും ധർമ്മവും",
+   "points": [
+    "സ്വന്തം ജീവിതം തിരഞ്ഞെടുക്കാം",
+    "ധാർമ്മിക കടമ മറക്കരുത്"
+   ]
+  },
+  {
+   "narration": "യുകെയിലെ തെരുവുകളിലൂടെ ഇംഗ്ലീഷ് സംസാരിച്ചു നടക്കുമ്പോഴും, മോളെ നിനക്ക് സുഖമാണോ എന്ന മാതാപിതാക്കളുടെ സ്നേഹവാക്കുകൾ കേൾക്കാൻ ശ്രമിക്കണമെന്നാണ് ജസ്റ്റിസ് പി വി കുഞ്ഞികൃഷ്ണൻ വിധിയെഴുതിയത്.",
+   "keywords": "emotional parenting london",
+   "image_prompt": "A young Indian woman walking down a London street next to historic red telephone boxes, looking thoughtfully at her phone, warm sunset lighting.",
+   "wiki_title": "High Court of Kerala",
+   "search_queries": [
+    "London street young woman walking",
+    "parental emotional care concept"
+   ],
+   "title": "കോടതിയുടെ വാക്കുകൾ",
+   "points": [
+    "ലണ്ടനിലെ തെരുവുകളിലൂടെ",
+    "മോളെ സുഖമാണോ എന്ന ചോദ്യം"
+   ]
+  },
+  {
+   "narration": "നിയമങ്ങൾക്കപ്പുറം കുടുംബബന്ധങ്ങളുടെ വിലകൂടി വ്യക്തമാക്കുന്നതാണ് ഈ വിധി. ഇത്തരം പ്രധാനപ്പെട്ടതും വ്യത്യസ്തവുമായ വാർത്തകൾ ലളിതമായി മനസ്സിലാക്കാൻ ഈ പേജ് ഉപകരിക്കും.",
+   "keywords": "family bonding care",
+   "image_prompt": "A modern vector graphic or stylized illustration of a family silhouette walking towards the horizon, symbolizing care and bonding.",
+   "wiki_title": "",
+   "search_queries": [
+    "Indian parents holding hands sunset",
+    "family emotional support silhouette"
+   ],
+   "title": "വിശദീകരണം",
+   "points": [
+    "ബന്ധങ്ങളുടെ വില പറയുന്ന വിധി",
+    "ലളിതമായ വിശകലനം"
+   ]
+  },
+  {
+   "narration": "ദിവസവും ഇതുപോലെ അറുപത് സെക്കൻഡിൽ പ്രധാനപ്പെട്ട വാർത്തകളുടെ വിശദീകരണം കൃത്യമായി ലഭിക്കാൻ ഇപ്പോൾത്തന്നെ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.",
+   "keywords": "social media follow",
+   "image_prompt": "A stylish, warm and clean minimalist background with a focus on social media engagement icon, modern design.",
+   "wiki_title": "",
+   "search_queries": [
+    "social media follow notification concept",
+    "minimalist creative follow poster"
+   ],
+   "title": "ഫോളോ ചെയ്യൂ",
+   "points": [
+    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
+    "ദിവസവും അറുപത് സെക്കൻഡ്"
+   ]
+  }
+ ],
+ "caption": "യുകെയിലുള്ള മകളോട് മലയാളത്തിൽ സുഖമാണോ എന്ന് ചോദിക്കാൻ ഹൈക്കോടതി വിധി! ⚖️\n\nകോഴിക്കോട് സ്വദേശികളായ മാതാപിതാക്കളുടെ ആശങ്കയിൽ കേരള ഹൈക്കോടതി പുറപ്പെടുവിച്ച അസാധാരണ വിധി ഇപ്പോൾ വലിയ ചർച്ചയായിരിക്കുകയാണ്. രണ്ട് വർഷത്തോളമായി കുടുംബവുമായി യാതൊരു ബന്ധവും പുലർത്താതിരുന്ന മകൾ സുരക്ഷിതയാണോ എന്ന് ഉറപ്പുവരുത്താൻ മാതാപിതാക്കൾ നൽകിയ ഹർജിയിലാണ് ഈ നിർണായക വിധി. കോഴിക്കോട് സ്വദേശിനിയായ ഫാത്തിമ ലുഹ മുണ്ടോളിയുടെ സുരക്ഷയെക്കുറിച്ചുള്ള അന്വേഷണമാണ് കോടതിയിൽ എത്തിയത്.\n\nയുകെയിലെ അൻഗ്ലിയ റസ്കിൻ യൂണിവേഴ്സിറ്റിയിൽ എംബിഎ പഠനത്തിനായി 2024 ജനുവരിയിൽ പോയ ഫാത്തിമ അവിടെയെത്തിയ ശേഷം കൺസൾട്ടൻസിയുമായോ കുടുംബവുമായോ ബന്ധപ്പെട്ടിരുന്നില്ല. പകരം ഹർഷ്ദീപ് സിംഗ് എന്ന യുവാവിനൊപ്പം പോകുകയായിരുന്നു. മകൾ തങ്ങളുടെ ഫോൺ നമ്പറുകൾ ബ്ലോക്ക് ചെയ്തതായും വളരെ അപൂർവ്വമായി മാത്രം ബന്ധപ്പെട്ട് ബുദ്ധിമുട്ടുകൾ പറഞ്ഞതായും മാതാപിതാക്കൾ ഹർജിയിൽ വ്യക്തമാക്കി. തുടർന്നാണ് മകളെ തടങ്കലിൽ വെച്ചിരിക്കുകയാണോ എന്ന് പരിശോധിക്കാൻ കോടതി നിർദ്ദേശിച്ചത്.\n\nഒടുവിൽ വിദേശകാര്യ മന്ത്രാലയം വഴിയും യുകെയിലെ എസെക്സ് പൊലീസിന്റെ നേരിട്ടുള്ള പരിശോധന വഴിയും യുവതി അവിടെ സ്വന്തം ഇഷ്ടപ്രകാരമാണ് ജീവിക്കുന്നതെന്നും യാതൊരുവിധ തടങ്കലിലും അല്ലെന്നും കോടതി കണ്ടെത്തി. തുടർന്ന് പ്രായപൂർത്തിയായ ഏതൊരു വ്യക്തിക്കും സ്വന്തം പങ്കാളിയെ തിരഞ്ഞെടുക്കാനും ജീവിക്കാനും പൂർണ്ണമായ അവകാശമുണ്ടെന്നും കോടതി ചൂണ്ടിക്കാട്ടി.\n\nഈ അവകാശത്തെ നിയമപരമായി തടയാൻ ആർക്കും കഴിയില്ലെങ്കിലും നിയമത്തിനപ്പുറം മനുഷ്യബന്ധങ്ങളുടെ മൂല്യം കൂടി കോടതി ഓർമ്മിപ്പിച്ചു. ജസ്റ്റിസ് പി.വി. കുഞ്ഞികൃഷ്ണന്റെ വാക്കുകൾ ഇങ്ങനെയായിരുന്നു: \"ഫാത്തിമ ലുഹ ലണ്ടനിലെ തെരുവുകളിലൂടെ ഇംഗ്ലീഷ് സംസാരിച്ച് നടക്കുമ്പോഴും, മോളെ നിനക്ക് സുഖമാണോ എന്ന് ചോദിക്കുന്ന മാതാപിതാക്കളുടെ മലയാളത്തിലുള്ള വാക്കുകൾ അവളുടെ കാതുകളിൽ ഉണ്ടാകണം.\" സ്വന്തം വഴി തിരഞ്ഞെടുക്കുമ്പോഴും മാതാപിതാക്കളെ ചേർത്തുപിടിക്കേണ്ടത് ഓരോ മക്കളുടെയും ധാർമ്മിക കടമയാണെന്നും കോടതി ഓർമ്മിപ്പിച്ചു.\n\nനിയമത്തിന്റെ ചട്ടക്കൂടുകൾക്കപ്പുറം മനുഷ്യബന്ധങ്ങളുടെയും മാതാപിതാക്കളുടെ ആശങ്കയുടെയും പ്രാധാന്യത്തിലേക്ക് വിരൽ ചൂണ്ടുന്ന ഈ കോടതി നിരീക്ഷണത്തോട് നിങ്ങളിൽ എത്രപേർ യോജിക്കുന്നുണ്ട്? മക്കളുടെ സ്വകാര്യതയും മാതാപിതാക്കളുടെ സ്നേഹവും തമ്മിലുള്ള ഈ സന്തുലിതാവസ്ഥയെ നിങ്ങൾ എങ്ങനെ കാണുന്നു?\n\n#KeralaHighCourt #HighCourtVerdict #KeralaNews #FamilyBonding #RightsAndDuty #LegalNews #YouthKerala #Kutteettan\n\nഉറവിടം: LiveLaw, SCC Online, The New Indian Express",
+ "cover": {
+  "tag": "ലേറ്റസ്റ്റ്",
+  "top": "യുകെയിലെ മകളുടെ വിധി",
+  "big": "ഹൈക്കോടതി",
+  "highlight": "അപൂർവ നിരീക്ഷണം!",
+  "teaser": "യുകെയിലുള്ള മകളോട് കോടതി പറഞ്ഞത്...",
+  "art_prompt": "A modern and dramatic visual of a traditional wooden courthouse interior with a massive stained glass window casting colorful, warm lights on empty wooden benches. No people, no text, highly cinematic atmosphere."
+ }
 }
