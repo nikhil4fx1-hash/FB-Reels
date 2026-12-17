@@ -68,7 +68,6 @@
  ],
  "context": "മിയാമി ജി-20 ഉച്ചകോടിയിൽ പ്രഖ്യാപിച്ച ഡോറൽ ഡിക്ലറേഷനെക്കുറിച്ച് അറിയാം.",
  "handled": [
-  141182535,
   141182526,
   141182534,
   141182535,
@@ -117,7 +116,8 @@
   141182702,
   141182705,
   141182709,
-  141182712
+  141182712,
+  141182726
  ],
  "hook": {
   "type": "hidden_item",
@@ -271,5 +271,6 @@
   "highlight": "എ ഐ ഒഴിവാക്കി!",
   "teaser": "18 വർഷത്തിന് ശേഷം ആദ്യമായി കാലാവസ്ഥയും എ",
   "art_prompt": "A modern, cinematic depiction of a grand high-level global summit hall with world flags, warm dramatic lighting, very professional and official background, text-free, realistic."
- }
+ },
+ "image_mode": "scrape"
 }
