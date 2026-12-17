@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1797530570.6714404,
+ "status": "waiting_media",
+ "created": 1797530911.4981456,
  "offset": 141182739,
  "topic": "പത്മജ വേണുഗോപാൽ വീണ്ടും കോൺഗ്രസിലേക്ക് തിരിച്ചെത്തുന്നു\n   ↳ ബിജെപിയിൽ ചേർന്ന പത്മജ വേണുഗോപാലിനെ കോൺഗ്രസിലേക്ക് തിരിച്ചെടുക്കാൻ കെപിസിസി രാഷ്ട്രീയകാര്യ സമിതിയിൽ ധാരണയായതായി റിപ്പോർട്ടുകൾ.",
  "suggested_at": 1797527658.7991977,
@@ -121,32 +121,139 @@
  ],
  "hook": {
   "type": "hidden_item",
-  "verbal": "കെ കരുണാകരന്റെ മകൾ പത്മജയെ തിരിച്ചെടുക്കാൻ കോൺഗ്രസ് മുന്നോട്ട് വെച്ച രഹസ്യനിബന്ധന ഇതാണ്",
-  "text": "പത്മജയുടെ തിരിച്ചുവരവും രഹസ്യനിബന്ധനയും"
+  "verbal": "ഒരു പദവിയും ഇല്ലാതെ ആ പ്രത്യേക ദിവസത്തിൽ പത്മജ കോൺഗ്രസിലേക്ക് മടങ്ങുന്നു.",
+  "text": "ആ പ്രത്യേക ദിവസത്തിൽ തിരിച്ചുവരവ്!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "ബിജെപിയിൽ ചേർന്ന ആ ഒരു വലിയ അബദ്ധം തിരുത്തി പത്മജ വേണുഗോപാൽ മടങ്ങുന്നു"
+   "text": "ബിജെപിയിൽ ചേർന്നത് തെറ്റെന്ന് സമ്മതിച്ച് പത്മജ കോൺഗ്രസിലേക്ക് തിരിച്ചെത്തുന്നു."
   },
   {
    "type": "number",
-   "text": "രണ്ട് പ്രധാന കാരണങ്ങളാൽ പത്മജ വേണുഗോപാലിനെ കോൺഗ്രസ് തിരിച്ചെടുക്കാൻ തീരുമാനിച്ചു"
+   "text": "രണ്ടര വർഷത്തെ ബിജെപി ബന്ധം അവസാനിപ്പിച്ച് പത്മജ കോൺഗ്രസിലേക്ക് തിരിച്ചെത്തുന്നു."
   },
   {
    "type": "result",
-   "text": "കോൺഗ്രസിലേക്ക് തിരിച്ചെത്തുന്ന പത്മജ വേണുഗോപാലിന് പുതിയ പദവികളൊന്നും നൽകില്ലെന്ന് തീരുമാനം"
+   "text": "പത്മജ വേണുഗോപാലിനെ തിരിച്ചെടുക്കാൻ ഒടുവിൽ കെപിസിസി യോഗത്തിൽ ധാരണയായി."
   },
   {
    "type": "hidden_item",
-   "text": "കെ കരുണാകരന്റെ മകൾ പത്മജയെ തിരിച്ചെടുക്കാൻ കോൺഗ്രസ് മുന്നോട്ട് വെച്ച രഹസ്യനിബന്ധന ഇതാണ്"
+   "text": "ഒരു പദവിയും ഇല്ലാതെ ആ പ്രത്യേക ദിവസത്തിൽ പത്മജ കോൺഗ്രസിലേക്ക് മടങ്ങുന്നു."
   },
   {
    "type": "secret",
-   "text": "ആരും പ്രതീക്ഷിക്കാത്ത ആ ഒരു ഫേസ്ബുക്ക് പോസ്റ്റിലൂടെയാണ് പത്മജയുടെ മടങ്ങിവരവ് ഉറപ്പിച്ചത്"
+   "text": "ബിജെപിയുടെ ദേശീയ സമിതി അംഗമായിരുന്ന പത്മജ ഒടുവിൽ കോൺഗ്രസിലേക്ക് മടങ്ങുന്നു."
   }
  ],
  "style": "slides",
  "cover_style_idx": 3,
- "last_cover_layout": "diagonal_triple_brush"
+ "last_cover_layout": "diagonal_triple_brush",
+ "scenes": [
+  {
+   "narration": "ഒരു പദവിയും ഇല്ലാതെ ആ പ്രത്യേക ദിവസത്തിൽ പത്മജ വേണുഗോപാൽ കോൺഗ്രസിലേക്ക് തിരിച്ചെത്തുന്നു.",
+   "keywords": "Padmaja Venugopal Kerala",
+   "image_prompt": "An artistic illustration of a traditional high-ceiling government office in Kerala with classic wooden furniture and a flag post in the background, cinematic lighting.",
+   "wiki_title": "Padmaja Venugopal",
+   "search_queries": [
+    "Padmaja Venugopal Kerala politician",
+    "KPCC office Thiruvananthapuram Kerala"
+   ],
+   "title": "തിരിച്ചുവരവ്",
+   "points": [
+    "പത്മജ കോൺഗ്രസിലേക്ക്",
+    "ഒരു പദവിയും ഇല്ലാതെ",
+    "മടങ്ങിവരവിന് അനുമതി"
+   ]
+  },
+  {
+   "narration": "രണ്ടായിരത്തി ഇരുപത്തിനാല് മാർച്ചിൽ ബിജെപിയിൽ ചേർന്ന പത്മജ അവിടെ അവഗണിക്കപ്പെട്ടതോടെയാണ് പാർട്ടി വിടാൻ തീരുമാനിച്ചത്.",
+   "keywords": "BJP office Kerala",
+   "image_prompt": "A modern political party office facade with elegant lights and a professional set-up under a clear sky in South India.",
+   "wiki_title": "Bharatiya Janata Party",
+   "search_queries": [
+    "BJP office Trivandrum Kerala",
+    "Lotus symbol background photo"
+   ],
+   "title": "പശ്ചാത്തലം",
+   "points": [
+    "2024-ൽ ബിജെപി പ്രവേശം",
+    "തിരഞ്ഞെടുപ്പിൽ തോൽവി",
+    "ബിജെപിയിൽ അവഗണന"
+   ]
+  },
+  {
+   "narration": "ബിജെപിയിലേക്ക് പോയത് തെറ്റായ തീരുമാനമെന്ന് പരസ്യമായി മാപ്പുപറഞ്ഞാണ് അവർ കോൺഗ്രസ് നേതൃത്വത്തിന് അപേക്ഷ നൽകിയത്.",
+   "keywords": "apology letter hand",
+   "image_prompt": "Close-up shot of a hand holding an elegant pen writing an official letter on high-quality paper, warm wooden table backdrop.",
+   "wiki_title": "Kerala Pradesh Congress Committee",
+   "search_queries": [
+    "official apology letter document table",
+    "KPCC president Sunny Joseph"
+   ],
+   "title": "അപേക്ഷ",
+   "points": [
+    "പരസ്യമായി മാപ്പുപറഞ്ഞു",
+    "സണ്ണി ജോസഫിന് അപേക്ഷ",
+    "ഉപാധികളില്ലാത്ത മടക്കം"
+   ]
+  },
+  {
+   "narration": "പത്മജയെ തിരിച്ചെടുക്കുന്നതിനെ കെപിസിസി സമിതി അംഗീകരിച്ചെങ്കിലും ടി എൻ പ്രതാപൻ ഇതിനെതിരെ ശക്തമായി എതിർപ്പ് പ്രകടിപ്പിച്ചു.",
+   "keywords": "political meeting debate",
+   "image_prompt": "A large political committee hall filled with leaders in traditional white outfits holding an active discussion, formal Kerala style.",
+   "wiki_title": "T. N. Prathapan",
+   "search_queries": [
+    "T N Prathapan Congress politician Kerala",
+    "KPCC political affairs committee meeting"
+   ],
+   "title": "എതിർപ്പുകൾ",
+   "points": [
+    "പ്രതാപന്റെ ശക്തമായ എതിർപ്പ്",
+    "മറ്റു നേതാക്കളുടെ പിന്തുണ",
+    "തീരുമാനം ഐകകണ്ഠ്യേന"
+   ]
+  },
+  {
+   "narration": "ലീഡർ കെ കരുണാകരന്റെ ഓർമ്മദിനമായ ഡിസംബർ ഇരുപത്തിമൂന്നിന് പത്മജ ഔദ്യോഗികമായി കോൺഗ്രസിൽ തിരിച്ചെത്തും.",
+   "keywords": "memorial ceremony Thiruvananthapuram",
+   "image_prompt": "An atmospheric shot of a traditional memorial stand adorned with white flowers and a soft candle light glow in an elegant Indian garden setting.",
+   "wiki_title": "K. Karunakaran",
+   "search_queries": [
+    "K Karunakaran leader Congress Kerala",
+    "Congress headquarters Trivandrum building"
+   ],
+   "title": "ഇനി എന്ത്?",
+   "points": [
+    "ഡിസംബർ 23-ന് പ്രവേശം",
+    "കരുണാകരന്റെ ചരമദിനം",
+    "ഔദ്യോഗിക ചടങ്ങ്"
+   ]
+  },
+  {
+   "narration": "കേരളത്തിലെ രാഷ്ട്രീയ വാർത്തകൾ വളരെ ലളിതമായി ഇതുപോലെ വേഗത്തിൽ അറിയാൻ കുട്ടേട്ടൻ ഫേസ്ബുക്ക് പേജ് ഫോളോ ചെയ്യൂ.",
+   "keywords": "smartphone social follow",
+   "image_prompt": "A clean studio shot of a hand holding a modern smartphone displaying a stylish social media page logo with a bold follow button.",
+   "wiki_title": "",
+   "search_queries": [
+    "hand holding modern smartphone display",
+    "social media dashboard background"
+   ],
+   "title": "ഫോളോ ചെയ്യൂ",
+   "points": [
+    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
+    "ലളിതമായ വാർത്തകൾ",
+    "വേഗത്തിൽ വിവരങ്ങൾ"
+   ]
+  }
+ ],
+ "caption": "ആ പ്രത്യേക दिवशीൽ തിരിച്ചുവരവ്! 🔴\n\nബിജെപിയിൽ ചേർന്ന പത്മജ വേണുഗോപാലിനെ കോൺഗ്രസിലേക്ക് തിരിച്ചെടുക്കാൻ കെപിസിസി രാഷ്ട്രീയകാര്യ സമിതിയിൽ ഒടുവിൽ ധാരണയായിരിക്കുന്നു. 2026 ഡിസംബർ 17-ന് തിരുവനന്തപുരത്ത് ചേർന്ന യോഗത്തിലാണ് കെപിസിസി പ്രസിഡന്റ് സണ്ണി ജോസഫ് പത്മജയുടെ അപേക്ഷ സമർപ്പിച്ചത്. പാർട്ടിയിൽ ഒരു പ്രത്യേക പദവിയും ആവശ്യപ്പെടാതെയാണ് പത്മജയുടെ മടങ്ങിവരവ്. 2026 നവംബർ 19-ന് ബിജെപിയിൽ നിന്നും രാജി സമർപ്പിച്ചതിന് തൊട്ടുപിന്നാലെയാണ് പത്മജ തന്റെ ഫേസ്ബുക്ക് പേജിലൂടെ കോൺഗ്രസ് പ്രവർത്തകരോട് പരസ്യമായി മാപ്പുപറഞ്ഞത്.\n\n30 വർഷത്തോളം കോൺഗ്രസിൽ പ്രവർത്തിച്ച പത്മജ 2024 മാർച്ച് 7-നാണ് ബിജെപിയിൽ ചേർന്നത്. അന്ന് കെപിസിസി ജനറൽ സെക്രട്ടറിയായിരുന്ന പത്മജ, തന്നെ പാർട്ടിയിൽ അവഗണിക്കുന്നു എന്ന പരാതിയിലാണ് കോൺഗ്രസ് വിട്ടത്. തുടർന്നുണ്ടായ തിരഞ്ഞെടുപ്പിൽ ബിജെപിയുടെ തൃശ്ശൂർ നിയമസഭാ സ്ഥാനാർത്ഥിയായി അവർ മത്സരിച്ചെങ്കിലും മൂന്നാം സ്ഥാനത്തേക്ക് പിന്തള്ളപ്പെട്ടു. ബിജെപിയിൽ നിന്നും ദേശീയ വനിതാ കമ്മീഷൻ അംഗത്വമോ ഗവർണർ പദവിയോ അവർ പ്രതീക്ഷിച്ചിരുന്നെങ്കിലും ലഭിച്ചില്ല. തുടർന്ന് ബിജെപിയുടെ പ്രത്യയശാസ്ത്രവുമായി പൊരുത്തപ്പെടാൻ സാധിക്കാതെ വന്നതോടെയാണ് തെറ്റുകൾ തിരുത്തി തിരിച്ചെത്താൻ അവർ തീരുമാനിച്ചത്.\n\nപത്മജയുടെ അപേക്ഷയിൽ സഹോദരനും ആരോഗ്യമന്ത്രിയുമായ കെ മുരളീധരൻ മുൻകൈ എടുത്ത് ചർച്ചകൾ നടത്തിയിരുന്നു. എന്നാൽ കെപിസിസി യോഗത്തിൽ ടി എൻ പ്രതാപൻ പത്മജയുടെ മടങ്ങിവരവിനെതിരെ ശക്തമായ എതിർപ്പ് ഉയർത്തി. 2024-ൽ പാർട്ടിയെ പ്രതിസന്ധിയിലാക്കി പോയവരെ ഇത്ര പെട്ടെന്ന് തിരിച്ചെടുക്കുന്നത് തെറ്റായ സന്ദേശം നൽകുമെന്നാണ് അദ്ദേഹം വാദിച്ചത്. അതേസമയം, തെറ്റുകൾ തിരുത്തി മടങ്ങിവരുന്നവരെ സ്വാഗതം ചെയ്യണമെന്ന് ചാൻഡി ഉമ്മൻ എംഎൽഎ അഭിപ്രായപ്പെട്ടു.\n\nപത്മജയുടെ മടങ്ങിവരവിലൂടെ ലീഡർ കെ കരുണാകരന്റെ രാഷ്ട്രീയ പാരമ്പര്യം ബിജെപി ദുരുപയോഗം ചെയ്യുന്നത് തടയാൻ കോൺഗ്രസിന് സാധിക്കും. ഡിസംബർ 23-ന് കെ കരുണാകരന്റെ ഓർമ്മദിനത്തിൽ അവർ കോൺഗ്രസ് ആസ്ഥാനത്ത് എത്തി ഔദ്യോഗികമായി മടങ്ങിയെത്തും. ഒരു നിബന്ധനയുമില്ലാതെ തിരിച്ചെത്തുന്ന പത്മജയ്ക്ക് ആദ്യഘട്ടത്തിൽ പദവികൾ ഒന്നും നൽകില്ല. പത്മജയുടെ ഈ മടങ്ങിവരവും കോൺഗ്രസിന്റെ ഈ തീരുമാനവും വരാനിരിക്കുന്ന നിയമസഭാ രാഷ്ട്രീയത്തെ ഏതു രീതിയിൽ സ്വാധീനിക്കും എന്നതിനെക്കുറിച്ച് നിങ്ങളുടെ അഭിപ്രായം എന്താണ്?\n\n#PadmajaVenugopal #CongressParty #KeralaPolitics #SunnyJoseph #KMuraleedharan #KPCC #KeralaNews #Kuttettan\n\nഉറവിടം: Mathrubhumi, The Hindu, The Indian Express, The New Indian Express",
+ "cover": {
+  "tag": "ബ്രേക്കിംഗ്",
+  "top": "പത്മജ വേണുഗോപാൽ മടങ്ങുന്നു",
+  "big": "കോൺഗ്രസിലേക്ക്!",
+  "highlight": "ഉപാധികളില്ലാതെ മടക്കം!",
+  "teaser": "ആ പ്രത്യേക ദിവസത്തിൽ തിരിച്ചുവരവ്...",
+  "art_prompt": "An atmospheric watercolor painting of a traditional building in Kerala with heavy clouds and a warm light source illuminating the front gate, high drama, text-free."
+ }
 }
