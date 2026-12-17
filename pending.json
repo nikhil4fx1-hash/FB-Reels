@@ -68,7 +68,6 @@
  ],
  "context": "തമിഴ്‌നാട്ടിൽ എംഎൽഎമാർക്ക് കാറുകൾ നൽകിയ മുഖ്യമന്ത്രി വിജയ്‍യുടെ പദ്ധതിയെ ധൂർത്തെന്ന് വിളിച്ച് ഡിഎംകെ, ഇടതുപക്ഷ എംഎൽഎമാർ കാറുകൾ നിരസിച്ചത് തമിഴ്‌നാട്ടിൽ വലിയ ചർച്ചയാകുന്നു.",
  "handled": [
-  141182534,
   141182535,
   141182526,
   141182534,
@@ -117,7 +116,8 @@
   141182697,
   141182702,
   141182705,
-  141182709
+  141182709,
+  141182712
  ],
  "hook": {
   "type": "number",
@@ -254,5 +254,6 @@
   "highlight": "പ്രതിപക്ഷം നിരസിച്ചു!",
   "teaser": "എംഎൽഎമാർക്ക് നൽകിയ ചുവന്ന സ്കോർപിയോ വിവാ",
   "art_prompt": "A long line of shiny red SUVs parked outside a grand colonial government secretariat building under a dramatic, overcast sky with dark clouds."
- }
+ },
+ "image_mode": "scrape"
 }
