@@ -69,7 +69,6 @@
  "context": "ക്രിസ്മസ്-പുതുവത്സര ആഘോഷങ്ങളുടെ ഭാഗമായി ഉപഭോക്താക്കൾക്ക് 1204 രൂപയുടെ സാന്താ കിറ്റ് വിലക്കുറവിൽ ലഭ്യമാക്കുന്ന സപ്ലൈകോ ഫെയറുകൾക്ക് തുടക്കമായി.",
  "handled": [
   141182526,
-  141182526,
   141182534,
   141182526,
   141182534,
@@ -117,7 +116,8 @@
   141182683,
   141182688,
   141182691,
-  141182694
+  141182694,
+  141182697
  ],
  "hook": {
   "type": "number",
@@ -235,5 +235,6 @@
   "highlight": "14 ഉൽപ്പന്നങ്ങൾ!",
   "teaser": "കേക്കും ബിരിയാണി അരിയും അടക്കം...",
   "art_prompt": "A festive Christmas gift box filled with grocery items on a wooden table, warm holiday lighting, cinematic, no text, no people"
- }
+ },
+ "image_mode": "scrape"
 }
