@@ -1,7 +1,7 @@
 {
- "status": "waiting_media",
+ "status": "posted",
  "created": 1797475760.7385447,
- "offset": 141182693,
+ "offset": 141182695,
  "topic": "മുഖ്യമന്ത്രിയുടെ കോൺവോയ് വാഹനത്തിൽ തൂങ്ങിക്കിടന്ന് വിഡിയോ എടുത്തത് വിവാദത്തിൽ!",
  "suggested_at": 1797474967.8536115,
  "seen_topics": [
@@ -147,8 +147,8 @@
   }
  ],
  "style": "slides",
- "cover_style_idx": 3,
- "last_cover_layout": "diagonal_triple_brush",
+ "cover_style_idx": 1,
+ "last_cover_layout": "editorial_staggered",
  "scenes": [
   {
    "narration": "കോൺവോയ് വാഹനത്തിൽ തൂങ്ങിക്കിടന്ന് യുവാവ് എടുത്ത വീഡിയോ ഇപ്പോൾ വലിയ വിവാദത്തിലാണ്",
