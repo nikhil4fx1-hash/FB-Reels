@@ -1,7 +1,7 @@
 {
- "status": "waiting_media",
+ "status": "posted",
  "created": 1797485225.2600975,
- "offset": 141182701,
+ "offset": 141182703,
  "topic": "അരവണ റീൽസും ഐസ്ക്രീം ഫ്യൂഷനും; ശബരിമലയിൽ നിയന്ത്രണം കടുപ്പിച്ചു!",
  "suggested_at": 1797484752.4766917,
  "seen_topics": [
@@ -147,8 +147,8 @@
   }
  ],
  "style": "slides",
- "cover_style_idx": 2,
- "last_cover_layout": "sunburst_stamp",
+ "cover_style_idx": 0,
+ "last_cover_layout": "editorial_staggered",
  "scenes": [
   {
    "narration": "മുപ്പത് ടിൻ മാത്രം! ശബരിമല അരവണ വിതരണത്തിൽ രണ്ടായിരത്തി ഇരുപത്തിയാറ് ഡിസംബർ പതിനാറ് മുതൽ ദേവസ്വം ബോർഡ് കടുത്ത നിയന്ത്രണങ്ങൾ ഏർപ്പെടുത്തിയിരിക്കുകയാണ്.",
