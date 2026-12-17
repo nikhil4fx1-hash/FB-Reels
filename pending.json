@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1797475446.116452,
+ "status": "waiting_media",
+ "created": 1797475760.7385447,
  "offset": 141182693,
  "topic": "മുഖ്യമന്ത്രിയുടെ കോൺവോയ് വാഹനത്തിൽ തൂങ്ങിക്കിടന്ന് വിഡിയോ എടുത്തത് വിവാദത്തിൽ!",
  "suggested_at": 1797474967.8536115,
@@ -120,34 +120,134 @@
   141182691
  ],
  "hook": {
-  "type": "number",
-  "verbal": "പുരുഷന്മാർക്കും നീതി വേണമെന്ന് ആവശ്യപ്പെട്ട് സുപ്രീം കോടതി രംഗത്ത് എത്തിയിരിക്കുന്നു.",
-  "text": "പുരുഷന്മാർക്കും നീതി വേണം!"
+  "type": "result",
+  "verbal": "കോൺവോയ് വാഹനത്തിൽ തൂങ്ങിക്കിടന്ന് യുവാവ് എടുത്ത വീഡിയോ ഇപ്പോൾ വലിയ വിവാദത്തിലാണ്",
+  "text": "കോൺവോയ് വിവാദം"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "പുരുഷന്മാർ ഇരകളാകുമ്പോൾ നിയമത്തിൽ വലിയ വിടവുകൾ ഉണ്ടെന്ന് സുപ്രീം കോടതി കണ്ടെത്തി."
+   "text": "കോൺവോയ് വാഹനത്തിൽ തൂങ്ങിയുള്ള വീഡിയോ വലിയ അബദ്ധമായി"
   },
   {
    "type": "number",
-   "text": "പുരുഷന്മാർക്കും നീതി വേണമെന്ന് സുപ്രീം കോടതി കേന്ദ്രത്തോട് ആവശ്യപ്പെട്ടു."
+   "text": "ഒരു വീഡിയോ ഉണ്ടാക്കിയ വലിയ സുരക്ഷാ വിവാദം അറിയാമോ"
   },
   {
    "type": "result",
-   "text": "ബീഎൻഎസ് നിയമത്തിലെ പോരായ്മകൾ പരിശോധിക്കാൻ കേന്ദ്ര സർക്കാരിന് സുപ്രീം കോടതിയുടെ ഉത്തരവ്."
+   "text": "കോൺവോയ് വാഹനത്തിൽ തൂങ്ങിക്കിടന്ന വീഡിയോ വൈറലായി വിവാദത്തിൽ"
   },
   {
    "type": "question",
-   "text": "പുരുഷന്മാർ ഇരകളാകുന്ന കേസുകളിൽ ബീഎൻഎസ് നിയമം എന്തുകൊണ്ട് മൗനം പാലിക്കുന്നു?"
+   "text": "കോൺവോയ് വാഹനത്തിൽ തൂങ്ങി വീഡിയോ എടുത്തത് എന്തിനാണ്"
   },
   {
    "type": "secret",
-   "text": "പുരുഷന്മാരുടെ അവകാശങ്ങൾ സംബന്ധിച്ച് ബീഎൻഎസ് നിയമത്തിൽ ഉള്ള മറഞ്ഞിരിക്കുന്ന വിടവുകൾ."
+   "text": "കോൺവോയ് വിവാദത്തിന് പിന്നിലെ യഥാർത്ഥ കാരണം ഇതാണ്"
   }
  ],
  "style": "slides",
  "cover_style_idx": 3,
  "last_cover_layout": "diagonal_triple_brush",
- "image_mode": "scrape"
+ "scenes": [
+  {
+   "narration": "കോൺവോയ് വാഹനത്തിൽ തൂങ്ങിക്കിടന്ന് യുവാവ് എടുത്ത വീഡിയോ ഇപ്പോൾ വലിയ വിവാദത്തിലാണ്",
+   "keywords": "convoy vehicle viral video kerala politics",
+   "image_prompt": "An official car convoy moving on a road in Kerala, cinematic lighting, high quality",
+   "wiki_title": "V. D. Satheesan",
+   "search_queries": [
+    "Kerala political convoy road",
+    "official car convoy Kerala"
+   ],
+   "title": "പ്രധാന വിഷയം",
+   "points": [
+    "കോൺവോയ് വാഹനത്തിൽ തൂങ്ങി വീഡിയോ",
+    "വലിയ വിവാദത്തിൽ"
+   ]
+  },
+  {
+   "narration": "പ്രതിപക്ഷ നേതാവ് വി ഡി സതീശൻ്റെ ഔദ്യോഗിക കോൺവോയ് വാഹനത്തിലാണ് ഈ സംഭവം നടന്നത്",
+   "keywords": "leader of opposition car convoy vd satheesan",
+   "image_prompt": "A politician traveling in an official convoy car, Kerala setting, news style",
+   "wiki_title": "V. D. Satheesan",
+   "search_queries": [
+    "VD Satheesan convoy car",
+    "Leader of Opposition Kerala vehicle"
+   ],
+   "title": "പശ്ചാത്തലം",
+   "points": [
+    "വി ഡി സതീശൻ്റെ കോൺവോയ്",
+    "വാഹനം നീങ്ങിക്കൊണ്ടിരുന്നു"
+   ]
+  },
+  {
+   "narration": "വാഹനം ഓടിക്കൊണ്ടിരിക്കുമ്പോൾ യുവാവ് ഡോറിൽ പിടിച്ച് തൂങ്ങിക്കിടന്ന് ദൃശ്യങ്ങൾ പകർത്തുകയായിരുന്നു",
+   "keywords": "hanging from car dangerous stunt social media video",
+   "image_prompt": "A young man recording a video while hanging dangerously from a moving car",
+   "wiki_title": "",
+   "search_queries": [
+    "dangerous car stunt video",
+    "person hanging from moving vehicle"
+   ],
+   "title": "എങ്ങനെ സംഭവിച്ചു",
+   "points": [
+    "വാഹനം നീങ്ങുമ്പോൾ സാഹസികത",
+    "വീഡിയോ ക്യാമറയിൽ പകർത്തി"
+   ]
+  },
+  {
+   "narration": "സമൂഹ മാധ്യമങ്ങളിൽ ദൃശ്യങ്ങൾ പ്രചരിച്ചതോടെ സുരക്ഷാ വീഴ്ചയെന്ന നിലയിൽ വലിയ വിമർശനം ഉയർന്നു",
+   "keywords": "security breach social media controversy kerala news",
+   "image_prompt": "A smartphone screen showing a viral video with comments and shares, news backdrop",
+   "wiki_title": "",
+   "search_queries": [
+    "social media controversy Kerala",
+    "security breach news Kerala"
+   ],
+   "title": "വിമർശനങ്ങൾ",
+   "points": [
+    "സമൂഹ മാധ്യമങ്ങളിൽ വൈറൽ",
+    "സുരക്ഷാ വീഴ്ചയെന്ന് ആക്ഷേപം"
+   ]
+  },
+  {
+   "narration": "രാഷ്ട്രീയ നേതാക്കളുടെ സുരക്ഷയെയും ഇത്തരം അപകടകരമായ പ്രവണതകളെയും കുറിച്ച് കടുത്ത ചർച്ചകളാണ് നടക്കുന്നത്",
+   "keywords": "political security public safety kerala debate",
+   "image_prompt": "A discussion panel on a news channel regarding vehicle security and safety rules",
+   "wiki_title": "",
+   "search_queries": [
+    "Kerala political debate news",
+    "VIP security protocol Kerala"
+   ],
+   "title": "വരും നടപടികൾ",
+   "points": [
+    "ഗൗരവമായ സുരക്ഷാ ചർച്ചകൾ",
+    "അപകടകരമായ പ്രവണത"
+   ]
+  },
+  {
+   "narration": "ദിനംപ്രതി പുറത്തുവരുന്ന ഇത്തരം വാർത്തകൾ ചുരുങ്ങിയ സമയത്തിനുള്ളിൽ അറിയാൻ കുട്ടേട്ടൻ പേജ് ഇപ്പോൾ തന്നെ ഫോളോ ചെയ്യൂ",
+   "keywords": "follow page daily updates kuttettan page",
+   "image_prompt": "A modern smartphone displaying a Facebook page follow button, clean minimalist background",
+   "wiki_title": "",
+   "search_queries": [
+    "social media follow button",
+    "digital news update icon"
+   ],
+   "title": "കുട്ടേട്ടൻ",
+   "points": [
+    "ദിവസവും വാർത്തകൾ അറിയാൻ",
+    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ"
+   ]
+  }
+ ],
+ "caption": "വി ഡി സതീശൻ്റെ കോൺവോയ് വാഹനത്തിൽ യുവാവ് തൂങ്ങിക്കിടന്ന് വീഡിയോ എടുത്തത് വിവാദത്തിൽ! 🚨\n\nകേരള രാഷ്ട്രീയത്തിൽ വലിയ ചർച്ചയായി മാറിയിരിക്കുന്ന ഒരു സംഭവമാണ് പ്രതിപക്ഷ നേതാവ് വി ഡി സതീശൻ്റെ ഔദ്യോഗിക കോൺവോയ് വാഹനവുമായി ബന്ധപ്പെട്ട് പുറത്തുവന്നിരിക്കുന്നത്. ഔദ്യോഗിക വാഹനവ്യൂഹം സഞ്ചരിച്ചുകൊണ്ടിരിക്കവെ, ഒരു യുവാവ് വാഹനത്തിൽ തൂങ്ങിക്കിടന്ന് വീഡിയോ പകർത്തിയ ദൃശ്യങ്ങളാണ് സോഷ്യൽ മീഡിയയിൽ വൈറലായി മാറിയത്. വാഹനം ഓടിക്കൊണ്ടിരിക്കെയുള്ള ഈ സാഹസിക പ്രവൃത്തി കടുത്ത വിമർശനങ്ങൾക്ക് വഴിവെച്ചിട്ടുണ്ട്.\n\nസമൂഹ മാധ്യമങ്ങളിൽ റീൽസിനും ലൈക്കുകൾക്കും വേണ്ടിയുള്ള ഭ്രാന്തമായ ശ്രമങ്ങളാണ് ഇത്തരം അപകടകരമായ പ്രവൃത്തികൾക്ക് പിന്നിലെ പ്രധാന കാരണം എന്നാണ് റിപ്പോർട്ടുകൾ സൂചിപ്പിക്കുന്നത്. രാഷ്ട്രീയ നേതാക്കളോടുള്ള ആരാധനയുടെ അതിപ്രസരം കൊണ്ടാണോ അതോ സമൂഹ മാധ്യമങ്ങളിൽ ശ്രദ്ധ നേടാൻ ലക്ഷ്യമിട്ടാണോ ഈ ദൃശ്യങ്ങൾ എടുത്തത് എന്ന കാര്യത്തിൽ വ്യക്തതയില്ലെങ്കിലും, ഇത് വലിയൊരു സുരക്ഷാ വീഴ്ചയായാണ് പലരും വിലയിരുത്തുന്നത്. വാഹനം നീങ്ങിക്കൊണ്ടിരിക്കുമ്പോൾ പുറത്തു തൂങ്ങിക്കിടക്കുന്നത് സ്വന്തം ജീവന് മാത്രമല്ല, മറ്റുള്ളവരുടെ സുരക്ഷയ്ക്കും വലിയ ഭീഷണിയാണ് ഉയർത്തുന്നത്.\n\nരാഷ്ട്രീയ നേതാക്കളുടെ കോൺവോയ് കടന്നുപോകുമ്പോൾ പാലിക്കേണ്ട സുരക്ഷാ പ്രോട്ടോക്കോളുകളെക്കുറിച്ചും ഇത്തരം സംഭവങ്ങൾ വലിയ ചോദ്യചിഹ്നങ്ങൾ ഉയർത്തുന്നുണ്ട്. സുരക്ഷാ ജീവനക്കാരുടെ കണ്ണുവെട്ടിച്ച് ഇത്തരം സാഹസികതകൾ കാണിക്കുന്നത് ഗുരുതരമായ നിയമലംഘനമാണെന്നും വിമർശനങ്ങൾ ഉയരുന്നുണ്ട്. വിഷയത്തിൽ പ്രതിപക്ഷ നേതാവിൻ്റെ ഓഫീസോ പൊലീസോ ഔദ്യോഗികമായി എന്ത് നടപടി സ്വീകരിക്കും എന്നതും ഏവരും ഉറ്റുനോക്കുകയാണ്.\n\nനേതാക്കളുടെ വാഹനവ്യൂഹങ്ങൾക്ക് ചുറ്റുമുള്ള ഇത്തരം സുരക്ഷാ വീഴ്ചകളും ആൾക്കൂട്ടാക്രമണങ്ങളും വരും ദിവസങ്ങളിൽ കൂടുതൽ കടുത്ത നിയന്ത്രണങ്ങൾക്ക് കാരണമായേക്കാം. ഇത്തരം അപകടകരമായ സ്റ്റണ്ടുകൾ അനുകരിക്കുന്നത് നിയമപരമായ കുറ്റങ്ങൾക്കും വലിയ അപകടങ്ങൾക്കും ഇടയാക്കുമെന്ന മുന്നറിയിപ്പാണ് വിദഗ്ധർ നൽകുന്നത്.\n\nരാഷ്ട്രീയ നേതാക്കളുടെ കോൺവോയ് വാഹനങ്ങളിൽ ഇത്തരം അതിക്രമങ്ങളും സുരക്ഷാ ലംഘനങ്ങളും വർദ്ധിച്ചുവരുന്നത് കേരളത്തിൻ്റെ പൊതുവ്യവസ്ഥിതിയിൽ എത്രത്തോളം ആശങ്കാജനകമാണ്?\n\n#VD_Satheesan #KeralaPolitics #ViralVideo #ConvoyControversy #KeralaNews #Kuttettan #TrendingNews\n\nഉറവിടം: Malayala Manorama, Mathrubhumi News, Onmanorama",
+ "cover": {
+  "tag": "ബ്രേക്കിംഗ്",
+  "top": "വി ഡി സതീശൻ്റെ",
+  "big": "കോൺവോയ്",
+  "highlight": "വാഹനത്തിൽ തൂങ്ങി",
+  "teaser": "വീഡിയോ വിവാദത്തിൽ...",
+  "art_prompt": "A dramatic cinematic night shot of an official car convoy moving on a dark highway, no people, no text, realistic lighting"
+ }
 }
