@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1797527717.3474255,
+ "status": "waiting_media",
+ "created": 1797528493.024496,
  "offset": 141182734,
  "topic": "സണ്ണി ദിയോളിന് നെറ്റ്ഫ്ലിക്സ് പാർട്ടി; വൈറൽ വിശേഷങ്ങൾ",
  "suggested_at": 1797527658.7991977,
@@ -121,32 +121,148 @@
  ],
  "hook": {
   "type": "hidden_item",
-  "verbal": "ഇത്തവണത്തെ ജി-20 പ്രഖ്യാപനത്തിൽ ആർട്ടിഫിഷ്യൽ ഇന്റലിജൻസ് എന്ന വാക്കിന് പകരം അമേരിക്ക പുതിയൊരു വാക്ക് ഉപയോഗിച്ചു.",
-  "text": "എ ഐ മാറ്റി പുതിയ വാക്ക്!"
+  "verbal": "മുപ്പത്തഞ്ചിൽപ്പരം ഇന്ത്യൻ താരങ്ങൾ ഒന്നിച്ച വലിയ ആഘോഷത്തിൽ ഏറ്റവും വൈറലായത് ആ അവസാന രംഗമാണ്.",
+  "text": "നെറ്റ്ഫ്ലിക്സ് വീഡിയോയിലെ ആ സർപ്രൈസ്!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "ജി-20 പ്രഖ്യാപനത്തിൽ എഐ എന്ന വാക്ക് പൂർണ്ണമായി ഒഴിവാക്കിയ സംഭവം പലരും അറിഞ്ഞില്ല."
+   "text": "തനിക്ക് ഡാൻസ് കളിക്കാൻ കഴിയില്ലെന്ന വലിയ പരാതി സണ്ണി ദിയോൾ മാറ്റിയെഴുതുന്നു."
   },
   {
    "type": "number",
-   "text": "പത്തൊൻപത് രാജ്യങ്ങൾ ഒപ്പുവെച്ച പുതിയ ജി-20 ഡോറൽ പ്രഖ്യാപനത്തിൽ വലിയ മാറ്റങ്ങൾ."
+   "text": "മുപ്പത്തഞ്ചിൽപ്പരം വലിയ താരങ്ങൾ ഒത്തുചേർന്ന പാർട്ടിയിലെ ആ വലിയ വിസ്മയം ഇതാണ്."
   },
   {
    "type": "result",
-   "text": "മിയാമി ജി-20 ഉച്ചകോടിയിൽ ബ്രസീലിന്റെ ശക്തമായ വിയോജിപ്പോടെ പുതിയ കരാർ വന്നു."
+   "text": "നെറ്റ്ഫ്ലിക്സ് പാർട്ടിയിലെ സണ്ണി ദിയോളിന്റെ സാന്നിധ്യം ഇപ്പോൾ ഇന്റർനെറ്റിൽ വലിയ തരംഗമാണ്."
   },
   {
    "type": "hidden_item",
-   "text": "ഇത്തവണത്തെ ജി-20 പ്രഖ്യാപനത്തിൽ ആർട്ടിഫിഷ്യൽ ഇന്റലിജൻസിന് പകരം ഉപയോഗിച്ച പുതിയൊരു വാക്കുണ്ട്."
+   "text": "നെറ്റ്ഫ്ലിക്സ് പുറത്തുവിട്ട പുതിയ പാർട്ടി വീഡിയോയിലെ ആ സർപ്രൈസ് രംഗം ഇതാണ്."
   },
   {
    "type": "secret",
-   "text": "പതിനെട്ട് വർഷത്തിന് ശേഷം ആദ്യമായി കാലാവസ്ഥാ വ്യതിയാനം ഒഴിവാക്കി ജി-20 കരാർ വന്നു."
+   "text": "സണ്ണി ദിയോളിന് ഒരു നൈറ്റ് പാർട്ടി നഷ്ടപ്പെട്ടതിന്റെ പിന്നിലെ കാരണം ഇതാണ്."
   }
  ],
  "style": "slides",
  "cover_style_idx": 3,
- "last_cover_layout": "diagonal_triple_brush"
+ "last_cover_layout": "diagonal_triple_brush",
+ "scenes": [
+  {
+   "narration": "മുപ്പത്തഞ്ചിൽപ്പരം ഇന്ത്യൻ താരങ്ങൾ ഒന്നിച്ച വലിയ ആഘോഷത്തിൽ ഏറ്റവും വൈറലായത് ആ അവസാന രംഗമാണ്.",
+   "keywords": "celebrity party dancing",
+   "image_prompt": "A glamorous and colorful red carpet party scene with many actors dancing and celebrating under flashing disco lights, cinematic, 4k",
+   "wiki_title": "Sunny Deol",
+   "search_queries": [
+    "Sunny Deol actor",
+    "Bollywood actors dancing party"
+   ],
+   "title": "പ്രധാന രംഗം",
+   "points": [
+    "35+ താരങ്ങൾ ഒന്നിച്ച പാർട്ടി",
+    "ആ സർപ്രൈസ് രംഗം!"
+   ]
+  },
+  {
+   "narration": "രണ്ടായിരത്തി പതിനാറ് മുതൽ രണ്ടായിരത്തി ഇരുപത്തിയാറ് വരെയുള്ള പത്ത് വർഷത്തെ വിജയം ആഘോഷിക്കാൻ നെറ്റ്ഫ്ലിക്സ് ഒരുക്കിയ വീഡിയോയാണിത്.",
+   "keywords": "netflix celebration video",
+   "image_prompt": "A modern and sleek media launch with a huge screen showcasing a dynamic music video with many Bollywood faces, high energy",
+   "wiki_title": "Netflix",
+   "search_queries": [
+    "Netflix India head office",
+    "Netflix logo celebration"
+   ],
+   "title": "ആഘോഷം",
+   "points": [
+    "10 വർഷത്തെ വിജയഗാഥ",
+    "നെറ്റ്ഫ്ലിക്സ് ആഘോഷം"
+   ]
+  },
+  {
+   "narration": "ഇറ്റ്സ് ദ ടൈം ടു ഡിസ്കോ എന്ന പാട്ടിനൊപ്പം സെയ്ഫ് അലി ഖാനും ഫറാ ഖാനും ഡെൽനാസ് ഇറാനിയും ഉൾപ്പെടെ പലരും നൃത്തം ചെയ്തു.",
+   "keywords": "bollywood actors dancing",
+   "image_prompt": "Group of elegant actors and actresses performing a coordinated high-energy dance on a glossy dance floor inside a grand ballroom",
+   "wiki_title": "Saif Ali Khan",
+   "search_queries": [
+    "Saif Ali Khan actor",
+    "Farah Khan director"
+   ],
+   "title": "താരനിര",
+   "points": [
+    "വിഖ്യാത താരങ്ങളുടെ നൃത്തം",
+    "സൂപ്പർഹിറ്റ് പാട്ടിന്റെ റീമിക്സ്"
+   ]
+  },
+  {
+   "narration": "വീഡിയോയുടെ അവസാനം ടാബ്‌ലെറ്റിൽ ദൃശ്യങ്ങൾ കണ്ട് തനിക്കും ഡാൻസ് കളിക്കാമായിരുന്നു എന്ന് സണ്ണി ദിയോൾ തമാശയായി പറയുന്നു.",
+   "keywords": "actor watching tablet",
+   "image_prompt": "An older, strong Bollywood actor sitting comfortably in an armchair holding a modern tablet, smiling softly as he watches a video",
+   "wiki_title": "Sunny Deol",
+   "search_queries": [
+    "Sunny Deol hand",
+    "Sunny Deol with tablet computer"
+   ],
+   "title": "സണ്ണി ദിയോൾ",
+   "points": [
+    "ടാബ്‌ലെറ്റ് നോക്കി സണ്ണി ദിയോൾ",
+    "വൈറൽ തമാശ രൂപത്തിൽ"
+   ]
+  },
+  {
+   "narration": "സണ്ണി ദിയോളും അക്ഷയ് ഖന്നയും ഒന്നിക്കുന്ന ഇക്ക എന്ന പുതിയ ചിത്രത്തെയും ഈ വലിയ ആഘോഷത്തിലൂടെ നെറ്റ്ഫ്ലിക്സ് മുന്നോട്ടു വെക്കുന്നു.",
+   "keywords": "upcoming movie reveal",
+   "image_prompt": "A dramatic movie teaser poster layout showcasing two popular actors in a stylish action stance, cinematic lighting",
+   "wiki_title": "Akshaye Khanna",
+   "search_queries": [
+    "Sunny Deol Ikka film",
+    "Akshaye Khanna actor"
+   ],
+   "title": "പുതിയ ചിത്രം",
+   "points": [
+    "സണ്ണി ദിയോളും അക്ഷയ് ഖന്നയും",
+    "പുതിയ സിനിമ 'ഇക്ക'"
+   ]
+  },
+  {
+   "narration": "സിനിമയിലെ മുതിർന്ന താരങ്ങളെയും പുതിയ കാലത്തെ ഡിജിറ്റൽ ക്രിയേറ്റർമാരെയും ഒരുമിച്ച് നിർത്തി നെറ്റ്ഫ്ലിക്സ് വലിയൊരു മുന്നേറ്റമാണ് നടത്തുന്നത്.",
+   "keywords": "creators and actors together",
+   "image_prompt": "A diverse group of modern social media stars and veteran movie icons laughing and chatting together at a modern event",
+   "wiki_title": "Farah Khan",
+   "search_queries": [
+    "Farah Khan scooter",
+    "Bosco Martis choreographer"
+   ],
+   "title": "പ്രവണത",
+   "points": [
+    "സിനിമയും സോഷ്യൽ മീഡിയയും",
+    "പുതുമ നിറഞ്ഞ കൊളാബറേഷൻ"
+   ]
+  },
+  {
+   "narration": "ദിവസവും ഇതുപോലുള്ള സിനിമ, രാഷ്ട്രീയ വാർത്തകൾ അറുപത് സെക്കൻഡിൽ ലളിതമായി അറിയാൻ കുട്ടേട്ടൻ ഫെയ്സ്ബുക്ക് പേജ് ഇപ്പോൾ തന്നെ ഫോളോ ചെയ്യൂ.",
+   "keywords": "follow social media",
+   "image_prompt": "An artistic layout displaying a social media handle and friendly icons, with an elegant soft colored background",
+   "wiki_title": "Kerala",
+   "search_queries": [
+    "Kochi city view Kerala",
+    "Kerala smartphone user social media"
+   ],
+   "title": "കുട്ടേട്ടനെ ഫോളോ ചെയ്യൂ",
+   "points": [
+    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
+    "ദിവസവും സിനിമ രാഷ്ട്രീയ വാർത്തകൾ"
+   ]
+  }
+ ],
+ "caption": "മുപ്പത്തഞ്ചിൽപ്പരം വൻ താരങ്ങൾ അണിനിരന്ന നെറ്റ്ഫ്ലിക്സ് പാർട്ടിയിലെ ആ സർപ്രൈസ് ഇതാണ്! 🎬\n\nനെറ്റ്ഫ്ലിക്സ് ഇന്ത്യ തങ്ങളുടെ പത്ത് വർഷത്തെ പ്രവർത്തന വിജയം ആഘോഷമാക്കുന്നതിന്റെ ഭാഗമായി രണ്ടായിരത്തി ഇരുപത്തിയാറ് ഡിസംബർ പതിനാറിന് ഒരു അടിപൊളി മ്യൂസിക് വീഡിയോ പുറത്തിറക്കുകയുണ്ടായി. 'നെറ്റ്ഫ്ലിക്സ് റാപ്പ് പാർട്ടി' എന്ന് പേരിട്ടിരിക്കുന്ന ഈ അഞ്ച് മിനിറ്റ് വീഡിയോയിൽ ഇന്ത്യയിലെ ഏറ്റവും പ്രശസ്തരായ മുപ്പത്തഞ്ചിലധികം അഭിനേതാക്കളും കോമഡി താരങ്ങളും ഡിജിറ്റൽ ക്രിയേറ്റർമാരുമാണ് ഒരുമിച്ചെത്തിയത്. എന്നാൽ ഇവരെല്ലാവരെയും പിന്നിലാക്കിക്കൊണ്ട് സോഷ്യൽ മീഡിയയിൽ തരംഗമായി മാറിയത് ബോളിവുഡിലെ കരുത്തുറ്റ ആക്ഷൻ ഹീറോ സണ്ണി ദിയോളിന്റെ മിന്നുന്ന സാന്നിധ്യമാണ്.\n\nതനിക്ക് ഡാൻസ് കളിക്കാൻ അറിയില്ലെന്ന യാഥാർത്ഥ്യത്തെ തികച്ചും നർമ്മത്തോടെയും സ്വയം പരിഹാസത്തോടെയും അവതരിപ്പിച്ചാണ് സണ്ണി ദിയോൾ ഈ വീഡിയോയിലൂടെ കൈയടി നേടിയത്. 'എനിക്കും ഡാൻസ് കളിക്കാമായിരുന്നു, അവിടെ പോകാമായിരുന്നു' എന്ന ഡയലോഗ് അദ്ദേഹം പറയുന്ന ഭാഗം ഇൻസ്റ്റഗ്രാമിലും ഫെയ്സ്ബുക്കിലും ലക്ഷക്കണക്കിന് ആളുകളാണ് ഇതിനോടകം പങ്കുവെച്ചത്. അദ്ദേഹത്തിന്റേതായി അടുത്തുതന്നെ നെറ്റ്ഫ്ലിക്സിൽ വരാനിരിക്കുന്ന 'ഇക്ക' എന്ന ചിത്രത്തിന്റെ പ്രമോഷൻ കൂടിയാണ് ഈ മനോഹരമായ രംഗത്തിലൂടെ അവർ ഒരുക്കിയത്.\n\nബോസ്കോ ലെസ്ലി മാർട്ടിസ് സംവിധാനം ചെയ്ത ഈ പാർട്ടി വീഡിയോ രണ്ടായിരത്തി മൂന്നിലെ സൂപ്പർഹിറ്റ് ഗാനമായ 'ഇറ്റ്സ് ദ ടൈം ടു ഡിസ്കോ'യുടെ പുനരാവിഷ്കാരമാണ്. സെയ്ഫ് അലി ഖാൻ ഗസലുകൾ വായിക്കുന്ന ലൈബ്രറി മുറിയിൽ തുടങ്ങി പിന്നീട് വൻ പാർട്ടി മൂഡിലേക്ക് വീഡിയോ മാറുന്നു. ഇതിൽ സമയ് റെയ്ന, ഭുവൻ ബാം തുടങ്ങിയ പുതിയ തലമുറ സോഷ്യൽ മീഡിയ താരങ്ങളും പഴയ സിനിമാ കഥാപാത്രങ്ങളായ സ്വീറ്റുവും ഫ്രാങ്കിയും വീണ്ടും ഒന്നിക്കുന്നതും കാണാം. ഫറാ ഖാൻ വൈകി സ്കൂട്ടറിൽ എത്തുന്നതും ഇതിലുണ്ട്.\n\nനെറ്റ്ഫ്ലിക്സിന്റെ രണ്ടായിരത്തി ഇരുപത്തിയാറിലെ ഹിറ്റ് ചിത്രങ്ങളായ 'ഓപ്പറേഷൻ സഫേദ് സാഗർ', 'മുസാഫിർ കഫേ', 'ലസ്റ്റ് സ്റ്റോറീസ്' എന്നിവയുടെയെല്ലാം വിജയം അടയാളപ്പെടുത്താനാണ് ഈ പരിപാടി സംഘടിപ്പിച്ചത്. പ്രശസ്ത താരങ്ങളെയും ഇന്റർനെറ്റ് സെലിബ്രിറ്റികളെയും ഒരേ ഫ്രെയിമിൽ കൊണ്ടുവന്നത് ആളുകളിൽ വലിയ കൗതുകം ഉണ്ടാക്കി. സിനിമയും സോഷ്യൽ മീഡിയയും തമ്മിലുള്ള ദൂരം കുറയുന്നതിന്റെ അടയാളമാണ് ഈ ആഘോഷം.\n\nഒരു ആക്ഷൻ ഹീറോ ഇത്തരത്തിൽ സ്വന്തം പോരായ്മകളെ തമാശയോടെ സമീപിക്കുന്നത് ആരാധകർക്ക് വളരെ ഇഷ്ടപ്പെട്ടു. സണ്ണി ദിയോളിന്റെ ഈ മനോഹരമായ മാറ്റം അദ്ദേഹത്തിന്റെ സിനിമാ കരിയറിലെ ഏറ്റവും മികച്ച പ്രൊമോഷൻ മൂവുകളിൽ ഒന്നായി വിലയിരുത്തപ്പെടുന്നു. ഡാൻസ് കളിക്കാത്ത സണ്ണി ദിയോളാണോ അതോ സെയ്ഫ് അലി ഖാന്റെ തുടക്ക രംഗമാണോ ഈ വീഡിയോയിൽ നിങ്ങൾക്ക് കൂടുതൽ ഇഷ്ടപ്പെട്ടത്?\n\n#SunnyDeol #NetflixIndia #Ikka #NetflixWrapParty #BollywoodUpdates #KuttettanNews #TrendingCinema",
+ "cover": {
+  "tag": "വൈറൽ",
+  "top": "നെറ്റ്ഫ്ലിക്സ് റാപ്പ് പാർട്ടി",
+  "big": "സണ്ണി ദിയോൾ",
+  "highlight": "വൈറൽ ഡയലോഗ്!",
+  "teaser": "ഡാൻസ് കളിക്കാത്തതിന് കാരണം...",
+  "art_prompt": "A stylish cinematic background featuring deep purple and red glowing neon lights reflected on a dark wet asphalt floor, no people, no text, highly detailed, photorealistic"
+ }
 }
