@@ -1,7 +1,7 @@
 {
- "status": "waiting_media",
+ "status": "posted",
  "created": 1797531320.2726717,
- "offset": 141182739,
+ "offset": 141182742,
  "topic": "പത്മജ വേണുഗോപാൽ വീണ്ടും കോൺഗ്രസിലേക്ക് തിരിച്ചെത്തുന്നു\n   ↳ ബിജെപിയിൽ ചേർന്ന പത്മജ വേണുഗോപാലിനെ കോൺഗ്രസിലേക്ക് തിരിച്ചെടുക്കാൻ കെപിസിസി രാഷ്ട്രീയകാര്യ സമിതിയിൽ ധാരണയായതായി റിപ്പോർട്ടുകൾ.",
  "suggested_at": 1797527658.7991977,
  "seen_topics": [
@@ -147,8 +147,8 @@
   }
  ],
  "style": "slides",
- "cover_style_idx": 3,
- "last_cover_layout": "diagonal_triple_brush",
+ "cover_style_idx": 2,
+ "last_cover_layout": "classic_spotlight",
  "scenes": [
   {
    "narration": "കോൺഗ്രസിലേക്ക് തിരിച്ചെത്താൻ പത്മജ വേണുഗോപാലിന് വഴിതെളിഞ്ഞു",
