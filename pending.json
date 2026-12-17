@@ -68,7 +68,6 @@
  ],
  "context": "റേഷൻ കടകളിൽ പ്രധാനമന്ത്രിയുടെ ചിത്രം സ്ഥാപിക്കുന്നത് രാഷ്ട്രീയ പ്രചാരണത്തിന്റെ ഭാഗമാണെന്ന് കെപിസിസി രാഷ്ട്രീയകാര്യ സമിതി യോഗത്തിൽ ആരോപിച്ചു.",
  "handled": [
-  141182526,
   141182534,
   141182535,
   141182526,
@@ -117,7 +116,8 @@
   141182694,
   141182697,
   141182702,
-  141182705
+  141182705,
+  141182709
  ],
  "hook": {
   "type": "number",
@@ -255,5 +255,6 @@
   "highlight": "25,000 ടൺ അരി",
   "teaser": "യുഡിഎഫ് സർക്കാരിന്റെ തീരുമാനത്തിൽ കോൺഗ്ര",
   "art_prompt": "A dramatic, high-contrast digital illustration of a rustic Indian ration shop with bags of rice stacked neatly under warm, soft glow, stylized without text or faces"
- }
+ },
+ "image_mode": "scrape"
 }
