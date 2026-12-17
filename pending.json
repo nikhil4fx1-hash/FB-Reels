@@ -68,7 +68,6 @@
  ],
  "context": "",
  "handled": [
-  141182526,
   141182534,
   141182535,
   141182536,
@@ -117,7 +116,8 @@
   141182705,
   141182709,
   141182712,
-  141182726
+  141182726,
+  141182739
  ],
  "hook": {
   "type": "result",
@@ -234,5 +234,6 @@
   "highlight": "കോൺഗ്രസിലേക്ക്!",
   "teaser": "കെപിസിസി യോഗത്തിൽ ധാരണ...",
   "art_prompt": "A dramatic political news background with party flags and abstract shapes, no text, cinematic lighting, high quality illustration"
- }
+ },
+ "image_mode": "scrape"
 }
