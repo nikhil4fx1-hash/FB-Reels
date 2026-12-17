@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1797511613.1147792,
+ "status": "waiting_media",
+ "created": 1797511844.9393392,
  "offset": 141182719,
  "topic": "ഇന്ത്യ-അമേരിക്ക വ്യാപാര കരാർ: എന്ത് മാറ്റമുണ്ടാകും?",
  "suggested_at": 1797511440.7609766,
@@ -120,33 +120,134 @@
   141182712
  ],
  "hook": {
-  "type": "result",
-  "verbal": "രോഹിതും കോഹ്‌ലിയും സെഞ്ച്വറിയടിച്ചിട്ടും ഇന്ത്യ ശ്രീലങ്കയോട് തോറ്റു!",
-  "text": "രോഹിതും കോഹ്‌ലിയും സെഞ്ച്വറിയടിച്ചിട്ടും തോറ്റു!"
+  "type": "number",
+  "verbal": "ഇരുനൂറ് ശതകോടി ഡോളറിന്റെ ഇന്ത്യ അമേരിക്ക വ്യാപാര ബന്ധത്തിൽ എന്ത് മാറ്റമാണ് വരുന്നത്?",
+  "text": "ഇരുനൂറ് ശതകോടി ഡോളർ വ്യാപാരം!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "ഇന്ത്യൻ ബൗളർമാർ വരുത്തിയ ഈ പിഴവാണ് ചരിത്ര തോൽവിക്ക് വഴിവെച്ചത്."
+   "text": "ഇന്ത്യ അമേരിക്ക വ്യാപാര കരാർ സാധാരണ ഫ്രീ ട്രേഡ് ഡീൽ ആണെന്ന് കരുതുന്നുണ്ടോ?"
   },
   {
    "type": "number",
-   "text": "ഇരുപത്തിയൊന്ന് വർഷത്തിന് ശേഷം ഇന്ത്യക്കെതിരെ ശ്രീലങ്കയുടെ ചരിത്ര റെക്കോർഡ് ജയം!"
+   "text": "ഇരുനൂറ് ശതകോടി ഡോളറിന്റെ ഇന്ത്യ അമേരിക്ക വ്യാപാര രഹസ്യം അറിയാമോ?"
   },
   {
    "type": "result",
-   "text": "രോഹിതും കോഹ്‌ലിയും സെഞ്ച്വറിയടിച്ചിട്ടും ഇന്ത്യ ശ്രീലങ്കയോട് തോറ്റു!"
+   "text": "ഇന്ത്യ അമേരിക്ക പുതിയ കരാർ സാധാരണക്കാരുടെ ജീവിതത്തെ എങ്ങനെ മാറ്റും?"
   },
   {
    "type": "question",
-   "text": "മുന്നൂറ്റി നാൽപ്പത് റൺസടിച്ചിട്ടും ഇന്ത്യ എങ്ങനെയാണ് ലങ്കയോട് തോറ്റത്?"
+   "text": "എന്തുകൊണ്ടാണ് ഇന്ത്യ അമേരിക്ക വ്യാപാര കരാർ ഇപ്പോൾ പുതിയ വഴിത്തിരിവിലിരിക്കുന്നത്?"
   },
   {
    "type": "secret",
-   "text": "ആരും പ്രതീക്ഷിക്കാത്ത ആ രണ്ട് ലങ്കൻ താരങ്ങളാണ് വിജയം തട്ടിയെടുത്തത്."
+   "text": "ചൈനയെ വെട്ടിക്കാൻ ഇന്ത്യ അമേരിക്ക ഒപ്പിട്ട പുതിയ സാങ്കേതിക രഹസ്യം!"
   }
  ],
  "style": "slides",
  "cover_style_idx": 2,
- "last_cover_layout": "royal_framed_hero"
+ "last_cover_layout": "royal_framed_hero",
+ "scenes": [
+  {
+   "narration": "ഇരുനൂറ് ശതകോടി ഡോളറിന്റെ ഇന്ത്യ അമേരിക്ക വ്യാപാര ബന്ധത്തിൽ എന്ത് മാറ്റമാണ് വരുന്നത്? ഇതിന്റെ പൂർണ്ണചിത്രം നോക്കാം.",
+   "keywords": "india us trade business handshake global economy",
+   "image_prompt": "cinematic shot of handshake between indian and american flags background, dramatic lighting, 8k",
+   "wiki_title": "India–United States relations",
+   "search_queries": [
+    "India US trade relations flag background",
+    "US India business handshake high quality"
+   ],
+   "title": "വ്യാപാര ബന്ധം",
+   "points": [
+    "ഇരുനൂറ് ശതകോടി ഡോളർ",
+    "വലിയ വ്യാപാര ബന്ധം"
+   ]
+  },
+  {
+   "narration": "രണ്ടായിരത്തി പത്തൊൻപതിൽ ഇന്ത്യയുടെ ജി എസ് പി പദവി അമേരിക്ക എടുത്തുകളഞ്ഞത് വലിയ പ്രതിസന്ധിയായിരുന്നു.",
+   "keywords": "gsp status trade tension policy meeting",
+   "image_prompt": "document signing economic meeting, business leaders negotiating, photorealistic",
+   "wiki_title": "Generalized System of Preferences",
+   "search_queries": [
+    "Generalized System of Preferences India US",
+    "trade policy forum meeting"
+   ],
+   "title": "ജി എസ് പി",
+   "points": [
+    "പദവി എടുത്തുകളഞ്ഞു",
+    "പഴയ വ്യാപാര പ്രതിസന്ധി"
+   ]
+  },
+  {
+   "narration": "എന്നാൽ ഇപ്പോൾ ചൈനയെ പ്രതിരോധിക്കാനും സാങ്കേതിക രംഗം വളർത്താനുമാണ് ഐ സി ഇ ടി കരാർ നടപ്പിലാക്കുന്നത്.",
+   "keywords": "icet tech semiconductor chip technology partnership",
+   "image_prompt": "modern semiconductor microchip manufacturing cleanroom, blue lighting, tech transfer",
+   "wiki_title": "Critical and Emerging Technology",
+   "search_queries": [
+    "iCET India US technology partnership",
+    "semiconductor manufacturing India tech"
+   ],
+   "title": "ഐ സി ഇ ടി",
+   "points": [
+    "സാങ്കേതിക സഹകരണം",
+    "ചൈനയെ പ്രതിരോധിക്കൽ"
+   ]
+  },
+  {
+   "narration": "സെമികണ്ടക്ടർ നിർമ്മാണവും പ്രതിരോധ മേഖലയിലെ ജെറ്റ് എൻജിൻ സാങ്കേതിക കൈമാറ്റവുമാണ് ഇതിന്റെ പ്രധാന ലക്ഷ്യങ്ങൾ.",
+   "keywords": "jet engine defense technology manufacturing plant",
+   "image_prompt": "advanced fighter jet engine manufacturing factory, mechanical engineering, high tech",
+   "wiki_title": "General Electric F414",
+   "search_queries": [
+    "GE jet engine manufacturing India deal",
+    "defense co production India US"
+   ],
+   "title": "പ്രതിരോധം",
+   "points": [
+    "ജെറ്റ് എൻജിൻ നിർമ്മാണം",
+    "സെമികണ്ടക്ടർ ഹബ്ബ്"
+   ]
+  },
+  {
+   "narration": "അമേരിക്കൻ രാഷ്ട്രീയ മാറ്റങ്ങളും ഭാവിയിലെ തീരുവകളും ഈ കരാറിനെ എങ്ങനെയൊക്കെ സ്വാധീനിക്കുമെന്നാണ് സാമ്പത്തിക വിദഗ്ധർ ഉറ്റുനോക്കുന്നത്.",
+   "keywords": "economic analysis expert opinion stock market",
+   "image_prompt": "global stock market graph background, economic expert analyzing trends, professional lighting",
+   "wiki_title": "United States Trade Representative",
+   "search_queries": [
+    "US India trade policy analysis experts",
+    "trade policy forum updates"
+   ],
+   "title": "വിദഗ്ധർ",
+   "points": [
+    "രാഷ്ട്രീയ മാറ്റങ്ങൾ",
+    "സാമ്പത്തിക നിരീക്ഷണം"
+   ]
+  },
+  {
+   "narration": "ഇതുപോലുള്ള പ്രധാനപ്പെട്ട വാർത്തകളും വിശകലനങ്ങളും ദിവസവും അറുപത് സെക്കൻഡിൽ അറിയാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ.",
+   "keywords": "follow page social media growth kuttettan updates",
+   "image_prompt": "smartphone showing follow button on social media page, clean background, engaging graphic",
+   "wiki_title": "",
+   "search_queries": [
+    "social media follow button graphic",
+    "news page branding concept"
+   ],
+   "title": "കുട്ടേട്ടൻ",
+   "points": [
+    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
+    "പ്രധാന വാർത്തകൾ ദിവസവും"
+   ]
+  }
+ ],
+ "caption": "🇺🇸 ഇന്ത്യ-അമേരിക്ക വ്യാപാര കരാർ: എന്തൊക്കെ മാറ്റങ്ങളാണ് വരുന്നത്?\n\nഇന്ത്യയും അമേരിക്കയും തമ്മിലുള്ള സാമ്പത്തിക ബന്ധം ഇപ്പോൾ പരമ്പരാഗത വാങ്ങൽ-വിൽക്കൽ രീതികളിൽ നിന്ന് മാറി തന്ത്രപരമായ പങ്കാളിത്തത്തിലേക്ക് വളരുകയാണ്. ഇരു രാജ്യങ്ങളും തമ്മിലുള്ള മൊത്തത്തിലുള്ള വ്യാപാരം ഇരുപത് ശതകോടി ഡോളറിലധികം വരുമെന്നാണ് കണക്കുകൾ വ്യക്തമാക്കുന്നത്. ഡിജിറ്റൽ സാങ്കേതികവിദ്യ മുതൽ പ്രതിരോധം വരെയുള്ള മേഖലകളിൽ ഇരുരാജ്യങ്ങളും കൈകോർക്കുമ്പോൾ ആഗോളതലത്തിൽ തന്നെ വലിയ മാറ്റങ്ങളാണ് സംഭവിക്കുന്നത്.\n\nരണ്ടായിരത്തി പത്തൊൻപതിൽ അമേരിക്ക ഇന്ത്യയുടെ ജി എസ് പി പദവി എടുത്തുകളഞ്ഞതോടെ വ്യാപാര മേഖലയിൽ ചില ഉരിഞ്ഞുപിടിക്കലുകൾ ഉണ്ടായിരുന്നെങ്കിലും, അതിനുശേഷമുള്ള കാലഘട്ടത്തിൽ ബന്ധം കൂടുതൽ ദൃഢമാവുകയാണ് ചെയ്തത്. ചൈനയെ അമിതമായി ആശ്രയിക്കുന്നത് ഒഴിവാക്കുക എന്ന ലക്ഷ്യത്തോടെയുള്ള 'ചൈന പ്ലസ് വൺ' നയമാണ് ഇതിന്റെ പ്രധാന കാരണങ്ങളിൽ ഒന്ന്. അമേരിക്കൻ കമ്പനികൾ തങ്ങളുടെ നിർമ്മാണ യൂണിറ്റുകൾ ഇന്ത്യയിലേക്ക് മാറ്റാൻ താല്പര്യപ്പെടുന്നതും, ഇന്ത്യ തങ്ങളുടെ സാങ്കേതിക രംഗം വികസിപ്പിക്കാൻ ആഗ്രഹിക്കുന്നതും ഈ കരാറിന്റെ വേഗത വർദ്ധിപ്പിച്ചു.\n\nഈ പുതിയ തന്ത്രപരമായ നീക്കങ്ങളുടെ ഭാഗമായി ഐ സി ഇ ടി അഥവാ ക്രിട്ടിക്കൽ ആൻഡ് എമർജിങ് ടെക്നോളജി ഫ്രെയിംവർക്ക് വഴി സെമികണ്ടക്ടർ നിർമ്മാണം, നിർമ്മിത ബുദ്ധി, ബഹിരാകാശ ഗവേഷണം എന്നിവയിൽ വൻ സഹകരണമാണ് നടക്കുന്നത്. പ്രതിരോധ രംഗത്ത് ജി ഇ ജെറ്റ് എൻജിനുകൾ ഇന്ത്യയിൽ തന്നെ നിർമ്മിക്കുന്നതുൾപ്പെടെയുള്ള വലിയ കരാറുകൾ ഇതിന്റെ ഭാഗമായി മുന്നോട്ട് പോകുന്നുണ്ട്. ഇരു രാജ്യങ്ങളിലെയും വാണിജ്യ മന്ത്രാലയങ്ങളും അമേരിക്കൻ വ്യാപാര പ്രതിനിധികളും നേതൃത്വം നൽകുന്ന ട്രേഡ് പോളിസി ഫോറം വഴിയാണ് ഇത്തരം വിഷയങ്ങൾ ചർച്ച ചെയ്യുന്നത്.\n\nസാമ്പത്തിക വിദഗ്ധരും വ്യവസായ പ്രമുഖരും ഈ നീക്കത്തെ വളരെ പ്രതീക്ഷയോടെയാണ് കാണുന്നത്. ഇത് ഇന്ത്യയിൽ കൂടുതൽ സാങ്കേതിക തൊഴിലവസരങ്ങൾ സൃഷ്ടിക്കുമെന്നാണ് വിലയിരുത്തപ്പെടുന്നത്. അതേസമയം, ഡാറ്റാ സ്വകാര്യതയുമായി ബന്ധപ്പെട്ട ആശങ്കകളും, കാർഷിക മേഖലയിലെ വിപണി പ്രവേശനവുമായി ബന്ധപ്പെട്ട അഭിപ്രായവ്യത്യാസങ്ങളും നിലനിൽക്കുന്നുണ്ട്. അമേരിക്കൻ രാഷ്ട്രീയ മാറ്റങ്ങളും ഭാവിയിലെ തീരുവ നയങ്ങളും ഈ വ്യാപാര ബന്ധത്തെ എങ്ങനെ സ്വാധീനിക്കുമെന്നതും പ്രവാസികളും വ്യവസായികളും ഒരുപോലെ ഉറ്റുനോക്കുന്നു.\n\nചൈനീസ് വിപണിയെ ആശ്രയിക്കുന്നത് കുറയ്ക്കാൻ ഇന്ത്യയും അമേരിക്കയും നടത്തുന്ന ഈ പുതിയ നീക്കങ്ങൾ നമ്മുടെ രാജ്യത്തെ സാമ്പത്തിക വളർച്ചയെ ഏത് രീതിയിലായിരിക്കും ബാധിക്കുക? നിങ്ങളുടെ ചിന്തകൾ എന്താണ്?\n\n#IndiaUSRelations #TradeAgreement #Kuttettan #MalayalamNews #BusinessNews #ICET #Economy #Geopolitics",
+ "cover": {
+  "tag": "വിശകലനം",
+  "top": "ഇന്ത്യ അമേരിക്ക വ്യാപാരം",
+  "big": "വലിയ മാറ്റങ്ങൾ",
+  "highlight": "200 ബില്യൺ ഡോളർ",
+  "teaser": "പുതിയ കരാർ എന്തുകൊണ്ട്...",
+  "art_prompt": "abstract financial charts and trade routes between american and indian flags, digital art, high tech, dramatic colors, no people"
+ }
 }
