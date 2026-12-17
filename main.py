@@ -292,12 +292,10 @@ STRUCTURE (HOOK -> VALUE -> SOLUTION -> CTA)
 - Last scene = CTA (see the rules below).
 - Length: 5 to 7 scenes, about 35 to 50 seconds of speech in total (shorter reels are watched to the end more often).
 
-CTA RULES: exactly ONE next action in the whole reel, matching the goal, spoken in 1-2 short friendly sentences.
-- goal followers: give a concrete, compelling REASON to follow '{PAGE_NAME}' (for example what the viewer will get
-  regularly, like "ദിവസവും ഇതുപോലെ 60 സെക്കൻഡിൽ വിശദീകരണം കിട്ടാൻ {PAGE_NAME} ഫോളോ ചെയ്യൂ"), not just "follow".
-- goal comments: one easy but meaningful question about this story.
-- goal saves: say why it is worth saving. goal shares: name who should receive it.
-Never beg, no fake urgency, no demands to like, share or tag.
+CTA RULES: keep the ending VERY short and natural (only 1-2 seconds, max 4-6 words).
+- NEVER say long, repetitive lines like "ദിവസവും ഇതുപോലെ 60 സെക്കൻഡിൽ വിശദീകരണം കിട്ടാൻ {PAGE_NAME} ഫോളോ ചെയ്യൂ".
+- Just end naturally on the final news point, OR add a tiny 1-2 second reminder such as "{PAGE_NAME} ഫോളോ ചെയ്യാൻ മറക്കല്ലേ" / "സബ്സ്ക്രൈബ് ചെയ്യാൻ മറക്കല്ലേ".
+- Never beg, no fake urgency, no long outro.
 
 STEP - Respond ONLY with one valid JSON object (no markdown fences, nothing outside the JSON).
 Inside JSON strings write line breaks as \\n.
@@ -323,9 +321,10 @@ Inside JSON strings write line breaks as \\n.
     place, organisation or object plus context (e.g. "Guruvayur temple Kerala", "apartment building Thrissur",
     "Kapil Dev former Indian captain"). Never a single vague word. Avoid graphic or violent images.
   - "title": a 1 to 3 word label shown above the points (e.g. "കാരണം 1", "പശ്ചാത്തലം", "ഇനി എന്ത്?")
+  - "badge": optional short corner badge word (e.g. "BREAKING", "UPDATE", "ALERT", or "")
+  - "location": optional short place/district tag in Malayalam or English (e.g. "കൊച്ചി", "തിരുവനന്തപുരം", "ദുബായ്", or "")
   - "points": 2 to 3 ON-SCREEN lines that viewers READ while they listen, each at most 6 words, crisp and punchy,
-    the strongest fact or number first. They are headline facts, NOT a copy of the narration. In the CTA scene the
-    points are the follow reason, for example ["{PAGE_NAME} ഫോളോ ചെയ്യൂ", "ദിവസവും 60 സെക്കൻഡ് വിശദീകരണം"].
+    the strongest fact or number first. They are headline facts, NOT a copy of the narration. In the CTA scene keep it super brief, e.g. ["{PAGE_NAME}", "ഫോളോ ചെയ്യാൻ മറക്കല്ലേ"].
 
 ENGAGEMENT RULES: the first sentence of scene 1 must contain a specific number, a stake or a surprising claim (never a greeting or "welcome"). Each scene must add a new visible fact or number, so the points change every scene.
 
@@ -403,6 +402,8 @@ Exact structure:
                         sq = [sq] if isinstance(sq, str) else (sq or [])
                         s["search_queries"] = [as_text(x).strip() for x in sq if as_text(x).strip()][:3]
                         s["title"] = as_text(s.get("title")).strip()[:30]
+                        s["badge"] = as_text(s.get("badge")).strip()[:18]
+                        s["location"] = as_text(s.get("location")).strip()[:22]
                         pts = s.get("points")
                         pts = [pts] if isinstance(pts, str) else (pts or [])
                         s["points"] = [as_text(x).strip()[:60] for x in pts if as_text(x).strip()][:3]
@@ -1641,10 +1642,29 @@ def build_slide_clip(scene, idx, duration, t_start, total_dur, lead=0.0, bg_path
             gy = int(H * 0.42 + 300 * math.cos(t * 0.27 + ph) - spr.height / 2)
             img.paste(spr, (gx, gy), spr)
         d = ImageDraw.Draw(img)
-        # progress bar at the top
+        # progress/timeline bar at the top
         frac = min(1.0, (t_start + t) / max(0.1, total_dur))
         d.rounded_rectangle([60, 78, W - 60, 90], 6, fill=(78, 78, 110))
         d.rounded_rectangle([60, 78, 60 + int((W - 120) * frac), 90], 6, fill=pal["acc"][0])
+        # Subtle corner visual accent: alternating breaking/update badge or location tag (top-right, keeps screen clean)
+        accent_text = ""
+        if idx % 2 == 0 and as_text(scene.get("badge")).strip():
+            accent_text = as_text(scene.get("badge")).strip().upper()
+            acc_bg = (210, 24, 34, 225)
+        elif as_text(scene.get("location")).strip():
+            accent_text = "📍 " + as_text(scene.get("location")).strip()
+            acc_bg = (15, 23, 42, 210)
+        elif as_text(scene.get("badge")).strip():
+            accent_text = as_text(scene.get("badge")).strip().upper()
+            acc_bg = (210, 24, 34, 225)
+        if accent_text:
+            af = _cover_font(accent_text, 30)
+            aw = int(d.textlength(accent_text, font=af)) + 36
+            ax = W - aw - 56
+            ay = 122
+            d.rounded_rectangle([ax, ay, ax + aw, ay + 52], 14, fill=acc_bg, outline=(255, 255, 255, 160), width=2)
+            ab = af.getbbox(accent_text)
+            d.text((ax + 18, ay + (52 - (ab[3] - ab[1])) / 2 - ab[1]), accent_text, font=af, fill=(255, 255, 255, 255))
         if title_img is not None:
             e = _ease_out((t - lead - 0.1) / 0.4)
             if e > 0:
