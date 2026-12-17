@@ -68,7 +68,6 @@
  ],
  "context": "അരവണ ടിന്നുകൾ കൊണ്ട് റീൽസ് ചെയ്യുകയും ഐസ്ക്രീമിൽ ചേർത്ത് കഴിക്കുകയും ചെയ്യുന്നത് തടയാൻ വാങ്ങാവുന്ന അളവ് 30 ടിന്നുകളായി കുറച്ചു.",
  "handled": [
-  141182526,
   141182534,
   141182526,
   141182534,
@@ -117,7 +116,8 @@
   141182688,
   141182691,
   141182694,
-  141182697
+  141182697,
+  141182702
  ],
  "hook": {
   "type": "number",
@@ -255,5 +255,6 @@
   "highlight": "30 ടിൻ മാത്രം",
   "teaser": "റീൽസ് ട്രെൻഡിന് പൂട്ടുവീണു...",
   "art_prompt": "Cinematic visual of rows of brass oil lamps glowing warmly in a temple courtyard at night, no text, no people, traditional Kerala ambiance."
- }
+ },
+ "image_mode": "scrape"
 }
