@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1797478429.8955193,
+ "status": "waiting_media",
+ "created": 1797478750.8897545,
  "offset": 141182696,
  "topic": "സപ്ലൈകോ സാന്താ കിറ്റ് വിപണിയിലേക്ക്; കേക്കും ബിരിയാണി അരിയും അടക്കം 14 ഉൽപ്പന്നങ്ങൾ വെറും 999 രൂപയ്ക്ക്!",
  "suggested_at": 1797478363.8836036,
@@ -120,34 +120,120 @@
   141182694
  ],
  "hook": {
-  "type": "result",
-  "verbal": "കോൺവോയ് വാഹനത്തിൽ തൂങ്ങിക്കിടന്ന് യുവാവ് എടുത്ത വീഡിയോ ഇപ്പോൾ വലിയ വിവാദത്തിലാണ്",
-  "text": "കോൺവോയ് വിവാദം"
+  "type": "number",
+  "verbal": "തൊണ്ണൂറ്റൊൻപത് രൂപയ്ക്ക് പതിനാല് ഉൽപ്പന്നങ്ങളുമായി സപ്ലൈകോ സാന്താ കിറ്റ് എത്തിയിരിക്കുന്നു",
+  "text": "999 രൂപയ്ക്ക് 14 ഉൽപ്പന്നങ്ങൾ!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "കോൺവോയ് വാഹനത്തിൽ തൂങ്ങിയുള്ള വീഡിയോ വലിയ അബദ്ധമായി"
+   "text": "ക്രിസ്മസ് ഷോപ്പിംഗിൽ കൂടുതൽ പണം കളയുന്നത് എന്തിനാണ്?"
   },
   {
    "type": "number",
-   "text": "ഒരു വീഡിയോ ഉണ്ടാക്കിയ വലിയ സുരക്ഷാ വിവാദം അറിയാമോ"
+   "text": "999 രൂപയ്ക്ക് 14 ഉൽപ്പന്നങ്ങളുമായി സപ്ലൈകോ സാന്താ കിറ്റ്!"
   },
   {
    "type": "result",
-   "text": "കോൺവോയ് വാഹനത്തിൽ തൂങ്ങിക്കിടന്ന വീഡിയോ വൈറലായി വിവാദത്തിൽ"
+   "text": "പന്ത്രണ്ട് രൂപയുടെ സാധനങ്ങൾ വെറും ഒൻപത് തൊണ്ണൂറ്റിഒൻപത് രൂപയ്ക്ക്!"
   },
   {
    "type": "question",
-   "text": "കോൺവോയ് വാഹനത്തിൽ തൂങ്ങി വീഡിയോ എടുത്തത് എന്തിനാണ്"
+   "text": "വെറും 999 രൂപയ്ക്ക് 14 ഇനം സാധനങ്ങൾ കിട്ടുമോ?"
   },
   {
    "type": "secret",
-   "text": "കോൺവോയ് വിവാദത്തിന് പിന്നിലെ യഥാർത്ഥ കാരണം ഇതാണ്"
+   "text": "സപ്ലൈകോയുടെ പുതിയ സാന്താ കിറ്റിന് പിന്നിലെ വലിയ വിലക്കുറവ്"
   }
  ],
  "style": "slides",
  "cover_style_idx": 1,
  "last_cover_layout": "editorial_staggered",
- "image_mode": "scrape"
+ "scenes": [
+  {
+   "narration": "തൊണ്ണൂറ്റൊൻപത് രൂപയ്ക്ക് പതിനാല് ഉൽപ്പന്നങ്ങളുമായി സപ്ലൈകോ സാന്താ കിറ്റ് എത്തിയിരിക്കുന്നു",
+   "keywords": "Supplyco Christmas kit grocery shopping Kerala",
+   "image_prompt": "A festive grocery kit on a display table with Christmas decorations, high quality, realistic",
+   "wiki_title": "Supplyco",
+   "search_queries": [
+    "Supplyco Kerala supermarket",
+    "Christmas fair Kerala"
+   ],
+   "title": "സാന്താ കിറ്റ്",
+   "points": [
+    "999 രൂപയ്ക്ക് കിറ്റ്",
+    "14 ഉൽപ്പന്നങ്ങൾ അടക്കം"
+   ]
+  },
+  {
+   "narration": "ക്രിസ്മസ് പുതുവത്സര ആഘോഷങ്ങളുടെ ഭാഗമായാണ് ഉപഭോക്താക്കൾക്കായി ഈ പ്രത്യേക ഫെയറുകൾ ആരംഭിച്ചിരിക്കുന്നത്",
+   "keywords": "Christmas fair Kerala Supplyco outlets",
+   "image_prompt": "A bustling Supplyco fair during Christmas season in Kerala, vibrant and welcoming",
+   "wiki_title": "Christmas",
+   "search_queries": [
+    "Supplyco Christmas fair",
+    "Kerala festive markets"
+   ],
+   "title": "ഫെയറുകൾ",
+   "points": [
+    "ക്രിസ്മസ് ഫെയർ",
+    "പ്രത്യേക വിലക്കുറവ്"
+   ]
+  },
+  {
+   "narration": "ആകെ 1204 രൂപ വിലവരുന്ന സാന്താ കിറ്റാണ് വെറും 999 രൂപയ്ക്ക് നൽകുന്നത്",
+   "keywords": "discounted grocery kit price offer Kerala",
+   "image_prompt": "A price tag showing 999 rupees on a festive gift box, clear and professional",
+   "wiki_title": "",
+   "search_queries": [
+    "Supplyco promotional kit",
+    "discount shopping Kerala"
+   ],
+   "title": "വിലക്കുറവ്",
+   "points": [
+    "യഥാർത്ഥ വില 1204",
+    "ലാഭം 205 രൂപ"
+   ]
+  },
+  {
+   "narration": "ഈ കിറ്റിൽ കേക്കും ബിരിയാണി അരിയും ഉൾപ്പെടെ പതിനാല് അവശ്യ ഉൽപ്പന്നങ്ങൾ അടങ്ങിയിരിക്കുന്നു",
+   "keywords": "Christmas cake biryani rice grocery items pack",
+   "image_prompt": "A festive Christmas cake and a bag of rice neatly arranged, studio lighting",
+   "wiki_title": "Christmas cake",
+   "search_queries": [
+    "Supplyco Santa kit items",
+    "biryani rice packet Kerala"
+   ],
+   "title": "ഉൽപ്പന്നങ്ങൾ",
+   "points": [
+    "കേക്കും ബിരിയാണി അരിയും",
+    "14 ഇനങ്ങൾ"
+   ],
+   "title_corrected": "ഉൽപ്പന്നങ്ങൾ"
+  },
+  {
+   "narration": "ദിവസവും ഇതുപോലെ അറുപത് സെക്കൻഡിൽ പ്രധാന വാർത്തകളും വിവരങ്ങളും അറിയാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
+   "keywords": "news explainer Malayalam social media growth",
+   "image_prompt": "A smartphone showing a news page with vibrant background, professional and clean",
+   "wiki_title": "",
+   "search_queries": [
+    "Malayalam news reels",
+    "social media content creator Kerala"
+   ],
+   "title": "ഫോളോ ചെയ്യൂ",
+   "points": [
+    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
+    "ദിവസവും 60 സെക്കൻഡ് അപ്ഡേറ്റ്"
+   ]
+  }
+ ],
+ "caption": "സപ്ലൈകോ സാന്താ കിറ്റ് വിപണിയിലേക്ക്; കേക്കും ബിരിയാണി അരിയും അടക്കം 14 ഉൽപ്പന്നങ്ങൾ വെറും 999 രൂപയ്ക്ക്! 🎄\n\nക്രിസ്മസ്-പുതുവത്സര ആഘോഷങ്ങളുടെ ഭാഗമായി ഉപഭോക്താക്കൾക്ക് വൻ വിലക്കുറവിൽ അവശ്യസാധനങ്ങൾ ലഭ്യമാക്കുന്നതിന്റെ ഭാഗമായി സപ്ലൈകോ ഫെയറുകൾക്ക് തുടക്കമായി. ഇതിന്റെ ഭാഗമായി അവതരിപ്പിച്ചിരിക്കുന്ന സാന്താ കിറ്റ് ഇപ്പോൾ വിപണിയിൽ ലഭ്യമാണ്.\n\nപൊതുവിപണിയിലെ വിലക്കയറ്റത്തിൽ നിന്ന് സാധാരണക്കാർക്ക് ആശ്വാസംേകുക എന്ന ലക്ഷ്യത്തോടെയാണ് സർക്കാർ സപ്ലൈകോയിലൂടെ ഇത്തരം ഫെയറുകളും പ്രത്യേക കിറ്റുകളും ഒരുക്കുന്നത്. അവധിക്കാലത്ത് ആവശ്യമായ സാധനങ്ങൾ ഒന്നിച്ച് കുറഞ്ഞ നിരക്കിൽ ലഭിക്കുന്നത് കുടുംബങ്ങൾക്ക് വലിയൊരു സാമ്പത്തിക ആശ്വാസമാണ്.\n\n1204 രൂപ വിലവരുന്ന 14 ഉൽപ്പന്നങ്ങളാണ് ഈ സാന്താ കിറ്റിൽ ഉൾപ്പെടുത്തിയിരിക്കുന്നത്. കേക്ക്, ബിരിയാണി അരി തുടങ്ങിയ പ്രധാനപ്പെട്ട ആഘോഷ സാധനങ്ങൾ ഉൾപ്പെടെയുള്ള 14 ഇനങ്ങളാണ് വെറും 999 രൂപയ്ക്ക് ഉപഭോക്താക്കൾക്ക് ലഭിക്കുന്നത്.\n\nകഴിഞ്ഞ വർഷങ്ങളിലും സപ്ലൈകോ ക്രിസ്മസ് പുതുവത്സരത്തോടനുബന്ധിച്ച് ഇത്തരം വിപണികളും സബ്സിഡി കിറ്റുകളും സജീവമായി നടപ്പാക്കിയിട്ടുണ്ട്. വിപണിയിൽ മറ്റ് സ്വകാര്യ സ്ഥാപനങ്ങൾ ഉയർന്ന വില ഈടാക്കുമ്പോൾ പൊതുമേഖലാ സ്ഥാപനം കുറഞ്ഞ നിരക്കിൽ സാധനങ്ങൾ എത്തിക്കുന്നത് ഉപഭോക്താക്കൾക്ക് ഏറെ സഹായകരമാണ്.\n\nസർക്കാരിന്റെ ഈ ഇടപെടൽ വിപണിയിലെ പൊതുവില പിടിച്ചുനിർത്താനും വ്യാപാരികളുടെ അമിതവില ഈടാക്കൽ പ്രവണതയെ പ്രതിരോധിക്കാനും സഹായിക്കുമെന്നാണ് വിലയിരുത്തപ്പെടുന്നത്. ഫെയറുകൾ ആരംഭിച്ചതോടെ സപ്ലൈകോ ഔട്ട്‌ലെറ്റുകളിൽ ഇതിനകം തന്നെ നല്ല തിരക്കാണ് അനുഭവപ്പെടുന്നത്.\n\nഈ ക്രിസ്മസ് കാലത്ത് ഇത്തരം കിറ്റുകൾ പൊതുവിപണിയിലെ വിലക്കയറ്റത്തെ എത്രത്തോളം പ്രതിരോധിക്കാൻ സഹായിക്കുമെന്ന് നിങ്ങൾ കരുതുന്നു?\n\n#Supplyco #SantaKit #ChristmasKerala #NewYear2024 #KeralaNews #Shopping #Kuttettan #MalayalamNews\n\nഉറവിടം: Kerala State Civil Supplies Corporation, Malayalam News Reports",
+ "cover": {
+  "tag": "ബ്രേക്കിംഗ്",
+  "top": "സപ്ലൈകോ സാന്താ കിറ്റ്",
+  "big": "999 രൂപ",
+  "highlight": "14 ഉൽപ്പന്നങ്ങൾ!",
+  "teaser": "കേക്കും ബിരിയാണി അരിയും അടക്കം...",
+  "art_prompt": "A festive Christmas gift box filled with grocery items on a wooden table, warm holiday lighting, cinematic, no text, no people"
+ }
 }
