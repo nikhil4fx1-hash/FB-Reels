@@ -68,7 +68,6 @@
  ],
  "context": "കേരള മുഖ്യമന്ത്രി വി.ഡി. സതീശന്റെ ഒദ്യോഗിക കോൺവോയ് വാഹനത്തിൽ യുവാവ് തൂങ്ങിക്കിടന്ന് വിഡിയോ പകർത്തിയതുമായി ബന്ധപ്പെട്ട് വിവാദം കനക്കുന്നു.",
  "handled": [
-  141182515,
   141182526,
   141182526,
   141182534,
@@ -117,7 +116,8 @@
   141182680,
   141182683,
   141182688,
-  141182691
+  141182691,
+  141182694
  ],
  "hook": {
   "type": "result",
@@ -249,5 +249,6 @@
   "highlight": "വാഹനത്തിൽ തൂങ്ങി",
   "teaser": "വീഡിയോ വിവാദത്തിൽ...",
   "art_prompt": "A dramatic cinematic night shot of an official car convoy moving on a dark highway, no people, no text, realistic lighting"
- }
+ },
+ "image_mode": "scrape"
 }
