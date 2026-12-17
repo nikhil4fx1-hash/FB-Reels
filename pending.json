@@ -1,7 +1,7 @@
 {
- "status": "waiting_media",
+ "status": "posted",
  "created": 1797478750.8897545,
- "offset": 141182696,
+ "offset": 141182698,
  "topic": "സപ്ലൈകോ സാന്താ കിറ്റ് വിപണിയിലേക്ക്; കേക്കും ബിരിയാണി അരിയും അടക്കം 14 ഉൽപ്പന്നങ്ങൾ വെറും 999 രൂപയ്ക്ക്!",
  "suggested_at": 1797478363.8836036,
  "seen_topics": [
@@ -147,8 +147,8 @@
   }
  ],
  "style": "slides",
- "cover_style_idx": 1,
- "last_cover_layout": "editorial_staggered",
+ "cover_style_idx": 2,
+ "last_cover_layout": "sunburst_stamp",
  "scenes": [
   {
    "narration": "തൊണ്ണൂറ്റൊൻപത് രൂപയ്ക്ക് പതിനാല് ഉൽപ്പന്നങ്ങളുമായി സപ്ലൈകോ സാന്താ കിറ്റ് എത്തിയിരിക്കുന്നു",
