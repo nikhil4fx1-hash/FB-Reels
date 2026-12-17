@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1797473043.7684608,
+ "status": "waiting_media",
+ "created": 1797473424.7098913,
  "offset": 141182690,
  "topic": "ബീഎൻഎസ് നിയമത്തിലെ പോരായ്മകൾ; പുരുഷങ്ങൾക്കും നീതി വേണമെന്ന് സുപ്രീം കോടതി",
  "suggested_at": 1797457953.013915,
@@ -120,34 +120,134 @@
   141182688
  ],
  "hook": {
-  "type": "result",
-  "verbal": "യാത്രക്കാർക്ക് വൻ ലാഭം; കൊച്ചി എയർപോർട്ടിലെ യൂസർ ഫീസും ലാൻഡിങ് ചാർജും സിയാൽ പകുതിയിലധികം കുറച്ചു.",
-  "text": "യാത്രക്കാർക്ക് വൻ ലാഭം; നിരക്കുകൾ കുറച്ചു!"
+  "type": "number",
+  "verbal": "പുരുഷന്മാർക്കും നീതി വേണമെന്ന് ആവശ്യപ്പെട്ട് സുപ്രീം കോടതി രംഗത്ത് എത്തിയിരിക്കുന്നു.",
+  "text": "പുരുഷന്മാർക്കും നീതി വേണം!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "വിമാന ടിക്കറ്റ് വില കുറയില്ലെന്ന് കരുതിയോ? കൊച്ചിയിൽ മാറ്റം വരുന്നു!"
+   "text": "പുരുഷന്മാർ ഇരകളാകുമ്പോൾ നിയമത്തിൽ വലിയ വിടവുകൾ ഉണ്ടെന്ന് സുപ്രീം കോടതി കണ്ടെത്തി."
   },
   {
    "type": "number",
-   "text": "വെറും തൊണ്ണൂറ് രൂപ; കൊച്ചി എയർപോർട്ടിലെ പുതിയ നിരക്കുകൾ ഇങ്ങനെ!"
+   "text": "പുരുഷന്മാർക്കും നീതി വേണമെന്ന് സുപ്രീം കോടതി കേന്ദ്രത്തോട് ആവശ്യപ്പെട്ടു."
   },
   {
    "type": "result",
-   "text": "യാത്രക്കാർക്ക് വൻ ലാഭം; കൊച്ചി എയർപോർട്ട് നിരക്കുകൾ പകുതിയിലധികം കുറച്ചു!"
+   "text": "ബീഎൻഎസ് നിയമത്തിലെ പോരായ്മകൾ പരിശോധിക്കാൻ കേന്ദ്ര സർക്കാരിന് സുപ്രീം കോടതിയുടെ ഉത്തരവ്."
   },
   {
    "type": "question",
-   "text": "വിമാനയാത്രക്കാർക്ക് എങ്ങനെ മുന്നൂറ് രൂപ വരെ ലാഭിക്കാം?"
+   "text": "പുരുഷന്മാർ ഇരകളാകുന്ന കേസുകളിൽ ബീഎൻഎസ് നിയമം എന്തുകൊണ്ട് മൗനം പാലിക്കുന്നു?"
   },
   {
    "type": "secret",
-   "text": "മറ്റ് എയർപോർട്ടുകളേക്കാൾ കുറഞ്ഞ നിരക്ക്; സിയാൽ കൊണ്ടുവന്ന വൻ മാറ്റം!"
+   "text": "പുരുഷന്മാരുടെ അവകാശങ്ങൾ സംബന്ധിച്ച് ബീഎൻഎസ് നിയമത്തിൽ ഉള്ള മറഞ്ഞിരിക്കുന്ന വിടവുകൾ."
   }
  ],
  "style": "slides",
  "cover_style_idx": 2,
  "last_cover_layout": "sunburst_stamp",
- "image_mode": "scrape"
+ "scenes": [
+  {
+   "narration": "പുരുഷന്മാർക്കും നീതി വേണമെന്ന് ആവശ്യപ്പെട്ട് സുപ്രീം കോടതി കേന്ദ്ര സർക്കാരിന് നിർദ്ദേശം നൽകി.",
+   "keywords": "Supreme Court India law and justice BNS act",
+   "image_prompt": "Supreme court building in New Delhi with Indian flag, realistic, cinematic lighting, 4k",
+   "wiki_title": "Supreme Court of India",
+   "search_queries": [
+    "Supreme Court of India building Delhi",
+    "Indian Supreme Court exterior"
+   ],
+   "title": "പ്രധാന ഉത്തരവ്",
+   "points": [
+    "സുപ്രീം കോടതി നിർദ്ദേശം",
+    "കേന്ദ്രത്തോട് ആവശ്യപ്പെട്ടു"
+   ]
+  },
+  {
+   "narration": "പുരുഷന്മാർ ഇരകളാകുന്ന കേസുകളിലെ നിയമപരമായ വിടവുകൾ പരിശോധിക്കാനാണ് കോടതി ആവശ്യപ്പെട്ടത്.",
+   "keywords": "legal gaps male victims criminal law",
+   "image_prompt": "Law books and scales of justice on a wooden desk, professional lighting, 4k",
+   "wiki_title": "Bharatiya Nyaya Sanhita",
+   "search_queries": [
+    "legal scales and law books",
+    "Indian penal code books"
+   ],
+   "title": "നിയമപരമായ വിടവുകൾ",
+   "points": [
+    "പുരുഷ ഇരകൾ",
+    "നിയമത്തിലെ വിടവുകൾ"
+   ]
+  },
+  {
+   "narration": "പുതിയ ക്രിമിനൽ നിയമമായ ബീഎൻഎസ് അഥവാ ഭാരതീയ ന്യായ സംഹിതയിലെ വ്യവസ്ഥകളാണ് പരിശോധിക്കുന്നത്.",
+   "keywords": "Bharatiya Nyaya Sanhita BNS law criminal code",
+   "image_prompt": "Indian parliament building or legal documentation, professional photography, cinematic",
+   "wiki_title": "Bharatiya Nyaya Sanhita",
+   "search_queries": [
+    "Bharatiya Nyaya Sanhita criminal code",
+    "Indian law documentation"
+   ],
+   "title": "ബീഎൻഎസ് നിയമം",
+   "points": [
+    "പുതിയ നിയമം",
+    "ബീഎൻഎസ് വ്യവസ്ഥകൾ"
+   ]
+  },
+  {
+   "narration": "നിലവിലെ നിയമങ്ങളിൽ പുരുഷന്മാരുടെ സുരക്ഷയും അവകാശങ്ങളും സംബന്ധിച്ച് വ്യക്തത കുറവുള്ളതാണ് ഈ ഇടപെടലിന് കാരണം.",
+   "keywords": "mens rights legal protection court hearing",
+   "image_prompt": "Silhouette of a man in deep thought near a window, dramatic lighting, emotional tone",
+   "wiki_title": "",
+   "search_queries": [
+    "mens rights legal protection India",
+    "legal framework discussion"
+   ],
+   "title": "പ്രധാന കാരണം",
+   "points": [
+    "സുരക്ഷാ ആശങ്കകൾ",
+    "വ്യക്തത കുറവ്"
+   ]
+  },
+  {
+   "narration": "ഈ വിഷയത്തിൽ കേന്ദ്ര സർക്കാർ പരിശോധന നടത്തി റിപ്പോർട്ട് നൽകേണ്ടി വരും.",
+   "keywords": "central government legal amendment investigation",
+   "image_prompt": "Government office building in New Delhi, administrative setup, realistic, 4k",
+   "wiki_title": "Government of India",
+   "search_queries": [
+    "Government of India secretariat New Delhi",
+    "central government office"
+   ],
+   "title": "അടുത്ത ഘട്ടം",
+   "points": [
+    "കേന്ദ്ര സർക്കാർ പരിശോധന",
+    "റിപ്പോർട്ട് സമർപ്പിക്കും"
+   ]
+  },
+  {
+   "narration": "ഇതുപോലുള്ള പ്രധാന വാർത്തകളും നിയമപരമായ വിശകലനങ്ങളും ദിവസവും അറിയാൻ കുട്ടേട്ടൻ പേജ് ഫോളോ ചെയ്യൂ.",
+   "keywords": "social media follow news updates kerala news",
+   "image_prompt": "Mobile phone showing a news page with follow button, clean background, 3D render",
+   "wiki_title": "",
+   "search_queries": [
+    "social media follow icon smartphone",
+    "news update symbol"
+   ],
+   "title": "കുട്ടേട്ടൻ",
+   "points": [
+    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
+    "ദിവസവും 60 സെക്കൻഡ് വിശദീകരണം"
+   ]
+  }
+ ],
+ "caption": "⚖️ പുരുഷന്മാർക്കും നീതി വേണം; ബീഎൻഎസ് നിയമത്തിലെ പോരായ്മകൾ പരിശോധിക്കാൻ സുപ്രീം കോടതിയുടെ ഉത്തരവ്!\n\nപുരുഷന്മാർ ഇരകളാകുന്ന കേസുകളിലെ നിയമപരമായ വിടവുകൾ പരിശോധിക്കണമെന്ന് കേന്ദ്ര സർക്കാരിനോട് ആവശ്യപ്പെട്ട് സുപ്രീം കോടതി രംഗത്ത്. പുതിയ ക്രിമിനൽ നിയമമായ ഭാരതീയ ന്യായ സംഹിത അഥവാ ബീഎൻഎസ് നിയമത്തിലെ പോരായ്മകളെക്കുറിച്ചാണ് കോടതിയുടെ സുപ്രധാന നിരീക്ഷണം.\n\nനിലവിലെ ക്രിമിനൽ നിയമങ്ങളിൽ പുരുഷന്മാർ ഇരകളാകുന്ന സന്ദർഭങ്ങളിൽ കൃത്യമായ നിയമരക്ഷയോ പരിഹാരമോ ലഭിക്കുന്നില്ലെന്ന പരാതികൾ നിലവിലുണ്ട്. ഈ പശ്ചാത്തലത്തിലാണ് വിഷയത്തിൽ ഇടപെടാൻ കോടതി തയ്യാറായത്. സ്ത്രീകളുടെ സുരക്ഷയ്ക്കൊപ്പം തന്നെ പുരുഷന്മാരുടെ അവകാശങ്ങളും സുരക്ഷിതമാണെന്ന് ഉറപ്പാക്കാൻ നിയമത്തിൽ ഭേദഗതികൾ ആവശ്യമാണോ എന്ന് കേന്ദ്ര സർക്കാർ പരിശോധിക്കേണ്ടതുണ്ട്.\n\nബീഎൻഎസ് നിയമങ്ങൾ നിലവിൽ വന്നതിന് ശേഷമുള്ള വിവിധ കേസുകളും അതിലെ പ്രായോഗിക ബുദ്ധിമുട്ടുകളുമാണ് ഈ പരിശോധനയ്ക്ക് കാരണം. പുരുഷന്മാർ നേരിടുന്ന ചില പ്രത്യേക സാഹചര്യങ്ങളിൽ നിലവിലുള്ള നിയമങ്ങൾ അപര്യാപ്തമാണെന്ന് നിയമവിദഗ്ധരും ചൂണ്ടിക്കാണിക്കുന്നു.\n\nകേന്ദ്ര സർക്കാർ ഈ വിഷയത്തിൽ വിശദമായ പഠനം നടത്തി കോടതിക്ക് റിപ്പോർട്ട് നൽകേണ്ടി വരും. ഇത് ഭാവിയിൽ ഇന്ത്യൻ നിയമസംവിധാനത്തിൽ വലിയ മാറ്റങ്ങൾക്ക് കാരണമായേക്കാം. നിയമത്തിന് മുന്നിൽ എല്ലാവരും തുല്യരാണെന്ന് ഉറപ്പാക്കാൻ ഇത്തരം ഇടപെടലുകൾ എത്രത്തോളം സഹായിക്കുമെന്നാണ് ഇനി കണ്ടറിയേണ്ടത്.\n\nനിയമത്തിലെ ഈ വിടവുകൾ പരിഹരിക്കപ്പെടേണ്ടതാണെന്ന് നിങ്ങൾ കരുതുന്നുണ്ടോ? ഇതുപോലുള്ള വിഷയങ്ങളിൽ നിങ്ങളുടെ നിലപാട് എന്താണ്?\n\n#SupremeCourt #BNSAct #MensRights #IndianLaw #LegalNews #KeralaNews #Kuttettan\n\nഉറവിടം: Supreme Court of India, Ministry of Home Affairs, Indian Legal News Outlets",
+ "cover": {
+  "tag": "ബ്രേക്കിംഗ്",
+  "top": "സുപ്രീം കോടതി ഉത്തരവ്",
+  "big": "പുരുഷന്മാർക്കും നീതി!",
+  "highlight": "നിയമത്തിലെ വിടവുകൾ",
+  "teaser": "ബീഎൻഎസ് നിയമത്തിലെ പോരായ്മകൾ പരിശോധിക്കാ",
+  "art_prompt": "A dramatic 3D digital illustration of the scales of justice with legal documents in the background, cinematic lighting, no text, no people, 4k"
+ }
 }
