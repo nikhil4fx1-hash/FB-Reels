@@ -1,7 +1,7 @@
 {
- "status": "waiting_media",
+ "status": "posted",
  "created": 1797473424.7098913,
- "offset": 141182690,
+ "offset": 141182692,
  "topic": "ബീഎൻഎസ് നിയമത്തിലെ പോരായ്മകൾ; പുരുഷങ്ങൾക്കും നീതി വേണമെന്ന് സുപ്രീം കോടതി",
  "suggested_at": 1797457953.013915,
  "seen_topics": [
@@ -147,8 +147,8 @@
   }
  ],
  "style": "slides",
- "cover_style_idx": 2,
- "last_cover_layout": "sunburst_stamp",
+ "cover_style_idx": 3,
+ "last_cover_layout": "diagonal_triple_brush",
  "scenes": [
   {
    "narration": "പുരുഷന്മാർക്കും നീതി വേണമെന്ന് ആവശ്യപ്പെട്ട് സുപ്രീം കോടതി കേന്ദ്ര സർക്കാരിന് നിർദ്ദേശം നൽകി.",
