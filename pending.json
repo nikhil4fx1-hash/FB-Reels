@@ -68,7 +68,6 @@
  ],
  "context": "",
  "handled": [
-  141182534,
   141182526,
   141182534,
   141182535,
@@ -117,7 +116,8 @@
   141182691,
   141182694,
   141182697,
-  141182702
+  141182702,
+  141182705
  ],
  "hook": {
   "type": "number",
@@ -264,5 +264,6 @@
   "highlight": "അപൂർവ നിരീക്ഷണം!",
   "teaser": "യുകെയിലുള്ള മകളോട് കോടതി പറഞ്ഞത്...",
   "art_prompt": "A modern and dramatic visual of a traditional wooden courthouse interior with a massive stained glass window casting colorful, warm lights on empty wooden benches. No people, no text, highly cinematic atmosphere."
- }
+ },
+ "image_mode": "scrape"
 }
