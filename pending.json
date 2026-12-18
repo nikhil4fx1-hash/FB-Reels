@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1797559755.2150776,
+ "status": "waiting_media",
+ "created": 1797560033.7367432,
  "offset": 141182745,
  "topic": "ശബരിമലയിൽ വൻ തിരക്ക്; പോലീസ്-തീർത്ഥാടകർ വാക്കേറ്റം",
  "suggested_at": 1797559695.3149595,
@@ -121,32 +121,145 @@
  ],
  "hook": {
   "type": "result",
-  "verbal": "കോൺഗ്രസിലേക്ക് തിരിച്ചെത്താൻ പത്മജ വേണുഗോപാലിന് വഴിതെളിഞ്ഞു",
-  "text": "പത്മജ വേണുഗോപാൽ വീണ്ടും കോൺഗ്രസിലേക്ക്"
+  "verbal": "ശബരിമലയിൽ നിയന്ത്രണം വിട്ട വൻ തിരക്കും പോലീസും തീർത്ഥാടകരും തമ്മിലുള്ള വാക്കേറ്റവും.",
+  "text": "ശബരിമലയിൽ വൻ തിരക്ക്; പോലീസ്-തീർത്ഥാടകർ വാക്കേറ്റം!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "ബിജെപി വിട്ട് പത്മജ വീണ്ടും കോൺഗ്രസിലേക്ക്"
+   "text": "ക്യൂ തെറ്റിച്ച തീർത്ഥാടകരും പോലീസുമായുള്ള തർക്കത്തിന് പിന്നിലെ ആ സത്യം"
   },
   {
    "type": "number",
-   "text": "രണ്ടാം ഘട്ടത്തിലേക്ക് നീങ്ങുന്ന നിർണായക രാഷ്ട്രീയ നീക്കം"
+   "text": "ഒരൊറ്റ ദിവസത്തെ തിരക്കിൽ സന്നിധാനത്ത് അരങ്ങേറിയ നാടകീയ രംഗങ്ങൾ"
   },
   {
    "type": "result",
-   "text": "കോൺഗ്രസിലേക്ക് തിരിച്ചെത്താൻ പത്മജ വേണുഗോപാലിന് വഴിതെളിഞ്ഞു"
+   "text": "ശബരിമലയിൽ നിയന്ത്രണം വിട്ട തിരക്കും പോലീസും തീർത്ഥാടകരും തമ്മിലുള്ള സംഘർഷവും"
   },
   {
    "type": "question",
-   "text": "ആരാണ് പത്മജ വേണുഗോപാലിന്റെ തിരിച്ചുവരവിന് പിന്നിൽ?"
+   "text": "ശബരിമലയിൽ തിരക്ക് നിയന്ത്രിക്കാൻ ഹൈക്കോടതിയുടെ കർശന നിർദ്ദേശങ്ങൾ വരുന്നു"
   },
   {
-   "type": "",
-   "text": ""
+   "type": "secret",
+   "text": "ഒന്നര ലക്ഷത്തിനടുത്ത് തീർത്ഥാടകരെത്തിയ ആ ദിവസത്തെ യഥാർത്ഥ വിവരങ്ങൾ"
   }
  ],
  "style": "slides",
  "cover_style_idx": 2,
- "last_cover_layout": "classic_spotlight"
+ "last_cover_layout": "classic_spotlight",
+ "scenes": [
+  {
+   "narration": "ശബരിമല സന്നിധാനത്ത് ഡിസംബർ പതിനേഴാം തീയതി രാത്രി എട്ടരയോടെയാണ് വൻ തിരക്കിനെ തുടർന്ന് വാക്കേറ്റവും ഉന്തും തള്ളുമുണ്ടായത്.",
+   "keywords": "Sabarimala crowd police intervention Sannidhanam rush",
+   "image_prompt": "A massive crowd of pilgrims at Sabarimala Sannidhanam at night with police managing the queues, cinematic lighting, realistic",
+   "wiki_title": "Sabarimala",
+   "search_queries": [
+    "Sabarimala Sannidhanam crowd night",
+    "Sabarimala police crowd management"
+   ],
+   "title": "സന്നിധാനത്ത് സംഘർഷം",
+   "badge": "BREAKING",
+   "location": "ശബരിമല",
+   "points": [
+    "ശബരിമലയിൽ വൻ തിരക്ക്",
+    "പോലീസ്-തീർത്ഥാടകർ വാക്കേറ്റം"
+   ]
+  },
+  {
+   "narration": "നീണ്ട മണിക്കൂറുകൾ വരിയിൽ നിന്ന് ക്ഷീണിതരായ തീർത്ഥാടകർ ക്യൂ തെറ്റിച്ച് വലിയ നടപ്പന്തലിലേക്ക് പ്രവേശിക്കാൻ ശ്രമിച്ചതാണ് തർക്കത്തിന് വഴിവെച്ചത്.",
+   "keywords": "pilgrims queue Valiya Nadapanthal exhausted devotees",
+   "image_prompt": "Pilgrims waiting in a long crowded queue at Sabarimala covered walkway, realistic photo",
+   "wiki_title": "Sabarimala",
+   "search_queries": [
+    "Sabarimala Valiya Nadapanthal crowd",
+    "Sabarimala queue complex pilgrims"
+   ],
+   "title": "ക്യൂ തെറ്റിച്ച് പ്രവേശനം",
+   "badge": "UPDATE",
+   "location": "ശബരിമല",
+   "points": [
+    "നീണ്ട മണിക്കൂറുകൾ കാത്തിരിപ്പ്",
+    "ക്യൂ തെറ്റിച്ച് പ്രവേശനം"
+   ]
+  },
+  {
+   "narration": "ഡിസംബർ പതിനേഴാം തീയതി രാത്രി എട്ടുമണി ആയപ്പോഴേക്കും എഴുപതിനായിരത്തിലധികം തീർത്ഥാടകരാണ് സന്നിധാനത്ത് ദർശനം പൂർത്തിയാക്കിയത്.",
+   "keywords": "pilgrim count Sabarimala darshan December 17",
+   "image_prompt": "Thousands of Hindu pilgrims moving towards Sabarimala temple for darshan, evening lights, realistic",
+   "wiki_title": "Sabarimala",
+   "search_queries": [
+    "Sabarimala pilgrims darshan count",
+    "Sabarimala crowd December"
+   ],
+   "title": "ഉയർന്ന തിരക്ക്",
+   "badge": "STATS",
+   "location": "സന്നിധാനത്ത്",
+   "points": [
+    "74,000 പേർ ദർശനം നടത്തി",
+    "ദിവസേന വർദ്ധിക്കുന്ന തിരക്ക്"
+   ]
+  },
+  {
+   "narration": "വെർച്വൽ ക്യൂ ബുക്കിംഗും യഥാർത്ഥത്തിൽ എത്തുന്നവരുടെ എണ്ണവും തമ്മിലുള്ള വലിയ അന്തരമാണ് ഇത്തരം ഗുരുതരമായ പ്രതിസന്ധികൾക്ക് കാരണം.",
+   "keywords": "Virtual Q booking crowd mismatch Sabarimala management",
+   "image_prompt": "Crowd management barriers at Sabarimala with police officers guiding devotees, realistic",
+   "wiki_title": "Sabarimala",
+   "search_queries": [
+    "Sabarimala Virtual Q booking rush",
+    "Sabarimala crowd mismatch issue"
+   ],
+   "title": "പ്രതിസന്ധിയുടെ കാരണം",
+   "badge": "FACT",
+   "location": "പമ്പ",
+   "points": [
+    "വെർച്വൽ ക്യൂ ബുക്കിംഗ് വ്യത്യാസം",
+    "യഥാർത്ഥ വരവിലുള്ള അപാകത"
+   ]
+  },
+  {
+   "narration": "ഹൈക്കോടതിയുടെ കർശന നിർദ്ദേശപ്രകാരം തൊണ്ണൂറായിരം പേരാണ് ഒരു ദിവസത്തെ പരിധിയെങ്കിലും, പല ദിവസങ്ങളിലും ലക്ഷത്തിലധികം പേരാണ് എത്തുന്നത്.",
+   "keywords": "Kerala High Court pilgrim limit Sabarimala restrictions",
+   "image_prompt": "Kerala High Court building in Kochi, legal oversight, professional photography",
+   "wiki_title": "Kerala High Court",
+   "search_queries": [
+    "Kerala High Court Sabarimala orders",
+    "Sabarimala pilgrim cap high court"
+   ],
+   "title": "ഹൈക്കോടതി നിർദ്ദേശം",
+   "badge": "COURT",
+   "location": "കൊച്ചി",
+   "points": [
+    "90,000 പേരുടെ പ്രതിദിന പരിധി",
+    "നിയന്ത്രണങ്ങൾ കർശനമാക്കി"
+   ]
+  },
+  {
+   "narration": "തീർത്ഥാടകർക്ക് സുഗമമായ ദർശനമൊരുക്കാൻ സർക്കാരും ദേവസ്വം ബോർഡും കൂടുതൽ പൊലീസിനെയും സംവിധാനങ്ങളെയും സജ്ജമാക്കിയിട്ടുണ്ട്.",
+   "keywords": "police deployment Devaswom Board Sabarimala safety",
+   "image_prompt": "Police officers on duty at Sabarimala maintaining security, realistic news photo",
+   "wiki_title": "Sabarimala",
+   "search_queries": [
+    "Sabarimala police deployment security",
+    "Devaswom minister Sabarimala review"
+   ],
+   "title": "തുടർനടപടികൾ",
+   "badge": "UPDATE",
+   "location": "കേരളം",
+   "points": [
+    "പോലീസ് വിന്യാസം ശക്തമാക്കി",
+    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ"
+   ]
+  }
+ ],
+ "caption": "ശബരിമലയിൽ വൻ തിരക്ക്; പോലീസ്-തീർത്ഥാടകർ വാക്കേറ്റം 🚨\n\nശബരിമല സന്നിധാനത്ത് ഡിസംബർ പതിനേഴാം തീയതി രാത്രി എട്ടരയോടെ വൻ തിരക്കിനെ തുടർന്ന് പോലീസും തീർത്ഥാടകരും തമ്മിൽ വാക്കേറ്റവും ഉന്തും തള്ളുമുണ്ടായി. മണ്ഡലം-മകരവിളക്ക് തീർത്ഥാടന കാലത്ത് സന്നിധാനത്ത് ദർശനത്തിനെത്തിയ തീർത്ഥാടകരുടെ തിരക്ക് നിയന്ത്രണാതീതമായതിനെ തുടർന്നാണ് ഈ സംഘർഷാവസ്ഥ ഉടലെടുത്തത്. ഡിസംബർ പതിനേഴിന് രാത്രി എട്ടുമണി വരെ എഴുപതിനായിരത്തിലധികം തീർത്ഥാടകരാണ് സന്നിധാനത്ത് ദർശനം പൂർത്തിയാക്കിയത്.\n\nനീണ്ട മണിക്കൂറുകൾ ക്യൂവിൽ കാത്തുനിന്ന് ക്ഷീണിതരായ തീർത്ഥാടകർ ക്യൂ തെറ്റിച്ച് വലിയ നടപ്പന്തലിലേക്ക് നേരിട്ട് പ്രവേശിക്കാൻ ശ്രമിച്ചതാണ് പ്രശ്നങ്ങൾക്ക് പ്രധാന കാരണം. ഇത് ക്യൂവിൽ അവിടുണ്ടായിരുന്ന മറ്റ് തീർത്ഥാടകരുമായുള്ള തർക്കത്തിലേക്കും വഴുവെച്ചു. സാഹചര്യം നിയന്ത്രിക്കാൻ ഇടപെട്ട പൊലീസുകാരുമായി തീർത്ഥാടകർ വാക്കേറ്റത്തിൽ ഏർപ്പെടുകയായിരുന്നു. സന്നിധാനത്ത് പുതിയ ചുമതലയേറ്റ പൊലീസ് സംഘവും ഡ്യൂട്ടിയിലുണ്ടായിരുന്നു.\n\nവെർച്വൽ ക്യൂ ബുക്കിംഗും യഥാർത്ഥത്തിൽ എത്തുന്ന തീർത്ഥാടകരുടെ എണ്ണവും തമ്മിലുള്ള വലിയ അന്തരമാണ് ഇത്തരം പ്രതിസന്ധികൾക്ക് ആക്കം കൂട്ടുന്നത്. ഉദാഹരണത്തിന്, ഡിസംബർ ഏഴാം തീയതി എഴുപതിനായിരം പേർ മാത്രമാണ് വെർച്വൽ ക്യൂ വഴി ബുക്ക് ചെയ്തതെങ്കിലും, യഥാർത്ഥത്തിൽ ഒരു ലക്ഷത്തി പതിനായിരത്തിലധികം പേരാണ് സന്നിധാനത്ത് എത്തിയത്. ഇത് ക്യൂ കോംപ്ലക്സുകളിലും നടപ്പന്തലുകളിലും വലിയ തിക്കും തിരക്കും സൃഷ്ടിക്കുന്നു.\n\nകേരള ഹൈക്കോടതിയുടെ കർശന ഉത്തരവ് പ്രകാരം ശബരിമലയിൽ ഒരു ദിവസത്തെ തീർത്ഥാടകരുടെ പരിധി തൊണ്ണൂറായിരമായി നിശ്ചയിച്ചിട്ടുണ്ട്. എന്നാൽ അവധിക്കാല തിരക്ക് വർദ്ധിച്ചതോടെ പല ദിവസങ്ങളിലും ഈ പരിധി മറികടന്ന് ലക്ഷക്കണക്കിന് തീർത്ഥാടകരാണ് മല കയറുന്നത്. ദിവസേനയുള്ള തീർത്ഥാടകരുടെ വരവ് ഒരു ലക്ഷത്തിലേക്ക് അടുക്കുന്നത് സന്നിധാനത്തെ റെഡ് സോൺ സാഹചര്യത്തിലേക്ക് നയിക്കുന്നതായി കോടതി നിരീക്ഷിച്ചിരുന്നു.\n\nസംഭവത്തെ തുടർന്ന് സർക്കാരും ദേവസ്വം ബോർഡും പോലീസ് സംവിധാനങ്ങളും പ്രതിരോധ നടപടികൾ ശക്തമാക്കി. മന്ത്രി കെ. മുരളീധരൻ ഉൾപ്പെടെയുള്ളവർ വിഷയത്തിൽ ഇടപെടുകയും പോലീസിന്റെ ഭാഗത്തുനിന്ന് സംയമനം പാലിക്കാൻ നിർദ്ദേശം നൽകുകയും ചെയ്തിട്ടുണ്ട്. പ്രതിപക്ഷ പാർട്ടികൾ അടിസ്ഥാന സൗകര്യങ്ങളുടെ അപര്യാപ്തത ചൂണ്ടിക്കാണിച്ചുകൊണ്ട് സർക്കാരിനെതിരെ രംഗത്തെത്തിയിട്ടുണ്ട്.\n\nവരുന്ന ദിവസങ്ങളിൽ അവധി ദിനങ്ങൾ കൂടി കണക്കിലെടുത്ത് കൂടുതൽ പോലീസിനെയും സുരക്ഷാ സംവിധാനങ്ങളെയും സജ്ജമാക്കാനാണ് അധികാരികളുടെ തീരുമാനം. Spot booking നിയന്ത്രണങ്ങൾ കർശനമാക്കാനും ഹൈക്കോടതി നിർദ്ദേശമുണ്ട്.\n\nഇത്രയധികം തീർത്ഥാടകരെത്തുന്ന തിരക്കേറിയ സമയത്ത് വെർച്വൽ ക്യൂ സംവിധാനവും യാഥാർത്ഥ വരവും തമ്മിലുള്ള ഈ വലിയ അന്തരം എങ്ങനെ പരിഹരിക്കാമെന്ന് നിങ്ങൾ കരുതുന്നു?\n\n#Sabarimala #KeralaNews #SabarimalaCrowd #PolicePilgrimClash #Sannidhanam #DevaswomBoard #KeralaHighCourt",
+ "cover": {
+  "tag": "ബ്രേക്കിംഗ്",
+  "top": "ശബരിമലയിൽ വൻ തിരക്ക്",
+  "big": "പോലീസ് സംഘർഷം",
+  "highlight": "വാക്കേറ്റം!",
+  "teaser": "ക്യൂ തെറ്റിച്ച തീർത്ഥാടകരും...",
+  "art_prompt": "Cinematic wide angle view of Sabarimala Sannidhanam at night packed with pilgrims and police barriers, dramatic lighting, no text, realistic photo"
+ }
 }
