@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1797608771.7381532,
+ "status": "waiting_media",
+ "created": 1797609028.8824859,
  "offset": 141182750,
  "topic": "ശബരിമല സ്പോട്ട് ബുക്കിംഗിന് നിയന്ത്രണം; പ്രത്യേക ക്വാട്ട വരുന്നു\n   ↳ ശബരിമല ദർശനത്തിനുള്ള ബുക്കിംഗിൽ പുതിയ മാറ്റങ്ങളും സ്പോട്ട് ബുക്കിംഗ് നിയന്ത്രണങ്ങളും",
  "suggested_at": 1797608689.2364616,
@@ -120,33 +120,146 @@
   141182745
  ],
  "hook": {
-  "type": "result",
-  "verbal": "ശബരിമലയിൽ നിയന്ത്രണം വിട്ട വൻ തിരക്കും പോലീസും തീർത്ഥാടകരും തമ്മിലുള്ള വാക്കേറ്റവും.",
-  "text": "ശബരിമലയിൽ വൻ തിരക്ക്; പോലീസ്-തീർത്ഥാടകർ വാക്കേറ്റം!"
+  "type": "number",
+  "verbal": "ശബരിമല ദർശനത്തിൽ പുതിയ നിയന്ത്രണവും പ്രത്യേക ക്വാട്ടയും വരുന്നു!",
+  "text": "സ്പോട്ട് ബുക്കിംഗിന് നിയന്ത്രണം"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "ക്യൂ തെറ്റിച്ച തീർത്ഥാടകരും പോലീസുമായുള്ള തർക്കത്തിന് പിന്നിലെ ആ സത്യം"
+   "text": "ശബരിമലയിൽ ഇനി നേരത്തെ ബുക്ക് ചെയ്യാതെ പോയാൽ ദർശനം കിട്ടില്ല!"
   },
   {
    "type": "number",
-   "text": "ഒരൊറ്റ ദിവസത്തെ തിരക്കിൽ സന്നിധാനത്ത് അരങ്ങേറിയ നാടകീയ രംഗങ്ങൾ"
+   "text": "ശബരിമല ദർശനത്തിൽ പുതിയ നിയന്ത്രണവും പ്രത്യേക ക്വാട്ടയും വരുന്നു!"
   },
   {
    "type": "result",
-   "text": "ശബരിമലയിൽ നിയന്ത്രണം വിട്ട തിരക്കും പോലീസും തീർത്ഥാടകരും തമ്മിലുള്ള സംഘർഷവും"
+   "text": "ശബരിമല സ്പോട്ട് ബുക്കിംഗ് വെട്ടിച്ചുരുക്കാൻ തീരുമാനം പുറത്തുവന്നു!"
   },
   {
    "type": "question",
-   "text": "ശബരിമലയിൽ തിരക്ക് നിയന്ത്രിക്കാൻ ഹൈക്കോടതിയുടെ കർശന നിർദ്ദേശങ്ങൾ വരുന്നു"
+   "text": "ശബരിമല സ്പോട്ട് ബുക്കിംഗ് നിയന്ത്രണവും പുതിയ ക്വാട്ടയും അറിയാമോ?"
   },
   {
    "type": "secret",
-   "text": "ഒന്നര ലക്ഷത്തിനടുത്ത് തീർത്ഥാടകരെത്തിയ ആ ദിവസത്തെ യഥാർത്ഥ വിവരങ്ങൾ"
+   "text": "ശബരിമല ദർശന ബുക്കിംഗിൽ ഇതുവരെ ആരും പറയാത്ത പുതിയ മാറ്റം!"
   }
  ],
  "style": "slides",
  "cover_style_idx": 1,
- "last_cover_layout": "royal_framed_hero"
+ "last_cover_layout": "royal_framed_hero",
+ "scenes": [
+  {
+   "narration": "ശബരിമല ദർശനത്തിൽ വൻ മാറ്റങ്ങളുമായി തിരുവിതാംകൂർ ദേവസ്വം ബോർഡ് രംഗത്ത്.",
+   "keywords": "Sabarimala temple Kerala Devaswom Board meeting",
+   "image_prompt": "A cinematic shot of Sabarimala temple illuminated at dusk with a large gathering of devotees, dramatic lighting, photorealistic",
+   "wiki_title": "Sabarimala",
+   "search_queries": [
+    "Sabarimala temple view",
+    "Travancore Devaswom Board headquarters"
+   ],
+   "title": "പ്രധാന മാറ്റം",
+   "badge": "UPDATE",
+   "location": "ശബരിമല",
+   "points": [
+    "ദേവസ്വം ബോർഡ് തീരുമാനം",
+    "പുതിയ മാറ്റങ്ങൾ വരുന്നു"
+   ]
+  },
+  {
+   "narration": "ഇനി മുതൽ സ്പോട്ട് ബുക്കിംഗിന് കർശന നിയന്ത്രണങ്ങൾ ഏർപ്പെടുത്താൻ തീരുമാനമായി.",
+   "keywords": "Sabarimala queue complex pilgrim crowd control",
+   "image_prompt": "A long orderly queue of pilgrims walking through a barricaded pathway at Sabarimala, daylight, photorealistic",
+   "wiki_title": "Sabarimala",
+   "search_queries": [
+    "Sabarimala queue complex",
+    "pilgrims walking up Sabarimala hills"
+   ],
+   "title": "സ്പോട്ട് ബുക്കിംഗ്",
+   "badge": "ALERT",
+   "location": "പത്തനംതിട്ട",
+   "points": [
+    "സ്പോട്ട് ബുക്കിംഗിന് നിയന്ത്രണം",
+    "നേരിട്ടുള്ള രജിസ്ട്രേഷൻ കുറയും"
+   ]
+  },
+  {
+   "narration": "കൂടാതെ ദർശനത്തിനായി പ്രത്യേക ക്വാട്ട സംവിധാനവും പുതിയതായി നടപ്പിലാക്കും.",
+   "keywords": "special quota booking online reservation system",
+   "image_prompt": "A digital screen displaying online booking slots and special quotas for temple darshan, modern interface, conceptual illustration",
+   "wiki_title": "",
+   "search_queries": [
+    "temple online booking system",
+    "special quota darshan"
+   ],
+   "title": "പ്രത്യേക ക്വാട്ട",
+   "badge": "",
+   "location": "",
+   "points": [
+    "പ്രത്യേക ക്വാട്ട വരുന്നു",
+    "ഓൺലൈൻ ബുക്കിംഗിന് മുൻഗണന"
+   ]
+  },
+  {
+   "narration": "മണ്ഡല-മകരവിളക്ക് സീസണിലെ അനിയന്ത്രിതമായ തിരക്ക് ഒഴിവാക്കാനാണ് ഈ പുതിയ പദ്ധതിയെന്ന് ബോർഡ് വ്യക്തമാക്കി.",
+   "keywords": "Mandala pooja crowd Sabarimala Sannidhanam rush",
+   "image_prompt": "Massive crowd of devotees at Sabarimala Sannidhanam during peak season, aerial view, dramatic dusk lighting",
+   "wiki_title": "Sabarimala",
+   "search_queries": [
+    "Sabarimala Mandala season crowd",
+    "Sannidhanam heavy rush"
+   ],
+   "title": "ലക്ഷ്യം",
+   "badge": "",
+   "location": "സന്നിധാനം",
+   "points": [
+    "തിരക്ക് ഒഴിവാക്കാൻ ലക്ഷ്യം",
+    "സുരക്ഷ ശക്തമാക്കും"
+   ]
+  },
+  {
+   "narration": "ഭക്തരുടെ സുരക്ഷ ഉറപ്പാക്കാനും ദർശനം കൂടുതൽ സുഗമമാക്കാനുമാണ് ഈ നടപടി.",
+   "keywords": "police security Sabarimala orderly pilgrimage",
+   "image_prompt": "Kerala police personnel managing security and crowd flow peacefully at Sabarimala, daytime, high detail",
+   "wiki_title": "Sabarimala",
+   "search_queries": [
+    "Kerala police Sabarimala duty",
+    "pilgrim safety measures"
+   ],
+   "title": "സുരക്ഷ",
+   "badge": "",
+   "location": "പമ്പ",
+   "points": [
+    "സുരക്ഷ ഉറപ്പാക്കും",
+    "യാത്ര കൂടുതൽ സുഗമം"
+   ]
+  },
+  {
+   "narration": "കുട്ടേട്ടൻ ഫോളോ ചെയ്യാൻ മറക്കല്ലേ",
+   "keywords": "social media follow news updates",
+   "image_prompt": "A clean minimalist news channel graphic template background in warm tones, abstract shapes, no text",
+   "wiki_title": "",
+   "search_queries": [
+    "news channel graphic background",
+    "social media reminder background"
+   ],
+   "title": "തുടർ വിവരങ്ങൾ",
+   "badge": "",
+   "location": "",
+   "points": [
+    "കുട്ടേട്ടൻ",
+    "ഫോളോ ചെയ്യാൻ മറക്കല്ലേ"
+   ]
+  }
+ ],
+ "caption": "🛕 ശബരിമല ദർശനത്തിൽ പുതിയ നിയന്ത്രണങ്ങളും പ്രത്യേക ക്വാട്ടയും വരുന്നു!\n\nശബരിമല സ്പോട്ട് ബുക്കിംഗിൽ കർശന നിയന്ത്രണങ്ങൾ ഏർപ്പെടുത്താൻ തിരുവിതാംകൂർ ദേവസ്വം ബോർഡ് തീരുമാനിച്ചു. വരാനിരിക്കുന്ന മണ്ഡല-മകരവിളക്ക് സീസൺ മുൻനിർത്തിയാണ് ദർശന സംവിധാനങ്ങളിൽ പുതിയ മാറ്റങ്ങൾ വരുത്തുന്നത്.\n\nസന്നിധാനത്തുണ്ടാകുന്ന അനിയന്ത്രിതമായ തിരക്ക് ഒഴിവാക്കുക എന്നതാണ് ഈ പുതിയ പദ്ധതിയുടെ പ്രധാന ലക്ഷ്യം. മുൻകാലങ്ങളിൽ സ്പോട്ട് ബുക്കിംഗിനെ ആശ്രയിച്ച് വലിയൊരു വിഭാഗം ഭക്തർ എത്തിയത് മൂലം ക്യൂവിലും മറ്റും മണിക്കൂറുകളോളം നീണ്ട കാത്തിരിപ്പും വലിയ തിക്കും തിരക്കും അനുഭവപ്പെട്ടിരുന്നു. ഇത് ഒഴിവാക്കാനാണ് ഇപ്പോൾ ഓൺലൈൻ ബുക്കിംഗിന് കൂടുതൽ മുൻഗണന നൽകിക്കൊണ്ട് സ്പോട്ട് ബുക്കിംഗ് നിയന്ത്രിക്കുന്നത്.\n\nപുതിയ സംവിധാനത്തിന്റെ ഭാഗമായി ഭക്തർക്കായി പ്രത്യേക ക്വാട്ടയും ഏർപ്പെടുത്തുന്നുണ്ട്. ഓൺലൈൻ വഴിയുള്ള മുൻകൂട്ടിയുള്ള ബുക്കിംഗുകൾ സുഗമമാക്കാനും, തിരക്കേറിയ ദിവസങ്ങളിൽ കൃത്യമായ ക്രമീകരണങ്ങൾ പാലിക്കാനും ഈ പ്രത്യേക ക്വാട്ട സഹായിക്കുമെന്നാണ് അധികൃതരുടെ വിലയിരുത്തൽ.\n\nദിവസേനയെത്തുന്ന ഭക്തരുടെ എണ്ണത്തിൽ നിയന്ത്രണം കൊണ്ടുവരുന്നതിലൂടെ ക്യൂവിലുള്ള കാത്തിരിപ്പ് സമയം കുറയ്ക്കാനും, സുരക്ഷാക്രമീകരണങ്ങൾ കൂടുതൽ ശക്തമാക്കാനും സാധിക്കുമെന്നാണ് ദേവസ്വം ബോർഡിന്റെ കണക്കുകൂട്ടൽ. എങ്കിലും സ്പോട്ട് ബുക്കിംഗ് പൂർണ്ണമായി ഒഴിവാക്കാതെ നിയന്ത്രിത രീതിയിലാകുമോ നടപ്പിലാക്കുക എന്നതിൽ അന്തിമ മാർഗ്ഗനിർദ്ദേശങ്ങൾ വരും ദിവസങ്ങളിൽ പുറത്തുവരും.\n\nഈ പുതിയ നിയന്ത്രണങ്ങൾ ശബരിമല ദർശനത്തിന് എത്തുന്ന സാധാരണക്കാരായ ഭക്തരെ എങ്ങനെയൊക്കെ ബാധിക്കും എന്ന് നിങ്ങൾക്ക് തോന്നുന്നു? നിങ്ങളുടെ അഭിപ്രായങ്ങൾ താഴെ കമന്റ് ചെയ്യൂ.\n\n#Sabarimala #DevaswomBoard #KeralaNews #SpotBooking #SabarimalaSeason #Pathanamthitta #MalayalamNews #Kuttettan\n\nഉറവിടം: Travancore Devaswom Board announcements, Malayalam news media reports",
+ "cover": {
+  "tag": "ബ്രേക്കിംഗ്",
+  "top": "ശബരിമല ദർശനം",
+  "big": "സ്പോട്ട് ബുക്കിംഗ്",
+  "highlight": "നിയന്ത്രണം വരുന്നു!",
+  "teaser": "പ്രത്യേക ക്വാട്ടയുമായി ദേവസ്വം ബോർഡ്...",
+  "art_prompt": "Cinematic evening view of Sabarimala temple lights amidst dark forest hills, atmospheric, mysterious, text-free background illustration"
+ }
 }
