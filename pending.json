@@ -1,8 +1,8 @@
 {
- "status": "choosing",
- "created": 1797531320.2726717,
- "offset": 141182744,
- "topic": "പത്മജ വേണുഗോപാൽ വീണ്ടും കോൺഗ്രസിലേക്ക് തിരിച്ചെത്തുന്നു\n   ↳ ബിജെപിയിൽ ചേർന്ന പത്മജ വേണുഗോപാലിനെ കോൺഗ്രസിലേക്ക് തിരിച്ചെടുക്കാൻ കെപിസിസി രാഷ്ട്രീയകാര്യ സമിതിയിൽ ധാരണയായതായി റിപ്പോർട്ടുകൾ.",
+ "status": "planning",
+ "created": 1797559755.2150776,
+ "offset": 141182745,
+ "topic": "ശബരിമലയിൽ വൻ തിരക്ക്; പോലീസ്-തീർത്ഥാടകർ വാക്കേറ്റം",
  "suggested_at": 1797559695.3149595,
  "seen_topics": [
   "വിമാനത്തിലെ പ്രതിഷേധം വധശ്രമമല്ല; പിണറായി വിജയൻ വധശ്രമക്കേസിൽ വൻ വഴിത്തിരിവ്!",
@@ -66,7 +66,7 @@
   "അമ്മയ്ക്കായി മകളും മരുമകനും നിർമ്മിച്ച സ്നേഹവീട്",
   "കേന്ദ്ര സർവകലാശാലയിൽ എസ്എഫ്‌ഐക്ക് തിരിച്ചടി"
  ],
- "context": "",
+ "context": "ശബരിമലയിൽ തിരക്ക് വർദ്ധിച്ചതിനെ തുടർന്ന് ക്യൂ തെറ്റിച്ച തീർത്ഥാടകരും പോലീസും തമ്മിൽ തർക്കമുണ്ടായി.",
  "handled": [
   141182534,
   141182535,
@@ -148,133 +148,5 @@
  ],
  "style": "slides",
  "cover_style_idx": 2,
- "last_cover_layout": "classic_spotlight",
- "scenes": [
-  {
-   "narration": "കോൺഗ്രസിലേക്ക് തിരിച്ചെത്താൻ പത്മജ വേണുഗോപാലിന് വഴിതെളിഞ്ഞു",
-   "keywords": "Padmaja Venugopal Congress news",
-   "image_prompt": "A serious political news background with Indian National Congress and BJP party flags blurred, cinematic lighting",
-   "wiki_title": "Padmaja Venugopal",
-   "search_queries": [
-    "Padmaja Venugopal press meet",
-    "Congress party office Kerala"
-   ],
-   "title": "പ്രധാന വാർത്ത",
-   "points": [
-    "പത്മജ വേണുഗോപാൽ തിരിച്ചെത്തുന്നു",
-    "കോൺഗ്രസിലേക്ക് മടക്കയാത്ര"
-   ]
-  },
-  {
-   "narration": "ബിജെപിയിൽ ചേർന്ന പത്മജ വേണുഗോപാലിനെ തിരിച്ചെടുക്കാൻ കെപിസിസി രാഷ്ട്രീയകാര്യ സമിതിയാണ് ധാരണ ഉണ്ടാക്കിയത്",
-   "keywords": "KPCC committee meeting political news",
-   "image_prompt": "A formal political committee meeting room in Kerala with leaders discussing, high quality photo",
-   "wiki_title": "Kerala Pradesh Congress Committee",
-   "search_queries": [
-    "KPCC political affairs committee meeting",
-    "Kerala Congress office Thiruvananthapuram"
-   ],
-   "title": "രാഷ്ട്രീയ തീരുമാനം",
-   "points": [
-    "കെപിസിസി രാഷ്ട്രീയകാര്യ സമിതി",
-    "ധാരണയായി എന്ന് റിപ്പോർട്ട്"
-   ]
-  },
-  {
-   "narration": "ഇരുപത്തിമൂന്നിൽ കോൺഗ്രസ് വിട്ട് ബിജെപിയിൽ ചേർന്ന നേതാവാണ് പത്മജ വേണുഗോപാൽ",
-   "keywords": "BJP office joining politics",
-   "image_prompt": "A prominent Indian political leader addressing a press conference with microphones, professional photography",
-   "wiki_title": "Bharatiya Janata Party, Kerala",
-   "search_queries": [
-    "Padmaja Venugopal joining BJP 2023",
-    "BJP Kerala office press meet"
-   ],
-   "title": "പശ്ചാത്തലം",
-   "points": [
-    "രണ്ടായിരത്തി ഇരുപത്തിമൂന്നിൽ ബിജെപി",
-    "ഇപ്പോൾ തിരിച്ചുവരവ്"
-   ]
-  },
-  {
-   "narration": "കേരള രാഷ്ട്രീയത്തിൽ വലിയ ചർച്ചയായി മാറിയ ഈ തിരിച്ചുവരവ് വരാനിരിക്കുന്ന തിരഞ്ഞെടുപ്പുകളെ സ്വാധീനിക്കുമെന്നാണ് വിലയിരുത്തൽ",
-   "keywords": "Kerala politics elections news analysis",
-   "image_prompt": "A news studio setup displaying political headlines in Malayalam on screens, cinematic broadcast style",
-   "wiki_title": "Politics of Kerala",
-   "search_queries": [
-    "Kerala political news update",
-    "Congress party Kerala strategy"
-   ],
-   "title": "രാഷ്ട്രീയ പ്രത്യാഘാതം",
-   "points": [
-    "വലിയ രാഷ്ട്രീയ ചർച്ച",
-    "തിരഞ്ഞെടുപ്പ് ലക്ഷ്യം"
-   ]
-  },
-  {
-   "narration": "தினமும் ഇതുപോലെ പ്രധാനപ്പെട്ട രാഷ്ട്രീയ വാർത്തകൾ വേഗത്തിൽ അറിയാൻ കുട്ടേട്ടൻ പേജ് ഫോളോ ചെയ്യൂ",
-   "keywords": "social media follow button news page",
-   "image_prompt": "A modern smartphone showing a news Facebook page with a follow button, vibrant and engaging design",
-   "wiki_title": "",
-   "search_queries": [
-    "social media follow icon",
-    "smartphone news app interface"
-   ],
-   "title": "തുടർന്നും അറിയാൻ",
-   "points": [
-    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
-    "പ്രധാന വാർത്തകൾ മുടങ്ങാതെ"
-   ]
-  }
- ],
- "caption": "പത്മജ വേണുഗോപാൽ വീണ്ടും കോൺഗ്രസിലേക്ക് തിരിച്ചെത്തുന്നു 🔄\n\nബിജെപിയിൽ ചേർന്ന പത്മജ വേണുഗോപാലിനെ കോൺഗ്രസിലേക്ക് തിരിച്ചെടുക്കാൻ കെപിസിസി രാഷ്ട്രീയകാര്യ സമിതിയിൽ ധാരണയായതായി റിപ്പോർട്ടുകൾ പുറത്തുവന്നു. കേരള രാഷ്ട്രീയത്തിലെ പ്രമുഖ നേതാക്കളിൽ ഒരാളായ പത്മജ വേണുഗോപാലിന്റെ ഈ മടങ്ങിവരവ് സംസ്ഥാന രാഷ്ട്രീയത്തിൽ വലിയ ചർച്ചകൾക്കാണ് വഴിതുറന്നിരിക്കുന്നത്.\n\nരണ്ടായിരത്തി ഇരുപത്തിമൂന്നിലാണ് പത്മജ വേണുഗോപാൽ കോൺഗ്രസ് ബന്ധം ഉപേക്ഷിച്ച് ബിജെപിയിൽ ചേരുന്നത്. അന്നത് കോൺഗ്രസ് നേതൃത്വത്തിന് വലിയൊരു തിരിച്ചടിയായിരുന്നു. എന്നാൽ നിലവിലെ രാഷ്ട്രീയ സാഹചര്യങ്ങളും സംഘടനാപരമായ മാറ്റങ്ങളും വിലയിരുത്തിയാണ് കെപിസിസി രാഷ്ട്രീയകാര്യ സമിതി അവരെ വീണ്ടും പാർട്ടിയിലേക്ക് തിരിച്ചെടുക്കാൻ ധാരണയിലെത്തിയത് എന്നാണ് റിപ്പോർട്ടുകൾ വ്യക്തമാക്കുന്നത്.\n\nപാർട്ടിയുടെ മുതിർന്ന നേതാക്കളുടെയും പ്രവർത്തകരുടെയും പ്രതികരണങ്ങൾ ഈ തീരുമാനത്തെ എങ്ങനെ ബാധിക്കുമെന്നതും ഔദ്യോഗിക പ്രഖ്യാപനം എപ്പോഴായിരിക്കുമെന്നതും വരും ദിവസങ്ങളിൽ വ്യക്തമാകും. കേരള രാഷ്ട്രീയത്തിൽ ഇതിന്റെ പ്രത്യാഘാതങ്ങൾ എന്തൊക്കെയായിരിക്കുമെന്ന് കണ്ടുതന്നെ അറിയണം.\n\nഈ രാഷ്ട്രീയ നീക്കത്തെക്കുറിച്ച് നിങ്ങളുടെ വിലയേറിയ അഭിപ്രായങ്ങൾ എന്താണ്?\n\n#PadmajaVenugopal #CongressKerala #BJPKerala #KPCC #KeralaPolitics #MalayalamNews #Kuttettan\n\nഉറവിടം: Manorama Online, Mathrubhumi News, Deshabhimani",
- "cover": {
-  "tag": "ബ്രേക്കിംഗ്",
-  "top": "പത്മജ വേണുഗോപാൽ",
-  "big": "തിരിച്ചുവരവ്",
-  "highlight": "കോൺഗ്രസിലേക്ക്!",
-  "teaser": "കെപിസിസി യോഗത്തിൽ ധാരണ...",
-  "art_prompt": "A dramatic political news background with party flags and abstract shapes, no text, cinematic lighting, high quality illustration"
- },
- "suggestions": [
-  {
-   "topic": "ശബരിമലയിൽ വൻ തിരക്ക്; പോലീസ്-തീർത്ഥാടകർ വാക്കേറ്റം",
-   "context": "ശബരിമലയിൽ തിരക്ക് വർദ്ധിച്ചതിനെ തുടർന്ന് ക്യൂ തെറ്റിച്ച തീർത്ഥാടകരും പോലീസും തമ്മിൽ തർക്കമുണ്ടായി.",
-   "where": "news"
-  },
-  {
-   "topic": "തമിഴ്‌നാട്ടിൽ രാഷ്ട്രപതി ഭരണമോ? ഹൈക്കോടതി മുന്നറിയിപ്പ്",
-   "context": "കോടതി ഉത്തരവുകൾ നടപ്പിലാക്കാത്ത സാഹചര്യത്തിൽ തമിഴ്‌നാട്ടിൽ രാഷ്ട്രപതി ഭരണം ഏർപ്പെടുത്താൻ മദ്രാസ് ഹൈക്കോടതി മുന്നറിയിപ്പ് നൽകി.",
-   "where": "news"
-  },
-  {
-   "topic": "ട്രംപും മോദിയും; രാഹുൽ ഗാന്ധിയുടെ വിവാദ പരാമർശം",
-   "context": "അമേരിക്കയുമായുള്ള വ്യാപാര കരാർ ട്രംപ് മോദിയുടെ ജാതകം നോക്കിയാണോ തീരുമാനിച്ചതെന്ന് രാഹുൽ ഗാന്ധി ചോദിക്കുന്നു.",
-   "where": "X, news"
-  },
-  {
-   "topic": "350 കി.മീ വേഗതയിൽ ഇന്ത്യൻ ബുള്ളറ്റ് ട്രെയിൻ",
-   "context": "മണിക്കൂറിൽ 350 കി.മീ വേഗതയുള്ള പുതിയ ബുള്ളറ്റ് ട്രെയിനുകൾ നിർമ്മിക്കാൻ ഇന്ത്യൻ റെയിൽവേ ഒരുങ്ങുന്നു.",
-   "where": "news"
-  },
-  {
-   "topic": "ഫാത്തിമ സനയുടെ തകർപ്പൻ പ്രകടനം; പാക്കിസ്ഥാന് ജയം",
-   "context": "പാക്കിസ്ഥാൻ വനിതാ ക്രിക്കറ്റ് താരമായ ഫാത്തിമ സനയുടെ മികച്ച ബാറ്റിംഗ്-ബൗളിംഗ് മികവിൽ പാക്കിസ്ഥാൻ ഒഡിഐ പരമ്പര തുടങ്ങി.",
-   "where": "Google Trends"
-  },
-  {
-   "topic": "ട്രംപിന് തിരിച്ചടി; എപ്സ്റ്റീൻ ഫയൽസ് നിയമമായി",
-   "context": "യുഎസ് കോൺഗ്രസ് വീറ്റോ അധികാരം തള്ളിക്കളഞ്ഞതോടെ എപ്സ്റ്റീൻ ഫയൽസ് ബിൽ നിയമമായി മാറി.",
-   "where": "news, X"
-  },
-  {
-   "topic": "അമ്മയ്ക്കായി മകളും മരുമകനും നിർമ്മിച്ച സ്നേഹവീട്",
-   "context": "അമ്മയ്ക്ക് മകളും മരുമകനും ചേർന്ന് നിർമ്മിച്ചു നൽകിയ വീടിന്റെ വീഡിയോ സോഷ്യൽ മീഡിയയിൽ വൈറലാകുന്നു.",
-   "where": "Facebook, news"
-  },
-  {
-   "topic": "കേന്ദ്ര സർവകലാശാലയിൽ എസ്എഫ്‌ഐക്ക് തിരിച്ചടി",
-   "context": "ഹൈക്കോടതി സിംഗിൾ ബെഞ്ച് ഉത്തരവ് ഡിവിഷൻ ബെഞ്ച് തള്ളിയതോടെ കേന്ദ്ര സർവകലാശാലയിലെ എസ്എഫ്‌ഐക്ക് തിരിച്ചടി.",
-   "where": "news"
-  }
- ]
+ "last_cover_layout": "classic_spotlight"
 }
