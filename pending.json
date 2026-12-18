@@ -68,7 +68,6 @@
  ],
  "context": "ശബരിമലയിൽ തിരക്ക് വർദ്ധിച്ചതിനെ തുടർന്ന് ക്യൂ തെറ്റിച്ച തീർത്ഥാടകരും പോലീസും തമ്മിൽ തർക്കമുണ്ടായി.",
  "handled": [
-  141182534,
   141182535,
   141182536,
   141182539,
@@ -117,7 +116,8 @@
   141182709,
   141182712,
   141182726,
-  141182739
+  141182739,
+  141182745
  ],
  "hook": {
   "type": "result",
@@ -261,5 +261,6 @@
   "highlight": "വാക്കേറ്റം!",
   "teaser": "ക്യൂ തെറ്റിച്ച തീർത്ഥാടകരും...",
   "art_prompt": "Cinematic wide angle view of Sabarimala Sannidhanam at night packed with pilgrims and police barriers, dramatic lighting, no text, realistic photo"
- }
+ },
+ "image_mode": "scrape"
 }
