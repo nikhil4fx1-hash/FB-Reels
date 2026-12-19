@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1797653179.670157,
+ "status": "waiting_media",
+ "created": 1797653470.3216798,
  "offset": 141182752,
  "topic": "ശബരിമലയിലെ തീർത്ഥാടകരെ പിഴിഞ്ഞ് ഹോട്ടലുകൾ; ഒടുവിൽ പിഴ പൂരം!",
  "suggested_at": 1797620792.8708706,
@@ -121,32 +121,155 @@
  ],
  "hook": {
   "type": "number",
-  "verbal": "ശബരിമല ദർശനത്തിൽ പുതിയ നിയന്ത്രണവും പ്രത്യേക ക്വാട്ടയും വരുന്നു!",
-  "text": "സ്പോട്ട് ബുക്കിംഗിന് നിയന്ത്രണം"
+  "verbal": "ശബരിമല തീർത്ഥാടന പാതയിൽ ഒരു ദോശയ്ക്ക് നൂറ്റിയിരുപത് രൂപ വാങ്ങിയ ഹോട്ടലുകൾക്ക് കിട്ടി മുട്ടൻ പണി.",
+  "text": "ദോശയ്ക്ക് ₹120; ഹോട്ടലുകൾക്ക് മുട്ടൻ പണി!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "ശബരിമലയിൽ ഇനി നേരത്തെ ബുക്ക് ചെയ്യാതെ പോയാൽ ദർശനം കിട്ടില്ല!"
+   "text": "ശബരിമല പാതയിൽ സാധാരണ നിരക്കാണെന്ന് കരുതി കയറിയ ഭക്തർക്ക് പോക്കറ്റ് കാലിയായി."
   },
   {
    "type": "number",
-   "text": "ശബരിമല ദർശനത്തിൽ പുതിയ നിയന്ത്രണവും പ്രത്യേക ക്വാട്ടയും വരുന്നു!"
+   "text": "ഒരു ദോശയ്ക്ക് നൂറ്റിയിരുപത് രൂപ ഈടാക്കിയ ഹോട്ടലുകൾക്ക് കിട്ടി മുട്ടൻ പണി."
   },
   {
    "type": "result",
-   "text": "ശബരിമല സ്പോട്ട് ബുക്കിംഗ് വെട്ടിച്ചുരുക്കാൻ തീരുമാനം പുറത്തുവന്നു!"
+   "text": "ശബരിമല പാതയിൽ മൂന്ന് പൊറോട്ടയ്ക്ക് ഇരുനൂറ് രൂപ വാങ്ങിയവർക്ക് കനത്ത പിഴ."
   },
   {
    "type": "question",
-   "text": "ശബരിമല സ്പോട്ട് ബുക്കിംഗ് നിയന്ത്രണവും പുതിയ ക്വാട്ടയും അറിയാമോ?"
+   "text": "തീർത്ഥാടന പാതയിലെ ഭക്ഷണശാലകൾ ഭക്തരിൽ നിന്ന് ഒളിപ്പിച്ച ആ കള്ളക്കളി പുറത്തായി."
   },
   {
    "type": "secret",
-   "text": "ശബരിമല ദർശന ബുക്കിംഗിൽ ഇതുവരെ ആരും പറയാത്ത പുതിയ മാറ്റം!"
+   "text": "ശബരിമല പാതയിലെ കടകൾ വിലവിവരപ്പട്ടിക മറച്ചുവെച്ച് വാങ്ങിയ തുക ഞെട്ടിക്കുന്നത്."
   }
  ],
  "style": "slides",
  "cover_style_idx": 1,
- "last_cover_layout": "royal_framed_hero"
+ "last_cover_layout": "royal_framed_hero",
+ "scenes": [
+  {
+   "narration": "ശബരിമല തീർത്ഥാടന പാതയിൽ ഒരു ദോശയ്ക്ക് നൂറ്റിയിരുപത് രൂപ വാങ്ങിയ ഹോട്ടലുകൾക്ക് കിട്ടി മുട്ടൻ പണി.",
+   "keywords": "sabarimala pilgrim food",
+   "image_prompt": "Cinematic night view of Kerala mountain road eatery with steam rising from food counters, dimly lit misty road, realistic photography style",
+   "wiki_title": "Sabarimala",
+   "search_queries": [
+    "Sabarimala Pamba base camp",
+    "Kerala street hotel food",
+    "Sabarimala pilgrim route"
+   ],
+   "title": "അമിതവില",
+   "badge": "ALERT",
+   "location": "ശബരിമല",
+   "points": [
+    "ശബരിമലയിലെ കൊള്ള",
+    "ദോശയ്ക്ക് ₹120",
+    "വമ്പൻ പിഴ"
+   ]
+  },
+  {
+   "narration": "മൂന്ന് പൊറോട്ടയ്ക്ക് ഇരുനൂറ് രൂപ വരെ ഈടാക്കിയ കടകൾക്കെതിരെയാണ് സിവിൽ സപ്ലൈസ് വകുപ്പ് നടപടിയെടുത്തത്.",
+   "keywords": "porotta food inspection",
+   "image_prompt": "South Indian style hot layered porottas on a metal plate at a roadside eatery, realistic lighting, documentary style",
+   "wiki_title": "Parotta",
+   "search_queries": [
+    "Kerala porotta food stall",
+    "Food safety inspection Kerala",
+    "Civil supplies raid Kerala"
+   ],
+   "title": "നടപടി",
+   "badge": "ACTION",
+   "location": "നിലയ്ക്കൽ",
+   "points": [
+    "3 പൊറോട്ടയ്ക്ക് ₹200",
+    "സിവിൽ സപ്ലൈസ് റെയ്ഡ്",
+    "പിഴ ഈടാക്കി"
+   ]
+  },
+  {
+   "narration": "പമ്പയിലും നിലയ്ക്കലിലും വിലവിവരപ്പട്ടിക പ്രദർശിപ്പിക്കാതെ തിരക്ക് മുതലെടുത്താണ് വ്യാപാരികൾ ഭക്തരെ പിഴിഞ്ഞത്.",
+   "keywords": "pamba nilakkal crowds",
+   "image_prompt": "Crowded transit point at Nilakkal Kerala with pilgrims walking past roadside small restaurants and shops, evening atmosphere",
+   "wiki_title": "Pamba River",
+   "search_queries": [
+    "Nilakkal base camp Sabarimala",
+    "Pamba Sabarimala pilgrims crowd",
+    "Kerala roadside restaurant counter"
+   ],
+   "title": "കാരണം",
+   "badge": "",
+   "location": "പമ്പ",
+   "points": [
+    "പമ്പയിലും നിലയ്ക്കലിലും",
+    "വിലവിവരപ്പട്ടികയില്ല",
+    "ഭക്തരെ ചൂഷണം ചെയ്തു"
+   ]
+  },
+  {
+   "narration": "നിയമലംഘനം ആവർത്തിച്ചാൽ ഹോട്ടലുകളുടെ ലൈസൻസ് റദ്ദാക്കുമെന്നും പൂട്ടിക്കുമെന്നും അധികൃതർ കർശന മുന്നറിയിപ്പ് നൽകി.",
+   "keywords": "official notice warning",
+   "image_prompt": "Close-up of official inspection documents and seal on an office table, serious bureaucratic tone",
+   "wiki_title": "Food safety",
+   "search_queries": [
+    "Food safety officer Kerala raid",
+    "Kerala government seal notice",
+    "Civil supplies inspection team"
+   ],
+   "title": "മുന്നറിയിപ്പ്",
+   "badge": "WARNING",
+   "location": "പത്തനംതിട്ട",
+   "points": [
+    "ലൈസൻസ് റദ്ദാക്കും",
+    "കടകൾ പൂട്ടിക്കും",
+    "കർശന താക്കീത്"
+   ]
+  },
+  {
+   "narration": "തീർത്ഥാടന പാതയിൽ അമിതവില ശ്രദ്ധയിൽപ്പെട്ടാൽ ഔദ്യോഗിക ഹെൽപ്പ് ലൈനിൽ ഉടൻ പരാതിപ്പെടാം.",
+   "keywords": "helpline mobile reporting",
+   "image_prompt": "A person holding a smartphone showing a customer helpline screen with blurred highway backdrop, realistic view",
+   "wiki_title": "Consumer protection",
+   "search_queries": [
+    "Kerala consumer helpline mobile",
+    "Pilgrim assistance booth Kerala",
+    "Sabarimala help desk"
+   ],
+   "title": "പരിഹാരം",
+   "badge": "INFO",
+   "location": "",
+   "points": [
+    "അമിതവില നൽകരുത്",
+    "ഹെൽപ്പ് ലൈൻ വഴി",
+    "പരാതിപ്പെടാം"
+   ]
+  },
+  {
+   "narration": "കുട്ടേട്ടൻ ഫോളോ ചെയ്യാൻ മറക്കല്ലേ.",
+   "keywords": "follow button social",
+   "image_prompt": "Minimal clean motion graphic background with warm saffron and deep blue hues, clean aesthetic",
+   "wiki_title": "",
+   "search_queries": [
+    "Kerala social media creator logo",
+    "News broadcast backdrop Kerala"
+   ],
+   "title": "കുട്ടേട്ടൻ",
+   "badge": "",
+   "location": "",
+   "points": [
+    "കുട്ടേട്ടൻ",
+    "ഫോളോ ചെയ്യാൻ മറക്കല്ലേ"
+   ]
+  }
+ ],
+ "caption": "ദോശയ്ക്ക് ₹120, പൊറോട്ടയ്ക്ക് ₹200; ശബരിമലയിൽ ഹോട്ടലുകൾക്ക് പിഴ പൂരം! 🚨\n\nശബരിമല മണ്ഡല-മകരവിളക്ക് തീർത്ഥാടന പാതയിൽ അയ്യപ്പഭക്തരെ ചൂഷണം ചെയ്ത ഹോട്ടലുകൾക്കെതിരെ സിവിൽ സപ്ലൈസ് വകുപ്പും ഭക്ഷ്യസുരക്ഷാ വിഭാഗവും ചേർന്ന് കനത്ത നടപടി സ്വീകരിച്ചു. പമ്പ, നിലയ്ക്കൽ തുടങ്ങിയ പ്രധാന ഇടത്താവളങ്ങളിലെ ഭക്ഷണശാലകളിൽ നടത്തിയ മിന്നൽ പരിശോധനയിലാണ് വലിയ തോതിലുള്ള അമിതവില ഈടാക്കൽ പുറത്തുവന്നത്. ഒരു സാധാരണ ദോശയ്ക്ക് നൂറ്റിയിരുപത് രൂപയും മൂന്ന് പൊറോട്ടയ്ക്ക് ഇരുനൂറ് രൂപയുമാണ് ചില ഹോട്ടലുകൾ ഈടാക്കിയത്. അന്യസംസ്ഥാനങ്ങളിൽ നിന്നടക്കം എത്തുന്ന തീർത്ഥാടകരുടെ വ്യാപക പരാതികളെ തുടർന്നാണ് ഉദ്യോഗസ്ഥർ രംഗത്തിറങ്ങിയത്.\n\nസീസൺ സമയത്തെ അനിയന്ത്രിതമായ ഭക്തജനത്തിരക്കും ഭക്ഷണത്തിനുള്ള ഉയർന്ന ആവശ്യകതയും മുതലെടുത്താണ് കച്ചവടക്കാർ തോന്നിയ നിരക്ക് ഈടാക്കിയത്. കിലോമീറ്ററുകളോളം യാത്ര ചെയ്ത് ക്ഷീണിച്ചെത്തുന്ന ഭക്തർക്ക് മറ്റ് വഴികളില്ലാത്ത സാഹചര്യം ഹോട്ടലുടമകൾ ചൂഷണം ചെയ്യുകയായിരുന്നു. മലയോര മേഖലയിലേക്ക് സാധനങ്ങൾ എത്തിക്കാനുള്ള ഗതാഗതച്ചെലവും ജീവനക്കാരുടെ ഉയർന്ന കൂലിയുമാണ് വിലവർദ്ധനവിന് കാരണമായി വ്യാപാരികൾ അനൗദ്യോഗികമായി പറയുന്നത്. എന്നാൽ ഇത് കൊള്ളലാഭം ഉണ്ടാക്കാനുള്ള തന്ത്രം മാത്രമാണെന്ന് പരിശോധനയിൽ വ്യക്തമായി.\n\nഭക്ഷ്യവസ്തുക്കളുടെ കൃത്യമായ വിലവിവരപ്പട്ടിക പുറത്ത് പ്രദർശിപ്പിക്കാതെയായിരുന്നു പല ഹോട്ടലുകളും പ്രവർത്തിച്ചിരുന്നത്. ഭക്ഷണം കഴിച്ച ശേഷം പണം നൽകുമ്പോഴാണ് ഭീമമായ തുക ആവശ്യപ്പെടുന്നത്. ഇതോടെ ദൂരദേശങ്ങളിൽ നിന്നെത്തിയ ഭക്തർ തർക്കിക്കാൻ നിൽക്കാതെ ചോദിച്ച പണം നൽകി മടങ്ങാൻ നിർബന്ധിതരായി. നിയമാനുസൃതമായ വ്യവസ്ഥകൾ കാറ്റിൽ പറത്തിയായിരുന്നു ഈ നടപടി.\n\nശബരിമല തീർത്ഥാടന കാലത്ത് മുൻവർഷങ്ങളിലും ഇത്തരം പരാതികൾ ഉയർന്നിട്ടുണ്ടെങ്കിലും ഇത്രയും ഉയർന്ന നിരക്ക് ഈടാക്കുന്നത് ഇതാദ്യമായാണ്. മുൻപ് ഭക്ഷണത്തിന്റെ ഗുണനിലവാരത്തെയും ശുദ്ധജല ലഭ്യതയെയും ചൊല്ലി പരാതികൾ വന്നിരുന്നു. എന്നാൽ ഭക്തരെ പിഴിയുന്ന ഇത്തരം പ്രവണതകൾക്കെതിരെ വലിയ ജനരോഷമാണ് ഉയർന്നത്.\n\nതീർത്ഥാടകരെ ചൂഷണം ചെയ്യുന്ന ഒരു നടപടിയും വെച്ചുപൊറുപ്പിക്കില്ലെന്ന് അധികൃതർ വ്യക്തമാക്കി. പിഴ ചുമത്തിയതിന് പുറമെ നിയമലംഘനം ആവർത്തിച്ചാൽ സ്ഥാപനങ്ങളുടെ ലൈസൻസ് പൂർണ്ണമായി റദ്ദാക്കുമെന്നും മുന്നറിയിപ്പ് നൽകി. വരും ദിവസങ്ങളിലും പരിശോധന തുടരാനാണ് തീരുമാനം.\n\nഭക്തിയുടെ പേരിൽ ദൂരദേശങ്ങളിൽ നിന്നെത്തുന്ന സാധാരണക്കാരോട് ചില വ്യാപാരികൾ കാട്ടുന്ന ഇത്തരം കൊള്ള നമ്മുടെ നാടിന്റെ സൽപ്പേരിനെ ബാധിക്കില്ലേ?\n\n#Sabarimala #KeralaNews #FoodSafety #CivilSupplies #Pamba #Nilakkal #Pilgrims #SabarimalaUpdates",
+ "cover": {
+  "tag": "നടപടി",
+  "top": "ശബരിമലയിലെ തീവെട്ടിക്കൊള്ള",
+  "big": "പിഴ പൂരം!",
+  "highlight": "ദോശയ്ക്ക് ₹120",
+  "teaser": "പൊറോട്ടയ്ക്ക് ₹200 വാങ്ങിയവർ കുടുങ്ങി...",
+  "art_prompt": "Cinematic wide shot of traditional roadside eateries along a dark foggy mountain highway in Kerala with warm lantern glows, misty trees, moody atmosphere, no people, no text"
+ }
 }
