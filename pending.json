@@ -1,8 +1,8 @@
 {
- "status": "choosing",
- "created": 1797609028.8824859,
- "offset": 141182751,
- "topic": "ശബരിമല സ്പോട്ട് ബുക്കിംഗിന് നിയന്ത്രണം; പ്രത്യേക ക്വാട്ട വരുന്നു\n   ↳ ശബരിമല ദർശനത്തിനുള്ള ബുക്കിംഗിൽ പുതിയ മാറ്റങ്ങളും സ്പോട്ട് ബുക്കിംഗ് നിയന്ത്രണങ്ങളും",
+ "status": "planning",
+ "created": 1797653179.670157,
+ "offset": 141182752,
+ "topic": "ശബരിമലയിലെ തീർത്ഥാടകരെ പിഴിഞ്ഞ് ഹോട്ടലുകൾ; ഒടുവിൽ പിഴ പൂരം!",
  "suggested_at": 1797620792.8708706,
  "seen_topics": [
   "സൂസനും സബയ്ക്കുമൊപ്പമുള്ള ഹൃത്വിക് റോഷന്റെ ചിത്രം വൈറലാകുന്നു",
@@ -66,7 +66,7 @@
   "ഇൻഫോസിസ് ജീവനക്കാർ ഓഫീസിൽ 6 മണിക്കൂർ ഇരിക്കണം; പുതിയ നിയമം വരുന്നു!",
   "അല്ലു അർജുൻ ആതിഥേയനായി; 'അവഞ്ചേഴ്സ്: ഡൂംസ്ഡേ' ഇന്ത്യൻ പ്രീമിയർ!"
  ],
- "context": "",
+ "context": "ഒരു ദോശയ്ക്ക് 120 രൂപയും 3 പൊറോട്ടയ്ക്ക് 200 രൂപയും ഈടാക്കിയ ഹോട്ടലുകൾക്കെതിരെ കനത്ത പിഴയുമായി അധികൃതർ രംഗത്തെത്തി.",
  "handled": [
   141182535,
   141182536,
@@ -148,160 +148,5 @@
  ],
  "style": "slides",
  "cover_style_idx": 1,
- "last_cover_layout": "royal_framed_hero",
- "scenes": [
-  {
-   "narration": "ശബരിമല ദർശനത്തിൽ വൻ മാറ്റങ്ങളുമായി തിരുവിതാംകൂർ ദേവസ്വം ബോർഡ് രംഗത്ത്.",
-   "keywords": "Sabarimala temple Kerala Devaswom Board meeting",
-   "image_prompt": "A cinematic shot of Sabarimala temple illuminated at dusk with a large gathering of devotees, dramatic lighting, photorealistic",
-   "wiki_title": "Sabarimala",
-   "search_queries": [
-    "Sabarimala temple view",
-    "Travancore Devaswom Board headquarters"
-   ],
-   "title": "പ്രധാന മാറ്റം",
-   "badge": "UPDATE",
-   "location": "ശബരിമല",
-   "points": [
-    "ദേവസ്വം ബോർഡ് തീരുമാനം",
-    "പുതിയ മാറ്റങ്ങൾ വരുന്നു"
-   ]
-  },
-  {
-   "narration": "ഇനി മുതൽ സ്പോട്ട് ബുക്കിംഗിന് കർശന നിയന്ത്രണങ്ങൾ ഏർപ്പെടുത്താൻ തീരുമാനമായി.",
-   "keywords": "Sabarimala queue complex pilgrim crowd control",
-   "image_prompt": "A long orderly queue of pilgrims walking through a barricaded pathway at Sabarimala, daylight, photorealistic",
-   "wiki_title": "Sabarimala",
-   "search_queries": [
-    "Sabarimala queue complex",
-    "pilgrims walking up Sabarimala hills"
-   ],
-   "title": "സ്പോട്ട് ബുക്കിംഗ്",
-   "badge": "ALERT",
-   "location": "പത്തനംതിട്ട",
-   "points": [
-    "സ്പോട്ട് ബുക്കിംഗിന് നിയന്ത്രണം",
-    "നേരിട്ടുള്ള രജിസ്ട്രേഷൻ കുറയും"
-   ]
-  },
-  {
-   "narration": "കൂടാതെ ദർശനത്തിനായി പ്രത്യേക ക്വാട്ട സംവിധാനവും പുതിയതായി നടപ്പിലാക്കും.",
-   "keywords": "special quota booking online reservation system",
-   "image_prompt": "A digital screen displaying online booking slots and special quotas for temple darshan, modern interface, conceptual illustration",
-   "wiki_title": "",
-   "search_queries": [
-    "temple online booking system",
-    "special quota darshan"
-   ],
-   "title": "പ്രത്യേക ക്വാട്ട",
-   "badge": "",
-   "location": "",
-   "points": [
-    "പ്രത്യേക ക്വാട്ട വരുന്നു",
-    "ഓൺലൈൻ ബുക്കിംഗിന് മുൻഗണന"
-   ]
-  },
-  {
-   "narration": "മണ്ഡല-മകരവിളക്ക് സീസണിലെ അനിയന്ത്രിതമായ തിരക്ക് ഒഴിവാക്കാനാണ് ഈ പുതിയ പദ്ധതിയെന്ന് ബോർഡ് വ്യക്തമാക്കി.",
-   "keywords": "Mandala pooja crowd Sabarimala Sannidhanam rush",
-   "image_prompt": "Massive crowd of devotees at Sabarimala Sannidhanam during peak season, aerial view, dramatic dusk lighting",
-   "wiki_title": "Sabarimala",
-   "search_queries": [
-    "Sabarimala Mandala season crowd",
-    "Sannidhanam heavy rush"
-   ],
-   "title": "ലക്ഷ്യം",
-   "badge": "",
-   "location": "സന്നിധാനം",
-   "points": [
-    "തിരക്ക് ഒഴിവാക്കാൻ ലക്ഷ്യം",
-    "സുരക്ഷ ശക്തമാക്കും"
-   ]
-  },
-  {
-   "narration": "ഭക്തരുടെ സുരക്ഷ ഉറപ്പാക്കാനും ദർശനം കൂടുതൽ സുഗമമാക്കാനുമാണ് ഈ നടപടി.",
-   "keywords": "police security Sabarimala orderly pilgrimage",
-   "image_prompt": "Kerala police personnel managing security and crowd flow peacefully at Sabarimala, daytime, high detail",
-   "wiki_title": "Sabarimala",
-   "search_queries": [
-    "Kerala police Sabarimala duty",
-    "pilgrim safety measures"
-   ],
-   "title": "സുരക്ഷ",
-   "badge": "",
-   "location": "പമ്പ",
-   "points": [
-    "സുരക്ഷ ഉറപ്പാക്കും",
-    "യാത്ര കൂടുതൽ സുഗമം"
-   ]
-  },
-  {
-   "narration": "കുട്ടേട്ടൻ ഫോളോ ചെയ്യാൻ മറക്കല്ലേ",
-   "keywords": "social media follow news updates",
-   "image_prompt": "A clean minimalist news channel graphic template background in warm tones, abstract shapes, no text",
-   "wiki_title": "",
-   "search_queries": [
-    "news channel graphic background",
-    "social media reminder background"
-   ],
-   "title": "തുടർ വിവരങ്ങൾ",
-   "badge": "",
-   "location": "",
-   "points": [
-    "കുട്ടേട്ടൻ",
-    "ഫോളോ ചെയ്യാൻ മറക്കല്ലേ"
-   ]
-  }
- ],
- "caption": "🛕 ശബരിമല ദർശനത്തിൽ പുതിയ നിയന്ത്രണങ്ങളും പ്രത്യേക ക്വാട്ടയും വരുന്നു!\n\nശബരിമല സ്പോട്ട് ബുക്കിംഗിൽ കർശന നിയന്ത്രണങ്ങൾ ഏർപ്പെടുത്താൻ തിരുവിതാംകൂർ ദേവസ്വം ബോർഡ് തീരുമാനിച്ചു. വരാനിരിക്കുന്ന മണ്ഡല-മകരവിളക്ക് സീസൺ മുൻനിർത്തിയാണ് ദർശന സംവിധാനങ്ങളിൽ പുതിയ മാറ്റങ്ങൾ വരുത്തുന്നത്.\n\nസന്നിധാനത്തുണ്ടാകുന്ന അനിയന്ത്രിതമായ തിരക്ക് ഒഴിവാക്കുക എന്നതാണ് ഈ പുതിയ പദ്ധതിയുടെ പ്രധാന ലക്ഷ്യം. മുൻകാലങ്ങളിൽ സ്പോട്ട് ബുക്കിംഗിനെ ആശ്രയിച്ച് വലിയൊരു വിഭാഗം ഭക്തർ എത്തിയത് മൂലം ക്യൂവിലും മറ്റും മണിക്കൂറുകളോളം നീണ്ട കാത്തിരിപ്പും വലിയ തിക്കും തിരക്കും അനുഭവപ്പെട്ടിരുന്നു. ഇത് ഒഴിവാക്കാനാണ് ഇപ്പോൾ ഓൺലൈൻ ബുക്കിംഗിന് കൂടുതൽ മുൻഗണന നൽകിക്കൊണ്ട് സ്പോട്ട് ബുക്കിംഗ് നിയന്ത്രിക്കുന്നത്.\n\nപുതിയ സംവിധാനത്തിന്റെ ഭാഗമായി ഭക്തർക്കായി പ്രത്യേക ക്വാട്ടയും ഏർപ്പെടുത്തുന്നുണ്ട്. ഓൺലൈൻ വഴിയുള്ള മുൻകൂട്ടിയുള്ള ബുക്കിംഗുകൾ സുഗമമാക്കാനും, തിരക്കേറിയ ദിവസങ്ങളിൽ കൃത്യമായ ക്രമീകരണങ്ങൾ പാലിക്കാനും ഈ പ്രത്യേക ക്വാട്ട സഹായിക്കുമെന്നാണ് അധികൃതരുടെ വിലയിരുത്തൽ.\n\nദിവസേനയെത്തുന്ന ഭക്തരുടെ എണ്ണത്തിൽ നിയന്ത്രണം കൊണ്ടുവരുന്നതിലൂടെ ക്യൂവിലുള്ള കാത്തിരിപ്പ് സമയം കുറയ്ക്കാനും, സുരക്ഷാക്രമീകരണങ്ങൾ കൂടുതൽ ശക്തമാക്കാനും സാധിക്കുമെന്നാണ് ദേവസ്വം ബോർഡിന്റെ കണക്കുകൂട്ടൽ. എങ്കിലും സ്പോട്ട് ബുക്കിംഗ് പൂർണ്ണമായി ഒഴിവാക്കാതെ നിയന്ത്രിത രീതിയിലാകുമോ നടപ്പിലാക്കുക എന്നതിൽ അന്തിമ മാർഗ്ഗനിർദ്ദേശങ്ങൾ വരും ദിവസങ്ങളിൽ പുറത്തുവരും.\n\nഈ പുതിയ നിയന്ത്രണങ്ങൾ ശബരിമല ദർശനത്തിന് എത്തുന്ന സാധാരണക്കാരായ ഭക്തരെ എങ്ങനെയൊക്കെ ബാധിക്കും എന്ന് നിങ്ങൾക്ക് തോന്നുന്നു? നിങ്ങളുടെ അഭിപ്രായങ്ങൾ താഴെ കമന്റ് ചെയ്യൂ.\n\n#Sabarimala #DevaswomBoard #KeralaNews #SpotBooking #SabarimalaSeason #Pathanamthitta #MalayalamNews #Kuttettan\n\nഉറവിടം: Travancore Devaswom Board announcements, Malayalam news media reports",
- "cover": {
-  "tag": "ബ്രേക്കിംഗ്",
-  "top": "ശബരിമല ദർശനം",
-  "big": "സ്പോട്ട് ബുക്കിംഗ്",
-  "highlight": "നിയന്ത്രണം വരുന്നു!",
-  "teaser": "പ്രത്യേക ക്വാട്ടയുമായി ദേവസ്വം ബോർഡ്...",
-  "art_prompt": "Cinematic evening view of Sabarimala temple lights amidst dark forest hills, atmospheric, mysterious, text-free background illustration"
- },
- "suggestions": [
-  {
-   "topic": "ശബരിമലയിലെ തീർത്ഥാടകരെ പിഴിഞ്ഞ് ഹോട്ടലുകൾ; ഒടുവിൽ പിഴ പൂരം!",
-   "context": "ഒരു ദോശയ്ക്ക് 120 രൂപയും 3 പൊറോട്ടയ്ക്ക് 200 രൂപയും ഈടാക്കിയ ഹോട്ടലുകൾക്കെതിരെ കനത്ത പിഴയുമായി അധികൃതർ രംഗത്തെത്തി.",
-   "where": "News, Social Media"
-  },
-  {
-   "topic": "26 വർഷങ്ങൾക്ക് ശേഷം ഐക്കണിക് ഡ്രിങ്ക് 'ഗോൾഡ് സ്പോട്ട്' തിരിച്ചെത്തുന്നു!",
-   "context": "ഇന്ത്യക്കാരുടെ പ്രിയപ്പെട്ട പഴയ ഓറഞ്ച് സോഡ ഡ്രിങ്കായ ഗോൾഡ് സ്പോട്ട് തിരികെ വിപണിയിലെത്തിക്കാൻ കൊക്കകോള ഒരുങ്ങുന്നു.",
-   "where": "Google Trends, Social Media"
-  },
-  {
-   "topic": "ബംഗ്ലാദേശിനെ തോൽപ്പിച്ച് ഇന്ത്യ അണ്ടർ-19 വനിതാ ഏഷ്യാ കപ്പ് ഫൈനലിൽ!",
-   "context": "ഏഷ്യാ കപ്പ് സെമി ഫൈനലിൽ ബംഗ്ലാദേശിനെ 55 റൺസിന് പരാജയപ്പെടുത്തിയാണ് ഇന്ത്യൻ പെൺപട ഫൈനലിലേക്ക് മുന്നേറിയത്.",
-   "where": "News, YouTube"
-  },
-  {
-   "topic": "ഐഎഫ്എഫ്കെയ്ക്ക് തിരുവനന്തപുരത്ത് സ്ഥിരം വേദി വരുമെന്ന് വി.ഡി സതീശൻ!",
-   "context": "ഐഎഫ്എഫ്കെ സമാപന ചടങ്ങിൽ തിരുവനന്തപുരത്ത് ചലച്ചിത്രോത്സവത്തിന് സ്ഥിരം വേദി നിർമ്മിക്കുമെന്ന് മുഖ്യമന്ത്രി വി.ഡി സതീശൻ പ്രഖ്യാപിച്ചു.",
-   "where": "News, Facebook"
-  },
-  {
-   "topic": "വ്യോമസേനയ്ക്ക് കരുത്തായി 'തേജസ് മാർക്ക് 1എ'; ആദ്യ ബാച്ച് ഉടൻ എത്തും!",
-   "context": "തദ്ദേശീയമായി നിർമ്മിച്ച തേജസ് എൽകെഎ യുദ്ധവിമാനങ്ങളുടെ ആദ്യ ബാച്ച് ഈ മാസം അവസാനത്തോടെ ഇന്ത്യൻ വ്യോമസേനയുടെ ഭാഗമാകും.",
-   "where": "Google Trends, News"
-  },
-  {
-   "topic": "ലോകത്തിലെ ഏറ്റവും ഉച്ചത്തിൽ ശബ്ദമുണ്ടാക്കുന്ന പൂച്ചയായി ഗിന്നസ് നേടി 'ഡോണട്ട്'!",
-   "context": "ഇൻസ്റ്റാഗ്രാം താരം കൂടിയായ ഡോണട്ട് എന്ന പൂച്ചയാണ് ലോകത്തിൽ ഏറ്റവും ഉച്ചത്തിൽ മ്യാവൂ ശബ്ദമുണ്ടാക്കി റെക്കോർഡിട്ടത്.",
-   "where": "Social Media, News"
-  },
-  {
-   "topic": "ഇൻഫോസിസ് ജീവനക്കാർ ഓഫീസിൽ 6 മണിക്കൂർ ഇരിക്കണം; പുതിയ നിയമം വരുന്നു!",
-   "context": "ഐടി ഭീമനായ ഇൻഫോസിസ് ജീവനക്കാരുടെ ഓഫീസിലെ പ്രതിദിന സമയം കുറഞ്ഞത് 6 മണിക്കൂറാക്കി ജനുവരി മുതൽ വർദ്ധിപ്പിക്കുന്നു.",
-   "where": "Google Trends, News"
-  },
-  {
-   "topic": "അല്ലു അർജുൻ ആതിഥേയനായി; 'അവഞ്ചേഴ്സ്: ഡൂംസ്ഡേ' ഇന്ത്യൻ പ്രീമിയർ!",
-   "context": "മാർവലിന്റെ സൂപ്പർഹീറോ ചിത്രം 'അവഞ്ചേഴ്സ്: ഡൂംസ്ഡേ' ഇന്ത്യയിലെ ആദ്യ സ്പെഷ്യൽ പ്രദർശനത്തിന് ആതിഥേയത്വം വഹിച്ച് അല്ലു അർജുൻ രംഗത്തെത്തി.",
-   "where": "YouTube, Instagram"
-  }
- ]
+ "last_cover_layout": "royal_framed_hero"
 }
