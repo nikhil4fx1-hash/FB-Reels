@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1797691112.7136846,
+ "status": "waiting_media",
+ "created": 1797691339.17526,
  "offset": 141182754,
  "topic": "പിഎസ്എൽ കളിക്കാൻ വിരാട് കോഹ്‌ലിക്ക് 462 കോടിയുടെ വമ്പൻ ഓഫർ!",
  "suggested_at": 1797690701.525022,
@@ -120,33 +120,163 @@
   141182745
  ],
  "hook": {
-  "type": "number",
-  "verbal": "ശബരിമല തീർത്ഥാടന പാതയിൽ ഒരു ദോശയ്ക്ക് നൂറ്റിയിരുപത് രൂപ വാങ്ങിയ ഹോട്ടലുകൾക്ക് കിട്ടി മുട്ടൻ പണി.",
-  "text": "ദോശയ്ക്ക് ₹120; ഹോട്ടലുകൾക്ക് മുട്ടൻ പണി!"
+  "type": "hidden_item",
+  "verbal": "കോഹ്‌ലിയെ വാങ്ങാൻ നാനൂറ്റി അറുപത്തിരണ്ട് കോടി വാഗ്ദാനം ചെയ്ത ടീമിന് വലിയൊരു കുഴപ്പമുണ്ട്.",
+  "text": "കോഹ്‌ലിയുടെ 462 കോടി ഓഫർ!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "ശബരിമല പാതയിൽ സാധാരണ നിരക്കാണെന്ന് കരുതി കയറിയ ഭക്തർക്ക് പോക്കറ്റ് കാലിയായി."
+   "text": "കോഹ്‌ലി പാകിസ്ഥാൻ ലീഗിലേക്ക് എന്ന വാർത്തയിലെ വലിയ തെറ്റ് ഇതാണ്."
   },
   {
    "type": "number",
-   "text": "ഒരു ദോശയ്ക്ക് നൂറ്റിയിരുപത് രൂപ ഈടാക്കിയ ഹോട്ടലുകൾക്ക് കിട്ടി മുട്ടൻ പണി."
+   "text": "നാനൂറ്റി അറുപത്തിരണ്ട് കോടിയുടെ ഓഫർ വാർത്തയിലെ ആ വലിയ തട്ടിപ്പ്."
   },
   {
    "type": "result",
-   "text": "ശബരിമല പാതയിൽ മൂന്ന് പൊറോട്ടയ്ക്ക് ഇരുനൂറ് രൂപ വാങ്ങിയവർക്ക് കനത്ത പിഴ."
+   "text": "കോഹ്‌ലിക്ക് പാകിസ്ഥാനിൽ നിന്ന് കോടികളുടെ ഓഫർ വന്നെന്ന വാർത്ത പൊളിഞ്ഞു."
   },
   {
-   "type": "question",
-   "text": "തീർത്ഥാടന പാതയിലെ ഭക്ഷണശാലകൾ ഭക്തരിൽ നിന്ന് ഒളിപ്പിച്ച ആ കള്ളക്കളി പുറത്തായി."
+   "type": "hidden_item",
+   "text": "കോഹ്‌ലിയെ വാങ്ങാൻ നോക്കിയ ആ പാകിസ്ഥാൻ ടീമിന് വലിയൊരു കുഴപ്പമുണ്ട്."
   },
   {
    "type": "secret",
-   "text": "ശബരിമല പാതയിലെ കടകൾ വിലവിവരപ്പട്ടിക മറച്ചുവെച്ച് വാങ്ങിയ തുക ഞെട്ടിക്കുന്നത്."
+   "text": "നാനൂറ്റി അറുപത്തിരണ്ട് കോടിയുടെ പിഎസ്എൽ ഓഫറിന് പിന്നിലെ സത്യം ഇതാണ്."
   }
  ],
  "style": "slides",
  "cover_style_idx": 1,
- "last_cover_layout": "royal_framed_hero"
+ "last_cover_layout": "royal_framed_hero",
+ "scenes": [
+  {
+   "narration": "കോഹ്‌ലിയെ വാങ്ങാൻ നാനൂറ്റി അറുപത്തിരണ്ട് കോടി വാഗ്ദാനം ചെയ്ത ടീമിന് വലിയൊരു കുഴപ്പമുണ്ട്.",
+   "keywords": "cricket stadium cash",
+   "image_prompt": "A dramatic cinematic shot of a dark empty cricket stadium illuminated by spotlights, green pitch, moody atmosphere",
+   "wiki_title": "Virat Kohli",
+   "search_queries": [
+    "Virat Kohli Indian cricketer portrait",
+    "cricket stadium floodlights night"
+   ],
+   "title": "വൈറൽ വാർത്ത",
+   "badge": "ALERT",
+   "location": "",
+   "points": [
+    "462 കോടിയുടെ ഓഫർ",
+    "സോഷ്യൽ മീഡിയയിൽ ചർച്ച"
+   ]
+  },
+  {
+   "narration": "മൂന്ന് വർഷത്തേക്ക് പാകിസ്ഥാൻ ലീഗ് കളിച്ചാൽ ഇത്രയും വലിയ തുക മുൻകൂറായി തരാമെന്ന് ഹൈദരാബാദ് കിങ്സ്മെൻ പറഞ്ഞെന്നാണ് പ്രചാരണം.",
+   "keywords": "cricket contract money",
+   "image_prompt": "A close up of a cricket bat and balls lying beside a legal sports contract paper on a wooden desk",
+   "wiki_title": "Pakistan Super League",
+   "search_queries": [
+    "Pakistan Super League match trophy",
+    "cricket equipment contract desk"
+   ],
+   "title": "പ്രചാരണം",
+   "badge": "",
+   "location": "",
+   "points": [
+    "3 വർഷ കരാർ വാഗ്ദാനം",
+    "പണം മുൻകൂറായി തരാമെന്ന്"
+   ]
+  },
+  {
+   "narration": "എന്നാൽ പാകിസ്ഥാൻ സൂപ്പർ ലീഗിൽ ഹൈദരാബാദ് കിങ്സ്മെൻ എന്ന പേരിൽ ഒരു ടീമേ ഇന്നുവരെ ഉണ്ടായിട്ടില്ല.",
+   "keywords": "cricket team flags",
+   "image_prompt": "Flags of sports franchises flapping in the wind under stadium lights, realistic dynamic angle",
+   "wiki_title": "Pakistan Super League",
+   "search_queries": [
+    "Pakistan Super League six team logos",
+    "PSL T20 cricket tournament action"
+   ],
+   "title": "വസ്തുത 1",
+   "badge": "FACT CHECK",
+   "location": "",
+   "points": [
+    "അങ്ങനെ ഒരു ടീമില്ല",
+    "പിഎസ്എല്ലിൽ ഉള്ളത് 6 ടീം"
+   ]
+  },
+  {
+   "narration": "ഫവാദ് സർവാർ എന്ന ഉടമയും വ്യാജമാണ്, ലീഗിലെ ആകെ കളിക്കാരുടെ ശമ്പളത്തേക്കാൾ കൂടുതലാണ് ഈ തുക.",
+   "keywords": "cricket finance calculator",
+   "image_prompt": "Financial charts and cricket balls on an office table, dramatic lighting, analytics concept",
+   "wiki_title": "Board of Control for Cricket in India",
+   "search_queries": [
+    "T20 cricket auction table bids",
+    "cricket economy analytics sports"
+   ],
+   "title": "വസ്തുത 2",
+   "badge": "HOAX",
+   "location": "",
+   "points": [
+    "ടീം ഉടമയും വ്യാജം",
+    "ലീഗ് ബജറ്റിനേക്കാൾ വലിയ തുക"
+   ]
+  },
+  {
+   "narration": "കൂടാതെ ഇന്ത്യൻ താരങ്ങൾ പാകിസ്ഥാൻ ലീഗിൽ കളിക്കുന്നത് ബിസിസിഐ നിയമപ്രകാരം പൂർണ്ണമായും വിലക്കിയിട്ടുമുണ്ട്.",
+   "keywords": "cricket rules umpire",
+   "image_prompt": "An umpire standing on a cricket pitch raising a hand, authoritative sports background",
+   "wiki_title": "Board of Control for Cricket in India",
+   "search_queries": [
+    "BCCI headquarters Mumbai building",
+    "cricket pitch boundary ropes"
+   ],
+   "title": "വസ്തുത 3",
+   "badge": "",
+   "location": "",
+   "points": [
+    "ബിസിസിഐ കർശന വിലക്ക്",
+    "കളിക്കാൻ അനുമതിയില്ല"
+   ]
+  },
+  {
+   "narration": "ലൈക്കുകൾക്കും റീച്ചിനുമായി ചില സോഷ്യൽ മീഡിയ പേജുകൾ പടച്ചുവിട്ട വെറും വ്യാജ പ്രചാരണം മാത്രമാണിത്.",
+   "keywords": "social media fake",
+   "image_prompt": "Digital smartphone screen showing distorted red warning graphics and fake notification icons",
+   "wiki_title": "Fake news",
+   "search_queries": [
+    "social media viral screen icons",
+    "fact check stamp news alert"
+   ],
+   "title": "സത്യം ഇതാണ്",
+   "badge": "VERDICT",
+   "location": "",
+   "points": [
+    "ക്ലിക്ക്ബൈറ്റ് തട്ടിപ്പ്",
+    "പൂർണ്ണമായും വ്യാജ വാർത്ത"
+   ]
+  },
+  {
+   "narration": "കുട്ടേട്ടൻ ഫോളോ ചെയ്യാൻ മറക്കല്ലേ.",
+   "keywords": "cricket bowler action",
+   "image_prompt": "Cinematic wide angle shot of a cricket stadium audience cheering under beautiful twilight sky",
+   "wiki_title": "",
+   "search_queries": [
+    "cricket fans stadium crowd cheering",
+    "Indian cricket jersey celebration"
+   ],
+   "title": "കുട്ടേട്ടൻ",
+   "badge": "",
+   "location": "",
+   "points": [
+    "കുട്ടേട്ടൻ",
+    "ഫോളോ ചെയ്യാൻ മറക്കല്ലേ"
+   ]
+  }
+ ],
+ "caption": "കോഹ്‌ലിയുടെ 462 കോടി ഓഫറിന് പിന്നിലെ സത്യം! 🏏\n\nഇന്ത്യൻ ക്രിക്കറ്റ് താരം വിരാട് കോഹ്‌ലിക്ക് പാകിസ്ഥാൻ സൂപ്പർ ലീഗിൽ (PSL) കളിക്കാൻ 462 കോടി രൂപയുടെ മെഗാ ഓഫർ ലഭിച്ചെന്ന തരത്തിലുള്ള വാർത്തകളാണ് കഴിഞ്ഞ ദിവസങ്ങളിൽ സോഷ്യൽ മീഡിയയിൽ വ്യാപകമായി പ്രചരിച്ചത്. ഹൈദരാബാദ് കിങ്‌സ്മെൻ എന്ന ടീമിന്റെ ഉടമ ഫവാദ് സർവാർ മൂന്ന് വർഷത്തെ കരാറിലേക്ക് ഈ ഭീമമായ തുക മുൻകൂറായി നൽകാമെന്ന് വാഗ്ദാനം ചെയ്തുവെന്നാണ് പ്രചരിച്ച വാർത്തകളുടെ ഉള്ളടക്കം. വാട്സാപ്പിലും ഫേസ്ബുക്കിലും ലക്ഷക്കണക്കിന് ആളുകളാണ് ഈ വാർത്ത പങ്കുവെച്ചത്.\n\nഎന്നാൽ കായികലോകത്തെ അമ്പരപ്പിച്ച ഈ വാർത്ത പൂർണ്ണമായും വ്യാജവും അടിസ്ഥാനരഹിതവുമാണ്. സോഷ്യൽ മീഡിയയിൽ പെട്ടെന്ന് റീച്ചും കാഴ്ചക്കാരെയും ഉണ്ടാക്കിയെടുക്കാൻ വേണ്ടി പടച്ചുവിട്ട ഒരു ക്ലിക്ക്ബൈറ്റ് തട്ടിപ്പ് മാത്രമാണിത്. വിരാട് കോഹ്‌ലിയെപ്പോലെ ലോകപ്രശസ്തനായ ഒരു അത്‌ലറ്റിന്റെ പേരും അവിശ്വസനീയമായ തുകയും തലക്കെട്ടിൽ വരുമ്പോൾ ആളുകൾ സ്വാഭാവികമായും ക്ലിക്ക് ചെയ്യുമെന്ന തന്ത്രമാണ് ഇതിന് പിന്നിൽ ഉപയോഗിച്ചിരിക്കുന്നത്.\n\nഈ പ്രചാരണത്തിലെ ഏറ്റവും പ്രധാനപ്പെട്ട തമാശ എന്തെന്നാൽ, പാകിസ്ഥാൻ സൂപ്പർ ലീഗിൽ ‘ഹൈദരാബാദ് കിങ്‌സ്മെൻ’ എന്ന പേരിൽ ഒരു ഫ്രാഞ്ചൈസി ഇന്നുവരെ നിലവിലില്ല എന്നതാണ്. ഇസ്ലാമാബാദ് യുണൈറ്റഡ്, കറാച്ചി കിങ്‌സ്, ലാഹോർ ഖലന്തേഴ്‌സ്, മുൽത്താൻ സുൽത്താൻസ്, പെഷവാർ സാൽമി, ക്വറ്റ ഗ്ലാഡിയേറ്റേഴ്‌സ് എന്നീ ആറ് ടീമുകൾ മാത്രമാണ് പിഎസ്എല്ലിൽ ഉള്ളത്. മാത്രമല്ല, ഫവാദ് സർവാർ എന്ന പേരിൽ ഒരു ടീം ഉടമയും ഈ ലീഗിലില്ല. സാമ്പത്തികമായി നോക്കിയാലും, പിഎസ്എല്ലിലെ എല്ലാ കളിക്കാരുടെയും ആകെ സാലറി ബജറ്റിനേക്കാൾ വലിയ തുകയാണ് ഒരാൾക്ക് മാത്രമായി നൽകുമെന്ന് തട്ടിപ്പ് വാർത്തയിൽ പറഞ്ഞിരിക്കുന്നത്.\n\nഇന്ത്യയും പാകിസ്ഥാനും തമ്മിലുള്ള രാഷ്ട്രീയ സാഹചര്യങ്ങളും ബിസിസിഐയുടെ വ്യക്തമായ ചട്ടങ്ങളും കാരണം ഇന്ത്യൻ പുരുഷ താരങ്ങൾക്ക് വിദേശ ടി20 ലീഗുകളിലോ പിഎസ്എല്ലിലോ കളിക്കാൻ അനുമതിയില്ല. ബിസിസിഐയോട് വിടപറഞ്ഞ് വിരമിക്കൽ പ്രഖ്യാപിച്ച താരങ്ങൾക്ക് മാത്രമാണ് വിദേശ ലീഗുകളിൽ അനുമതിയുള്ളത്. അങ്ങനെയൊരു സാഹചര്യത്തിൽ നിലവിലെ ഇന്ത്യൻ താരമായ കോഹ്‌ലിക്ക് ഇത്തരമൊരു ഓഫർ ഔദ്യോഗികമായി ലഭിക്കാനുള്ള ഒരു സാധ്യതയുമില്ല.\n\nക്രിക്കറ്റ് ലോകത്ത് ഇത്തരം അസംബന്ധ പ്രചാരണങ്ങൾ വരുന്നത് ഇതാദ്യമല്ലെങ്കിലും ആളുകളെ തെറ്റിദ്ധരിപ്പിക്കുന്ന തരത്തിലാണ് വിവരങ്ങൾ നിർമ്മിക്കപ്പെടുന്നത്. ഒരു ഔദ്യോഗിക സ്പോർട്സ് മാധ്യമങ്ങളും റിപ്പോർട്ട് ചെയ്യാത്ത ഇത്തരം അവകാശവാദങ്ങൾ കാണുമ്പോൾ വസ്തുതകൾ കൃത്യമായി പരിശോധിക്കാൻ നമ്മൾ തയ്യാറാകേണ്ടതുണ്ട്.\n\nസമൂഹമാധ്യമങ്ങളിൽ വലിയ താരങ്ങളുടെ പേരിൽ ഇത്തരം വ്യാജ വാർത്തകൾ പ്രചരിക്കുന്നത് തടയാൻ കർശനമായ നിയന്ത്രണങ്ങൾ വേണമെന്നാണോ അതോ വായനക്കാർ കൂടുതൽ ജാഗ്രത പാലിക്കുകയാണോ ഇതിനുള്ള പോംവഴി?\n\n#ViratKohli #CricketNews #PSL #FactCheck #IndianCricket #FakeNewsBusted #CricketUpdates",
+ "cover": {
+  "tag": "ഫാക്ട് ചെക്ക്",
+  "top": "വിരാട് കോഹ്‌ലിക്ക്",
+  "big": "462 കോടി?",
+  "highlight": "വാർത്തയിലെ തട്ടിപ്പ്!",
+  "teaser": "പാകിസ്ഥാൻ ടീം ഓഫറിന് പിന്നിൽ...",
+  "art_prompt": "Dramatic dark cricket stadium background with glowing floodlights and golden flying dust particles, sports mystery concept, highly realistic 3D render"
+ }
 }
