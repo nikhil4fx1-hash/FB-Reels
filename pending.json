@@ -1,7 +1,7 @@
 {
- "status": "waiting_media",
- "created": 1797767515.6307073,
- "offset": 141182765,
+ "status": "cancelled",
+ "created": 1797767168.8662415,
+ "offset": 141182766,
  "topic": "കുട്ടികളുടെ സോഷ്യൽ മീഡിയ ഉപയോഗം; പുതിയ നിർദ്ദേശങ്ങൾ\n   ↳ കുട്ടികൾ സോഷ്യൽ മീഡിയ ഉപയോഗിക്കുന്നതിനായി പുതിയ മാർഗ്ഗനിർദ്ദേശങ്ങൾ എൻസിപിസിആർ പുറത്തിറക്കി.",
  "suggested_at": 1797694381.82141,
  "seen_topics": [
@@ -120,129 +120,33 @@
   141182745
  ],
  "hook": {
-  "type": "number",
-  "verbal": "പതിമൂന്ന് വയസ്സിന് താഴെയുള്ള കുട്ടികളുടെ സോഷ്യൽ മീഡിയ ഉപയോഗത്തിൽ കർശന നിയന്ത്രണങ്ങളുമായി ദേശീയ കമ്മീഷൻ",
-  "text": "കുട്ടികളുടെ സോഷ്യൽ മീഡിയ നിയന്ത്രണം"
+  "type": "result",
+  "verbal": "രാത്രി പത്ത് മണി മുതൽ രാവിലെ ഏഴ് മണി വരെ കുട്ടികളുടെ ഫോണിൽ ഇനി നോട്ടിഫിക്കേഷനുകൾ വരില്ല.",
+  "text": "രാത്രിയിൽ നോട്ടിഫിക്കേഷൻ വരില്ല!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "കുട്ടികളുടെ സോഷ്യൽ മീഡിയ ഉപയോഗത്തിൽ മാതാപിതാക്കൾ വരുത്തുന്ന വലിയ അബദ്ധം"
+   "text": "കുട്ടികൾക്ക് സോഷ്യൽ മീഡിയ പൂർണ്ണമായി നിരോധിക്കാൻ പോകുന്നു എന്ന ധാരണ തെറ്റാണ്"
   },
   {
    "type": "number",
-   "text": "പതിമൂന്ന് വയസ്സിന് താഴെയുള്ള കുട്ടികൾക്കായി പുതിയ ഡിജിറ്റൽ ചട്ടങ്ങൾ"
+   "text": "കുട്ടികളുടെ സോഷ്യൽ മീഡിയ ഉപയോഗത്തിന് നാൽപ്പത്തിയേഴ് പുതിയ കർശന സുരക്ഷാ നിയമങ്ങൾ"
   },
   {
    "type": "result",
-   "text": "കുട്ടികളുടെ ഫോൺ ഉപയോഗം നിയന്ത്രിക്കാൻ കേന്ദ്ര കമ്മീഷന്റെ പുതിയ ഉത്തരവ്"
+   "text": "രാത്രി പത്ത് മുതൽ രാവിലെ ഏഴ് വരെ കുട്ടികളുടെ ഫോണിൽ നോട്ടിഫിക്കേഷൻ വരില്ല"
   },
   {
-   "type": "question",
-   "text": "കുട്ടികൾ സോഷ്യൽ മീഡിയ ഉപയോഗിക്കുമ്പോൾ നിങ്ങൾ ഈ കാര്യം ശ്രദ്ധിക്കാറുണ്ടോ"
+   "type": "hidden_item",
+   "text": "കുട്ടികളുടെ ഇൻസ്റ്റാഗ്രാം ഉപയോഗത്തിൽ കേന്ദ്ര സർക്കാർ വൻ മാറ്റങ്ങൾ കൊണ്ടുവരുന്നു"
   },
   {
    "type": "secret",
-   "text": "സോഷ്യൽ മീഡിയ കമ്പനികൾ കുട്ടികളിൽ നിന്ന് മറച്ചുപിടിക്കുന്ന ഗുരുതരമായ സുരക്ഷാ വീഴ്ചകൾ"
+   "text": "മോർഫ് ചെയ്ത ചിത്രങ്ങൾ വെറും രണ്ട് മണിക്കൂറിനുള്ളിൽ സോഷ്യൽ മീഡിയയിൽ നിന്ന് നീക്കം ചെയ്യാം"
   }
  ],
  "style": "slides",
  "cover_style_idx": 1,
- "last_cover_layout": "royal_framed_hero",
- "scenes": [
-  {
-   "narration": "പതിമൂന്ന് വയസ്സിന് താഴെയുള്ള കുട്ടികളുടെ സോഷ്യൽ മീഡിയ ഉപയോഗത്തിൽ കർശന നിയന്ത്രണങ്ങളുമായി ദേശീയ കമ്മീഷൻ എത്തിയിരിക്കുന്നു",
-   "keywords": "children smartphone social media safety",
-   "image_prompt": "An Indian child using a smartphone with worried parents looking on in a living room, cinematic lighting, photorealistic",
-   "wiki_title": "National Commission for Protection of Child Rights",
-   "search_queries": [
-    "child using smartphone India",
-    "parents worried about kids screen time"
-   ],
-   "title": "പുതിയ നിർദ്ദേശം",
-   "badge": "ALERT",
-   "location": "ന്യൂഡൽഹി",
-   "points": [
-    "പുതിയ മാർഗ്ഗനിർദ്ദേശങ്ങൾ പുറത്ത്",
-    "കുട്ടികളുടെ സുരക്ഷയ്ക്ക് മുൻഗണന"
-   ]
-  },
-  {
-   "narration": "സൈബർ ഗുഡ്ഡമിംഗും ഓൺലൈൻ ചൂഷണങ്ങളും തടയാനായി പ്ലാറ്റ്‌ഫോമുകൾ കർശന പ്രായ പരിശോധന ഏർപ്പെടുത്തണമെന്ന് നിർദ്ദേശത്തിൽ പറയുന്നു",
-   "keywords": "cyber security online safety children protection digital age",
-   "image_prompt": "A modern computer screen displaying safety locks and digital shields, dark background with blue glowing lights",
-   "wiki_title": "Cyberbullying",
-   "search_queries": [
-    "cyber safety concept digital shield",
-    "online child protection internet"
-   ],
-   "title": "പ്രധാന ലക്ഷ്യം",
-   "badge": "SAFETY",
-   "location": "",
-   "points": [
-    "സൈബർ ചൂടനം തടയുക",
-    "കർശന പ്രായ പരിശോധന"
-   ]
-  },
-  {
-   "narration": "ഡിജിറ്റൽ വ്യക്തിഗത വിവര സംരക്ഷണ നിയമം രണ്ടായിരത്തി ഇരുപത്തിമൂന്നിന്റെ അടിസ്ഥാനത്തിലാണ് ഈ പുതിയ ചട്ടങ്ങൾ രൂപീകരിച്ചിരിക്കുന്നത്",
-   "keywords": "digital law privacy act government policy india",
-   "image_prompt": "An Indian parliament building symbol with digital data privacy codes floating around, professional graphic style",
-   "wiki_title": "Digital Personal Data Protection Act, 2023",
-   "search_queries": [
-    "Digital Personal Data Protection Act India",
-    "data privacy laws india"
-   ],
-   "title": "നിയമപരമായ പശ്ചാത്തലം",
-   "badge": "UPDATE",
-   "location": "ഇന്ത്യ",
-   "points": [
-    "ഡിജിറ്റൽ വ്യക്തിഗത വിവര സംരക്ഷണ നിയമം",
-    "രണ്ടായിരത്തി ഇരുപത്തിമൂന്ന്"
-   ]
-  },
-  {
-   "narration": "കുട്ടികളുടെ അക്കൗണ്ടുകൾ സ്വതവേ സ്വകാര്യമായിരിക്കണമെന്നും മാതാപിതാക്കളുടെ അനുമതിയില്ലാതെ വിവരങ്ങൾ ശേഖരിക്കരുതെന്നും ഉത്തരവിലുണ്ട്",
-   "keywords": "privacy settings parental control mobile phone app security",
-   "image_prompt": "A close up of a smartphone showing parental control settings and privacy shields on screen",
-   "wiki_title": "Parental controls",
-   "search_queries": [
-    "parental control smartphone settings",
-    "child privacy social media apps"
-   ],
-   "title": "മാതാപിതാക്കളുടെ ശ്രദ്ധയ്ക്ക്",
-   "badge": "IMPORTANT",
-   "location": "",
-   "points": [
-    "സ്വതവേ സ്വകാര്യമായ അക്കൗണ്ടുകൾ",
-    "മാതാപിതാക്കളുടെ അനുമതി നിർബന്ധം"
-   ]
-  },
-  {
-   "narration": "കുട്ടേട്ടൻ ഫോളോ ചെയ്യാൻ മറക്കല്ലേ",
-   "keywords": "follow us social media growth news updates",
-   "image_prompt": "A sleek minimalist graphics banner inviting users to follow a news page, modern typography",
-   "wiki_title": "",
-   "search_queries": [
-    "social media follow button graphic",
-    "news page update icon"
-   ],
-   "title": "കൂട്ടേട്ടൻ",
-   "badge": "",
-   "location": "",
-   "points": [
-    "കുട്ടേട്ടൻ",
-    "ഫോളോ ചെയ്യാൻ മറക്കല്ലേ"
-   ]
-  }
- ],
- "caption": "📱 കുട്ടികളുടെ സോഷ്യൽ മീഡിയ ഉപയോഗം; പുതിയ കർശന നിർദ്ദേശങ്ങൾ പുറത്തിറക്കി എൻസിപിസിആർ!\n\nകുട്ടികളുടെ ഓൺലൈൻ സുരക്ഷ മുൻനിർത്തി ദേശീയ ബാലാവകാശ സംരക്ഷണ കമ്മീഷൻ അഥവാ എൻസിപിസിആർ പുതിയ മാർഗ്ഗനിർദ്ദേശങ്ങൾ പുറത്തിറക്കി. രാജ്യത്ത് കുട്ടികൾക്കിടയിൽ വർദ്ധിച്ചുവരുന്ന സൈബർ കുറ്റകൃത്യങ്ങളും ഓൺലൈൻ ചൂഷണങ്ങളും കണക്കിലെടുത്താണ് ഈ സുപ്രധാന നടപടി.\n\nഡിജിറ്റൽ ലോകത്തെ അപകടങ്ങളിൽ നിന്ന് കുട്ടികളെ രക്ഷിക്കുക എന്നതാണ് ഇതിന്റെ പ്രധാന ലക്ഷ്യം. സൈബർ ഗുഡ്ഡമിംഗ്, അരുതാത്ത ദൃശ്യങ്ങളുടെ കടന്നുകയറ്റം, ഓൺലൈൻ ചൂഷണം എന്നിവയിൽ നിന്നെല്ലാം കുട്ടികളെ സംരക്ഷിക്കാൻ സോഷ്യൽ മീഡിയ പ്ലാറ്റ്‌ഫോമുകൾ ഇനി കർശനമായ പ്രായ പരിശോധനാ സംവിധാനങ്ങൾ ഏർപ്പെടുത്തേണ്ടതുണ്ട്.\n\nഡിജിറ്റൽ വ്യക്തിഗത വിവര സംരക്ഷണ നിയമം രണ്ടായിരത്തി ഇരുപത്തിമൂന്നിന്റെ ചുവടുപിടിച്ചാണ് പുതിയ ചട്ടങ്ങൾ വരുന്നത്. കുട്ടികളുടെ ഡാറ്റ പരസ്യങ്ങൾക്കായി ഉപയോഗിക്കുന്നതും അവരുടെ വിവരങ്ങൾ വാണിജ്യ ആവശ്യങ്ങൾക്ക് കൈമാറുന്നതും ഇതിലൂടെ കർശനമായി തടയുന്നുണ്ട്.\n\nപുതിയ നിർദ്ദേശപ്രകാരം പതിമൂന്ന് വയസ്സിന് താഴെയുള്ള കുട്ടികൾ സോഷ്യൽ മീഡിയ ഉപയോഗിക്കുന്നത് തടയാൻ ഫലപ്രദമായ മാർഗ്ഗങ്ങൾ കമ്പനികൾ സ്വീകരിക്കണം. കൂടാതെ കുട്ടികളുടെ അക്കൗണ്ടുകൾ സ്വതവേ സ്വകാര്യമായിരിക്കണമെന്നും മാതാപിതാക്കളുടെ വ്യക്തമായ അനുമതിയില്ലാതെ അക്കൗണ്ടുകൾ ഉണ്ടാക്കാൻ കഴിയരുതെന്നും വ്യവസ്ഥയുണ്ട്.\n\nസാങ്കേതിക കമ്പനികൾ ലാഭത്തിന് മാത്രം മുൻഗണന നൽകുന്നു എന്ന ആക്ഷേപങ്ങൾക്കിടയിൽ ശിശുസംരക്ഷണ പ്രവർത്തകർ ഈ നീഗമനത്തെ വലിയൊരു ആശ്വാസമായാണ് കാണുന്നത്. എന്നാൽ സാങ്കേതികമായി ഇത് പൂർണ്ണമായും എങ്ങനെ നടപ്പിലാക്കും എന്നതിൽ ഇപ്പോഴും വ്യക്തത വരേണ്ടതുണ്ട്.\n\nഡിജിറ്റൽ കാലത്ത് നിങ്ങളുടെ കുട്ടികളുടെ സ്മാർട്ട്‌ഫോൺ ഉപയോഗം എത്രത്തോളം നിയന്ത്രിക്കാൻ നിങ്ങൾക്ക് കഴിയുന്നുണ്ട്? നിങ്ങളുടെ അഭിപ്രായം താഴെ കമന്റിൽ പങ്കുവെക്കൂ.\n\n#NCPCR #ChildSafety #SocialMedia #CyberSecurity #KeralaNews #DigitalPrivacy #ParentalControl #Kuttettan\n\nഉറവിടം: National Commission for Protection of Child Rights (NCPCR) Official Advisories, Digital Personal Data Protection Act, 2023, Manorama Online News Reports, Mathrubhumi News Portal",
- "cover": {
-  "tag": "ബ്രേക്കിംഗ്",
-  "top": "കുട്ടികളുടെ സോഷ്യൽ മീഡിയ",
-  "big": "പുതിയ നിയമങ്ങൾ",
-  "highlight": "എൻസിപിസിആർ നിർദ്ദേശം",
-  "teaser": "ഇനി മുതൽ കർശന നിയന്ത്രണം...",
-  "art_prompt": "A futuristic smartphone emitting warning security shields with child safety icons, dramatic dark blue cinematic lighting, text-free digital illustration"
- }
+ "last_cover_layout": "royal_framed_hero"
 }
