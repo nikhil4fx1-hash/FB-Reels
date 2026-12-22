@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1797908897.457081,
+ "status": "waiting_media",
+ "created": 1797909165.1487918,
  "offset": 141182783,
  "topic": "പണയ സ്വർണ്ണാഭരണങ്ങൾ തിടുക്കപ്പെട്ട് ലേലം ചെയ്യരുതെന്ന് നിർമ്മല സീതാരാമൻ",
  "suggested_at": 1797903423.1109695,
@@ -121,32 +121,162 @@
  ],
  "hook": {
   "type": "hidden_item",
-  "verbal": "കുടുംബത്തിന്റെ ഈ പവിത്രമായ സമ്പാദ്യം വിൽക്കാൻ ബാങ്കുകൾക്ക് ഇനി അത്ര പെട്ടെന്ന് അനുവാദമില്ല.",
-  "text": "സ്വർണ്ണ ലേലം തടഞ്ഞു!"
+  "verbal": "പണയ സ്വർണ്ണ ഉടമകൾക്ക് ആശ്വാസമായി നിർമ്മല സീതാരാമൻ മുന്നോട്ടുവെച്ച ആ നിർദ്ദേശം",
+  "text": "പണയ സ്വർണ്ണം ലേലം ചെയ്യരുത്!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "പണയ സ്വർണ്ണം ലേലം ചെയ്യാൻ ബാങ്കുകൾ കാട്ടുന്ന ഈ തിടുക്കം വലിയ തെറ്റാണ്."
+   "text": "പണയ സ്വർണ്ണം ബാങ്കുകൾ തിടുക്കപ്പെട്ട് ലേലം ചെയ്താൽ സംഭവിക്കുന്നത് ഇത്"
   },
   {
    "type": "number",
-   "text": "അമ്പത്തിമൂവായിരത്തിലധികം പേർക്ക് ബാങ്കുകൾ നൽകിയ ആ നോട്ടീസ് വലിയ പ്രതിസന്ധിയുണ്ടാക്കുന്നു."
+   "text": "അമ്പത്തിമൂപ്പതിനായിരത്തിലധികം മാർജിൻ കോൾ നോട്ടീസുകൾ നൽകിയതിന് പിന്നിൽ"
   },
   {
    "type": "result",
-   "text": "പണയ സ്വർണ്ണം ലേലം ചെയ്യുന്നത് തടയാൻ കേന്ദ്ര ധനമന്ത്രിയുടെ നിർണ്ണായക ഇടപെടൽ."
+   "text": "സ്വർണ്ണ വില ഇടിഞ്ഞപ്പോൾ ബാങ്കുകൾ ലക്ഷ്യമിടുന്നത് ഉപഭോക്താക്കളുടെ ഈ നിക്ഷേപമാണ്"
   },
   {
    "type": "hidden_item",
-   "text": "കുടുംബത്തിന്റെ ഈ പവിത്രമായ സമ്പാദ്യം വിൽക്കാൻ ബാങ്കുകൾക്ക് ഇനി അനുവാദമില്ല."
+   "text": "പണയ സ്വർണ്ണ ഉടമകൾക്ക് ആശ്വാസമായി നിർമ്മല സീതാരാമൻ മുന്നോട്ടുവെച്ച നിർദ്ദേശം"
   },
   {
    "type": "secret",
-   "text": "സ്വർണ്ണവില ഇടിഞ്ഞപ്പോൾ ബാങ്കുകൾ നടത്തിയ ഈ നീക്കം കേന്ദ്രം തടഞ്ഞു."
+   "text": "ഭൂരിഭാഗം പേരും അറിയാത്ത സ്വർണ്ണ വായ്പ പ്രതിസന്ധിയുടെ യഥാർത്ഥ കാരണം"
   }
  ],
  "style": "slides",
  "cover_style_idx": 1,
- "last_cover_layout": "editorial_staggered"
+ "last_cover_layout": "editorial_staggered",
+ "scenes": [
+  {
+   "narration": "പണയ സ്വർണ്ണ ഉടമകൾക്ക് ആശ്വാസമായി നിർമ്മല സീതാരാമൻ മുന്നോട്ടുവെച്ച ആ നിർദ്ദേശം",
+   "keywords": "gold loan finance minister",
+   "image_prompt": "A close up of gold ornaments pledged in a bank with a blurred background of Indian currency and banking setup.",
+   "wiki_title": "Nirmala Sitharaman",
+   "search_queries": [
+    "Nirmala Sitharaman in Lok Sabha",
+    "gold loan auction India"
+   ],
+   "title": "പ്രധാന നിർദ്ദേശം",
+   "badge": "UPDATE",
+   "location": "ന്യൂഡൽഹി",
+   "points": [
+    "സ്വർണ്ണം ലേലം ചെയ്യരുത്",
+    "ധനമന്ത്രി നിർമ്മല സീതാരാമൻ"
+   ]
+  },
+  {
+   "narration": "ഡിസംബർ ഇരുപത്തിയൊന്നിന് ലോക്‌സഭയിലാണ് പണയ സ്വർണ്ണം തിടുക്കപ്പെട്ട് ലേലം ചെയ്യരുതെന്ന് ധനമന്ത്രി ആവശ്യപ്പെട്ടത്.",
+   "keywords": "parliament lok sabha",
+   "image_prompt": "Indian Parliament building exterior during daytime with clear sky.",
+   "wiki_title": "Lok Sabha",
+   "search_queries": [
+    "Lok Sabha building New Delhi",
+    "Parliament session India"
+   ],
+   "title": "പാർലമെന്റിൽ",
+   "badge": "ന്യൂസ്‌",
+   "location": "ഡൽഹി",
+   "points": [
+    "ഡിസംബർ ഇരുപത്തിയൊന്നിന്",
+    "ലോക്‌സഭയിൽ പ്രസ്താവന"
+   ]
+  },
+  {
+   "narration": "ഈ സാമ്പത്തിക വർഷത്തിന്റെ ആദ്യ ആറുമാസത്തിൽ അമ്പത്തിമൂപ്പതിനായിരത്തിലധികം മാർജിൻ കോൾ നോട്ടീസുകളാണ് നൽകിയത്.",
+   "keywords": "bank notice gold coins",
+   "image_prompt": "Financial documents and banking letters on a wooden table with calculator.",
+   "wiki_title": "Gold loan",
+   "search_queries": [
+    "bank loan notice India",
+    "financial documents table"
+   ],
+   "title": "കണക്കുകൾ",
+   "badge": "റിപ്പോർട്ട്",
+   "location": "ഇന്ത്യ",
+   "points": [
+    "അമ്പത്തിമൂപ്പതിനായിരം നോട്ടീസുകൾ",
+    "മാർജിൻ കോൾ വർദ്ധിച്ചു"
+   ]
+  },
+  {
+   "narration": "സ്വർണ്ണ വിലയിലുണ്ടായ മൂന്നിലൊന്ന് ഇടിവാണ് വായ്പ എടുത്ത സാധാരണക്കാർക്ക് തിരിച്ചടിയായത്.",
+   "keywords": "gold market price drop",
+   "image_prompt": "Gold bars and jewelry with a downward stock market chart graphic overlay.",
+   "wiki_title": "Gold as an investment",
+   "search_queries": [
+    "gold price chart India",
+    "gold market drop"
+   ],
+   "title": "വിലയിടിവ്",
+   "badge": "കാരണം",
+   "location": "വിപണി",
+   "points": [
+    "വില മൂന്നിലൊന്ന് കുറഞ്ഞു",
+    "സാധാരണക്കാർ പ്രതിസന്ധിയിൽ"
+   ]
+  },
+  {
+   "narration": "ലോൺ ടു വാല്യൂ അനുപാതം പാലിക്കാൻ ബാങ്കുകൾ നൽകിയ നോട്ടീസുകളിൽ പന്ത്രണ്ടായിരത്തിലധികം ലേലം ചെയ്യൽ നോട്ടീസുകളും ഉൾപ്പെടുന്നു.",
+   "keywords": "auction notice gold jewelry",
+   "image_prompt": "A person checking financial papers and gold bangles with serious expression.",
+   "wiki_title": "Loan-to-value ratio",
+   "search_queries": [
+    "gold loan auction notice",
+    "bank auction India"
+   ],
+   "title": "ലേല നടപടി",
+   "badge": "അലേർട്ട്",
+   "location": "ബാങ്കുകൾ",
+   "points": [
+    "പന്ത്രണ്ടായിരം ലേല നോട്ടീസ്",
+    "ഉപഭോക്താക്കൾ ആശങ്കയിൽ"
+   ]
+  },
+  {
+   "narration": "തമിഴ്നാട് തെലങ്കാന ഒഡീഷ എന്നീ സംസ്ഥാനങ്ങളിലാണ് എഴുപത്തിയൊന്ന് ശതമാനം നോട്ടീസുകളും നൽകിയിട്ടുള്ളത്.",
+   "keywords": "map india states",
+   "image_prompt": "Map of India highlighting southern and eastern states with financial data overlay.",
+   "wiki_title": "States and union territories of India",
+   "search_queries": [
+    "map of Tamil Nadu Telangana Odisha",
+    "India map states"
+   ],
+   "title": "പ്രധാന സംസ്ഥാനങ്ങൾ",
+   "badge": "വിവരം",
+   "location": "ദക്ഷിണേന്ത്യ",
+   "points": [
+    "71 ശതമാനം നോട്ടീസുകൾ",
+    "മൂന്ന് സംസ്ഥാനങ്ങളിൽ"
+   ]
+  },
+  {
+   "narration": "ഉപഭോക്താക്കൾക്ക് തുക കണ്ടെത്താൻ ന്യായമായ സമയം നൽകണമെന്നും ബാങ്കുകൾ അവസാന വഴിയായി മാത്രമേ ലേലം കാണാവൂ എന്നും നിർമ്മല സീതാരാമൻ വ്യക്തമാക്കി.",
+   "keywords": "banking meeting finance minister",
+   "image_prompt": "Nirmala Sitharaman speaking at an official conference with media microphones.",
+   "wiki_title": "Nirmala Sitharaman",
+   "search_queries": [
+    "Nirmala Sitharaman press meet",
+    "Union Finance Minister India"
+   ],
+   "title": "തീരുമാനം",
+   "badge": "നിർദ്ദേശം",
+   "location": "ന്യൂഡൽഹി",
+   "points": [
+    "ന്യായമായ സമയം നൽകണം",
+    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യുക"
+   ]
+  }
+ ],
+ "caption": "പണയ സ്വർണ്ണാഭരണങ്ങൾ തിടുക്കപ്പെട്ട് ലേലം ചെയ്യരുതെന്ന് നിർമ്മല സീതാരാമൻ 📉✨\n\nപണയ സ്വർണ്ണാഭരണങ്ങൾ തിടുക്കപ്പെട്ട് ലേലം ചെയ്യരുതെന്ന് കേന്ദ്ര ധനമന്ത്രി നിർമ്മല സീതാരാമൻ ബാങ്കുകൾക്കും ധനകാര്യ സ്ഥാപനങ്ങൾക്കും നിർദ്ദേശം നൽകി. ഡിസംബർ ഇരുപത്തിയൊന്നിന് ലോക്‌സഭയിൽ ചോദ്യോത്തര വേളയിലാണ് ധനമന്ത്രി ഇക്കാര്യം വ്യക്തമാക്കിയത്. സ്വർണ്ണ വായ്പ എടുത്ത സാധാരണക്കാർക്ക് ആശ്വാസം നൽകുന്നതാണ് ഈ പ്രസ്താവന.\n\nകഴിഞ്ഞ ജനുവരി മാസത്തിൽ സ്വർണ്ണ വില റെക്കോർഡ് ഉയരത്തിൽ എത്തിയിരുന്നു. ഈ സമയത്ത് ഉയർന്ന മൂല്യം ചൂണ്ടിക്കാട്ടി പലരും കൂടുതൽ വായ്പകൾ എടുത്തിരുന്നു. എന്നാൽ പിന്നീട് സ്വർണ്ണ വിലയിലുണ്ടായ കനത്ത ഇടിവ് വായ്പ വിപണിയെ ബാധിച്ചു. വില കുറഞ്ഞതോടെ ലോൺ ടു വാല്യൂ അനുപാതം ഉയർന്നത് പ്രതിസന്ധിയായി മാറി.\n\nആനുപാതം പാലിക്കുന്നതിനായി ബാങ്കുകളും എൻ ബി എഫ് സി കൾക്കും ഉപഭോക്താക്കൾക്ക് മാർജിൻ കോൾ നോട്ടീസുകൾ അയക്കേണ്ടി വന്നു. സാമ്പത്തിക വർഷത്തിന്റെ ആദ്യ ആറുമാസത്തിൽ അമ്പത്തിമൂപ്പതിനായിരത്തിലധികം മാർജിൻ കോൾ നോട്ടീസുകളാണ് നൽകിയത്. ഇതിൽ പന്ത്രണ്ടായിരത്തിലധികം ലേലം ചെയ്യൽ നോട്ടീസുകളും ഉൾപ്പെടുന്നു. തമിഴ്നാട് തെലങ്കാന ഒഡീഷ എന്നീ മൂന്ന് സംസ്ഥാനങ്ങളിൽ മാത്രമാണ് എഴുപത്തിയൊന്ന് ശതമാനം മാർജിൻ കോൾ നോട്ടീസുകളും നൽകിയിട്ടുള്ളത്.\n\nസാധാരണക്കാരുടെയും മധ്യവർഗ്ഗത്തിന്റെയും കർഷകരുടെയും ആശ്രയമായ സ്വർണ്ണം പെട്ടെന്ന് ലേലം ചെയ്യുന്നത് ഒഴിവാക്കണമെന്ന് മന്ത്രി അഭ്യർത്ഥിച്ചു. വായ്പ തിരിച്ചടയ്ക്കാനും തുക കണ്ടെത്താനും ഉപഭോക്താക്കൾക്ക് ബാങ്കുകൾ ന്യായമായ സമയം നൽകണമെന്നും ലേലം എന്നത് അവസാനത്തെ മാർഗ്ഗമായി മാത്രം കാണണമെന്നും നിർദ്ദേശം നൽകിയിട്ടുണ്ട്.\n\nവിലയിടിവിനെ തുടർന്ന് സ്വർണ്ണ വായ്പ തിരിച്ചടയ്ക്കാൻ ബുദ്ധിമുട്ടുന്ന സാധാരണക്കാർക്ക് ഈ നിർദ്ദേശം എത്രത്തോളം ആശ്വാസകരമാകും?\n\n#GoldLoan #NirmalaSitharaman #GoldPrice #BankingNews #KeralaNews #FinancialNews #GoldAuction\n\nഉറവിടം: Mathrubhumi, Oneindia Malayalam, MediaOne Online, The Economic Times",
+ "cover": {
+  "tag": "ബ്രേക്കിംഗ്",
+  "top": "പണയ സ്വർണ്ണം",
+  "big": "ലേലം ചെയ്യരുത്!",
+  "highlight": "ധനമന്ത്രിയുടെ നിർദ്ദേശം",
+  "teaser": "സ്വർണ്ണ വായ്പ എടുത്തവർ അറിയാൻ...",
+  "art_prompt": "Cinematic studio lighting on a pile of traditional Indian gold jewelry and banking documents on a dark wooden table, dramatic atmosphere, no text, photorealistic."
+ }
 }
