@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1797923835.6418562,
+ "status": "waiting_media",
+ "created": 1797924041.466448,
  "offset": 141182786,
  "topic": "ശബരിമലയിലെ പാളിച്ച; മന്ത്രിമാർ നേരിട്ട് ഇറങ്ങുന്നു",
  "suggested_at": 1797910583.4265375,
@@ -120,34 +120,152 @@
   141182784
  ],
  "hook": {
-  "type": "hidden_item",
-  "verbal": "പണയ സ്വർണ്ണ ഉടമകൾക്ക് ആശ്വാസമായി നിർമ്മല സീതാരാമൻ മുന്നോട്ടുവെച്ച ആ നിർദ്ദേശം",
-  "text": "പണയ സ്വർണ്ണം ലേലം ചെയ്യരുത്!"
+  "type": "result",
+  "verbal": "തീർത്ഥാടകർ മാലയൂരി മടങ്ങിയതോടെ ശബരിമലയിലെ വലിയ പ്രതിസന്ധി പരിഹരിക്കാൻ മൂന്ന് മന്ത്രിമാരെ നേരിട്ട് നിയോഗിച്ചിരിക്കുകയാണ്.",
+  "text": "തീർത്ഥാടകർ മാലയൂരി മടങ്ങി; മന്ത്രിമാർ നേരിട്ടിറങ്ങി!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "പണയ സ്വർണ്ണം ബാങ്കുകൾ തിടുക്കപ്പെട്ട് ലേലം ചെയ്താൽ സംഭവിക്കുന്നത് ഇത്"
+   "text": "പതിനെട്ടാം പടിയിലെ കയറ്റത്തിന്റെ വേഗത കുറഞ്ഞത് വലിയൊരു പിഴവായി മാറി."
   },
   {
    "type": "number",
-   "text": "അമ്പത്തിമൂപ്പതിനായിരത്തിലധികം മാർജിൻ കോൾ നോട്ടീസുകൾ നൽകിയതിന് പിന്നിൽ"
+   "text": "പതിമൂന്ന് മണിക്കൂർ ഭക്തർ കുടുങ്ങിയതോടെ മൂന്ന് മന്ത്രിമാർ നേരിട്ട് രംഗത്തിറങ്ങുന്നു."
   },
   {
    "type": "result",
-   "text": "സ്വർണ്ണ വില ഇടിഞ്ഞപ്പോൾ ബാങ്കുകൾ ലക്ഷ്യമിടുന്നത് ഉപഭോക്താക്കളുടെ ഈ നിക്ഷേപമാണ്"
+   "text": "തീർത്ഥാടകർ മാലയൂരി മടങ്ങിയതോടെ ശബരിമലയിൽ മൂന്ന് മന്ത്രിമാരെ നേരിട്ട് നിയോഗിച്ചു."
   },
   {
    "type": "hidden_item",
-   "text": "പണയ സ്വർണ്ണ ഉടമകൾക്ക് ആശ്വാസമായി നിർമ്മല സീതാരാമൻ മുന്നോട്ടുവെച്ച നിർദ്ദേശം"
+   "text": "ഈ അഞ്ചാം തീയതി മുതൽ ശബരിമലയിൽ ഒരു പ്രധാന ബുക്കിങ് പൂർണ്ണമായി നിരോധിച്ചു."
   },
   {
    "type": "secret",
-   "text": "ഭൂരിഭാഗം പേരും അറിയാത്ത സ്വർണ്ണ വായ്പ പ്രതിസന്ധിയുടെ യഥാർത്ഥ കാരണം"
+   "text": "വെർച്വൽ ക്യൂവില്ലാതെ ആധാർ മാത്രം നോക്കി കടത്തിവിട്ടതാണ് ഈ പ്രതിസന്ധിക്ക് കാരണം."
   }
  ],
  "style": "slides",
  "cover_style_idx": 1,
  "last_cover_layout": "parchment_split",
- "image_mode": "scrape"
+ "scenes": [
+  {
+   "narration": "തീർത്ഥാടകർ മാലയൂരി മടങ്ങിയതോടെ ശബരിമലയിലെ വലിയ പ്രതിസന്ധി പരിഹരിക്കാൻ മൂന്ന് മന്ത്രിമാരെ നേരിട്ട് നിയോഗിച്ചിരിക്കുകയാണ്.",
+   "keywords": "Sabarimala temple crowd",
+   "image_prompt": "Dramatic shot of the Sabarimala temple shrine in Kerala at night, with glowing lights, gold plated roof, surrounded by mist in the hills.",
+   "wiki_title": "Sabarimala Temple",
+   "search_queries": [
+    "Sabarimala Temple Kerala",
+    "Sabarimala temple shrine night view"
+   ],
+   "title": "അടിയന്തര നടപടി",
+   "points": [
+    "തീർത്ഥാടകർ മാലയൂരി മടങ്ങി",
+    "3 മന്ത്രിമാർക്ക് ചുമതല",
+    "മുഖ്യമന്ത്രിയുടെ നേരിട്ടുള്ള ഇടപെടൽ"
+   ],
+   "badge": "",
+   "location": ""
+  },
+  {
+   "narration": "രണ്ടായിരത്തി ഇരുപത്തിയാറ് ഡിസംബർ പകുതിയോടെ പ്രതിദിനം ഒരു ലക്ഷത്തിലധികം ആളുകൾ എത്തിയതോടെ ഭക്തർ പതിമൂന്ന് മണിക്കൂറോളമാണ് വഴിയിൽ കുടുങ്ങിയത്.",
+   "keywords": "traffic jam forest",
+   "image_prompt": "A massive traffic gridlock of buses and cars on a narrow winding forest road in Kerala during twilight, dense green forest on both sides.",
+   "wiki_title": "Pathanamthitta district",
+   "search_queries": [
+    "Kerala forest road traffic jam",
+    "Pathanamthitta district hills"
+   ],
+   "title": "കടുത്ത പ്രതിസന്ധി",
+   "points": [
+    "13 മണിക്കൂർ കാത്തുനിൽപ്പ്",
+    "ഒരു ലക്ഷം ഭക്തർ പ്രതിദിനം",
+    "ഭക്ഷണവും വെള്ളവുമില്ലാതെ ദുരിതം"
+   ],
+   "badge": "",
+   "location": ""
+  },
+  {
+   "narration": "വെർച്വൽ ക്യൂവില്ലാത്തവരെ ആധാർ മാത്രം നോക്കി കടത്തിവിട്ടതും പതിനെട്ടാം പടിയിലെ കയറ്റത്തിന്റെ വേഗത മിനിറ്റിൽ അൻപത്തിയഞ്ചായി കുറഞ്ഞതും വലിയ തടസ്സമായി.",
+   "keywords": "devotees climbing steps",
+   "image_prompt": "Pilgrims wearing traditional black dresses carrying irumudikkettu ascending wide golden steps of a South Indian temple.",
+   "wiki_title": "Sabarimala Temple",
+   "search_queries": [
+    "Pathinettampadi Sabarimala",
+    "Sabarimala devotees climbing steps"
+   ],
+   "title": "കാരണം ഇതാണ്",
+   "points": [
+    "ആധാർ കാണിച്ച് കടത്തിവിട്ടു",
+    "ക്യൂ നിയന്ത്രണം പാളി",
+    "പടി കയറ്റത്തിന്റെ വേഗത കുറഞ്ഞു"
+   ],
+   "badge": "",
+   "location": ""
+  },
+  {
+   "narration": "ഇതോടെ സി പി ജോൺ വിഷ്ണുനാഥ് മുരളീധരൻ എന്നീ മന്ത്രിമാർക്ക് അടിയന്തര ചുമതലകൾ നൽകി മുഖ്യമന്ത്രി വി ഡി സതീശൻ നിർദ്ദേശം നൽകി.",
+   "keywords": "ministers review meeting",
+   "image_prompt": "Kerala cabinet ministers sits in a serious high-level review meeting around a polished wooden conference table, official setting.",
+   "wiki_title": "V. D. Satheesan",
+   "search_queries": [
+    "V D Satheesan cabinet meeting",
+    "Kerala ministers press conference"
+   ],
+   "title": "മന്ത്രിമാരുടെ ദൗത്യം",
+   "points": [
+    "സി പി ജോൺ നിലയ്ക്കലിലേക്ക്",
+    "വിഷ്ണുനാഥ് പത്തനംതിട്ടയിൽ",
+    "മുരളീധരൻ ശബരിമലയിൽ ക്യാമ്പ് ചെയ്യും"
+   ],
+   "badge": "",
+   "location": ""
+  },
+  {
+   "narration": "ഹൈക്കോടതി നിർദ്ദേശപ്രകാരം ഡിസംബർ ഇരുപത്തിയഞ്ച് മുതൽ സ്പോട്ട് ബുക്കിങ് പൂർണ്ണമായി നിരോധിച്ചു ദിവസേനയുള്ള ആകെ എണ്ണം തൊണ്ണൂറായിരമാക്കി കുറച്ചിരിക്കുകയാണ്.",
+   "keywords": "high court building",
+   "image_prompt": "Exterior view of the majestic Kerala High Court building in Kochi under a clear blue sky, modern legal architecture.",
+   "wiki_title": "High Court of Kerala",
+   "search_queries": [
+    "High Court of Kerala building Kochi",
+    "Kerala High Court exterior"
+   ],
+   "title": "കോടതി ഇടപെടൽ",
+   "points": [
+    "സ്പോട്ട് ബുക്കിങ് നിരോധിച്ചു",
+    "പരിധി 90,000 ആക്കി",
+    "ഹൈക്കോടതിയുടെ ശക്തമായ നിർദ്ദേശം"
+   ],
+   "badge": "",
+   "location": ""
+  },
+  {
+   "narration": "കൂടുതൽ കെ എസ് ആർ ടി സി ബസുകളും ജല വിതരണവും എത്തിച്ച് സ്ഥിതി നിയന്ത്രണത്തിലാക്കാനാണ് ഇപ്പോൾ ശ്രമിക്കുന്നത്. കുട്ടേട്ടൻ ഫോളോ ചെയ്യാൻ മറക്കല്ലേ.",
+   "keywords": "KSRTC bus Kerala",
+   "image_prompt": "Traditional red and yellow KSRTC passenger buses lined up next to each other in a transit terminal in Kerala.",
+   "wiki_title": "Kerala State Road Transport Corporation",
+   "search_queries": [
+    "KSRTC bus station Kerala",
+    "Kerala KSRTC bus long view"
+   ],
+   "title": "ഇനി എന്ത്?",
+   "points": [
+    "കൂടുതൽ ബസുകൾ വിന്യസിച്ചു",
+    "ജല വാഹിനി കുടിവെള്ള പദ്ധതി",
+    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ"
+   ],
+   "badge": "",
+   "location": ""
+  }
+ ],
+ "caption": "തീർത്ഥാടകർ മാലയൂരി മടങ്ങി; ശബരിമലയിലെ വലിയ പ്രതിസന്ധിക്ക് പിന്നിലെ കാരണങ്ങൾ ഇതാ! 🏔️\n\nഡിസംബർ പകുതിയോടെ ശബരിമലയിൽ അനുഭവപ്പെട്ട അഭൂതപൂർവ്വമായ ജനത്തിരക്ക് വലിയ ക്രമസമാധാന പ്രശ്നങ്ങൾക്കും ഭക്തരുടെ യാത്രാ ദുരിതങ്ങൾക്കുമാണ് വഴിവെച്ചത്. ഇതിനെത്തുടർന്ന് മുഖ്യമന്ത്രി വി. ഡി. സതീശൻ നേരിട്ട് ഇടപെട്ട് മൂന്ന് മന്ത്രിമാർക്ക് പ്രത്യേക ചുമതലകൾ നൽകി ശബരിമലയിലേക്ക് അയച്ചിരിക്കുകയാണ്. ട്രാൻസ്പോർട്ട് മന്ത്രി സി. പി. ജോൺ നിലയ്ക്കലിലും, ടൂറിസം മന്ത്രി പി. സി. വിഷ്ണുനാഥ് പത്തനംതിട്ടയിലും നേരിട്ടെത്തി പ്രവർത്തനങ്ങൾ ഏകോപിപ്പിക്കും. ദേവസ്വം മന്ത്രി കെ. മുരളീധരൻ ശബരിമലയിൽ ക്യാമ്പ് ചെയ്ത് കാര്യങ്ങൾ നിയന്ത്രിക്കും. ഹോം മന്ത്രി രമേശ് ചെന്നിത്തല പമ്പയിൽ അടിയന്തര യോഗം വിളിച്ചു ചേർത്തിട്ടുണ്ട്.\n\nപ്രതിസന്ധിക്ക് പ്രധാന കാരണം വെർച്വൽ ക്യൂ പരിശോധിക്കാതെ, ആധാർ കാർഡ് മാത്രം നോക്കി പതിനായിരക്കണക്കിന് ആളുകളെ കടത്തിവിട്ടതാണ്. കൂടാതെ പതിനെട്ടാം പടി കയറുന്ന ഭക്തരുടെ വേഗത മിനിറ്റിൽ എഴുപത്തിയഞ്ചിൽ നിന്ന് അൻപത്തിയഞ്ചായി കുറഞ്ഞതും വലിയ തടസ്സമുണ്ടാക്കി. മണിക്കൂറുകളോളം കുട്ടികളും വയോധികരും ഉൾപ്പെടെയുള്ള ഭക്തർ കുടിവെള്ളമോ ഭക്ഷണമോ ഇല്ലാതെ വഴിയിൽ കുടുങ്ങി. ഇതിൽ പ്രതിഷേധിച്ച് ചില തീർത്ഥാടകർ പന്തളം വലിയകോയിക്കൽ ക്ഷേത്രത്തിൽ മാലയൂരി മടങ്ങിപ്പോയിരുന്നു.\n\nഇതിനെ തുടർന്ന് കേരള ഹൈക്കോടതി ഡിസംബർ 25 മുതൽ സ്പോട്ട് ബുക്കിങ് പൂർണ്ണമായി നിരോധിക്കാൻ ഉത്തരവിട്ടു. ഒരു ദിവസത്തെ ആകെ ഭക്തരുടെ എണ്ണം 90,000 ആയി ക്ലിപ്തപ്പെടുത്തും. കൂടുതൽ ബസുകൾ അയച്ചും 'ജല വാഹിനി' പദ്ധതിയിലൂടെ കുടിവെള്ളം എത്തിച്ചും സ്ഥിതി ശാന്തമാക്കാൻ സർക്കാർ ഇപ്പോൾ ശ്രമിക്കുന്നുണ്ട്. ഒക്ടോബറിൽ തന്നെ ദേവസ്വം മന്ത്രി മുന്നൊരുക്കങ്ങളിൽ അതൃപ്തി അറിയിച്ചിരുന്നു എങ്കിലും അവസാന നിമിഷമുള്ള വീഴ്ച വലിയ ഒച്ചപ്പാടുണ്ടാക്കി.\n\nഈ ക്രമീകരണങ്ങൾ ശബരിമലയിലെ ദുരിതങ്ങൾക്ക് ഒരു ശാശ്വത പരിഹാരമാകുമോ? നിങ്ങളുടെ ചിന്തകൾ താഴെ പങ്കുവെക്കൂ.\n\n#Sabarimala #KeralaNews #Ayyappa #SabarimalaCrisis #KeralaGovernment #Pathanamthitta #Kuttettan #MalayalamNews\n\nഉറവിടം: Onmanorama, High Court, Mathrubhumi, Bar and Bench",
+ "cover": {
+  "tag": "ബ്രേക്കിംഗ്",
+  "top": "ശബരിമലയിലെ വൻ പാളിച്ച",
+  "big": "മന്ത്രിമാർ",
+  "highlight": "നേരിട്ട് രംഗത്ത്!",
+  "teaser": "ഭക്തർ മാലയൂരി മടങ്ങിയതിന് പിന്നിലെ കാരണം",
+  "art_prompt": "A beautiful cinematic wide-angle illustration of the misty Western Ghats hills in Kerala at dawn, with traditional temple oil lamps glowing warmly in the background, no people, high detail, text-free."
+ }
 }
