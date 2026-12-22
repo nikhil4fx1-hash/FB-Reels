@@ -68,7 +68,6 @@
  ],
  "context": "",
  "handled": [
-  141182536,
   141182539,
   141182543,
   141182553,
@@ -117,7 +116,8 @@
   141182726,
   141182739,
   141182745,
-  141182780
+  141182780,
+  141182784
  ],
  "hook": {
   "type": "hidden_item",
@@ -278,5 +278,6 @@
   "highlight": "ധനമന്ത്രിയുടെ നിർദ്ദേശം",
   "teaser": "സ്വർണ്ണ വായ്പ എടുത്തവർ അറിയാൻ...",
   "art_prompt": "Cinematic studio lighting on a pile of traditional Indian gold jewelry and banking documents on a dark wooden table, dramatic atmosphere, no text, photorealistic."
- }
+ },
+ "image_mode": "scrape"
 }
