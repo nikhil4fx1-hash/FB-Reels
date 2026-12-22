@@ -1,7 +1,7 @@
 {
- "status": "waiting_media",
+ "status": "posted",
  "created": 1797909165.1487918,
- "offset": 141182783,
+ "offset": 141182785,
  "topic": "പണയ സ്വർണ്ണാഭരണങ്ങൾ തിടുക്കപ്പെട്ട് ലേലം ചെയ്യരുതെന്ന് നിർമ്മല സീതാരാമൻ",
  "suggested_at": 1797903423.1109695,
  "seen_topics": [
@@ -148,7 +148,7 @@
  ],
  "style": "slides",
  "cover_style_idx": 1,
- "last_cover_layout": "editorial_staggered",
+ "last_cover_layout": "parchment_split",
  "scenes": [
   {
    "narration": "പണയ സ്വർണ്ണ ഉടമകൾക്ക് ആശ്വാസമായി നിർമ്മല സീതാരാമൻ മുന്നോട്ടുവെച്ച ആ നിർദ്ദേശം",
