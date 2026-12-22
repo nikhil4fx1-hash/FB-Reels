@@ -1,7 +1,7 @@
 {
- "status": "waiting_media",
+ "status": "posted",
  "created": 1797857663.401829,
- "offset": 141182779,
+ "offset": 141182781,
  "topic": "പണയ സ്വർണ്ണാഭരണങ്ങൾ തിടുക്കപ്പെട്ട് ലേലം ചെയ്യരുതെന്ന് നിർമ്മല സീതാരാമൻ",
  "suggested_at": 1797856865.0950344,
  "seen_topics": [
@@ -148,7 +148,7 @@
  ],
  "style": "slides",
  "cover_style_idx": 1,
- "last_cover_layout": "royal_framed_hero",
+ "last_cover_layout": "editorial_staggered",
  "scenes": [
   {
    "narration": "കുടുംബത്തിന്റെ ഈ പവിത്രമായ സമ്പാദ്യം വിൽക്കാൻ ബാങ്കുകൾക്ക് ഇനി അത്ര പെട്ടെന്ന് അനുവാദമില്ല.",
