@@ -68,7 +68,6 @@
  ],
  "context": "ഉപഭോക്താക്കളുടെ പണയ സ്വർണ്ണം ബാങ്കുകളും മറ്റ് ധനകാര്യ സ്ഥാപനങ്ങളും തിടുക്കപ്പെട്ട് ലേലം വിൽക്കരുതെന്ന് കേന്ദ്ര ധനമന്ത്രി ആവശ്യപ്പെട്ടു.",
  "handled": [
-  141182535,
   141182536,
   141182539,
   141182543,
@@ -117,7 +116,8 @@
   141182712,
   141182726,
   141182739,
-  141182745
+  141182745,
+  141182780
  ],
  "hook": {
   "type": "hidden_item",
@@ -278,5 +278,6 @@
   "highlight": "തടഞ്ഞു!",
   "teaser": "പണയ സ്വർണ്ണം ഇനി തിടുക്കപ്പെട്ട് വിൽക്കാ",
   "art_prompt": "A dramatic cinematic illustration of a golden weighing scale with gold ornaments on one side and a bank building silhouette in the background, warm golden lighting, no text."
- }
+ },
+ "image_mode": "scrape"
 }
