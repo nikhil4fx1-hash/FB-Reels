@@ -1,7 +1,7 @@
 {
- "status": "cancelled",
- "created": 1797857663.401829,
- "offset": 141182782,
+ "status": "planning",
+ "created": 1797908897.457081,
+ "offset": 141182783,
  "topic": "പണയ സ്വർണ്ണാഭരണങ്ങൾ തിടുക്കപ്പെട്ട് ലേലം ചെയ്യരുതെന്ന് നിർമ്മല സീതാരാമൻ",
  "suggested_at": 1797903423.1109695,
  "seen_topics": [
@@ -66,7 +66,7 @@
   "തെങ്കാശിയിൽ 3000 വർഷം പഴക്കമുള്ള മനുഷ്യ അസ്ഥികൂടങ്ങൾ കണ്ടെത്തി!",
   "ഐആർസിടിസി അഴിമതിക്കേസ്: ലാലു പ്രസാദ് യാദവിനും തേജസ്വിക്കുമെതിരെ കുറ്റം ചുമത്തി!"
  ],
- "context": "ഉപഭോക്താക്കളുടെ പണയ സ്വർണ്ണം ബാങ്കുകളും മറ്റ് ധനകാര്യ സ്ഥാപനങ്ങളും തിടുക്കപ്പെട്ട് ലേലം വിൽക്കരുതെന്ന് കേന്ദ്ര ധനമന്ത്രി ആവശ്യപ്പെട്ടു.",
+ "context": "",
  "handled": [
   141182536,
   141182539,
@@ -148,135 +148,5 @@
  ],
  "style": "slides",
  "cover_style_idx": 1,
- "last_cover_layout": "editorial_staggered",
- "scenes": [
-  {
-   "narration": "കുടുംബത്തിന്റെ ഈ പവിത്രമായ സമ്പാദ്യം വിൽക്കാൻ ബാങ്കുകൾക്ക് ഇനി അത്ര പെട്ടെന്ന് അനുവാദമില്ല.",
-   "keywords": "gold jewelry family",
-   "image_prompt": "Close up of traditional Indian gold jewelry kept inside a locker, cinematic lighting, soft focus background.",
-   "wiki_title": "Gold as an investment",
-   "search_queries": [
-    "traditional Indian gold jewelry ornaments",
-    "gold ornaments in bank locker"
-   ],
-   "title": "നിർണ്ണായക തീരുമാനം",
-   "points": [
-    "സ്വർണ്ണ ലേലം തടഞ്ഞു",
-    "കേന്ദ്ര ഇടപെടൽ"
-   ],
-   "badge": "",
-   "location": ""
-  },
-  {
-   "narration": "പണയ സ്വർണ്ണാഭരണങ്ങൾ തിടുക്കപ്പെട്ട് ലേലം ചെയ്യരുതെന്ന് ധനമന്ത്രി നിർമ്മല സീതാരാമൻ ബാങ്കുകൾക്ക് കർശന നിർദ്ദേശം നൽകി.",
-   "keywords": "Nirmala Sitharaman parliament",
-   "image_prompt": "Nirmala Sitharaman speaking in Indian Parliament Lok Sabha, professional news style.",
-   "wiki_title": "Nirmala Sitharaman",
-   "search_queries": [
-    "Nirmala Sitharaman speaking in Lok Sabha",
-    "Finance Minister Nirmala Sitharaman parliament"
-   ],
-   "title": "ധനമന്ത്രിയുടെ നിർദ്ദേശം",
-   "points": [
-    "നിർമ്മല സീതാരാമൻ",
-    "ബാങ്കുകൾക്ക് നിർദ്ദേശം"
-   ],
-   "badge": "",
-   "location": ""
-  },
-  {
-   "narration": "രണ്ടായിരത്തി ഇരുപത്തിയാറിൽ സ്വർണ്ണവില മുപ്പത് ശതമാനം വരെ ഇടിഞ്ഞതോടെയാണ് ബാങ്കുകൾ സ്വർണ്ണം ലേലം ചെയ്യാൻ നീക്കം തുടങ്ങിയത്.",
-   "keywords": "gold price crash",
-   "image_prompt": "A digital screen showing a falling gold price graph with red arrows pointing downwards.",
-   "wiki_title": "Gold price",
-   "search_queries": [
-    "gold price drop chart",
-    "falling gold market graph"
-   ],
-   "title": "കാരണം",
-   "points": [
-    "30% വിലയിടിവ്",
-    "ലേല നടപടികൾ"
-   ],
-   "badge": "",
-   "location": ""
-  },
-  {
-   "narration": "അമ്പത്തിമൂവായിരത്തിലധികം പേർക്കാണ് അധിക സ്വർണ്ണമോ പണമോ ആവശ്യപ്പെട്ട് പൊതുമേഖലാ ബാങ്കുകൾ നോട്ടീസ് അയച്ചത്.",
-   "keywords": "bank notice paper",
-   "image_prompt": "A hand holding an official looking bank notice paper with gold coins in the background.",
-   "wiki_title": "Public sector banks in India",
-   "search_queries": [
-    "bank notice letter document",
-    "official bank legal notice"
-   ],
-   "title": "പ്രതിസന്ധി",
-   "points": [
-    "53,406 നോട്ടീസുകൾ",
-    "മാർജിൻ കോളുകൾ"
-   ],
-   "badge": "",
-   "location": ""
-  },
-  {
-   "narration": "സ്വർണ്ണം കുടുംബങ്ങളുടെ വൈകാരിക സമ്പാദ്യമാണെന്നും ഉപഭോക്താക്കൾക്ക് പണം തിരിച്ചടയ്ക്കാൻ സാവകാശം നൽകണമെന്നും മന്ത്രി ഓർമ്മിപ്പിച്ചു.",
-   "keywords": "emotional family gold",
-   "image_prompt": "An elderly Indian woman looking emotionally at her gold bangles, warm lighting.",
-   "wiki_title": "Jewelry",
-   "search_queries": [
-    "indian family gold sentiment",
-    "emotional connection to gold jewelry"
-   ],
-   "title": "മന്ത്രിയുടെ നിലപാട്",
-   "points": [
-    "വൈകാരിക സമ്പാദ്യം",
-    "കൂടുതൽ സമയം"
-   ],
-   "badge": "",
-   "location": ""
-  },
-  {
-   "narration": "ലേലം എന്നത് അവസാന വഴി മാത്രമായിരിക്കണം എന്നും ആർ ബി ഐ സാഹചര്യം നിരീക്ഷിക്കുന്നുണ്ടെന്നും കേന്ദ്രം വ്യക്തമാക്കി.",
-   "keywords": "RBI monitoring",
-   "image_prompt": "The Reserve Bank of India building in Mumbai, professional architectural shot.",
-   "wiki_title": "Reserve Bank of India",
-   "search_queries": [
-    "Reserve Bank of India building Mumbai",
-    "RBI logo office"
-   ],
-   "title": "ഇനി എന്ത്?",
-   "points": [
-    "അവസാന വഴി മാത്രം",
-    "ആർ ബി ഐ നിരീക്ഷണം"
-   ],
-   "badge": "",
-   "location": ""
-  },
-  {
-   "narration": "കുട്ടേട്ടൻ ഫോളോ ചെയ്യാൻ മറക്കല്ലേ.",
-   "keywords": "follow button",
-   "image_prompt": "A clean graphic with a follow button and a notification bell icon.",
-   "wiki_title": "",
-   "search_queries": [
-    "social media follow icon",
-    "subscribe button graphic"
-   ],
-   "title": "തുടരാം",
-   "points": [
-    "കുട്ടേട്ടൻ",
-    "ഫോളോ ചെയ്യൂ"
-   ],
-   "badge": "",
-   "location": ""
-  }
- ],
- "caption": "പണയ സ്വർണ്ണം ലേലം ചെയ്യാൻ ബാങ്കുകൾക്ക് ഇനി കഴിയില്ലേ? കേന്ദ്രത്തിന്റെ നിർണ്ണായക ഇടപെടൽ! 🪙\n\nപണയ സ്വർണ്ണാഭരണങ്ങൾ തിടുക്കപ്പെട്ട് ലേലം ചെയ്യരുതെന്ന് കേന്ദ്ര ധനമന്ത്രി നിർമ്മല സീതാരാമൻ ബാങ്കുകൾക്കും മറ്റ് ധനകാര്യ സ്ഥാപനങ്ങൾക്കും കർശന നിർദ്ദേശം നൽകി. രണ്ടായിരത്തി ഇരുപത്തിയാറ് ഡിസംബർ ഇരുപത്തിയൊന്നിന് ലോക്സഭയിലാണ് മന്ത്രി ഈ നിർണ്ണായക പ്രഖ്യാപനം നടത്തിയത്. സ്വർണ്ണവിലയിൽ ഉണ്ടായ വൻ ഇടിവിനെത്തുടർന്ന് ബാങ്കുകൾ കൂട്ടത്തോടെ സ്വർണ്ണ ലേലത്തിലേക്ക് നീങ്ങുന്ന സാഹചര്യത്തിലാണ് ഈ ഇടപെടൽ.\n\nഎന്തുകൊണ്ടാണ് ബാങ്കുകൾ ലേലത്തിന് മുതിരുന്നത്? രണ്ടായിരത്തി ഇരുപത്തിയാറിൽ സ്വർണ്ണവിലയിൽ പതിനെട്ട് മുതൽ മുപ്പത് ശതമാനം വരെ ഇടിവുണ്ടായി. ഇതോടെ പണയം വെച്ച സ്വർണ്ണത്തിന്റെ മൂല്യം ലോൺ തുകയേക്കാൾ താഴെയായി. ഇതാണ് ലോൺ-ടു-വാല്യൂ അഥവാ എൽടിവി പരിധി ലംഘിക്കാൻ കാരണമായത്. ഈ കുറവ് നികത്താൻ ഉപഭോക്താക്കളോട് അധിക സ്വർണ്ണമോ പണമോ ആവശ്യപ്പെടുന്ന 'മാർജിൻ കോൾ' നോട്ടീസുകൾ ബാങ്കുകൾ അയച്ചു തുടങ്ങി.\n\nകണക്കുകൾ പ്രകാരം പൊതുമേഖലാ ബാങ്കുകൾ മാത്രം അമ്പത്തിമൂവായിരത്തിനാല്പത്തിയാറ് മാർജിൻ കോളുകളാണ് അയച്ചത്. ഇതിൽ പന്ത്രണ്ടായിരത്തിലധികം പേർക്ക് ലേല നോട്ടീസും ലഭിച്ചു. തമിഴ്നാട്, തെലങ്കാന, ഒഡീഷ എന്നീ സംസ്ഥാനങ്ങളിലാണ് ഏറ്റവും കൂടുതൽ നോട്ടീസുകൾ അയക്കപ്പെട്ടത്. സാധാരണക്കാർ കൃഷി ആവശ്യങ്ങൾക്കും വിദ്യാഭ്യാസത്തിനും ചികിത്സയ്ക്കുമായി പണയം വെച്ച സ്വർണ്ണമാണ് ഇത്തരത്തിൽ ലേല ഭീഷണി നേരിടുന്നത്.\n\nസ്വർണ്ണം എന്നത് വെറുമൊരു ലോഹമല്ലെന്നും അത് കുടുംബങ്ങളുടെ വൈകാരികമായ സമ്പാദ്യമാണെന്നും നിർമ്മല സീതാരാമൻ ഓർമ്മിപ്പിച്ചു. അത്യാവശ്യ ഘട്ടങ്ങളിൽ മാത്രം ആളുകൾ സ്വർണ്ണം പണയം വെക്കുന്ന സാഹചര്യത്തിൽ, അവർക്ക് പണം കണ്ടെത്താൻ മതിയായ സമയം നൽകണമെന്നും ലേലം എന്നത് അവസാന വഴി മാത്രമായിരിക്കണമെന്നും മന്ത്രി നിർദ്ദേശിച്ചു. ആർബിഐ സാഹചര്യം സൂക്ഷ്മമായി നിരീക്ഷിക്കുന്നുണ്ടെന്നും ബാങ്കുകൾ സംയമനം പാലിക്കണമെന്നും കേന്ദ്രം വ്യക്തമാക്കിയിട്ടുണ്ട്.\n\nസ്വർണ്ണവില കുറയുമ്പോൾ ബാങ്കുകൾ ഇത്തരത്തിൽ തിടുക്കം കാട്ടുന്നത് ശരിയാണോ? നിങ്ങളുടെ സ്വർണ്ണ ലോണുകളെ ഇത് ബാധിച്ചിട്ടുണ്ടോ? നിങ്ങളുടെ അഭിപ്രായങ്ങൾ പങ്കുവെക്കൂ.\n\n#GoldLoan #NirmalaSitharaman #GoldPrice #BankingNews #KeralaNews #GoldAuction #RBI #Kuttettan #FinanceNews\n\nഉറവിടം: Indian Express, India Today, Mint, Business Standard",
- "cover": {
-  "tag": "ബ്രേക്കിംഗ്",
-  "top": "നിർമ്മല സീതാരാമൻ",
-  "big": "സ്വർണ്ണ ലേലം",
-  "highlight": "തടഞ്ഞു!",
-  "teaser": "പണയ സ്വർണ്ണം ഇനി തിടുക്കപ്പെട്ട് വിൽക്കാ",
-  "art_prompt": "A dramatic cinematic illustration of a golden weighing scale with gold ornaments on one side and a bank building silhouette in the background, warm golden lighting, no text."
- }
+ "last_cover_layout": "editorial_staggered"
 }
