@@ -1,8 +1,8 @@
 {
- "status": "choosing",
- "created": 1798071505.0542302,
- "offset": 141182790,
- "topic": "ശബരിമല മകരവിളക്കിന് വൻ നിയന്ത്രണം; 30,000 പേർക്ക് മാത്രം ദർശനം",
+ "status": "planning",
+ "created": 1798116031.2121036,
+ "offset": 141182791,
+ "topic": "ലക്ഷദ്വീപിൽ രൂക്ഷമായ ഭക്ഷ്യക്ഷാമം; കുടുങ്ങിപ്പോയ കപ്പലുകൾ",
  "suggested_at": 1798115974.921864,
  "seen_topics": [
   "17 വയസ്സിൽ ലോകകിരീടം: ഗ്രാൻഡ്മാസ്റ്റർ ബിബിസാരയുടെ നേട്ടം",
@@ -66,7 +66,7 @@
   "ബംഗ്ലാദേശ് മുൻ പ്രധാനമന്ത്രി ഷെയ്ഖ് ഹസീന ഡിസംബർ 26-ന് മടങ്ങുന്നു",
   "ജീവനക്കാരിയുടെ വിവാഹം സ്വന്തം മകളെപ്പോലെ നടത്തിക്കൊടുത്ത് കടയുടമ!"
  ],
- "context": "ശബരിമലയിൽ തിരക്ക് നിയന്ത്രിക്കുന്നതിനായി മകരവിളക്ക് ദിനമായ ജനുവരി 14-ന് വെർച്വൽ ക്യൂ വഴി 30,000 ഭക്തരെ മാത്രമേ പ്രവേശിപ്പിക്കൂ.",
+ "context": "പുതിയ നിയന്ത്രണങ്ങൾ കാരണം കൊച്ചിയിലും ബേപ്പൂരിലും ചരക്കുകപ്പലുകൾ തടഞ്ഞതോടെ ലക്ഷദ്വീപിൽ രൂക്ഷമായ ഭക്ഷ്യക്ഷാമവും പ്രതിഷേധവും.",
  "handled": [
   141182539,
   141182543,
@@ -148,177 +148,5 @@
  ],
  "style": "slides",
  "cover_style_idx": 1,
- "last_cover_layout": "parchment_split",
- "scenes": [
-  {
-   "narration": "മകരവിളക്ക് ദിവസം ശബരിമലയിൽ വെറും മുപ്പതിനായിരം പേർക്ക് മാത്രം ദർശനം ലഭിക്കുമെന്ന് ഹൈക്കോടതി ഉത്തരവ്.",
-   "keywords": "Sabarimala temple",
-   "image_prompt": "Cinematic wide shot of Sabarimala temple Sannidhanam at dawn with golden light, misty atmosphere, highly detailed, religious ambiance.",
-   "wiki_title": "Sabarimala",
-   "search_queries": [
-    "Sabarimala temple Sannidhanam",
-    "Sabarimala pilgrims crowd"
-   ],
-   "title": "വൻ നിയന്ത്രണം",
-   "badge": "BREAKING",
-   "location": "ശബരിമല",
-   "points": [
-    "മകരവിളക്ക്: 30,000 പേർ മാത്രം",
-    "ഹൈക്കോടതി ഉത്തരവ്"
-   ]
-  },
-  {
-   "narration": "ജനുവരി പത്താം തീയതി എഴുപതിനായിരവും പതിനാലാം തീയതി മുപ്പതിനായിരവുമായി ഓരോ ദിവസവും തിരക്ക് ക്രമമായി കുറയ്ക്കും.",
-   "keywords": "calendar schedule",
-   "image_prompt": "A digital calendar graphic showing dates from January 10 to January 14 with decreasing numbers next to each date, professional motion graphics style.",
-   "wiki_title": "",
-   "search_queries": [
-    "Calendar icon",
-    "Digital countdown timer"
-   ],
-   "title": "പുതിയ ക്രമം",
-   "points": [
-    "ജനുവരി 10: 70,000 പേർ",
-    "ജനുവരി 14: 30,000 പേർ"
-   ],
-   "badge": "",
-   "location": ""
-  },
-  {
-   "narration": "ഡിസംബർ ഇരുപത്തിയഞ്ചു മുതൽ സ്പോട്ട് ബുക്കിംഗ് പൂർണ്ണമായും നിർത്തുന്നതുകൊണ്ട് വെർച്വൽ ക്യൂ ബുക്കിംഗ് നിർബന്ധമാണ്.",
-   "keywords": "online booking mobile",
-   "image_prompt": "A hand holding a smartphone showing an official online booking interface for a pilgrimage, blurred temple background.",
-   "wiki_title": "",
-   "search_queries": [
-    "Online booking on mobile",
-    "Smartphone app interface"
-   ],
-   "title": "ബുക്കിംഗ് രീതി",
-   "points": [
-    "സ്പോട്ട് ബുക്കിംഗ് നിർത്തുന്നു",
-    "വെർച്വൽ ക്യൂ നിർബന്ധം"
-   ],
-   "badge": "",
-   "location": ""
-  },
-  {
-   "narration": "പതിനെട്ടാം പടിയിൽ പ്രതിദിനം എഴുപതിനായിരത്തോളം പേർക്ക് മാത്രമേ എത്താൻ കഴിയൂ എന്ന പഠനമാണ് ഈ തീരുമാനത്തിന് പിന്നിൽ.",
-   "keywords": "temple steps",
-   "image_prompt": "Close up shot of the sacred eighteen steps (Pathinettampadi) of Sabarimala, glowing with oil lamps, spiritual atmosphere.",
-   "wiki_title": "Sabarimala",
-   "search_queries": [
-    "Sabarimala Pathinettampadi steps",
-    "Hindu temple steps oil lamps"
-   ],
-   "title": "കാരണം",
-   "points": [
-    "പതിനെട്ടാം പടിയിലെ പരിമിതി",
-    "തിരക്ക് നിയന്ത്രണം"
-   ],
-   "badge": "",
-   "location": ""
-  },
-  {
-   "narration": "തിരക്ക് നിയന്ത്രിക്കാൻ സർക്കാർ നടപടിയെടുക്കുമ്പോൾ രാഷ്ട്രീയ വിവാദങ്ങളും പ്രതിഷേധങ്ങളും നിലനിൽക്കുന്നുണ്ട്.",
-   "keywords": "protest march",
-   "image_prompt": "A silhouette of a group of people walking in a peaceful protest march during sunset, dramatic lighting.",
-   "wiki_title": "Kerala",
-   "search_queries": [
-    "Protest march Kerala",
-    "Political rally silhouette"
-   ],
-   "title": "പ്രതികരണങ്ങൾ",
-   "points": [
-    "രാഷ്ട്രീയ വിവാദം",
-    "പ്രതിഷേധങ്ങൾ നിലനിൽക്കുന്നു"
-   ],
-   "badge": "",
-   "location": ""
-  },
-  {
-   "narration": "ഭക്തർ മുൻകൂട്ടി പ്ലാൻ ചെയ്താൽ മാത്രമേ ദർശനത്തിന് സാധിക്കൂ.",
-   "keywords": "pilgrim planning",
-   "image_prompt": "A group of pilgrims with traditional attire walking on a forest path towards a temple, sunlight filtering through trees.",
-   "wiki_title": "Sabarimala",
-   "search_queries": [
-    "Pilgrims walking in forest",
-    "Traditional Kerala pilgrims"
-   ],
-   "title": "ശ്രദ്ധിക്കുക",
-   "points": [
-    "മുൻകൂട്ടി പ്ലാൻ ചെയ്യുക",
-    "ബുക്കിംഗ് ഉറപ്പാക്കുക"
-   ],
-   "badge": "",
-   "location": ""
-  },
-  {
-   "narration": "കുട്ടേട്ടൻ ഫോളോ ചെയ്യാൻ മറക്കല്ലേ.",
-   "keywords": "follow button",
-   "image_prompt": "Minimalist background with a subtle glow, clean and professional.",
-   "wiki_title": "",
-   "search_queries": [
-    "Follow button animation",
-    "Social media icon"
-   ],
-   "title": "",
-   "points": [
-    "കുട്ടേട്ടൻ",
-    "ഫോളോ ചെയ്യാൻ മറക്കല്ലേ"
-   ],
-   "badge": "",
-   "location": ""
-  }
- ],
- "caption": "ശബരിമല മകരവിളക്ക്: വെറും 30,000 പേർക്ക് മാത്രം ദർശനം! 🚨\n\nശബരിമലയിലെ മകരവിളക്ക് ഉത്സവത്തിനിടെ ഭക്തജനത്തിരക്ക് നിയന്ത്രിക്കുന്നതിനായി വൻ നിയന്ത്രണങ്ങൾ പ്രഖ്യാപിച്ചു. മകരവിളക്ക് ദിനമായ ജനുവരി 14, 2027-ന് വെറും മുപ്പതിനായിരം ഭക്തർക്ക് മാത്രമേ സന്നിധാനത്ത് ദർശനം അനുവദിക്കൂ എന്ന് ഹൈക്കോടതി ഉത്തരവിട്ടു. ജനുവരി 10 മുതൽ പതിനാല് വരെ ഓരോ ദിവസവും പ്രവേശന പരിധി ക്രമമായി കുറയ്ക്കും. ജനുവരി പത്താം തീയതി എഴുപതിനായിരം പേർക്കും, പതിനൊന്നാം തീയതി അറുപതിനായിരം പേർക്കും, പതിനാലാം തീയതി മുപ്പതിനായിരം പേർക്കും മാത്രമാണ് അവസരം.\n\nതിരക്ക് നിയന്ത്രിക്കുക എന്ന ലക്ഷ്യത്തോടെയാണ് ദേവസ്വം ബോർഡിന്റെ നിർദ്ദേശം ഹൈക്കോടതി അംഗീകരിച്ചത്. പതിനെട്ടാം പടിയിലൂടെ പ്രതിദിനം എഴുപതിനായിരത്തോളം പേർക്ക് മാത്രമേ സുരക്ഷിതമായി മുന്നേറാൻ സാധിക്കൂ എന്ന പഠനമാണ് ഈ കടുത്ത തീരുമാനത്തിന് പിന്നിൽ. കൂടാതെ, സന്നിധാനത്ത് ഭക്തർ അമിതമായി തമ്പടിക്കുന്നത് ഒഴിവാക്കാനും ഈ ക്രമീകരണം സഹായിക്കും.\n\nഡിസംബർ 25 മുതൽ സ്പോട്ട് ബുക്കിംഗ് പൂർണ്ണമായും നിർത്തുന്നതാണ്. അതിനാൽ വെർച്വൽ ക്യൂ വഴി ഓൺലൈൻ ബുക്കിംഗ് ചെയ്തവർക്ക് മാത്രമേ പ്രവേശനം ലഭിക്കൂ. മുൻപ് സ്പോട്ട് ബുക്കിംഗ് വഴി വന്നിരുന്ന ഭക്തരുടെ എണ്ണം കുറയ്ക്കുന്നതിലൂടെ തിരക്ക് നിയന്ത്രിക്കാൻ സാധിക്കുമെന്ന് സർക്കാർ കരുതുന്നു.\n\nനിലവിൽ ശബരിമലയിൽ പ്രതിദിനം ഒരു ലക്ഷത്തി മുപ്പതിനായിരത്തോളം ഭക്തരാണ് എത്തുന്നത്. ഇത് വലിയ തിരക്കിനും കാത്തിരിപ്പിനും കാരണമാകുന്നുണ്ട്. ചില ഭക്തർക്ക് മുപ്പത്തിനാല് മണിക്കൂർ വരെ വരിയിൽ നിൽക്കേണ്ടി വന്നിട്ടുണ്ട്. ഈ സാഹചര്യത്തിലാണ് പുതിയ നിയന്ത്രണങ്ങൾ വരുന്നത്.\n\nതിരക്ക് കുറയ്ക്കാൻ ഈ നടപടി അനിവാര്യമാണെന്ന് സർക്കാർ നിലപാടെടുക്കുമ്പോൾ, വൻതോതിൽ ബുക്കിംഗ് കുറയുന്നത് ഭക്തർക്ക് ബുദ്ധിമുട്ടുണ്ടാക്കുമോ എന്ന ആശങ്കയും നിലനിൽക്കുന്നുണ്ട്. രാഷ്ട്രീയ പാർട്ടികളും വിവിധ സംഘടനകളും ഈ വിഷയത്തിൽ വ്യത്യസ്ത നിലപാടുകൾ സ്വീകരിക്കുന്നു.\n\nശബരിമലയിലെ ഈ പുതിയ നിയന്ത്രണം ഭക്തർക്ക് ബുദ്ധിമുട്ടുണ്ടാക്കുമോ അതോ തിരക്ക് കുറയ്ക്കാൻ ഇത് അത്യാവശ്യമാണോ? നിങ്ങളുടെ അഭിപ്രായം കമന്റ് ചെയ്യൂ.\n\n#Sabarimala #Makaravilakku #KeralaNews #DevaswomBoard #HighCourt #Pilgrimage #SabarimalaNews #Kuttettan\n\nഉറവിടം: Samakalika Malayalam, Mathrubhumi, Asianet News",
- "cover": {
-  "tag": "ബ്രേക്കിംഗ്",
-  "top": "ശബരിമലയിൽ",
-  "big": "വൻ നിയന്ത്രണം",
-  "highlight": "30,000 പേർ മാത്രം!",
-  "teaser": "മകരവിളക്ക് കാണാൻ പോകുന്നവർ ശ്രദ്ധിക്കുക.",
-  "art_prompt": "Dramatic cinematic wide shot of a traditional Indian temple entrance shrouded in mystical golden mist and divine light, no people, high contrast, epic atmosphere."
- },
- "suggestions": [
-  {
-   "topic": "ലക്ഷദ്വീപിൽ രൂക്ഷമായ ഭക്ഷ്യക്ഷാമം; കുടുങ്ങിപ്പോയ കപ്പലുകൾ",
-   "context": "പുതിയ നിയന്ത്രണങ്ങൾ കാരണം കൊച്ചിയിലും ബേപ്പൂരിലും ചരക്കുകപ്പലുകൾ തടഞ്ഞതോടെ ലക്ഷദ്വീപിൽ രൂക്ഷമായ ഭക്ഷ്യക്ഷാമവും പ്രതിഷേധവും.",
-   "where": "News, X, Parliament"
-  },
-  {
-   "topic": "ശ്രീനാഥ് ഭാസി കയറിയ ഫ്ലാറ്റിൽ നിന്ന് കഞ്ചാവ് കണ്ടെടുത്തു!",
-   "context": "വാഹനാപകടത്തിന് മുൻപ് നടൻ ശ്രീനാഥ് ഭാസി സന്ദർശിച്ച തേവരയിലെ ഫ്ലാറ്റിൽ കഞ്ചാവ് കണ്ടെത്തിയതിനെ തുടർന്ന് ഉടമസ്ഥയായ യുവതി പിടിയിൽ.",
-   "where": "News, Google Trends, Social Media"
-  },
-  {
-   "topic": "സഞ്ജു സാംസണിന്റെ റിക്കോർഡ് തകർത്ത് ചിന്മയ് സുതർ!",
-   "context": "വിജയ് ഹസാരെ ട്രോഫിയിൽ സഞ്ജു സാംസണിന്റെ റിക്കോർഡ് മറികടന്ന് ചിന്മയ് സുതർ ഇരട്ട സെഞ്ചുറിയുമായി തിളങ്ങി.",
-   "where": "Google Trends, Cricket News"
-  },
-  {
-   "topic": "ടാങ്കർ ലോറിയുടെ അടപ്പ് തുറന്ന് വെള്ളം കുടിച്ച് ഗജവീരൻ!",
-   "context": "ദാഹം സഹിക്കാനാവാതെ റോഡരികിലെ ടാങ്കർ ലോറിയുടെ മുകളിലെ അടപ്പ് തുമ്പിക്കൈ കൊണ്ടു തുറന്നു വെള്ളം കുടിക്കുന്ന ആനയുടെ വീഡിയോ വൈറലായി.",
-   "where": "YouTube, Instagram, News"
-  },
-  {
-   "topic": "ശബരിമലയിൽ വൻ ഭക്തജനത്തിരക്ക്; കൂടുതൽ സുരക്ഷാ നിർദ്ദേശങ്ങളുമായി പൊലീസ്",
-   "context": "ശബരിമലയിൽ ദർശനത്തിനായി അനിയന്ത്രിതമായ രീതിയിൽ ഭക്തജനത്തിരക്ക് വർദ്ധിച്ചതോടെ പൊലീസ് പ്രത്യേക മുൻകരുതലുകളുമായി രംഗത്ത്.",
-   "where": "News, Social Media Kerala"
-  },
-  {
-   "topic": "എംആർ അജിത് കുമാറിന്റെ തിരിച്ചുവരവിൽ രാഷ്ട്രീയ പുകിൽ!",
-   "context": "എഡിജിപി എംആർ അജിത് കുമാറിനെ വീണ്ടും സർവീസിൽ തിരിച്ചെടുത്തതിനെതിരെ കടുത്ത വിമർശനവുമായി യുവജന നേതാക്കളും പ്രതിപക്ഷവും രംഗത്ത്.",
-   "where": "News, Facebook, Malayalam TV"
-  },
-  {
-   "topic": "ബംഗ്ലാദേശ് മുൻ പ്രധാനമന്ത്രി ഷെയ്ഖ് ഹസീന ഡിസംബർ 26-ന് മടങ്ങുന്നു",
-   "context": "ഇന്ത്യയിലുള്ള മുൻ ബംഗ്ലാദേശ് പ്രധാനമന്ത്രി ഷെയ്ഖ് ഹസീന തന്റെ പ്രവാസം അവസാനിപ്പിച്ച് ഡിസംബർ 26-ന് രാജ്യത്തേക്ക് മടങ്ങാൻ ഒരുങ്ങുന്നു.",
-   "where": "News, International, Google Trends"
-  },
-  {
-   "topic": "ജീവനക്കാരിയുടെ വിവാഹം സ്വന്തം മകളെപ്പോലെ നടത്തിക്കൊടുത്ത് കടയുടമ!",
-   "context": "രണ്ടു വർഷം മുൻപ് ഭർത്താവ് മരിച്ച ജീവനക്കാരിക്ക് സ്വന്തം വീട്ടിൽ വെച്ച് കല്യാണം നടത്തിക്കൊടുത്ത കോഴിക്കോട്ടെ ഒരു കടയുടമയുടെ വാർത്ത വൈറലായി.",
-   "where": "Facebook, Malayalam Media, News"
-  }
- ]
+ "last_cover_layout": "parchment_split"
 }
