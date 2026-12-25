@@ -3554,7 +3554,15 @@ PREVIEW_IDS = {"ids": []}
 async def plan():
     """Triggered by check_telegram.py when you send a topic. Writes the script and sends it to you."""
     state = load_state() or {}
-    topic = (state.get("topic") or "").strip()
+    raw_topic = (state.get("topic") or "").strip()
+    resolved_t, resolved_ctx = _resolve_suggestion_pick(state, raw_topic)
+    if resolved_t:
+        topic = resolved_t
+        state["topic"] = topic
+        if resolved_ctx and not (state.get("context") or "").strip():
+            state["context"] = resolved_ctx
+    else:
+        topic = raw_topic.strip('"').strip("“”")
     try:
         if not topic:
             topic = get_trending_topic()
@@ -3653,12 +3661,61 @@ async def plan():
     print("✅ സ്ക്രിപ്റ്റ് അയച്ചു. ഇനി ഫോട്ടോകൾക്കായി കാത്തിരിക്കുന്നു.")
 
 
+def _suggestion_history_lines(history, limit=8):
+    if not history:
+        return []
+    recent = list(reversed(history[-limit:]))
+    out = ["", "📚 പഴയ സജഷനുകൾ (വേഗത്തിൽ തിരഞ്ഞെടുക്കാൻ /h1, /h2 എന്ന് അയക്കൂ):"]
+    for idx, it in enumerate(recent, 1):
+        t = as_text(it.get("topic")).strip()
+        if t:
+            out.append(f'/h{idx} — "{t}"')
+    return out
+
+
+def _resolve_suggestion_pick(state, raw_text):
+    """Supports:
+      - '1'..'8' (latest suggestions)
+      - '/p1' or 'p1' (latest suggestions)
+      - '/h1'..'h8' or 'h1'..'h8' (past suggestion history)
+      - exact or quoted topic text
+    Returns (topic, context) or (None, None).
+    """
+    txt = (raw_text or "").strip()
+    low = txt.lower()
+    suggestions = state.get("suggestions") or []
+    history = list(reversed(state.get("suggestion_history") or []))
+
+    m_h = re.fullmatch(r"/?h(\d{1,2})", low)
+    if m_h:
+        i = int(m_h.group(1)) - 1
+        if 0 <= i < len(history):
+            it = history[i]
+            return as_text(it.get("topic")).strip(), as_text(it.get("context")).strip()
+
+    m_p = re.fullmatch(r"(?:/p|p)?(\d{1,2})", low)
+    if m_p:
+        i = int(m_p.group(1)) - 1
+        if 0 <= i < len(suggestions):
+            it = suggestions[i]
+            return as_text(it.get("topic")).strip(), as_text(it.get("context")).strip()
+
+    cleaned = txt.strip('"').strip("“”").strip("'")
+    for pool in (suggestions, history):
+        for it in pool:
+            t = as_text(it.get("topic")).strip()
+            if t and t.lower() == cleaned.lower():
+                return t, as_text(it.get("context")).strip()
+    return None, None
+
+
 def factsuggest():
-    """'fact' command: Gemini suggests curiosity-driven facts. Reply with a number to make a fact reel."""
+    """'fact' / 'trends' command: always continues suggesting regardless of active reel/cancel state,
+    keeps history for easy one-command selection, and quotes each topic."""
     state = load_state() or {}
     data = gemini_json(
-        "Suggest 8 surprising everyday facts that most people never think about, each with a curiosity title "
-        "in Malayalam that starts with a question like 'എന്തുകൊണ്ട്...?'. For each, give a one-sentence answer. "
+        "Suggest 8 surprising everyday facts and trending Malayalam news/story angles, each with a curiosity title "
+        "in Malayalam that starts with a question like 'എന്തുകൊണ്ട്...?' or a sharp hook. For each, give a one-sentence answer. "
         'Return JSON only: {"facts": [{"topic": "...", "answer": "..."}]}')
     items = []
     for f in (data or {}).get("facts") or []:
@@ -3672,13 +3729,37 @@ def factsuggest():
                                      "Reveal the answer in the middle scenes."})
     items = items[:8]
     if not items:
-        tg_send("❌ ഫാക്ട് ആശയങ്ങൾ കിട്ടിയില്ല. വീണ്ടും 'fact' അയക്കൂ.")
+        tg_send("❌ സജഷനുകൾ കിട്ടിയില്ല. വീണ്ടും 'fact' / 'trends' അയക്കൂ.")
         return
-    state.update(status="choosing", suggestions=items)
-    for k in ("scenes", "caption", "candidates", "cover"):
-        state.pop(k, None)
+
+    history = list(state.get("suggestion_history") or [])
+    seen_topics = {as_text(x.get("topic")).strip().lower() for x in history}
+    for it in items:
+        key = it["topic"].lower()
+        if key not in seen_topics:
+            history.append(it)
+            seen_topics.add(key)
+    history = history[-30:]
+
+    # Do NOT clobber an active waiting_media / posting workflow; trends/suggestions continue independently.
+    prev_status = state.get("status")
+    state["suggestions"] = items
+    state["suggestion_history"] = history
+    if prev_status not in ("waiting_media", "posting"):
+        state["status"] = "choosing"
     save_state(state)
-    lines = ["🧠 ഫാക്ട് റീൽ ആശയങ്ങൾ (നമ്പർ അയക്കൂ):"] + [f"{i}. {it['topic']}" for i, it in enumerate(items, 1)]
+
+    lines = [
+        "🧠 പുതിയ സജഷനുകൾ (നിലവിലെ റീൽ/കാൻസൽ തടസ്സമില്ലാതെ തുടരും):",
+        "തിരഞ്ഞെടുക്കാൻ:  1, 2...  അല്ലെങ്കിൽ  /p1, /p2  എന്ന് അയക്കൂ.",
+        "",
+    ]
+    for i, it in enumerate(items, 1):
+        lines.append(f'{i}. "{it["topic"]}"  →  /p{i}')
+    lines.extend(_suggestion_history_lines(history, limit=6))
+    if prev_status in ("waiting_media", "posting"):
+        lines.append("")
+        lines.append("ℹ️ നിലവിലെ റീൽ സ്റ്റേറ്റ് സംരക്ഷിച്ചിട്ടുണ്ട്. പുതിയ ടോപ്പിക് സെലക്ട് ചെയ്താൽ അതിന്റെ സ്ക്രിപ്റ്റ് തയ്യാറാകും.")
     tg_send("\n".join(lines))
 
 
