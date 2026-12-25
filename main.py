@@ -3331,6 +3331,19 @@ def tg_send(text):
             ok = False
     return ok
 
+def tg_send_topics(items, prefix="🧠 സജഷനുകൾ (ഓരോന്നും ഒറ്റ ടാപ്പിൽ കോപ്പി ചെയ്യാം):"):
+    """Sends each suggested topic as its own message with tap-to-copy inline code."""
+    tg_send(prefix)
+    for i, it in enumerate(items, 1):
+        topic = as_text(it.get("topic")).strip().replace("`", "")
+        if not topic:
+            continue
+        msg = f"{i}. `{topic}`\nSelector: `/p{i}`"
+        res = tg("sendMessage", chat_id=TG_CHAT, text=msg, parse_mode="Markdown")
+        if not res.get("ok"):
+            tg_send(f'{i}. "{topic}"  →  /p{i}')
+
+
 
 def load_state():
     try:
@@ -3749,18 +3762,17 @@ def factsuggest():
         state["status"] = "choosing"
     save_state(state)
 
-    lines = [
-        "🧠 പുതിയ സജഷനുകൾ (നിലവിലെ റീൽ/കാൻസൽ തടസ്സമില്ലാതെ തുടരും):",
-        "തിരഞ്ഞെടുക്കാൻ:  1, 2...  അല്ലെങ്കിൽ  /p1, /p2  എന്ന് അയക്കൂ.",
-        "",
-    ]
-    for i, it in enumerate(items, 1):
-        lines.append(f'{i}. "{it["topic"]}"  →  /p{i}')
-    lines.extend(_suggestion_history_lines(history, limit=6))
+    header = (
+        "🧠 പുതിയ സജഷനുകൾ (നിലവിലെ റീൽ/കാൻസൽ തടസ്സമില്ലാതെ തുടരും):\n"
+        "തിരഞ്ഞെടുക്കാൻ:  1, 2...  അല്ലെങ്കിൽ  /p1, /p2  എന്ന് അയക്കൂ."
+    )
+    tg_send_topics(items, prefix=header)
+    tail_lines = _suggestion_history_lines(history, limit=6)
     if prev_status in ("waiting_media", "posting"):
-        lines.append("")
-        lines.append("ℹ️ നിലവിലെ റീൽ സ്റ്റേറ്റ് സംരക്ഷിച്ചിട്ടുണ്ട്. പുതിയ ടോപ്പിക് സെലക്ട് ചെയ്താൽ അതിന്റെ സ്ക്രിപ്റ്റ് തയ്യാറാകും.")
-    tg_send("\n".join(lines))
+        tail_lines.append("")
+        tail_lines.append("ℹ️ നിലവിലെ റീൽ സ്റ്റേറ്റ് സംരക്ഷിച്ചിട്ടുണ്ട്. പുതിയ ടോപ്പിക് സെലക്ട് ചെയ്താൽ അതിന്റെ സ്ക്രിപ്റ്റ് തയ്യാറാകും.")
+    if tail_lines:
+        tg_send("\n".join(tail_lines))
 
 
 def is_cancel_requested(offset):
