@@ -1,8 +1,8 @@
 {
- "status": "choosing",
- "created": 1798116294.56898,
- "offset": 141182797,
- "topic": "ലക്ഷദ്വീപിൽ രൂക്ഷമായ ഭക്ഷ്യക്ഷാമം; കുടുങ്ങിപ്പോയ കപ്പലുകൾ",
+ "status": "planning",
+ "created": 1798208851.8924978,
+ "offset": 141182798,
+ "topic": "ശബരിമലയിൽ അരവണ വിതരണത്തിൽ വീണ്ടും കർശന നിയന്ത്രണം",
  "suggested_at": 1798207375.2208772,
  "seen_topics": [
   "ആധാറിൽ ഇമെയിൽ പുതുക്കാൻ ഡിസംബർ 31 വരെ മാത്രം സമയം!",
@@ -66,7 +66,7 @@
   "ശബരിമലയിൽ അരവണ വിതരണത്തിൽ വീണ്ടും കർശന നിയന്ത്രണം",
   "ലോക റാപ്പിഡ് ആൻഡ് ബ്ലിറ്റ്സ് ചെസ്സിൽ അർജുൻ എരിഗൈസി തിളങ്ങുന്നു"
  ],
- "context": "പുതിയ നിയന്ത്രണങ്ങൾ കാരണം കൊച്ചിയിലും ബേപ്പൂരിലും ചരക്കുകപ്പലുകൾ തടഞ്ഞതോടെ ലക്ഷദ്വീപിൽ രൂക്ഷമായ ഭക്ഷ്യക്ഷാമവും പ്രതിഷേധവും.",
+ "context": "ശബരിമലയിൽ തിരക്ക് വർദ്ധിച്ചതോടെ ഒരാൾക്ക് വാങ്ങാവുന്ന അരവണയുടെ അളവ് പരമാവധി 10 ടിന്നുകളായി കുറച്ചു.",
  "handled": [
   141182539,
   141182543,
@@ -149,142 +149,6 @@
  "style": "slides",
  "cover_style_idx": 1,
  "last_cover_layout": "parchment_split",
- "scenes": [
-  {
-   "narration": "ഈ ഒരു സാധനത്തിന്റെ വിലക്കാണ് ലക്ഷദ്വീപിനെ ഒന്നടങ്കം പട്ടിണിയിലാക്കിയത്.",
-   "keywords": "lakshadweep cargo boat",
-   "image_prompt": "A traditional wooden cargo boat known as an uru anchored near a tropical island coast, dramatic cinematic lighting, photojournalism style.",
-   "wiki_title": "Lakshadweep",
-   "search_queries": [
-    "traditional uru boat Beypore port",
-    "Kozhikode Beypore wooden cargo boat"
-   ],
-   "title": "പ്രതിസന്ധി",
-   "badge": "ALERT",
-   "location": "ലക്ഷദ്വീപ്",
-   "points": [
-    "ചരക്കുകപ്പലുകൾ തടഞ്ഞു",
-    "ലക്ഷദ്വീപിൽ പട്ടിണി",
-    "ആളുകൾ പ്രതിഷേധത്തിൽ"
-   ]
-  },
-  {
-   "narration": "സ്വകാര്യ നിർമ്മാണ സാമഗ്രികളായ സിമന്റും കമ്പിയും കൊണ്ടുപോകുന്നതിന് ലക്ഷദ്വീപ് ഭരണകൂടം നിയന്ത്രണം ഏർപ്പെടുത്തിയതാണ് ഇതിന് കാരണം.",
-   "keywords": "construction cement steel",
-   "image_prompt": "Heavy metal rebar and piles of cement bags stacked together near a dock, high contrast, industrial style.",
-   "wiki_title": "Lakshadweep",
-   "search_queries": [
-    "cement steel construction cargo dock",
-    "sand and cement bags port Kerala"
-   ],
-   "title": "കാരണം",
-   "badge": "UPDATE",
-   "location": "കൊച്ചി",
-   "points": [
-    "സ്വകാര്യ നിർമ്മാണ സാമഗ്രികൾ",
-    "കൊണ്ടുപോകാൻ വിലക്ക്",
-    "കപ്പലുകൾ തടഞ്ഞു"
-   ]
-  },
-  {
-   "narration": "യാത്രയ്ക്ക് എട്ടു മുതൽ പത്തു ലക്ഷം രൂപ വരെ ചെലവുള്ളതിനാൽ, ചരക്കുകപ്പലുകൾക്ക് ഭക്ഷണം മാത്രം കൊണ്ടുപോകുന്നത് ഭീമമായ നഷ്ടമാണ്.",
-   "keywords": "ship operation costs",
-   "image_prompt": "An empty wooden ship bridge or deck during sunset, portraying high operational struggle and financial worry.",
-   "wiki_title": "",
-   "search_queries": [
-    "wooden uru cargo ship close up",
-    "traditional sailing boat Beypore"
-   ],
-   "title": "യാത്രാച്ചെലവ്",
-   "points": [
-    "യാത്രാച്ചെലവ് ₹8-10 ലക്ഷം",
-    "ഭക്ഷണം കൊണ്ടുപോയാൽ നഷ്ടം",
-    "സർവീസുകൾ നിർത്തിവെച്ചു"
-   ],
-   "badge": "",
-   "location": ""
-  },
-  {
-   "narration": "ഇതോടെ ദ്വീപുകളിൽ പച്ചക്കറിയും പാലും തീർന്നു. ആൻഡ്രോത്ത് ദ്വീപിൽ തൊണ്ണൂറു ദിവസത്തെ നിരോധനാജ്ഞയാണ് പ്രഖ്യാപിച്ചിരിക്കുന്നത്.",
-   "keywords": "empty vegetable grocery",
-   "image_prompt": "An empty village grocery store with dusty, bare wooden shelves on a tropical island, high emotional value.",
-   "wiki_title": "Andrott",
-   "search_queries": [
-    "Andrott island protest site",
-    "empty market shelves food shortage"
-   ],
-   "title": "ദ്വീപിലെ സ്ഥിതി",
-   "badge": "BREAKING",
-   "location": "ആൻഡ്രോത്ത്",
-   "points": [
-    "ഭക്ഷ്യക്ഷാമം രൂക്ഷം",
-    "കടുത്ത പ്രതിഷേധങ്ങൾ",
-    "90 ദിവസത്തെ നിരോധനാജ്ഞ"
-   ]
-  },
-  {
-   "narration": "ഉപരോധമില്ലെന്ന് ഭരണകൂടം അവകാശപ്പെടുമ്പോൾ, ലക്ഷദ്വീപ് എംപി ഹംദുള്ള സയീദ് അഡ്മിനിസ്ട്രേറ്റർ പ്രഫുൽ ഖോദ പട്ടേലിനെതിരെ പ്രതിഷേധത്തിലാണ്.",
-   "keywords": "political leader protest",
-   "image_prompt": "A modern indian political figure protesting with crowds in front of a government building on an island, strong emotions.",
-   "wiki_title": "Muhammed Hamdullah Sayeed",
-   "search_queries": [
-    "Muhammed Hamdullah Sayeed Lakshadweep MP",
-    "Praful Khoda Patel Administrator"
-   ],
-   "title": "പ്രതികരണങ്ങൾ",
-   "points": [
-    "ഉപരോധമില്ലെന്ന് സർക്കാർ",
-    "ഭരണകൂടത്തിനെതിരെ പ്രതിഷേധം",
-    "എംപി രംഗത്ത്"
-   ],
-   "badge": "",
-   "location": ""
-  },
-  {
-   "narration": "സ്വകാര്യ നിർമ്മാണ സാമഗ്രികൾ കൊണ്ടുപോകാൻ അനുവദിക്കാതെ സമരം അവസാനിപ്പിക്കില്ലെന്നാണ് ചരക്കുകപ്പൽ ഉടമകളുടെ നിലപാട്.",
-   "keywords": "cargo owners strike",
-   "image_prompt": "Dozens of stranded traditional wooden boats in a line near Beypore harbor under gray skies, documentary look.",
-   "wiki_title": "Beypore",
-   "search_queries": [
-    "Beypore harbor Kozhikode cargo boats",
-    "cargo vessel owners strike Kerala"
-   ],
-   "title": "ഇനി എന്ത്?",
-   "points": [
-    "സമരം തുടരും",
-    "നിയന്ത്രണങ്ങൾ മാറ്റണം",
-    "ചർച്ചകൾ തുടരുന്നു"
-   ],
-   "badge": "",
-   "location": ""
-  },
-  {
-   "narration": "കുട്ടേട്ടൻ ഫോളോ ചെയ്യാൻ മറക്കല്ലേ.",
-   "keywords": "follow icon",
-   "image_prompt": "A warm visual representation of a follow graphic with minimal background.",
-   "wiki_title": "",
-   "search_queries": [
-    "Kerala style social media graphic",
-    "modern follow icon graphic"
-   ],
-   "title": "കൂടുതൽ വിവരങ്ങൾക്ക്",
-   "points": [
-    "കുട്ടേട്ടൻ",
-    "ഫോളോ ചെയ്യാൻ മറക്കല്ലേ"
-   ],
-   "badge": "",
-   "location": ""
-  }
- ],
- "caption": "ഈ ഒരു സാധനത്തിന്റെ വിലക്കാണോ ലക്ഷദ്വീപിനെ പട്ടിണിയിലാക്കിയത്? 🚢\n\nലക്ഷദ്വീപിൽ പച്ചക്കറിയും പാലും ഉൾപ്പെടെയുള്ള ഭക്ഷ്യവസ്തുക്കൾ കിട്ടാനില്ലാത്ത വിധം കടുത്ത ഭക്ഷ്യക്ഷാമവും പ്രതിഷേധവും തുടരുകയാണ്. രണ്ടായിരത്തി ഇരുപത്തിയാറ് നവംബർ, ഡിസംബർ മാസങ്ങളിൽ ആരംഭിച്ച ഈ പ്രതിസന്ധിക്ക് പിന്നിൽ പുതിയ ചില ഭരണപരിഷ്കാരങ്ങളാണ്. കേരളത്തിലെ ബേപ്പൂർ, കൊച്ചി പോർട്ടുകളിൽ നിന്നും കർണാടകയിലെ മംഗലാപുരത്തു നിന്നും ലക്ഷദ്വീപിലേക്ക് സാധനങ്ങളുമായി പോകുന്ന 'ഉരു' അഥവാ 'മഞ്ജു' എന്നറിയപ്പെടുന്ന പരമ്പരാഗത ചരക്കുകപ്പലുകൾക്ക് ലക്ഷദ്വീപ് ഭരണകൂടം കർശന നിയന്ത്രണം ഏർപ്പെടുത്തിയതോടെയാണ് പ്രശ്നങ്ങളുടെ തുടക്കം.\n\nഭക്ഷ്യവസ്തുക്കൾ മാത്രം കൊണ്ടുപോയാൽ കപ്പലുകൾക്ക് യാത്ര ലാഭകരമാകില്ല. ഒരു വശത്തേക്ക് മാത്രമുള്ള യാത്രയ്ക്ക് എട്ടു ലക്ഷം മുതൽ പത്തു ലക്ഷം രൂപ വരെയാണ് ചെലവ് വരുന്നത്. സിമന്റ്, ഇരുമ്പ് കമ്പികൾ, മണൽ തുടങ്ങിയ സ്വകാര്യ നിർമ്മാണ സാമഗ്രികൾ കൊണ്ടുപോകുന്നതിലൂടെ ലഭിക്കുന്ന വലിയ ലാഭത്തിലാണ് കപ്പലുകൾ ഭക്ഷ്യവസ്തുക്കളും മറ്റു നിത്യോപയോഗ സാധനങ്ങളും കുറഞ്ഞ വാടകയ്ക്ക് ദ്വീപുകളിലെത്തിച്ചിരുന്നത്. എന്നാൽ പുതിയ പ്ലാനിംഗ് നിയമങ്ങളുടെയും പ്രവേശന നിയന്ത്രണങ്ങളുടെയും ഭാഗമായി സ്വകാര്യ നിർമ്മാണ വസ്തുക്കൾ കയറ്റുന്നതിന് ഭരണകൂടം വിലക്കേർപ്പെടുത്തി. ഇതോടെ കപ്പലുടമകൾ അനിശ്ചിതകാല സമരം ആരംഭിക്കുകയായിരുന്നു. അറുപത്തയ്യായിരത്തോളം ആളുകൾ താമസിക്കുന്ന ദ്വീപുകളിലേക്ക് ഇതോടെ ഭക്ഷ്യവസ്തുക്കൾ എത്താതെയായി.\n\nഇതേത്തുടർന്ന് ആൻഡ്രോത്ത്, കട്മത്, അഗത്തി ദ്വീപുകളിൽ വലിയ പ്രതിഷേധങ്ങളും ഹർത്താലുകളും നടന്നു. കട്മത് ദ്വീപിൽ സർക്കാർ ആവശ്യത്തിനുള്ള നിർമ്മാണ വസ്തുക്കളുമായി വന്ന കപ്പൽ തടഞ്ഞതിനെ തുടർന്ന് ഇരുപത്തിയെട്ടുപേരെ അറസ്റ്റ് ചെയ്തു. ആൻഡ്രോത്ത് ദ്വീപിൽ ഉണ്ടായ സംഘർഷങ്ങളെ തുടർന്ന് ഡെപ്യൂട്ടി കളക്ടർ ഡോ. കുൽദീപ് സിംഗ് താക്കൂർ തൊണ്ണൂറു ദിവസത്തെ നിരോധനാജ്ഞയാണ് ആൻഡ്രോത്തിൽ ഏർപ്പെടുത്തിയത്. ലക്ഷദ്വീപ് അഡ്മിനിസ്ട്രേറ്റർ പ്രഫുൽ ഖോദ പട്ടേലിന്റെ നയങ്ങൾക്കെതിരെ ദ്വീപ് എംപി ഹംദുള്ള സയീദും പാർലമെന്റിൽ പ്രതിഷേധവുമായി രംഗത്തെത്തിയിട്ടുണ്ട്.\n\nലക്ഷദ്വീപ് നേരിടുന്ന ഈ വലിയ പ്രതിസന്ധിക്ക് എത്രയും വേഗം പരിഹാരം കണ്ടെത്താൻ സാധിക്കുമോ? സമവായ ചർച്ചകളിലൂടെ ജനങ്ങളുടെ ബുദ്ധിമുട്ടുകൾ അവസാനിപ്പിക്കാൻ ഭരണകൂടത്തിന് സാധിക്കുമോ? നിങ്ങളുടെ അഭിപ്രായങ്ങൾ കമന്റിൽ പങ്കുവെക്കൂ.\n\n#Lakshadweep #LakshadweepCrisis #KeralaNews #LakshadweepFoodShortage #PrafulPatel #Kotteettan #TrendingNewsKerala #LakshadweepPeople #BeyporePort #KochiPort\n\nഉറവിടം: Onmanorama, Mathrubhumi English, The News Minute",
- "cover": {
-  "tag": "ALERT",
-  "top": "ലക്ഷദ്വീപിൽ രൂക്ഷമായ",
-  "big": "ഭക്ഷ്യക്ഷാമം!",
-  "highlight": "40 കപ്പലുകൾ കുടുങ്ങി",
-  "teaser": "ഒരു പുതിയ നിയമം കാരണം സംഭവിച്ചത്...",
-  "art_prompt": "A dramatic, atmospheric illustration of a traditional wooden cargo vessel floating near a tropical island coast under a dark, stormy sky, digital painting, no text, no people"
- },
  "suggestions": [
   {
    "topic": "ബ്രേക്ക് ചവിട്ടേണ്ട, ടോൾ പ്ലാസ കടക്കാം; പുതിയ പരിഷ്കരണവുമായി കേന്ദ്രം",
