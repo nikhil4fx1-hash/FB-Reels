@@ -24,6 +24,7 @@ def style_of(state):
 
 
 PICK_RE = re.compile(r"^\s*\d{1,2}\s*[:=]\s*\d(?:\+\d)*(?:[\s,;]+\d{1,2}\s*[:=]\s*\d(?:\+\d)*)*\s*$")
+QUICK_PICK_RE = re.compile(r"^/?([ph])(\d{1,2})$", re.I)
 SUGGEST_WORDS = ("trends", "/trends", "trending", "/trending", "news", "/news", "suggest", "/suggest")
 IGNORE = {"yes", "y", "no", "n", "hi", "hii", "hello", "hey", "ok", "okay", "thanks", "thank you", "/start", "/help"}
 WORKER_URL = (os.environ.get("WORKER_URL") or "").rstrip("/")
@@ -101,7 +102,9 @@ def parse_replied_list(reply_text):
         m = re.match(r"^\s*(\d{1,2})\.\s+(.+)$", line)
         if m:
             cur_num = int(m.group(1))
-            items[cur_num] = {"topic": m.group(2).strip(), "context": ""}
+            raw_t = re.sub(r"\s*→\s*/?[ph]\d{1,2}\s*$", "", m.group(2).strip(), flags=re.I)
+            raw_t = raw_t.strip().strip('"').strip("“”").strip("'")
+            items[cur_num] = {"topic": raw_t, "context": ""}
         elif cur_num is not None and line.strip().startswith("↳"):
             items[cur_num]["context"] = line.strip().lstrip("↳").strip()
     return items
@@ -143,11 +146,30 @@ def main():
         # ---- global cancel: always resets any stuck state immediately ----
         if low in CANCEL_WORDS:
             state.update(status="cancelled", offset=uid + 1)
-            for k in ("suggestions", "candidates", "image_mode", "text_mode"):
+            for k in ("candidates", "image_mode", "text_mode"):
                 state.pop(k, None)
             save(state, sync_now=True)
             say("🗑️ റദ്ദാക്കി. പുതിയ വിഷയം അയക്കാം, അല്ലെങ്കിൽ 'trends' / 'fact' അയക്കൂ.")
             return out("none")
+
+        # ---- quick pick: /p1, p1 (current suggestions) or /h1, h1 (history) ----
+        qm = QUICK_PICK_RE.match(low)
+        if qm:
+            kind, idx_str = qm.group(1).lower(), qm.group(2)
+            idx = int(idx_str) - 1
+            pool = (state.get("suggestions") or []) if kind == "p" else list(reversed(state.get("suggestion_history") or []))
+            if 0 <= idx < len(pool):
+                picked = pool[idx]
+                state.update(status="planning", topic=picked["topic"], context=picked.get("context", ""),
+                             offset=uid + 1, created=time.time())
+                for k in ("scenes", "caption", "candidates", "cover", "image_mode", "text_mode"):
+                    state.pop(k, None)
+                save(state, sync_now=True)
+                return out("plan")
+            # Even if not found locally, forward token to main.py plan() to resolve safely
+            state.update(status="planning", topic=text, context="", offset=uid + 1, created=time.time())
+            save(state, sync_now=True)
+            return out("plan")
 
         # ---- a number picks one of the suggested trending topics ----
         suggestions = state.get("suggestions") or []
@@ -165,30 +187,19 @@ def main():
         if picked:
             state.update(status="planning", topic=picked["topic"], context=picked.get("context", ""),
                          offset=uid + 1, created=time.time())
-            for k in ("scenes", "caption", "suggestions", "candidates", "cover"):
+            for k in ("scenes", "caption", "candidates", "cover", "image_mode", "text_mode"):
                 state.pop(k, None)
             save(state, sync_now=True)
             return out("plan")
 
-        # ---- command: fact ideas ----
+        # ---- command: fact ideas (always allowed, does not wait for cancel/reel) ----
         if low in FACT_WORDS:
-            if status == "waiting_media":
-                say("⏳ ഒരു റീൽ ഒരുങ്ങുന്നു. അത് പോസ്റ്റ് ചെയ്ത ശേഷം 'fact' അയക്കൂ, അല്ലെങ്കിൽ 'cancel' അയക്കൂ.")
-                state["handled"] = (state.get("handled", []) + [uid])[-50:]
-                save(state)
-                continue
             state["offset"] = uid + 1
             save(state, sync_now=True)
             return out("factsuggest")
 
-        # ---- command: show the latest trending topics right now ----
+        # ---- command: show the latest trending topics right now (always allowed) ----
         if low in SUGGEST_WORDS:
-            if status == "waiting_media":
-                say("⏳ ഒരു റീൽ ഫോട്ടോകൾക്കായി കാത്തിരിക്കുന്നു. ഫോട്ടോ അയച്ച് 'reel' അയക്കൂ, "
-                    "അല്ലെങ്കിൽ 'cancel' അയച്ച ശേഷം 'trends' അയക്കൂ.")
-                state["handled"] = (state.get("handled", []) + [uid])[-50:]
-                save(state)
-                continue
             state["offset"] = uid + 1
             save(state, sync_now=True)
             return out("suggest")
@@ -203,8 +214,8 @@ def main():
               and not low.rstrip(".)").isdigit()):
             new_topic = text
         if new_topic is not None:
-            state.update(status="planning", topic=new_topic, context="", offset=uid + 1, created=time.time())
-            for k in ("scenes", "caption", "suggestions", "candidates", "cover"):
+            state.update(status="planning", topic=new_topic.strip('"').strip("“”"), context="", offset=uid + 1, created=time.time())
+            for k in ("scenes", "caption", "candidates", "cover", "image_mode", "text_mode"):
                 state.pop(k, None)
             save(state, sync_now=True)
             return out("plan")
