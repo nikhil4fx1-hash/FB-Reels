@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1798215564.3335454,
+ "status": "waiting_media",
+ "created": 1798215780.198397,
  "offset": 141182801,
  "topic": "മദ്യം ഇനി ഓൺലൈനായി ബുക്ക് ചെയ്യാം; ബെവ്കോയുടെ പുതിയ സംവിധാനം",
  "suggested_at": 1798215446.4103844,
@@ -120,30 +120,30 @@
   141182784
  ],
  "hook": {
-  "type": "hidden_item",
-  "verbal": "ശബരിമലയിൽ നിങ്ങൾ വാങ്ങാൻ പോകുന്ന ഈ ഒരു പ്രധാന സാധനത്തിന് പുതിയ കർശന നിയന്ത്രണം വന്നിരിക്കുകയാണ്.",
-  "text": "പ്രസാദ വിതരണത്തിൽ കർശന നിയന്ത്രണം!"
+  "type": "result",
+  "verbal": "ബെവ്കോ ഔട്ട്ലെറ്റുകളിലെ നീണ്ട ക്യൂ ഒഴിവാക്കാൻ പുതിയൊരു ഡിജിറ്റൽ പ്ലാറ്റ്ഫോം വരുന്നു.",
+  "text": "ക്യൂ ഒഴിവാക്കാൻ ഡിജിറ്റൽ പ്ലാറ്റ്ഫോം!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "ശബരിമലയിലെ ഈ പ്രസാദം വാങ്ങുമ്പോൾ ആളുകൾക്ക് സംഭവിക്കുന്ന ഒരു പ്രധാന തെറ്റ്."
+   "text": "ബെവ്കോ ഹോം ഡെലിവറി തള്ളിക്കളഞ്ഞ് സർക്കാർ പുതിയൊരു തീരുമാനത്തിലെത്തി."
   },
   {
    "type": "number",
-   "text": "ശബരിമലയിലെ ഏറ്റവും ഡിമാൻഡുള്ള ഈ പ്രസാദം ഇനി ഒരാൾക്ക് വെറും 10 എണ്ണം മാത്രം."
+   "text": "വെറും ഇരുന്നൂറ്റി എൺപത്തിയൊൻപത് കടകളിലൂടെ പത്തൊൻപതിനായിരത്തി എഴുന്നൂറ് കോടിയുടെ വിൽപന നടത്തുന്ന ബെവ്കോ!"
   },
   {
    "type": "result",
-   "text": "ശബരിമലയിലെ പ്രസാദ വിതരണത്തിൽ തിരുവിതാംകൂർ ദേവസ്വം ബോർഡിന്റെ പുതിയ അടിയന്തര തീരുമാനം."
+   "text": "ബെവ്കോയിലെ ക്യൂ ഒഴിവാക്കാൻ പുതിയൊരു ഡിജിറ്റൽ പ്ലാറ്റ്ഫോം വരുന്നു."
   },
   {
    "type": "hidden_item",
-   "text": "ശബരിമലയിൽ നിങ്ങൾ വാങ്ങാൻ പോകുന്ന ഈ ഒരു പ്രധാന സാധനത്തിന് പുതിയ കർശന നിയന്ത്രണം."
+   "text": "ഈ പുതിയ ഡിജിറ്റൽ ബുക്കിംഗ് വഴി ബെവ്കോയിലെ അപമാനം ഇനി ഒഴിവാക്കാം."
   },
   {
    "type": "secret",
-   "text": "ശബരിമലയിൽ പ്രസാദത്തിന്റെ അളവ് പെട്ടെന്ന് പകുതിയായി കുറച്ചതിന്റെ യഥാർത്ഥ കാരണം ഇതാണ്."
+   "text": "തമിഴ്നാടുമായുള്ള ഈ വലിയ വ്യത്യാസമാണ് കേരളത്തിലെ ബെവ്കോ ക്യൂവിന് കാരണം."
   }
  ],
  "style": "slides",
@@ -190,5 +190,142 @@
    "context": "തിരുവനന്തപുരത്ത് അരമണിക്കൂർ കനത്ത മഴ പെയ്തതോടെ തമ്പാനൂർ പ്രദേശം വെള്ളത്തിൽ മുങ്ങുകയും വലിയ രീതിയിൽ ഗതാഗതം തടസ്സപ്പെടുകയും ചെയ്തു.",
    "where": "News, Facebook"
   }
- ]
+ ],
+ "scenes": [
+  {
+   "narration": "ബെവ്കോ ഔട്ട്ലെറ്റുകളിലെ നീണ്ട ക്യൂ ഒഴിവാക്കാൻ പുതിയൊരു ഡിജിറ്റൽ പ്ലാറ്റ്ഫോം വരുന്നു.",
+   "keywords": "kerala bevco queue",
+   "image_prompt": "A modern sleek digital smartphone displaying a checkout screen with a shopping cart, with a soft background representing an queue of people waiting, digital theme, high quality",
+   "wiki_title": "Kerala State Beverages Corporation",
+   "search_queries": [
+    "Bevco retail outlet Kerala crowd",
+    "Beverages corporation queue Kerala"
+   ],
+   "title": "പുതിയ മാറ്റം",
+   "badge": "ALERT",
+   "location": "തിരുവനന്തപുരം",
+   "points": [
+    "ബെവ്കോയിലെ ക്യൂ",
+    "ഇനി ഒഴിവാക്കാം",
+    "ഡിജിറ്റൽ ആപ്പ് വരുന്നു"
+   ]
+  },
+  {
+   "narration": "തമിഴ്നാട്ടിൽ നാലായിരത്തി എഴുന്നൂറ് കടകളുള്ളപ്പോൾ കേരളത്തിൽ വെറും ഇരുന്നൂറ്റി എൺപത്തിയൊൻപത് ബെവ്കോ ഔട്ട്ലെറ്റുകൾ മാത്രമാണുള്ളത്.",
+   "keywords": "kerala shop density",
+   "image_prompt": "A clean maps graphic comparing Kerala and Tamil Nadu, highlighted in neon outlines, showing the difference in store counts, informative graphic, no text",
+   "wiki_title": "Kerala State Beverages Corporation",
+   "search_queries": [
+    "Kerala map simple neon glow",
+    "Tamil Nadu map graphics simple"
+   ],
+   "title": "കാരണം ഇതാണ്",
+   "badge": "INFO",
+   "location": "കേരളം",
+   "points": [
+    "കേരളത്തിൽ വെറും",
+    "289 ഔട്ട്ലെറ്റുകൾ",
+    "തമിഴ്നാട്ടിൽ 4700"
+   ]
+  },
+  {
+   "narration": "പത്തൊൻപതിനായിരത്തി എഴുന്നൂറ് കോടി രൂപയുടെ വരുമാനമുള്ള ഈ മേഖലയിൽ പുതിയ ഔട്ട്ലെറ്റുകൾ തുറക്കാതെ തിരക്ക് നിയന്ത്രിക്കാനാണ് തീരുമാനം.",
+   "keywords": "rupee economy money",
+   "image_prompt": "A stylish representation of modern wealth, stacks of digital coins and neon upward arrows glowing, professional 3D financial render",
+   "wiki_title": "Kerala State Beverages Corporation",
+   "search_queries": [
+    "Indian rupee money graphics finance",
+    "financial growth arrow 3d vector graphics"
+   ],
+   "title": "വരുമാന കണക്കുകൾ",
+   "badge": "DATA",
+   "location": "കേരളം",
+   "points": [
+    "മദ്യ വരുമാനം",
+    "19,700 കോടി രൂപ",
+    "വരുമാന വളർച്ച കൂടി"
+   ]
+  },
+  {
+   "narration": "ആപ്പ് വഴി ബ്രാൻഡ് തിരഞ്ഞെടുത്ത് പണമടച്ചാൽ ലഭിക്കുന്ന ക്യുആർ കോഡുമായി പ്രത്യേക കൗണ്ടറിലെത്തി സാധനങ്ങൾ വാങ്ങാം.",
+   "keywords": "digital payment qr",
+   "image_prompt": "Close-up of a human hand scanning a glowing digital QR code on a smartphone screen, modern, tech-oriented, cinematic lighting",
+   "wiki_title": "Online shopping",
+   "search_queries": [
+    "smartphone displaying QR code token",
+    "paying online with UPI mobile phone scan"
+   ],
+   "title": "എങ്ങനെ പ്രവർത്തിക്കും?",
+   "badge": "UPDATE",
+   "location": "തിരുവനന്തപുരം",
+   "points": [
+    "ഓൺലൈൻ പേയ്മെന്റ്",
+    "ക്യുആർ കോഡ് ടോക്കൺ",
+    "പ്രത്യേക കൗണ്ടർ"
+   ]
+  },
+  {
+   "narration": "രണ്ടായിരത്തി ഇരുപത്തിയാറ് ഡിസംബർ ഇരുപത്തിരണ്ടിന് വി ഡി സതീശൻ സർക്കാർ അംഗീകരിച്ച പുതിയ മദ്യനയത്തിലാണ് ഈ പ്ലാറ്റ്ഫോം പ്രഖ്യാപിച്ചത്.",
+   "keywords": "satheesan political press",
+   "image_prompt": "Modern formal assembly hall interior, government design, polished wooden tables, bright corporate style lighting, warm ambiance, no text",
+   "wiki_title": "V. D. Satheesan",
+   "search_queries": [
+    "Kerala legislative assembly chamber inside",
+    "V D Satheesan Kerala political leader speech"
+   ],
+   "title": "മദ്യനയം",
+   "badge": "POLITICS",
+   "location": "തിരുവനന്തപുരം",
+   "points": [
+    "പുതിയ മദ്യനയം",
+    "2026 ഡിസംബർ",
+    "സർക്കാർ അംഗീകാരം"
+   ]
+  },
+  {
+   "narration": "മുമ്പ് വന്ന ബെവ്ക്യൂ പോലുള്ള ആപ്പുകളുടെ സെർവർ പരാജയങ്ങൾ ഒഴിവാക്കാനുള്ള മുന്നൊരുക്കങ്ങൾ ഇപ്പോൾ നടത്തിവരുന്നു.",
+   "keywords": "server database computing",
+   "image_prompt": "A modern sleek clean computer server room with blue neon light glow, depicting secure data network infrastructure, cinematic render",
+   "wiki_title": "Thiruvananthapuram",
+   "search_queries": [
+    "computer server rack network glowing blue",
+    "software development interface coding dashboard"
+   ],
+   "title": "സെർവർ സുരക്ഷ",
+   "badge": "TECH",
+   "location": "തിരുവനന്തപുരം",
+   "points": [
+    "പഴയ ആപ്പുകളുടെ",
+    "പരാജയങ്ങൾ ഇനി",
+    "ഉണ്ടാകില്ലെന്ന് ഉറപ്പ്"
+   ]
+  },
+  {
+   "narration": "ഇതുപോലുള്ള പുതിയ വാർത്തകളും വിശദീകരണങ്ങളും ദിവസവും ലഭിക്കാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യാൻ മറക്കല്ലേ!",
+   "keywords": "social media follow",
+   "image_prompt": "A stylish wooden desk with a modern smartphone displaying a heart and positive engagement icons floating above, cozy warm lighting, professional photography",
+   "wiki_title": "",
+   "search_queries": [
+    "smartphone screen showing social media follower icon",
+    "cozy wooden desk setup with high-end accessories"
+   ],
+   "title": "കുട്ടേട്ടൻ",
+   "badge": "FOLLOW",
+   "location": "",
+   "points": [
+    "കുട്ടേട്ടൻ",
+    "ഫോളോ ചെയ്യാൻ",
+    "മറക്കല്ലേ!"
+   ]
+  }
+ ],
+ "caption": "ബെവ്കോയിലെ ക്യൂ ഒഴിവാക്കാൻ പുതിയ ഓൺലൈൻ ബുക്കിംഗ് വരുന്നു! 📱\n\nകേരളത്തിലെ ബെവ്കോ ഔട്ട്ലെറ്റുകൾക്ക് മുന്നിലെ അപമാനകരമായ നീണ്ട ക്യൂകൾ പൂർണ്ണമായും ഒഴിവാക്കാനായി പുതിയ ഡിജിറ്റൽ ബുക്കിംഗ് സംവിധാനം ഒരുങ്ങുന്നു. 2026 ഡിസംബർ 22-ന് മുഖ്യമന്ത്രി വി.ഡി. സതീശൻറെ നേതൃത്വത്തിൽ ചേർന്ന പുതിയ യുഡിഎഫ് മന്ത്രിസഭയാണ് ഈ തീരുമാനത്തിന് ഔദ്യോഗികമായി അംഗീകാരം നൽകിയത്. എക്സൈസ് മന്ത്രി എം. ലിജു പ്രഖ്യാപിച്ച പുതിയ മദ്യനയം അനുസരിച്ച് 2028 ഫെബ്രുവരി വരെ ഈ സംവിധാനത്തിൻറെ പ്രവർത്തനം തുടരും. മദ്യം ഓൺലൈനായി ബുക്ക് ചെയ്യാനും പണമടയ്ക്കാനും സഹായിക്കുന്ന ഈ പുതിയ പ്ലാറ്റ്ഫോമിന്റെ വിശദാംശങ്ങൾ ഡിസംബർ 25-ന് അധികൃതർ പുറത്തുവിട്ടു.\n\nകേരളത്തിലെ വലിയ ക്യൂവിന് പ്രധാന കാരണം കടകളുടെ എണ്ണക്കുറവാണ്. തമിഴ്നാട്ടിൽ ഏകദേശം 4700 മദ്യവിൽപ്പന ശാലകൾ ഉള്ളപ്പോൾ കേരളത്തിൽ വെറും 289 ബെവ്കോ സ്റ്റോറുകൾ മാത്രമാണുള്ളത്. 2024-25 സാമ്പത്തിക വർഷത്തിൽ മാത്രം 19,700 കോടി രൂപയുടെ വരുമാനമാണ് ബെവ്കോ സർക്കാരിലേക്ക് എത്തിച്ചത്. പുതിയ ഔട്ട്ലെറ്റുകൾ തുറക്കാതെ തന്നെ ഈ വലിയ വരുമാനത്തെയും ഉപഭോക്താക്കളുടെ അന്തസ്സിനെയും ഒരുപോലെ സംരക്ഷിക്കാൻ വേണ്ടിയാണ് ഹൈക്കോടതിയുടെ കർശന നിർദ്ദേശങ്ങൾ കൂടി കണക്കിലെടുത്ത് ഈ ഡിജിറ്റൽ സംവിധാനം സർക്കാർ നടപ്പിലാക്കുന്നത്. 2025 ഓഗസ്റ്റിൽ സ്വിഗ്ഗി പോലുള്ളവ വഴി ഹോം ഡെലിവറി നടത്താനുള്ള നിർദ്ദേശം ഉയർന്നിരുന്നെങ്കിലും നിയമപരമായ തടസ്സങ്ങൾ കാരണം സർക്കാർ അത് നിരസിച്ചിരുന്നു.\n\nഎങ്ങനെയാണ് ഈ പുതിയ സംവിധാനം പ്രവർത്തിക്കുന്നത്? ഉപഭോക്താക്കൾക്ക് മൊബൈൽ ആപ്പ് വഴിയോ വെബ് പോർട്ടൽ വഴിയോ അടുത്തുള്ള ബെവ്കോ സ്റ്റോർ കണ്ടെത്താനാകും. ലഭ്യമായ ബ്രാൻഡുകൾ, സ്റ്റോക്ക് വിവരങ്ങൾ, വില എന്നിവ പരിശോധിച്ച് ആവശ്യമുള്ളത് തിരഞ്ഞെടുത്ത ശേഷം യുപിഐ വഴിയോ കാർഡുകൾ വഴിയോ പണമടയ്ക്കാം. പേയ്മെന്റ് പൂർത്തിയാകുന്നതോടെ ഉപഭോക്താവിന് നിശ്ചിത സമയവും ഔട്ട്ലെറ്റും രേഖപ്പെടുത്തിയ ക്യുആർ കോഡ് അടങ്ങിയ ഇലക്ട്രോണിക് ടോക്കൺ ലഭിക്കും. ഈ ടോക്കണുമായി പ്രത്യേകമായി സജ്ജീകരിച്ചിട്ടുള്ള കൗണ്ടറിലെത്തി ക്യുആർ കോഡ് സ്കാൻ ചെയ്ത് വാങ്ങിയ സാധനങ്ങൾ വളരെ എളുപ്പത്തിൽ ശേഖരിക്കാം. ആപ്പ് ഉപയോഗിക്കാൻ അറിയാത്തവർക്ക് സാധാരണ പോലുള്ള കൗണ്ടറുകളും ലഭ്യമായിരിക്കും.\n\nമുമ്പ് കോവിഡ് കാലത്ത് കൊണ്ടുവന്ന 'ബെവ്ക്യൂ' ആപ്പും 2021-ൽ പരീക്ഷിച്ച 'ബെവ്സ്പിരിറ്റ്' പോർട്ടലും പലവിധ സാങ്കേതിക പ്രശ്നങ്ങളാൽ പരാജയപ്പെട്ടിരുന്നു. ആയതിനാൽ ഇത്തവണ വലിയ തോതിലുള്ള ട്രാഫിക് കൈകാര്യം ചെയ്യാൻ പ്രാപ്തിയുള്ള സെർവർ സംവിധാനങ്ങൾ ഒരുക്കിയ ശേഷമായിരിക്കും ഈ പദ്ധതി പൊതുജനങ്ങളിലേക്ക് എത്തിക്കുന്നത്. നിലവിൽ 289 ഔട്ട്ലെറ്റുകളിലും ഇതിനാവശ്യമായ പുതിയ പ്രത്യേക പിക്ക്-അപ്പ് കൗണ്ടറുകൾ തയാറാക്കാനുള്ള നവീകരണ പ്രവർത്തനങ്ങൾ ആരംഭിച്ചിട്ടുണ്ട്. എങ്കിലും ഇതിന്റെ കൃത്യമായ പബ്ലിക് ലോഞ്ച് തീയതി ഇതുവരെ ഔദ്യോഗികമായി സ്ഥിരീകരിച്ചിട്ടില്ല.\n\nമുൻപ് വന്ന ബെവ്ക്യൂ ആപ്പിന്റെ ബുദ്ധിമുട്ടുകൾ നേരിട്ടവർ എന്ന നിലയിൽ, പുതിയ ഈ ബുക്കിംഗ് സംവിധാനം കൂടുതൽ എളുപ്പമുള്ളതും വിജയകരവുമായി മാറുമെന്ന് കരുതുന്നുണ്ടോ?\n\n#KeralaBevco #BevcoOnlineBooking #KeralaExcise #UDFGovernment #M_Liju #KeralaLiquorPolicy #BevcoDigitalPlatform #Keralanews #MalayalamNews",
+ "cover": {
+  "tag": "അപ്ഡേറ്റ്",
+  "top": "ബെവ്കോയിൽ പുതിയ മാറ്റം",
+  "big": "ഡിജിറ്റൽ",
+  "highlight": "ക്യൂ ഒഴിവാക്കാം!",
+  "teaser": "ഓൺലൈനായി മദ്യം മുൻകൂട്ടി ബുക്ക് ചെയ്യാം.",
+  "art_prompt": "Cinematic shot of a modern, clean, organized digital retail store counter with a glowing blue QR code symbol on an elegant podium, sleek background, dark neon accent lighting, professional, no text, no people"
+ }
 }
