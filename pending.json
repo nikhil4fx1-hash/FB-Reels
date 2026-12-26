@@ -1,8 +1,8 @@
 {
- "status": "choosing",
- "created": 1798256482.2805412,
- "offset": 141182804,
- "topic": "സോഷ്യൽ മീഡിയ അൽഗോരിതങ്ങളെ പൂട്ടാൻ കേന്ദ്രം; മുന്നറിയിപ്പുമായി അശ്വിനി വൈഷ്ണവ്",
+ "status": "planning",
+ "created": 1798284441.198511,
+ "offset": 141182805,
+ "topic": "500 രൂപയിൽ താഴെയുള്ള യുപിഐ ഇടപാടുകൾക്ക് എസ്എംഎസ് അലർട്ട് ലഭിക്കില്ല",
  "suggested_at": 1798270189.8642657,
  "seen_topics": [
   "ശബരിമലയിൽ വൻ ഭക്തജനത്തിരക്ക്; കൂടുതൽ സുരക്ഷാ നിർദ്ദേശങ്ങളുമായി പൊലീസ്",
@@ -66,7 +66,7 @@
   "500 രൂപയിൽ താഴെയുള്ള യുപിഐ ഇടപാടുകൾക്ക് എസ്എംഎസ് അലർട്ട് ലഭിക്കില്ല",
   "ഹ്യുണ്ടായുടെ പുതിയ ഇലക്ട്രിക് എസ്‌യുവി 'അയോണിക് പി' ക്യാബിൻ വിവരങ്ങൾ പുറത്ത്"
  ],
- "context": "സോഷ്യൽ മീഡിയയിലെ അൽഗോരിതങ്ങൾ വഴി ഉപഭോക്താക്കൾ നേരിടുന്ന ദോഷങ്ങൾ തടയാനും കൂടുതൽ സുരക്ഷിതത്വം ഉറപ്പാക്കാനും കർശനമായ നടപടികൾ സ്വീകരിക്കുമെന്ന് കേന്ദ്രമന്ത്രി അശ്വിനി വൈഷ്ണവ് വ്യക്തമാക്കി.",
+ "context": "ജനുവരി 1 മുതൽ 500 രൂപയോ അതിൽ താഴെയോ ഉള്ള ഇടപാടുകൾക്ക് ബാങ്കുകൾ എസ്എംഎസ് അയക്കുന്നത് നിർബന്ധമല്ലാതാക്കാൻ ആർബിഐ പുതിയ മാർഗ്ഗരേഖ പുറപ്പെടുവിച്ചു.",
  "handled": [
   141182539,
   141182543,
@@ -190,141 +190,5 @@
    "context": "അടുത്ത വർഷം ജനുവരിയിൽ ഇന്ത്യയിൽ അരങ്ങേറാനിരിക്കുന്ന ഹ്യുണ്ടായുടെ പുതിയ കോംപാക്റ്റ് ഇലക്ട്രിക് കാറിന്റെ ഉൾവശത്തിന്റെ കൂടുതൽ വിവരങ്ങൾ ചോർന്നു.",
    "where": "Google Trends, YouTube"
   }
- ],
- "scenes": [
-  {
-   "narration": "രണ്ടായിരത്തി ഒരുന്നൂറ്റി അറുപത് പേജുള്ള ഒരു രേഖയിലൂടെ കേന്ദ്രസർക്കാർ സോഷ്യൽ മീഡിയകളെ പൂട്ടാൻ ഒരുങ്ങുകയാണ്.",
-   "keywords": "social media safety government regulation",
-   "image_prompt": "A heavy printed legal document sitting on a futuristic desk with digital binary codes flowing around it in a high-tech government room",
-   "wiki_title": "Ashwini Vaishnaw",
-   "search_queries": [
-    "Ashwini Vaishnaw central minister government official",
-    "Ministry of Electronics and Information Technology India"
-   ],
-   "title": "വലിയ നീക്കം",
-   "points": [
-    "2160 പേജുള്ള രേഖ",
-    "കേന്ദ്രസർക്കാർ നീക്കം",
-    "സുരക്ഷിതത്വം ഉറപ്പാക്കും"
-   ],
-   "badge": "",
-   "location": ""
-  },
-  {
-   "narration": "കഴിഞ്ഞ അഞ്ച് വർഷത്തിനിടെ അറുപത്താറ് ലക്ഷം സൈബർ തട്ടിപ്പുകളിലായി അൻപത്തയ്യായിരം കോടി രൂപയാണ് ജനങ്ങൾക്ക് നഷ്ടമായത്.",
-   "keywords": "cyber fraud digital crime loss",
-   "image_prompt": "A close up of a smartphone displaying glowing digital warning signs with a money loss graphical representation",
-   "wiki_title": "",
-   "search_queries": [
-    "cyber crime police control room India",
-    "online banking cyber fraud financial loss"
-   ],
-   "title": "സൈബർ സുരക്ഷ",
-   "points": [
-    "66 ലക്ഷം തട്ടിപ്പുകൾ",
-    "55,000 കോടി നഷ്ടം",
-    "കഴിഞ്ഞ 5 വർഷം"
-   ],
-   "badge": "",
-   "location": ""
-  },
-  {
-   "narration": "മെറ്റായും യൂട്യൂബും പോലുള്ള പ്ലാറ്റ്‌ഫോമുകൾ ഉപഭോക്താക്കളെ പിടിച്ചിരുത്താൻ അൽഗോരിതങ്ങൾ ഉപയോഗിച്ച് വരുമാനം ഉണ്ടാക്കുന്നതിനെതിരെ കേന്ദ്രമന്ത്രി മുന്നറിയിപ്പ് നൽകി.",
-   "keywords": "social media addiction algorithm",
-   "image_prompt": "A stylized digital artwork representing a brain connected to a smartphone screen displaying continuous social media feeds",
-   "wiki_title": "Ashwini Vaishnaw",
-   "search_queries": [
-    "Ashwini Vaishnaw press conference",
-    "social media addict phone screen glowing"
-   ],
-   "title": "അൽഗോരിതങ്ങൾ",
-   "points": [
-    "അഡിക്ഷൻ തടയും",
-    "യൂട്യൂബ് മെറ്റാ പ്ലാറ്റ്ഫോമുകൾ",
-    "മുന്നറിയിപ്പുമായി മന്ത്രി"
-   ],
-   "badge": "",
-   "location": ""
-  },
-  {
-   "narration": "ഇനി മുതൽ അൽഗോരിതം ഫീഡിന് പകരം സാധാരണ ക്രമത്തിലുള്ള ഫീഡ് തിരഞ്ഞെടുക്കാനും വ്യാജ അക്കൗണ്ടുകൾ പൂട്ടിക്കാനും പുതിയ മാറ്റങ്ങൾ നിർദ്ദേശിക്കുന്നു.",
-   "keywords": "social media chronological feed settings",
-   "image_prompt": "A clean futuristic digital interface showing toggles to switch between algorithmic feed and chronological feed",
-   "wiki_title": "",
-   "search_queries": [
-    "smartphone screen social media account setup",
-    "digital privacy app settings interface"
-   ],
-   "title": "പുതിയ നിർദ്ദേശങ്ങൾ",
-   "points": [
-    "ഫീഡ് തിരഞ്ഞെടുക്കാൻ ഓപ്ഷൻ",
-    "വ്യാജ അക്കൗണ്ടുകൾ പൂട്ടും",
-    "ഉപഭോക്താക്കൾക്ക് കൂടുതൽ സ്വാതന്ത്ര്യം"
-   ],
-   "badge": "",
-   "location": ""
-  },
-  {
-   "narration": "പരാതികൾ പരിഹരിക്കാൻ മൂന്ന് തലങ്ങളുള്ള സംവിധാനവും കുട്ടികളെ ബാധിക്കുന്ന അടിയന്തര പ്രശ്നങ്ങളിൽ നിമിഷങ്ങൾക്കുള്ളിൽ നടപടിയും ഇതിലൂടെ വരും.",
-   "keywords": "customer helpline digital grievance system",
-   "image_prompt": "An abstract visual representation of a high speed computer network safety center with a shields glowing green",
-   "wiki_title": "",
-   "search_queries": [
-    "cyber cell India monitoring room",
-    "online safety digital support team"
-   ],
-   "title": "പരാതി പരിഹാരം",
-   "points": [
-    "3 തട്ടുകളുള്ള സംവിധാനം",
-    "നിമിഷങ്ങൾക്കുള്ളിൽ നടപടി",
-    "വേഗത്തിലുള്ള പരിഹാരം"
-   ],
-   "badge": "",
-   "location": ""
-  },
-  {
-   "narration": "ഈ നിർദ്ദേശങ്ങളിൽ രണ്ടായിരത്തി ഇരുപത്തിയേഴ് ജനുവരി മുപ്പത്തിയൊന്ന് വരെ പൊതുജനങ്ങൾക്ക് തങ്ങളുടെ അഭിപ്രായങ്ങൾ അറിയിക്കാം.",
-   "keywords": "citizen feedback online portal",
-   "image_prompt": "A hand typing on a laptop screen with a governmental feedback form displaying a calendar for January 31",
-   "wiki_title": "",
-   "search_queries": [
-    "MyGov India online website",
-    "typing on laptop keyboard in bright room"
-   ],
-   "title": "ഇനി എന്ത്?",
-   "points": [
-    "ജനുവരി 31 വരെ സമയം",
-    "അഭിപ്രായങ്ങൾ അറിയിക്കാം",
-    "തുടർന്ന് പുതിയ നിയമം"
-   ],
-   "badge": "",
-   "location": ""
-  },
-  {
-   "narration": "കുട്ടേട്ടൻ ഫോളോ ചെയ്യാൻ മറക്കല്ലേ.",
-   "keywords": "subscribe follow reminder social media",
-   "image_prompt": "An elegant minimalistic animation showing a modern thumbs-up or follow icon on a subtle grey background",
-   "wiki_title": "",
-   "search_queries": [
-    "follow button animation design",
-    "social media support graphics"
-   ],
-   "title": "ഫോളോ ചെയ്യൂ",
-   "points": [
-    "കുട്ടേട്ടൻ",
-    "ഫോളോ ചെയ്യാൻ മറക്കല്ലേ"
-   ],
-   "badge": "",
-   "location": ""
-  }
- ],
- "caption": "രണ്ടായിരത്തി ഒരുന്നൂറ്റി അറുപത് പേജുള്ള രേഖയുമായി കേന്ദ്രം; സോഷ്യൽ മീഡിയ അൽഗോരിതങ്ങൾക്ക് പൂട്ടുവീഴുന്നു! 📱\n\nകേന്ദ്ര ഇലക്ട്രോണിക്സ് ആൻഡ് ഇൻഫർമേഷൻ ടെക്നോളജി മന്ത്രാലയം ഓൺലൈൻ സുരക്ഷ ഉറപ്പാക്കുന്നതിനായി സമഗ്രമായ ഒരു കൂടിയാലോചന രേഖ പുറത്തുവിട്ടിരിക്കുകയാണ്. കേന്ദ്രമന്ത്രി അശ്വിനി വൈഷ്ണവ് പ്രഖ്യാപിച്ച ഈ പുതിയ നിർദ്ദേശങ്ങൾ മെറ്റാ, യൂട്യൂബ് തുടങ്ങിയ വലിയ ടെക് കമ്പനികളുടെ പ്രവർത്തനങ്ങളെ നേരിട്ട് ബാധിക്കുന്നതാണ്. ഉപഭോക്താക്കളെ അഡിക്റ്റ് ആക്കുന്ന തരത്തിലുള്ള അവരുടെ അൽഗോരിതങ്ങളെ നിയന്ത്രിക്കാൻ കർശനമായ നടപടികളാണ് ഇതിൽ വിഭാവനം ചെയ്യുന്നത്.\n\nഇത്തരം ഒരു നടപടിക്ക് പിന്നിൽ വലിയൊരു കാരണമുണ്ട്. കഴിഞ്ഞ അഞ്ച് വർഷത്തിനിടയിൽ രാജ്യത്ത് അറുപത്താറ് ലക്ഷത്തിലധികം സൈബർ തട്ടിപ്പ് കേസുകളാണ് റിപ്പോർട്ട് ചെയ്തത്. ഇതുവഴി സാധാരണക്കാർക്ക് അൻപത്തയ്യായിരം കോടിയിലധികം രൂപ നഷ്ടമായിട്ടുണ്ട്. കൂടാതെ കുട്ടികളിലും യുവാക്കളിലും ഡിപ്രഷനും മാനസിക മാറ്റങ്ങൾക്കും കാരണമാകുന്ന തരത്തിലുള്ള സോഷ്യൽ മീഡിയ അഡിക്ഷനും വലിയ പ്രശ്നമാണ്. ഇതിനെല്ലാം തടയിടാൻ കൂടുതൽ സുരക്ഷിതത്വം ഉറപ്പാക്കുകയാണ് സർക്കാരിന്റെ ലക്ഷ്യം.\n\nപുതിയ രേഖ പ്രകാരം ഉപഭോക്താക്കൾക്ക് അൽഗോരിതം ഫീഡുകൾ വേണ്ടെന്ന് വെക്കാനും സാധാരണ ക്രമത്തിലുള്ള chronological ഫീഡ് തിരഞ്ഞെടുക്കാനും അവകാശമുണ്ടാകും. എഐ നിർമ്മിത ഉള്ളടക്കങ്ങൾക്ക് വ്യക്തമായ ലേബൽ നൽകണം. മൂന്ന് തലങ്ങളുള്ള പരാതി പരിഹാര സംവിധാനവും ഇതിലൂടെ നിലവിൽ വരും. വ്യാജ ബോട്ട് അക്കൗണ്ടുകൾ കണ്ടെത്താൻ കർശനമായ പരിശോധനകൾ നടക്കും. അടുത്ത ഘട്ടമായി ജനുവരി മുപ്പത്തിയൊന്ന് വരെ പൊതുജനങ്ങൾക്ക് തങ്ങളുടെ നിർദ്ദേശങ്ങൾ ഇമെയിൽ വഴി അറിയിക്കാം. ഇതിനുശേഷമായിരിക്കും ഇത് നിയമമാക്കുന്ന കാര്യം സർക്കാർ തീരുമാനിക്കുക.\n\nഈ പുതിയ സുരക്ഷാ നിയമങ്ങൾ സോഷ്യൽ മീഡിയയിലെ ദുരുപയോഗങ്ങൾ ഒരു പരിധിവരെ തടയാൻ സഹായിക്കുമോ? ടെക് ഭീമന്മാരുടെ കുത്തകകളെ നേരിടാൻ ഇത്തരം ഇടപെടലുകൾ എത്രത്തോളം പ്രായോഗികമാണ്? നിങ്ങളുടെ വിലപ്പെട്ട അഭിപ്രായങ്ങൾ താഴെ പങ്കുവെക്കൂ!\n\n#AshwiniVaishnaw #SocialMediaAlgorithms #OnlineSafety #CyberSecurity #IndianGovernment #DigitalIndia #TechnologyKerala #Kuttettan\n\nഉറവിടം: Hindustan Times, The Indian Express, The Hindu, Mathrubhumi",
- "cover": {
-  "tag": "ബ്രേക്കിംഗ്",
-  "top": "കേന്ദ്രമന്ത്രിയുടെ മുന്നറിയിപ്പ്",
-  "big": "അൽഗോരിതങ്ങൾക്ക്",
-  "highlight": "പൂട്ടുവീഴുന്നു!",
-  "teaser": "യൂട്യൂബിനും മെറ്റക്കും വൻ പണി...",
-  "art_prompt": "A modern computer screen showing complex lines of code and social media logos breaking into digital pieces, dramatic dark neon background, cyber security concept, 3d render"
- }
+ ]
 }
