@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1798306912.952316,
+ "status": "waiting_media",
+ "created": 1798307117.639553,
  "offset": 141182812,
  "topic": "GATE 2027; വിദ്യാർത്ഥികൾ അറിയാൻ പുതിയ അപ്ഡേറ്റ്",
  "suggested_at": 1798306323.560903,
@@ -121,29 +121,29 @@
  ],
  "hook": {
   "type": "hidden_item",
-  "verbal": "ട്രെയിനിൽ സൗജന്യമായി കിട്ടുന്ന ആ സാധനം വീടണച്ചാൽ പണി കിട്ടും.",
-  "text": "ട്രെയിൻ പുതപ്പ് മാറ്റിയാൽ പണി കിട്ടും!"
+  "verbal": "ഈ ജനുവരി നാലിന് പുറത്തിറങ്ങുന്ന പ്രത്യേക സ്ലിപ്പ് നിങ്ങളുടെ യാത്രാച്ചെലവുകൾ പകുതിയാക്കാൻ സഹായിക്കും.",
+  "text": "യാത്രാച്ചെലവ് കുറയ്ക്കാൻ പുതിയ സ്ലിപ്പ്"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "ട്രെയിനിലെ പുതപ്പ് വീട്ടിലേക്ക് കൊണ്ടുപോകുന്നവർ ഈ അബദ്ധം ഒഴിവാക്കുക."
+   "text": "ഡിജിലോക്കർ അക്കൗണ്ട് ഡിലീറ്റ് ചെയ്താൽ നിങ്ങളുടെ ഗേറ്റ് പരീക്ഷാ ഫലം റദ്ദാകാം."
   },
   {
    "type": "number",
-   "text": "രണ്ടായിരം രൂപ പിഴ വരുത്തുന്ന ട്രെയിൻ യാത്രയിലെ വലിയ മണ്ടത്തരം."
+   "text": "ഗേറ്റ് പരീക്ഷയ്ക്കായി ഐഐടി മദ്രാസ് വരുത്തിയ നാല് പ്രധാന മാറ്റങ്ങൾ ഇതാ."
   },
   {
    "type": "result",
-   "text": "ട്രെയിൻ പുതപ്പും ടവ്വലും വീട്ടിലെത്തിച്ചാൽ കനത്ത തുക പിഴയൊടേണ്ടി വരും."
+   "text": "പ്രൊഫൈലിൽ തെറ്റുകൾ വരുത്തിയവരുടെ അഡ്മിറ്റ് കാർഡുകൾ പ്രൊവിഷണൽ സ്റ്റാറ്റസിലേക്ക് മാറ്റിയിരിക്കുന്നു."
   },
   {
    "type": "hidden_item",
-   "text": "ട്രെയിനിൽ സൗജന്യമായി കിട്ടുന്ന ആ സാധനം വീടണച്ചാൽ പണി കിട്ടും."
+   "text": "ഈ ജനുവരി നാലിന് പുറത്തിറങ്ങുന്ന പ്രത്യേക സ്ലിപ്പ് നിങ്ങളുടെ യാത്രാച്ചെലവുകൾ പകുതിയാക്കും."
   },
   {
    "type": "secret",
-   "text": "ആളുകൾ അറിയാത്ത റെയിൽവേയുടെ പുതിയ കർശന നിയമം ഇതാ."
+   "text": "ഗേറ്റ് പരീക്ഷയുടെ ചരിത്രത്തിൽ ആദ്യമായി കമ്പ്യൂട്ടർ സയൻസ് പരീക്ഷ മൂന്ന് ഷിഫ്റ്റുകളിലാക്കുന്നു."
   }
  ],
  "style": "slides",
@@ -312,5 +312,141 @@
    "topic": "GATE 2027; വിദ്യാർത്ഥികൾ അറിയാൻ പുതിയ അപ്ഡേറ്റ്",
    "context": "ഐഐടി മദ്രാസ് പുറത്തിറക്കുന്ന പുതിയ വിവരങ്ങൾ."
   }
- ]
+ ],
+ "scenes": [
+  {
+   "narration": "ഈ ജനുവരി നാലിന് പുറത്തിറങ്ങുന്ന പ്രത്യേക സ്ലിപ്പ് നിങ്ങളുടെ യാത്രാച്ചെലവുകൾ പകുതിയാക്കാൻ സഹായിക്കും. പരീക്ഷ എഴുതാൻ പോകുന്നവർക്കായി ചരിത്രത്തിലാദ്യമായി ഐഐടി മദ്രാസ് ആണ് ഇത് കൊണ്ടുവരുന്നത്.",
+   "keywords": "student packing bag",
+   "image_prompt": "An Indian student packing a travel bag in a room, with a calendar pointing to January 4 visible on the wall, digital oil painting style.",
+   "wiki_title": "Indian Institute of Technology Madras",
+   "search_queries": [
+    "Indian student packing backpack",
+    "IIT Madras campus building gate"
+   ],
+   "title": "പുതിയ നീക്കം",
+   "points": [
+    "യാത്രാ സ്ലിപ്പ്",
+    "ജനുവരി 4-ന് വരും",
+    "ചെലവ് കുറയ്ക്കാം"
+   ],
+   "badge": "",
+   "location": ""
+  },
+  {
+   "narration": "ഗേറ്റ് രണ്ടായിരത്തി ഇരുപത്തിയേഴ് പരീക്ഷയ്ക്കുള്ള സിറ്റി ഇന്റിമേഷൻ സ്ലിപ്പ് ജനുവരി നാലിന് ഔദ്യോഗിക പോർട്ടലിൽ ലഭ്യമാക്കും. ഇതുവഴി മുൻകൂട്ടി ട്രെയിനും ഫ്ലൈറ്റും കുറഞ്ഞ നിരക്കിൽ ബുക്ക് ചെയ്യാം.",
+   "keywords": "train ticket booking",
+   "image_prompt": "A modern smartphone displaying a train ticket booking application with routes in India, digital painting style.",
+   "wiki_title": "Graduate Aptitude Test in Engineering",
+   "search_queries": [
+    "Indian Railways online booking on smartphone",
+    "train ticket flight booking online"
+   ],
+   "title": "യാത്ര പ്ലാൻ ചെയ്യാം",
+   "points": [
+    "സിറ്റി ഇന്റിമേഷൻ",
+    "സ്ലിപ്പ് ജനുവരി 4-ന്",
+    "ടിക്കറ്റ് മുൻകൂട്ടി എടുക്കാം"
+   ],
+   "badge": "",
+   "location": ""
+  },
+  {
+   "narration": "ഡിജിലോക്കർ വെരിഫിക്കേഷൻ പൂർത്തിയാക്കാത്തവർക്കോ പ്രൊഫൈലിൽ അപാകതയുള്ളവർക്കോ പ്രൊവിഷണൽ അഡ്മിറ്റ് കാർഡ് മാത്രമേ ലഭിക്കൂ. ഇവർ ഒറിജിനൽ രേഖകളുമായി പരീക്ഷാ കേന്ദ്രത്തിൽ പോകേണ്ടിവരും.",
+   "keywords": "documents verification",
+   "image_prompt": "An Indian student holding an admit card looking worried while checking a laptop screen, digital painting style.",
+   "wiki_title": "DigiLocker",
+   "search_queries": [
+    "Aadhaar card DigiLocker mobile phone verification",
+    "student with examination admit card"
+   ],
+   "title": "പ്രൊവിഷണൽ കാർഡുകൾ",
+   "points": [
+    "അപാകതയുള്ള പ്രൊഫൈലുകൾ",
+    "പ്രൊവിഷണൽ അഡ്മിറ്റ് കാർഡ്",
+    "ഒറിജിനൽ രേഖകൾ കരുതണം"
+   ],
+   "badge": "",
+   "location": ""
+  },
+  {
+   "narration": "രജിസ്ട്രേഷന് ശേഷം ഡിജിലോക്കർ അക്കൗണ്ട് ഡിലീറ്റ് ചെയ്യുകയോ മാറ്റങ്ങൾ വരുത്തുകയോ ചെയ്യരുതെന്ന് ഐഐടി മദ്രാസ് മുന്നറിയിപ്പ് നൽകുന്നു. ഇത് ഭാവിയിൽ പരീക്ഷാ ഫലം തടസ്സപ്പെടാൻ കാരണമായേക്കാം.",
+   "keywords": "smartphone security warning",
+   "image_prompt": "A smartphone showcasing the DigiLocker app with a yellow warning icon, digital illustration style.",
+   "wiki_title": "DigiLocker",
+   "search_queries": [
+    "DigiLocker app on Android screen",
+    "warning notification on smartphone screen"
+   ],
+   "title": "മുന്നറിയിപ്പ്!",
+   "points": [
+    "അക്കൗണ്ട് ഡിലീറ്റ് ചെയ്യരുത്",
+    "ഫലം തടസ്സപ്പെടാം",
+    "ലിങ്ക് സജീവമായിരിക്കണം"
+   ],
+   "badge": "",
+   "location": ""
+  },
+  {
+   "narration": "ഇത്തവണ റോബോട്ടിക്സ് ആൻഡ് ഓട്ടോമേഷൻ ഉൾപ്പെടുത്തി മുപ്പത് പേപ്പറുകൾ ഉണ്ട്. കമ്പ്യൂട്ടർ സയൻസ് പരീക്ഷ മൂന്ന് വ്യത്യസ്ത ഷിഫ്റ്റുകളിലായാണ് നടത്തുന്നത്.",
+   "keywords": "robotics research lab",
+   "image_prompt": "An advanced robotics arms in a engineering research lab, high-tech, digital painting style.",
+   "wiki_title": "Robotics",
+   "search_queries": [
+    "robotics engineering laboratory",
+    "computer science exam lab"
+   ],
+   "title": "പുതിയ മാറ്റങ്ങൾ",
+   "points": [
+    "റോബോട്ടിക്സ് ഉൾപ്പെടുത്തി",
+    "CS പരീക്ഷയ്ക്ക് 3 ഷിഫ്റ്റുകൾ",
+    "മൊത്തം 30 പേപ്പറുകൾ"
+   ],
+   "badge": "",
+   "location": ""
+  },
+  {
+   "narration": "ജനുവരി നാലിന് ഗോപ്സ് പോർട്ടലിൽ കയറി നിങ്ങളുടെ യാത്രാ സ്ലിപ്പ് ഡൗൺലോഡ് ചെയ്യുക. പ്രൊവിഷണൽ സ്റ്റാറ്റസ് കാണിക്കുകയാണെങ്കിൽ ഉടൻ തന്നെ സോണൽ ഓഫീസുമായി ബന്ധപ്പെടണം.",
+   "keywords": "laptop student typing",
+   "image_prompt": "Close-up of hands typing on a laptop displaying the gate exam registration portal, digital illustration.",
+   "wiki_title": "Indian Institute of Technology Madras",
+   "search_queries": [
+    "student browsing computer",
+    "GATE exam application portal gate2027 iitm ac in"
+   ],
+   "title": "നിങ്ങൾ ചെയ്യേണ്ടത്",
+   "points": [
+    "പോർട്ടൽ പരിശോധിക്കുക",
+    "സ്ലിപ്പ് ഡൗൺലോഡ് ചെയ്യുക",
+    "സോണൽ ഓഫീസിൽ അറിയിക്കുക"
+   ],
+   "badge": "",
+   "location": ""
+  },
+  {
+   "narration": "കുട്ടേട്ടൻ പേജ് ഫോളോ ചെയ്യാൻ മറക്കല്ലേ!",
+   "keywords": "social media follow",
+   "image_prompt": "A modern follow button icon with social media styling, high resolution, digital design.",
+   "wiki_title": "",
+   "search_queries": [
+    "follow button graphic",
+    "subscribe hand click"
+   ],
+   "title": "ഫോളോ ചെയ്യൂ",
+   "points": [
+    "കുട്ടേട്ടൻ",
+    "ഫോളോ ചെയ്യാൻ മറക്കല്ലേ"
+   ],
+   "badge": "",
+   "location": ""
+  }
+ ],
+ "caption": "യാത്രാച്ചെലവ് കുറയ്ക്കാൻ പുതിയ സ്ലിപ്പുമായി ഐഐടി മദ്രാസ്! 🎫\n\nഗേറ്റ് (GATE 2027) പരീക്ഷ എഴുതുന്ന ഉദ്യോഗാർത്ഥികൾക്കായി പരീക്ഷയുടെ സംഘാടകരായ ഐഐടി മദ്രാസ് ചരിത്രത്തിലാദ്യമായി ജനുവരി 4, 2027-ന് സിറ്റി ഇന്റിമേഷൻ സ്ലിപ്പ് പുറത്തിറക്കുന്നു. പരീക്ഷ നടക്കുന്ന നഗരം നേരത്തെ മനസ്സിലാക്കി യാത്രാ ആസൂത്രണവും താമസ സൗകര്യങ്ങളും മുൻകൂട്ടി ഒരുക്കാൻ ഇത് വിദ്യാർത്ഥികളെ സഹായിക്കും. ഫെബ്രുവരി 6, 7, 13, 14, 20, 21 തീയതികളിലാണ് ഈ കമ്പ്യൂട്ടർ അധിഷ്ഠിത പരീക്ഷകൾ നടക്കുക. ആദ്യമായാണ് ഇത്തരമൊരു സൗകര്യം പരീക്ഷാർത്ഥികൾക്കായി ഒരുങ്ങുന്നത്.\n\nമുൻകാലങ്ങളിൽ അഡ്മിറ്റ് കാർഡുകൾ വരുമ്പോൾ മാത്രമാണ് പരീക്ഷാ കേന്ദ്രങ്ങളെക്കുറിച്ച് വിവരങ്ങൾ ലഭിച്ചിരുന്നത്. ഇത് അവസാന നിമിഷത്തെ യാത്രാ ക്ലേശങ്ങൾക്കും ട്രെയിൻ-ഫ്ലൈറ്റ് ടിക്കറ്റുകളുടെ ഉയർന്ന ചാർജുകൾക്കും കാരണമായിരുന്നു. പുതിയ സംവിധാനം വരുന്നതോടെ ഗ്രാമീണ മേഖലകളിൽ നിന്നുള്ള കുട്ടികൾക്ക് വരെ മുൻകൂട്ടി കുറഞ്ഞ ചെലവിൽ യാത്രകൾ പ്ലാൻ ചെയ്യാം. പബ്ലിക് സെക്ടർ അണ്ടർടേക്കിംഗുകളും വിദ്യാഭ്യാസ വിദഗ്ദ്ധരും ഐഐടിയുടെ ഈ ജനകീയ തീരുമാനത്തെ അഭിനന്ദിച്ചു.\n\nഅതേസമയം ഡിജിലോക്കർ വെരിഫിക്കേഷൻ കർശനമാക്കിയതോടെ പല വിദ്യാർത്ഥികളുടെയും പ്രൊഫൈലുകളിൽ അപാകതകൾ കണ്ടെത്തുകയും തുടർന്ന് അഡ്മിറ്റ് കാർഡുകൾ പ്രൊവിഷണൽ സ്റ്റാറ്റസിലേക്ക് മാറ്റുകയും ചെയ്തിട്ടുണ്ട്. ഇത്തരം വിദ്യാർത്ഥികൾ ഒറിജിനൽ തിരിച്ചറിയൽ രേഖകളുമായി മാത്രമേ പരീക്ഷാ കേന്ദ്രങ്ങളിൽ പ്രവേശിക്കാൻ പാടുള്ളൂ. രജിസ്ട്രേഷന് ശേഷം ഒരു കാരണവശാലും ഡിജിലോക്കർ അക്കൗണ്ട് ഡിലീറ്റ് ചെയ്യരുതെന്നും അല്ലാത്തപക്ഷം സ്കോർ കാർഡുകൾ നൽകുന്നത് തടസ്സപ്പെടുമെന്നും ഐഐടി മദ്രാസ് മുന്നറിയിപ്പ് നൽകിയിട്ടുണ്ട്.\n\nപുതിയ മാറ്റങ്ങളുടെ ഭാഗമായി ഇത്തവണ റോബോട്ടിക്സ് ആൻഡ് ഓട്ടോമേഷൻ എന്ന പുതിയ മുപ്പതാമത് പേപ്പർ കൂടി ഉൾപ്പെടുത്തിയിട്ടുണ്ട്. കൂടാതെ കമ്പ്യൂട്ടർ സയൻസ് പരീക്ഷയ്ക്ക് റെക്കോർഡ് രജിസ്ട്രേഷൻ ഉള്ളതിനാൽ ആദ്യമായി മൂന്ന് ഷിഫ്റ്റുകളിലായാണ് പരീക്ഷ നടക്കുന്നത്. രണ്ട് ആഴ്ചയ്ക്ക് പകരം മൂന്ന് വാരാന്ത്യങ്ങളിലായി പരീക്ഷ ക്രമീകരിച്ചിരിക്കുന്നു. അപേക്ഷകർ ജനുവരി 4-ന് gate2027.iitm.ac.in എന്ന വെബ്സൈറ്റ് സന്ദർശിച്ച് സ്ലിപ്പുകൾ ഡൗൺലോഡ് ചെയ്യണം.\n\nസാങ്കേതികമായ ഇത്തരം വെരിഫിക്കേഷനുകൾ പരീക്ഷാ പ്രക്രിയയിലെ സുതാര്യത വർദ്ധിപ്പിക്കാൻ ഉപകരിക്കുമോ, അതോ സാധാരണക്കാരായ വിദ്യാർത്ഥികൾക്ക് ഇത് ഓൺലൈൻ പ്രതിസന്ധികൾ മാത്രമാണോ ഉണ്ടാക്കുന്നത്?\n\n#GATE2027 #IITMadras #DigiLocker #EngineeringStudents #GATEUpdate #EducationNewsKerala #KuttettanNews",
+ "cover": {
+  "tag": "അപ്ഡേറ്റ്",
+  "top": "ഗേറ്റ് പരീക്ഷയിൽ",
+  "big": "വൻ മാറ്റങ്ങൾ!",
+  "highlight": "ജനുവരി 4-ന് വരും",
+  "teaser": "യാത്രാച്ചെലവ് പകുതിയാക്കാൻ പുതിയ സ്ലിപ്പ",
+  "art_prompt": "A modern technological abstract graphic representation of IIT Madras campus or educational exam center theme with blue and orange neon lightings, without any text, letters or realistic human faces."
+ }
 }
