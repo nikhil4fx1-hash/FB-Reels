@@ -5,6 +5,7 @@ import re
 import sys
 import json
 import time
+import html
 import subprocess
 import requests
 import feedparser
@@ -14,9 +15,10 @@ GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY")
 TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN")
 CHAT = os.environ.get("TELEGRAM_CHAT_ID")
 STATE_FILE = "pending.json"
-BUSY = {"waiting_media", "planning", "posting"}   # a reel is in progress: don't disturb
+BUSY = {"waiting_media", "planning", "posting"}   # kept for reference; trends continue independently
 MAX_TOPICS = 8
 MAX_SEEN = 60
+MAX_HISTORY = 30
 UA = {"User-Agent": "Mozilla/5.0"}
 
 
@@ -59,6 +61,15 @@ def tg_send(text):
     return ok
 
 
+def tg_send_html(text):
+    r = requests.post(f"https://api.telegram.org/bot{TOKEN}/sendMessage",
+                      data={"chat_id": CHAT, "text": text[:3800], "parse_mode": "HTML"}, timeout=60).json()
+    if r.get("ok"):
+        return True
+    plain = re.sub(r"<[^>]+>", "", text)
+    return tg_send(plain)
+
+
 def load_state():
     try:
         with open(STATE_FILE, encoding="utf-8") as f:
@@ -84,7 +95,7 @@ def pull_latest_state():
 
 
 def sync_state_to_git(state, manual=False):
-    """Pushes pending.json to origin/main BEFORE sending the Telegram list."""
+    """Pushes suggestions/history to origin/main without clobbering an active reel's status."""
     save_state(state)
     if not os.path.isdir(".git"):
         return True
@@ -95,18 +106,18 @@ def sync_state_to_git(state, manual=False):
             subprocess.run(["git", "fetch", "origin", "main"], check=True)
             subprocess.run(["git", "reset", "--hard", "origin/main"], check=True)
             latest = load_state() or {}
-            if latest.get("status") in BUSY or (not manual and latest.get("status") == "choosing"):
-                print(f"⏸️ ഇതിനിടയിൽ മറ്റൊരു റീൽ തുടങ്ങി ({latest.get('status')}), സജഷൻ നിർത്തുന്നു.")
-                return False
-            latest["status"] = "choosing"
+            cur_status = latest.get("status")
             latest["suggestions"] = state["suggestions"]
+            latest["suggestion_history"] = state["suggestion_history"]
             latest["suggested_at"] = state["suggested_at"]
             latest["seen_topics"] = state["seen_topics"]
+            if cur_status not in BUSY:
+                latest["status"] = "choosing"
             save_state(latest)
             subprocess.run(["git", "add", STATE_FILE], check=True)
             if subprocess.run(["git", "diff", "--cached", "--quiet"]).returncode == 0:
                 return True
-            subprocess.run(["git", "commit", "-m", "reels: update state"], check=True)
+            subprocess.run(["git", "commit", "-m", "reels: update suggestions"], check=True)
             if subprocess.run(["git", "push", "origin", "main"]).returncode == 0:
                 return True
             time.sleep(2)
@@ -247,6 +258,31 @@ Respond ONLY with one valid JSON object, no markdown:
     return fresh[:MAX_TOPICS]
 
 
+def send_topics_individually(topics, history, now_ist, busy_now):
+    header = f"🔥 ട്രെൻഡിങ് വിഷയങ്ങൾ ({now_ist:%H:%M}) — ഓരോന്നും ടച്ച് ചെയ്ത് കോപ്പി ചെയ്യാം, അല്ലെങ്കിൽ /p1, /p2 അയക്കൂ:"
+    if busy_now:
+        header += "\nℹ️ നിലവിലെ റീൽ സ്റ്റേറ്റ് മാറ്റിയിട്ടില്ല."
+    if not tg_send(header):
+        return False
+
+    for i, t in enumerate(topics, 1):
+        topic_esc = html.escape(t["topic"])
+        ctx_line = f"\n↳ {html.escape(t['context'])}" if t.get("context") else ""
+        msg = f"<b>{i}.</b> <code>{topic_esc}</code>{ctx_line}\nSelect: <code>/p{i}</code>"
+        if not tg_send_html(msg):
+            return False
+        time.sleep(0.25)
+
+    if history:
+        recent = list(reversed(history[-6:]))
+        h_lines = ["📚 പഴയ സജഷനുകൾ (ഷോർട്ട് കോഡ്):"]
+        for idx, it in enumerate(recent, 1):
+            t_esc = html.escape(it.get("topic", ""))
+            h_lines.append(f"/h{idx} — <code>{t_esc}</code>")
+        tg_send_html("\n".join(h_lines))
+    return True
+
+
 # ---------------- main ----------------
 def main():
     if not TOKEN or not CHAT:
@@ -254,17 +290,9 @@ def main():
         sys.exit(1)
     manual = len(sys.argv) > 1 and sys.argv[1] == "manual"
     state = pull_latest_state()
-
-    if state.get("status") in BUSY:
-        print(f"ഒരു റീൽ പുരോഗമിക്കുന്നു ({state.get('status')}), നിർദ്ദേശങ്ങൾ ഒഴിവാക്കി.")
-        if manual:
-            tg_send("⏳ ഒരു റീൽ ഇപ്പോൾ തയ്യാറാകുന്നു. കഴിഞ്ഞ ശേഷം 'trends' വീണ്ടും അയക്കൂ, അല്ലെങ്കിൽ 'cancel' അയക്കൂ.")
-        return
-
-    # Automatic hourly runs must NEVER overwrite an open suggestion list you are choosing from
-    if not manual and state.get("status") == "choosing":
-        print("ഉപയോക്താവ് നിലവിലെ ലിസ്റ്റിൽ നിന്ന് തിരഞ്ഞെടുക്കാൻ കാത്തിരിക്കുന്നു, പുതിയ ലിസ്റ്റ് ഒഴിവാക്കി.")
-        return
+    busy_now = state.get("status") in BUSY
+    if busy_now:
+        print(f"ℹ️ റീൽ പുരോഗമിക്കുന്നു ({state.get('status')}), എങ്കിലും സജഷനുകൾ തുടരുന്നു.")
 
     print("📡 ട്രെൻഡിങ് വിവരങ്ങൾ ശേഖരിക്കുന്നു...")
     trends, news = fetch_google_trends(), fetch_news()
@@ -277,33 +305,30 @@ def main():
             tg_send("ഇപ്പോൾ ട്രെൻഡിങ് വിഷയങ്ങളൊന്നും കിട്ടിയില്ല. കുറച്ച് കഴിഞ്ഞ് വീണ്ടും 'trends' അയക്കൂ.")
         return
 
-    now_ist = datetime.utcnow() + timedelta(hours=5, minutes=30)
-    if len(topics) == 1:
-        t = topics[0]
-        lines = [f"🔥 ട്രെൻഡിങ് ({now_ist:%H:%M})", "", f"1. {t['topic']}"]
-        if t["context"]:
-            lines.append(f"   ↳ {t['context']}")
-        lines += ["", "ഇതിന്റെ റീൽ വേണമെങ്കിൽ  1  അല്ലെങ്കിൽ  yes  എന്ന് അയക്കൂ."]
-    else:
-        lines = [f"🔥 ട്രെൻഡിങ് വിഷയങ്ങൾ ({now_ist:%H:%M})", ""]
-        for i, t in enumerate(topics, 1):
-            lines.append(f"{i}. {t['topic']}")
-            if t["context"]:
-                lines.append(f"   ↳ {t['context']}")
-        lines += ["", "റീൽ വേണ്ട വിഷയത്തിന്റെ നമ്പർ മാത്രം അയക്കൂ (ഉദാ: 3).",
-                  "വേറെ വിഷയം വേണമെങ്കിൽ അത് ടൈപ്പ് ചെയ്ത് അയക്കൂ."]
+    history = list(state.get("suggestion_history") or [])
+    seen_hist = {norm(x.get("topic")) for x in history}
+    for t in topics:
+        k = norm(t["topic"])
+        if k not in seen_hist:
+            history.append({"topic": t["topic"], "context": t.get("context", "")})
+            seen_hist.add(k)
+    history = history[-MAX_HISTORY:]
 
-    state["status"] = "choosing"
+    now_ist = datetime.utcnow() + timedelta(hours=5, minutes=30)
+    if not busy_now:
+        state["status"] = "choosing"
     state["suggestions"] = topics
+    state["suggestion_history"] = history
     state["suggested_at"] = time.time()
     state["seen_topics"] = (seen + [t["topic"] for t in topics])[-MAX_SEEN:]
+
     if not sync_state_to_git(state, manual=manual):
         print("⏹️ സജഷൻ അയക്കുന്നത് ഒഴിവാക്കി.")
         return
 
-    if not tg_send("\n".join(lines)):
+    if not send_topics_individually(topics, history, now_ist, busy_now):
         sys.exit(1)
-    print(f"✅ {len(topics)} വിഷയങ്ങൾ അയച്ചു.")
+    print(f"✅ {len(topics)} വിഷയങ്ങൾ ഓരോന്നായി അയച്ചു.")
 
 
 if __name__ == "__main__":
