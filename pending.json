@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1798292036.9604893,
+ "status": "waiting_media",
+ "created": 1798292172.3412795,
  "offset": 141182807,
  "topic": "'ദേവസ്വത്തിന് ശബരിമല മാത്രമല്ല വേറെയും ക്ഷേത്രങ്ങളുണ്ട്'; ബോർഡംഗത്തിന്റെ വാക്കുകൾ വിവാദത്തിൽ!",
  "suggested_at": 1798291926.3655853,
@@ -120,30 +120,30 @@
   141182784
  ],
  "hook": {
-  "type": "hidden_item",
-  "verbal": "ബാങ്ക് അക്കൗണ്ടിൽ നിന്ന് പണം പോയാലും നിങ്ങളറിയാത്ത ഒരു പുതിയ മാറ്റം വരുന്നു.",
-  "text": "മെസ്സേജുകൾ നിർത്തുന്നു!"
+  "type": "number",
+  "verbal": "ആകെ ആയിരത്തി ഇരുനൂറ്റി അൻപത്തിനാല് ക്ഷേത്രങ്ങളുടെ കണക്ക് പറഞ്ഞ് ദേവസ്വം ബോർഡംഗം വിവാദത്തിലായിരിക്കുകയാണ്.",
+  "text": "1254 മറ്റ് ക്ഷേത്രങ്ങൾ!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "ചെറിയ യുപിഐ ഇടപാടുകളിൽ നിങ്ങൾ വരുത്തുന്ന വലിയ തെറ്റ് വരാൻ പോകുന്നു."
+   "text": "ശബരിമല വിവാദത്തിനിടെ ദേവസ്വം ബോർഡംഗം വരുത്തിവെച്ച വലിയൊരു അബദ്ധമുണ്ട്."
   },
   {
    "type": "number",
-   "text": "ജനുവരി ഒന്നുമുതൽ അഞ്ഞൂറ് രൂപ വരെയുള്ള യുപിഐ ഇടപാടുകളിൽ വൻ മാറ്റം."
+   "text": "ആകെ ആയിരത്തി ഇരുനൂറ്റി അൻപത്തിനാല് ക്ഷേത്രങ്ങളുടെ കണക്ക് പറഞ്ഞ് ബോർഡംഗം വിവാദത്തിലായി."
   },
   {
    "type": "result",
-   "text": "ഫോണിലേക്ക് വരുന്ന യുപിഐ എസ്എംഎസ് അലർട്ടുകൾ ജനുവരി മുതൽ നിലയ്ക്കും."
+   "text": "ഭക്തർ വലഞ്ഞ ശബരിമല തർക്കം പുതിയൊരു രാഷ്ട്രീയപ്പോരിലേക്ക് വഴിമാറി."
   },
   {
    "type": "hidden_item",
-   "text": "ബാങ്ക് അക്കൗണ്ടിൽ നിന്ന് പണം പോയാലും നിങ്ങളറിയാത്ത ഒരു പുതിയ മാറ്റം വരുന്നു."
+   "text": "ശബരിമലയിൽ ഭക്തർ ബുദ്ധിമുട്ടുമ്പോൾ ബോർഡംഗം മുന്നോട്ട് വെച്ച ആ വിചിത്ര ന്യായം."
   },
   {
    "type": "secret",
-   "text": "അഞ്ഞൂറ് രൂപയ്ക്ക് താഴെയുള്ള യുപിഐ മെസ്സേജുകൾ നിർത്താൻ ആർബിഐ തീരുമാനിച്ച രഹസ്യം."
+   "text": "മന്ത്രി ശബരിമലയിൽ ഇരുമുടിക്കെട്ടുമായി എത്തിയതിന് പിന്നിൽ ആരും കാണാത്ത രാഷ്ട്രീയമുണ്ട്."
   }
  ],
  "style": "slides",
@@ -256,5 +256,142 @@
    "topic": "നെറ്റ്ഫ്ലിക്സ് സീരീസ് 'എമിലി ഇൻ പാരീസ്' വൻ ക്ലൈമാക്സോടെ അവസാന ഭാഗങ്ങൾ പുറത്തിറങ്ങി!",
    "context": "ലോകമെമ്പാടും വലിയ ആരാധകരുള്ള നെറ്റ്ഫ്ലിക്സിന്റെ സൂപ്പർഹിറ്റ് റോം-കോം സീരീസായ 'എമിലി ഇൻ പാരീസ്' ആറാം സീസണോടെ അവസാന എപ്പിസോഡുകളിലേക്ക് എത്തിയതിന്റെ ചർച്ചകൾ സജീവം."
   }
- ]
+ ],
+ "scenes": [
+  {
+   "narration": "ആകെ ആയിരത്തി ഇരുനൂറ്റി അൻപത്തിനാല് ക്ഷേത്രങ്ങളുടെ കണക്ക് പറഞ്ഞ് ദേവസ്വം ബോർഡംഗം വിവാദത്തിലായിരിക്കുകയാണ്.",
+   "keywords": "temple kerala board",
+   "image_prompt": "A close-up shot of a traditional bronze oil lamp burning bright inside a temple courtyard in Kerala, warm lighting, cinematic focus.",
+   "wiki_title": "Travancore Devaswom Board",
+   "search_queries": [
+    "Kerala temple lamps",
+    "Travancore Devaswom Board logo"
+   ],
+   "title": "വിവാദം",
+   "badge": "ALERT",
+   "location": "ശബരിമല",
+   "points": [
+    "1254 ക്ഷേത്രങ്ങൾ!",
+    "ബോർഡംഗത്തിന്റെ വാക്കുകൾ",
+    "വിവാദം കത്തുന്നു"
+   ]
+  },
+  {
+   "narration": "രണ്ടായിരത്തി ഇരുപത്തിയാറ് ഡിസംബർ മണ്ഡലകാലത്തെ വൻ ഭക്തജനത്തിരക്കിൽ ശബരിമലയിൽ വലിയ പ്രതിസന്ധി ഉടലെടുത്ത സാഹചര്യത്തിലാണ് ഈ പുതിയ തർക്കം.",
+   "keywords": "sabarimala pilgrim queue",
+   "image_prompt": "A long queue of devotees dressed in traditional black and blue attire walking up a misty mountain path in Kerala, realistic.",
+   "wiki_title": "Sabarimala Temple",
+   "search_queries": [
+    "Sabarimala pilgrims queue trekking",
+    "Sabarimala forest path"
+   ],
+   "title": "പശ്ചാത്തലം",
+   "badge": "UPDATE",
+   "location": "പമ്പ",
+   "points": [
+    "മണ്ഡലകാലം 2026",
+    "വൻ ജനത്തിരക്ക്",
+    "രൂക്ഷമായ പ്രതിസന്ധി"
+   ]
+  },
+  {
+   "narration": "ശബരിമലയിൽ ക്രമീകരണങ്ങൾ അവലോകനം ചെയ്യാൻ ബോർഡംഗങ്ങളായ കെ രാജുവും സന്തോഷ് കുമാറും സ്ഥലത്തില്ലെന്ന് ദേവസ്വം മന്ത്രി കെ മുരളീധരൻ പരസ്യമായി വിമർശിച്ചിരുന്നു.",
+   "keywords": "politician press conference kerala",
+   "image_prompt": "A middle-aged south Indian politician speaking at a press conference with multiple microphones in front of him, professional setup.",
+   "wiki_title": "K. Muraleedharan",
+   "search_queries": [
+    "Kerala politician press meet",
+    "Devaswom Minister Kerala"
+   ],
+   "title": "മന്ത്രിയുടെ വിമർശനം",
+   "badge": "BREAKING",
+   "location": "തിരുവനന്തപുരം",
+   "points": [
+    "ബോർഡംഗങ്ങൾ എത്തിയില്ല",
+    "ചോദ്യം ചെയ്ത് മന്ത്രി",
+    "ഭരണപരമായ ഭിന്നത"
+   ]
+  },
+  {
+   "narration": "ഇതിനാണ് തങ്ങൾക്ക് ശബരിമല മാത്രമല്ല ആയിരത്തി ഇരുനൂറ്റി അൻപത്തിനാല് മറ്റ് ക്ഷേത്രങ്ങളിലെ ഉത്സവങ്ങളുടെ മേൽനോട്ടം വഹിക്കാനുണ്ടെന്ന് കെ രാജു മറുപടി നൽകിയത്.",
+   "keywords": "traditional kerala festival",
+   "image_prompt": "A vibrant traditional festival in Kerala with decorated parasols and ritualistic oil lamps under the evening sky, cinematic.",
+   "wiki_title": "K. Raju",
+   "search_queries": [
+    "Kerala temple festival crowd",
+    "Traditional festival Kerala"
+   ],
+   "title": "മറുപടി",
+   "badge": "INFO",
+   "location": "കൊല്ലം",
+   "points": [
+    "ശബരിമല മാത്രമല്ല",
+    "മറ്റ് ചുമതലകൾ",
+    "കെ രാജുവിന്റെ ന്യായീകരണം"
+   ]
+  },
+  {
+   "narration": "യുഡിഎഫ് മന്ത്രിയും എൽഡിഎഫ് മുൻപ് നിയമിച്ച ബോർഡംഗങ്ങളും തമ്മിലുള്ള ഈ പരോക്ഷ യുദ്ധം ശബരിമലയിലെ ഭക്തരെയാണ് കൂടുതൽ ബുദ്ധിമുട്ടിലാക്കുന്നത്.",
+   "keywords": "political protest rally kerala",
+   "image_prompt": "A peaceful protest march in Kerala with workers holding flags along a scenic green highway, overcast sky.",
+   "wiki_title": "Pinarayi Vijayan",
+   "search_queries": [
+    "Kerala political protest road",
+    "Sabarimala controversy protest"
+   ],
+   "title": "രാഷ്ട്രീയ പോര്",
+   "badge": "REPORT",
+   "location": "പത്തനംതിട്ട",
+   "points": [
+    "യുഡിഎഫ് വേഴ്സസ് എൽഡിഎഫ്",
+    "അധികാര വടംവലി",
+    "ബുദ്ധിമുട്ടിൽ ഭക്തർ"
+   ]
+  },
+  {
+   "narration": "നിലവിൽ പമ്പയിൽ പ്രത്യേക അവലോകന യോഗം വിളിച്ച് പ്രശ്നങ്ങൾ പരിഹരിക്കാനും സൗകര്യങ്ങൾ ഉറപ്പാക്കാനുമുള്ള തയ്യാറെടുപ്പിലാണ് സർക്കാർ.",
+   "keywords": "government meeting room office",
+   "image_prompt": "A modern government board room in Kerala with officials sitting around a long wooden table during a serious review meeting.",
+   "wiki_title": "Sabarimala Temple",
+   "search_queries": [
+    "Sabarimala review meeting",
+    "Kerala government administration"
+   ],
+   "title": "ഇനി എന്ത്?",
+   "badge": "LATEST",
+   "location": "പമ്പ",
+   "points": [
+    "അവലോകന യോഗം",
+    "പ്രശ്നങ്ങൾ പരിഹരിക്കും",
+    "ഭക്തർക്ക് ആശ്വാസം"
+   ]
+  },
+  {
+   "narration": "കൂടുതൽ വാർത്തകൾക്കും വിശദീകരണങ്ങൾക്കുമായി കുട്ടേട്ടൻ ഫോളോ ചെയ്യാൻ മറക്കല്ലേ.",
+   "keywords": "social media follow",
+   "image_prompt": "A clean, modern minimalist logo icon of a social media following screen on a dark background.",
+   "wiki_title": "",
+   "search_queries": [
+    "social media follow notification",
+    "phone screen app follow icon"
+   ],
+   "title": "ഫോളോ ചെയ്യൂ",
+   "badge": "",
+   "location": "",
+   "points": [
+    "കുട്ടേട്ടൻ",
+    "ഫോളോ ചെയ്യാൻ",
+    "മറക്കല്ലേ"
+   ]
+  }
+ ],
+ "caption": "ദേവസ്വത്തിന് ശബരിമല മാത്രമല്ല വേറെയും ക്ഷേത്രങ്ങളുണ്ട്! 🚩\n\nരണ്ടായിരത്തി ഇരുപത്തിയാറ് ഡിസംബറിലെ മണ്ഡലകാലത്ത് ശബരിമലയിൽ അനുഭവപ്പെട്ട വൻ ഭക്തജനത്തിരക്കും തിരക്കും തുടർന്നുണ്ടായ ബുദ്ധിമുട്ടുകളും വലിയ ചർച്ചയായിരുന്നു. ഈ പശ്ചാത്തലത്തിലാണ് തിരുവിതാംകൂർ ദേവസ്വം ബോർഡ് അംഗമായ കെ രാജുവിന്റെ പ്രതികരണം വൻ വിവാദത്തിന് വഴിവെച്ചിരിക്കുന്നത്. ദേവസ്വം ബോർഡിന് കീഴിൽ ശബരിമല മാത്രമല്ല ഉള്ളതെന്നും, ആയിരത്തി ഇരുനൂറ്റി അൻപത്തിനാല് മറ്റ് ക്ഷേത്രങ്ങൾ കൂടിയുണ്ടെന്നുമുള്ള അദ്ദേഹത്തിന്റെ മറുപടിയാണ് ഇപ്പോൾ ചർച്ചയായിരിക്കുന്നത്. ബോർഡംഗങ്ങളുടെ ശബരിമലയിലെ അഭാവത്തെക്കുറിച്ചുള്ള വിമർശനത്തിന് പിന്നാലെയായിരുന്നു ഈ പ്രതികരണം.\n\nകേരള നിയമസഭാ തെരഞ്ഞെടുപ്പിന് പിന്നാലെ കോൺഗ്രസ് നേതൃത്വത്തിലുള്ള യുഡിഎഫ് സർക്കാർ അധികാരത്തിൽ വരികയും കെ മുരളീധരൻ ദേവസ്വം മന്ത്രിയാകുകയും ചെയ്തു. എന്നാൽ ബോർഡംഗങ്ങളായ കെ രാജുവും സന്തോഷ് കുമാറും മുൻ എൽഡിഎഫ് സർക്കാരിന്റെ കാലത്തെ നിയമനങ്ങളാണ്. ഈ രാഷ്ട്രീയ വ്യത്യാസങ്ങൾ പരസ്യമായ വാക്പോരിലേക്ക് നയിക്കുകയായിരുന്നു. ശബരിമലയിലെ ബുദ്ധിമുട്ടുകൾ ചൂണ്ടിക്കാട്ടി മന്ത്രി ബോർഡംഗങ്ങൾ അവിടെ ഹാജരാകാത്തതിനെ പരസ്യമായി ചോദ്യം ചെയ്തിരുന്നു. ഇതിന് മറുപടിയായാണ് തങ്ങൾക്ക് മറ്റ് ജില്ലകളിലെ നൂറുകണക്കിന് ക്ഷേത്രങ്ങളിലെ ഉത്സവങ്ങളുടെ മേൽനോട്ടം വഹിക്കേണ്ടതുണ്ടെന്ന് ബോർഡംഗങ്ങൾ വിശദീകരിച്ചത്.\n\nക്രമസമാധാനവും തിരക്ക് നിയന്ത്രണവും പോലീസിന്റെയും ആഭ്യന്തര വകുപ്പിന്റെയും ചുമതലയാണെന്നും, ഭക്ഷണം, വെള്ളം തുടങ്ങിയ സൗകര്യങ്ങൾ ഒരുക്കുന്നതിൽ ബോർഡ് വീഴ്ച വരുത്തിയിട്ടില്ലെന്നും അംഗങ്ങൾ വാദിക്കുന്നു. എന്നാൽ ഇത്രയും വലിയ തീർത്ഥാടന പ്രതിസന്ധി നിലനിൽക്കുമ്പോൾ ഉത്തരവാദിത്തപ്പെട്ടവർ മാറിനിൽക്കുന്നത് ശരിയല്ലെന്നാണ് ഭക്തരും മറ്റ് സംഘടനകളും ആരോപിക്കുന്നത്. നിലവിൽ പമ്പയിൽ പ്രത്യേക അവലോകന യോഗം വിളിച്ച് പ്രശ്നങ്ങൾ പരിഹരിക്കാനും കൂടുതൽ സൗകര്യങ്ങൾ ഒരുക്കാനുമുള്ള തയ്യാറെടുപ്പിലാണ് സർക്കാർ.\n\nശബരിമല പോലുള്ള വലിയൊരു തീർത്ഥാടന കേന്ദ്രത്തിലെ പ്രശ്നങ്ങൾ പരിഹരിക്കാൻ സർക്കാരും ദേവസ്വം ബോർഡും യോജിച്ച് പ്രവർത്തിക്കുകയല്ലേ വേണ്ടത്? രാഷ്ട്രീയ വടംവലികൾ ഇത്തരം നിർണായക ഘട്ടങ്ങളെ ബാധിക്കുന്നത് ഭക്തരോടുള്ള അവഗണനയല്ലേ? നിങ്ങളുടെ അഭിപ്രായം താഴെ പങ്കുവെക്കൂ.\n\n#Sabarimala #DevaswomBoard #KeralaNews #KeralaPolitics #KuttettanNews #SabarimalaControversy #TempleNews\n\nഉറവിടം: manoramaonline.com, asianetnews.com, mathrubhumi.com, thehindu.com",
+ "cover": {
+  "tag": "ബ്രേക്കിംഗ്",
+  "top": "ശബരിമല വിവാദം",
+  "big": "ബോർഡംഗത്തിന്റെ",
+  "highlight": "പ്രതികരണം വിവാദത്തിൽ!",
+  "teaser": "1254 ക്ഷേത്രങ്ങളുടെ കണക്ക് പറഞ്ഞ്...",
+  "art_prompt": "An atmospheric and dramatic close-up of a traditional oil lamp burning brightly on a stone floor of an ancient temple, golden hour light, cinematic, textless"
+ }
 }
