@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1798303262.387887,
+ "status": "waiting_media",
+ "created": 1798303476.024274,
  "offset": 141182810,
  "topic": "കമ്പിളി പുതപ്പും തോർത്തും വീട്ടിലേക്ക് കൊണ്ടുപോയാൽ പണി കിട്ടും; റെയിൽവേയിൽ വൻ പിഴ!",
  "suggested_at": 1798302702.1302874,
@@ -121,29 +121,29 @@
  ],
  "hook": {
   "type": "hidden_item",
-  "verbal": "ഒരു മെസ്സേജ് അയച്ചാൽ നമ്മുടെ എല്ലാ പണികളും ചെയ്തു തരുന്ന വിപ്ലവകരമായ പുതിയ സംവിധാനം വാട്സ്ആപ്പിൽ എത്തിക്കഴിഞ്ഞു.",
-  "text": "വാട്സ്ആപ്പിൽ വിപ്ലവകരമായ മാറ്റം!"
+  "verbal": "ട്രെയിനിൽ സൗജന്യമായി കിട്ടുന്ന ആ സാധനം വീടണച്ചാൽ പണി കിട്ടും.",
+  "text": "ട്രെയിൻ പുതപ്പ് മാറ്റിയാൽ പണി കിട്ടും!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "പലരും വാട്സ്ആപ്പ് മെസ്സേജ് അയക്കാൻ മാത്രം ഉപയോഗിക്കുമ്പോൾ ഈ പുതിയ ഫീച്ചർ ആരും അറിയുന്നില്ല."
+   "text": "ട്രെയിനിലെ പുതപ്പ് വീട്ടിലേക്ക് കൊണ്ടുപോകുന്നവർ ഈ അബദ്ധം ഒഴിവാക്കുക."
   },
   {
    "type": "number",
-   "text": "ഇരുപതോളം വലിയ ബ്രാൻഡുകളിൽ ഫുഡും ടിക്കറ്റും ബുക്ക് ചെയ്യാൻ വാട്സ്ആപ്പ് പുതിയ സംവിധാനം കൊണ്ടുവന്നു."
+   "text": "രണ്ടായിരം രൂപ പിഴ വരുത്തുന്ന ട്രെയിൻ യാത്രയിലെ വലിയ മണ്ടത്തരം."
   },
   {
    "type": "result",
-   "text": "വാട്സ്ആപ്പ് വഴി ഫുഡും ടിക്കറ്റുകളും ഇനി നമ്മൾ ചോദിക്കാതെ എഐ തനിയെ ബുക്ക് ചെയ്യും."
+   "text": "ട്രെയിൻ പുതപ്പും ടവ്വലും വീട്ടിലെത്തിച്ചാൽ കനത്ത തുക പിഴയൊടേണ്ടി വരും."
   },
   {
    "type": "hidden_item",
-   "text": "ഒരു മെസ്സേജ് അയച്ചാൽ നമ്മുടെ എല്ലാ പണികളും ചെയ്തു തരുന്ന വിപ്ലവകരമായ പുതിയ സംവിധാനം വാട്സ്ആപ്പിൽ എത്തിക്കഴിഞ്ഞു."
+   "text": "ട്രെയിനിൽ സൗജന്യമായി കിട്ടുന്ന ആ സാധനം വീടണച്ചാൽ പണി കിട്ടും."
   },
   {
    "type": "secret",
-   "text": "വാട്സ്ആപ്പിൽ നിങ്ങളുടെ പേരിൽ സ്വന്തമായി ഒരു കമ്പ്യൂട്ടർ പശ്ചാത്തലത്തിൽ പ്രവർത്തിക്കാൻ തുടങ്ങുന്ന കാര്യം രഹസ്യമാണ്."
+   "text": "ആളുകൾ അറിയാത്ത റെയിൽവേയുടെ പുതിയ കർശന നിയമം ഇതാ."
   }
  ],
  "style": "slides",
@@ -312,5 +312,135 @@
    "topic": "ഉത്തരേന്ത്യയിൽ കനത്ത ശൈത്യതരംഗം; പലയിടത്തും റെഡ് അലർട്ട് പ്രഖ്യാപിച്ചു!",
    "context": "ഉത്തർപ്രദേശ്, ഗുജറാത്ത്, ഹിമാചൽ പ്രദേശ് തുടങ്ങി ഇന്ത്യയുടെ പല ഭാഗങ്ങളിലും താപനില അതിവേഗം താഴുന്നതോടെ കാലാവസ്ഥ വകുപ്പ് റെഡ് അലർട്ട് നൽകി."
   }
- ]
+ ],
+ "scenes": [
+  {
+   "narration": "ട്രെയിനിൽ സൗജന്യമായി കിട്ടുന്ന ആ സാധനം വീടണച്ചാൽ പണി കിട്ടും.",
+   "keywords": "train blanket railway",
+   "image_prompt": "Cinematic shot of Indian Railways AC coach interior with passenger seats and blankets, dramatic lighting, high quality",
+   "wiki_title": "Indian Railways",
+   "search_queries": [
+    "Indian Railways AC coach interior",
+    "train blanket pillow India"
+   ],
+   "title": "പുതിയ നിയമം",
+   "badge": "ALERT",
+   "location": "ഇന്ത്യ",
+   "points": [
+    "ട്രെയിൻ പുതപ്പ് വീടണച്ചാൽ",
+    "വലിയ പിഴയെന്ന് പ്രചാരണം"
+   ]
+  },
+  {
+   "narration": "യാത്രകളിൽ ലഭിക്കുന്ന കമ്പിളി പുതപ്പും ടവ്വലുകളും വീട്ടിലേക്ക് കൊണ്ടുപോയാൽ രണ്ടായിരം രൂപ ഓൺ ദി സ്പോട്ട് പിഴ ചുമത്തുമെന്നാണ് പ്രചാരണം.",
+   "keywords": "fine railway penalty",
+   "image_prompt": "Close up of railway ticket examiner checking documents inside train, professional lighting, realistic",
+   "wiki_title": "Railway Protection Force",
+   "search_queries": [
+    "Railway TTE checking tickets India",
+    "Indian railways fine penalty"
+   ],
+   "title": "പ്രചാരണം",
+   "badge": "UPDATE",
+   "location": "ന്യൂഡൽഹി",
+   "points": [
+    "രണ്ടായിരം രൂപ ഓൺ ദി സ്പോട്ട് പിഴ",
+    "പുതിയ നിയമ ഭേദഗതി വരുമെന്ന് റിപ്പോർട്ട്"
+   ]
+  },
+  {
+   "narration": "എന്നാൽ ഇത്തരത്തിലുള്ള ഒരു പ്രത്യേക രണ്ടായിരം രൂപ പിഴ വ്യവസ്ഥ ഔദ്യോഗികമായി റെയിൽവേ ബോർഡ് ഇതുവരെ സ്ഥിരീകരിച്ചിട്ടില്ല.",
+   "keywords": "railway board official news",
+   "image_prompt": "Indian Railways train moving through landscape at sunset, cinematic composition, high resolution",
+   "wiki_title": "Railway Board",
+   "search_queries": [
+    "Indian Railways train exterior landscape",
+    "Railway board headquarters India"
+   ],
+   "title": "വസ്തുത",
+   "badge": "FACT CHECK",
+   "location": "ഇന്ത്യ",
+   "points": [
+    "ഔദ്യോഗിക സ്ഥിരീകരണമില്ല",
+    "വ്യാജ പ്രചാരണങ്ങൾക്ക് സാധ്യത"
+   ]
+  },
+  {
+   "narration": "എ സി ക്ലാസുകളിൽ യാത്രക്കാർക്ക് നൽകുന്ന പുതപ്പുകളും തലയണകളും റെയിൽവേയുടെ ഔദ്യോഗിക വസ്തുവകകളാണ്.",
+   "keywords": "ac coach bedroll train amenities",
+   "image_prompt": "Clean train berth with clean white bedsheets and blankets in Indian Railways AC tier, realistic",
+   "wiki_title": "Air conditioning in trains in India",
+   "search_queries": [
+    "Indian railways AC coach bedroll service",
+    "train berth with blanket India"
+   ],
+   "title": "വസ്തുവകകൾ",
+   "badge": "",
+   "location": "ഇന്ത്യ",
+   "points": [
+    "എ സി ക്ലാസിലെ സൗകര്യങ്ങൾ",
+    "റെയിൽവേയുടെ ഔദ്യോഗിക വസ്തുക്കൾ"
+   ]
+  },
+  {
+   "narration": "പൊതുമുതൽ എടുത്തുമാറ്റുന്നത് റെയിൽവേ നിയമപ്രകാരം കുറ്റകരമാണ്. ഓരോ വർഷവും ലക്ഷക്കണക്കിന് രൂപയുടെ പുതപ്പുകളാണ് മോഷണം പോകുന്നത്.",
+   "keywords": "theft railway property rpf",
+   "image_prompt": "Railway Protection Force officers patrolling train station platform, serious atmosphere, cinematic",
+   "wiki_title": "Railway Protection Force",
+   "search_queries": [
+    "Railway Protection Force RPF India station",
+    "RPF personnel patrolling train"
+   ],
+   "title": "മോഷണം",
+   "badge": "ISSUE",
+   "location": "ഇന്ത്യ",
+   "points": [
+    "ലക്ഷക്കണക്കിന് രൂപയുടെ നഷ്ടം",
+    "പൊതുമുതൽ നശിപ്പിക്കൽ കുറ്റകരം"
+   ]
+  },
+  {
+   "narration": "യാത്രാവേളയിൽ ഉപയോഗിക്കാൻ മാത്രമുള്ള ഈ വസ്തുക്കൾ തിരികെ നൽകിയില്ലെങ്കിൽ നിയമനടപടികൾ നേരിടേണ്ടി വരും.",
+   "keywords": "train journey rules travel",
+   "image_prompt": "Passenger looking out of train window during journey, thoughtful mood, cinematic lighting",
+   "wiki_title": "Railways Act, 1989",
+   "search_queries": [
+    "Passenger looking out train window India",
+    "Indian railways passenger rules"
+   ],
+   "title": "ശ്രദ്ധിക്കുക",
+   "badge": "CAUTION",
+   "location": "ഇന്ത്യ",
+   "points": [
+    "യാത്രയ്ക്ക് ശേഷം തിരികെ നൽകുക",
+    "നിയമനടപടികൾക്ക് സാധ്യത"
+   ]
+  },
+  {
+   "narration": "ട്രെയിൻ യാത്രകളിൽ ഇത്തരം അശ്രദ്ധകൾ ഒഴിവാക്കുക. കുട്ടേട്ടൻ ഫോളോ ചെയ്യാൻ മറക്കല്ലേ.",
+   "keywords": "train travel follow kuttettan",
+   "image_prompt": "Modern Indian train speeding on tracks during twilight, beautiful motion blur, cinematic",
+   "wiki_title": "Indian Railways",
+   "search_queries": [
+    "Indian train speeding on tracks sunset",
+    "Express train motion India"
+   ],
+   "title": "കുട്ടേട്ടൻ",
+   "badge": "",
+   "location": "കേരളം",
+   "points": [
+    "കുട്ടേട്ടൻ",
+    "ഫോളോ ചെയ്യാൻ മറക്കല്ലേ"
+   ]
+  }
+ ],
+ "caption": "ട്രെയിൻ പുതപ്പും ടവ്വലും വീട്ടിലെത്തിച്ചാൽ കനത്ത പിഴയെന്ന് പ്രചാരണം! 🚂\n\nട്രെയിൻ യാത്രകളിൽ എ സി ക്ലാസുകളിൽ യാത്രക്കാർക്ക് നൽകുന്ന കമ്പിളി പുതപ്പുകളും ടവ്വലുകളും വീട്ടിലേക്ക് കൊണ്ടുപോയാൽ പുതിയ നിയമ ഭേദഗതിയിലൂടെ രണ്ടായിരം രൂപ ഓൺ ദി സ്പോട്ട് പിഴ ഈടാക്കുമെന്ന തരത്തിലുള്ള വാർത്തകളാണ് സമൂഹമാധ്യമങ്ങളിലും ചില വാർത്താ ഇടങ്ങളിലും വ്യാപകമായി പ്രചരിക്കുന്നത്. ട്രെയിൻ യാത്രകളിലെ പുതിയ കർശന നിയമങ്ങളെക്കുറിച്ചുള്ള ചർച്ചകളാണ് ഇപ്പോൾ റെയിൽവേ യാത്രക്കാർക്കിടയിൽ സജീവമായിരിക്കുന്നത്.\n\nഇന്ത്യൻ റെയിൽവേയുടെ എ സി കോച്ചുകളിൽ യാത്ര ചെയ്യുന്നവർക്ക് തണുപ്പിൽ നിന്നും രക്ഷ നേടുന്നതിനായി കമ്പിളി പുതപ്പുകളും ബെഡ്‌റോളുകളും നൽകുന്നത് പതിവാണ്. എന്നാൽ ഈ സൗകര്യങ്ങൾ യാത്ര അവസാനിച്ചതിന് ശേഷം തിരികെ നൽകിയില്ലെങ്കിൽ അത് റെയിൽവേ നിയമപ്രകാരം വലിയ കുറ്റമായി മാറും. വർഷംതോറും ലക്ഷക്കണക്കിന് രൂപയുടെ പുതപ്പുകളും ടവ്വലുകളും യാത്രക്കാർ ട്രെയിനിൽ നിന്ന് എടുത്തു കൊണ്ടുപോകുന്നത് റെയിൽവേ അധികൃതർക്ക് വലിയ സാമ്പത്തിക നഷ്ടമുണ്ടാക്കുന്നുണ്ട്. ഇതിനെതിരെ കർശന നടപടി സ്വീകരിക്കുമെന്ന മുന്നറിയിപ്പുകളാണ് പലപ്പോഴും ഇത്തരം വാർത്തകൾക്ക് ആധാരമാകുന്നത്.\n\nഎന്നിരുന്നാലും, പ്രത്യേകമായി രണ്ടായിരം രൂപയുടെ ഓൺ ദി സ്പോട്ട് പിഴ ചുമത്തുമെന്ന നിയമ ഭേദഗതി ഔദ്യോഗികമായി സ്ഥിരീകരിക്കപ്പെട്ടിട്ടില്ലാത്ത ഒന്നാണ്. റെയിൽവേ ആക്ട് പ്രകാരം പൊതുമുതൽ അനധികൃതമായി കൈവശം വെക്കുന്നതും മോഷ്ടിക്കുന്നതും ഗുരുതരമായ കുറ്റമാണ്. ഇത് കോടതി നടപടികൾക്കും കനത്ത പിഴകൾക്കും അല്ലെങ്കിൽ തടവുശിക്ഷയ്ക്കും വരെ കാരണമായേക്കാം. യാത്രാവേളയിലെ ഉപയോഗത്തിന് മാത്രമായി നൽകുന്ന ഈ വസ്തുക്കൾ കയ്യിൽ വെക്കുന്നത് വലിയ നിയമപ്രശ്നങ്ങളിലേക്ക് നയിച്ചേക്കാം.\n\nപഴയകാലം മുതൽക്കേ ട്രെയിനുകളിൽ ബെഡ്‌റോൾ മോഷണം പോകുന്നത് റെയിൽവേ നേരിടുന്ന പ്രധാന പ്രശ്നങ്ങളിൽ ഒന്നാണ്. ആർ പി എഫിന്റെയും ടി ടി ഇമാരുടെയും പരിശോധനകൾ ഉണ്ടെങ്കിലും പലപ്പോഴും പലരും ഈ വസ്തുക്കൾ ബാഗുകളിൽ ഒളിപ്പിച്ച് കൊണ്ടുപോകാറുണ്ട്. ഇതിനെതിരെ യാത്രക്കാരെ ബോധവൽക്കരിക്കാൻ റെയിൽവേ പലതവണ മുന്നറിയിപ്പുകൾ നൽകിയിട്ടുമുണ്ട്.\n\nഔദ്യോഗിക അറിയിപ്പുകളുടെ കാര്യത്തിൽ അവ്യക്തത നിലനിൽക്കുമ്പോഴും, റെയിൽവേയുടെ വസ്തുവകകൾ കൈവശം വെക്കുന്നത് നിയമപരമായി കുറ്റകരമാണെന്ന യാഥാർത്ഥ്യം യാത്രക്കാർ മനസ്സിലാക്കേണ്ടതുണ്ട്. ഇത്തരം നിയമങ്ങളെക്കുറിച്ചുള്ള നിങ്ങളുടെ അഭിപ്രായങ്ങൾ എന്തൊക്കെയാണ്?\n\n#IndianRailways #TrainJourney #KeralaNews #MalayalamNews #RailwayRules #Kuttettan #TrendingNews",
+ "cover": {
+  "tag": "അലേർട്ട്",
+  "top": "റെയിൽവേയിൽ പുതിയ നിയമം",
+  "big": "2000 രൂപ പിഴ!",
+  "highlight": "പുതപ്പും ടവ്വലും",
+  "teaser": "വീട്ടിലേക്ക് കൊണ്ടുപോയാൽ പണി കിട്ടും...",
+  "art_prompt": "Cinematic dark background of an empty train compartment at night with a single folded blanket on a berth, dramatic moody lighting, no text, photo realism"
+ }
 }
