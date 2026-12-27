@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1798381795.5309026,
+ "status": "waiting_media",
+ "created": 1798382043.8925436,
  "offset": 141182814,
  "topic": "ഒടിപി സിസ്റ്റം ഹാക്ക് ചെയ്ത് 92 കോടി തട്ടിയ സംഭവം; ദമ്പതിമാർ പിടിയിൽ!\n↳ ബാങ്ക് ഓഫ് മഹാരാഷ്ട്രയുടെ പേയ്മെന്റ് ഗേറ്റ്‌വേയിൽ കൃത്രിമം കാട്ടി കോടികൾ തട്ടിയെടുത്ത കേസിൽ പുണെയിൽ ദമ്പതിമാർ അറസ്റ്റിലായി",
  "suggested_at": 1798378364.4302726,
@@ -121,29 +121,29 @@
  ],
  "hook": {
   "type": "secret",
-  "verbal": "ആപ്പിളിന്റെ എഐ പരീക്ഷണത്തിന് ടെക് വിദഗ്ധർ നൽകിയിരിക്കുന്ന ആ നിർണായക സമയം!",
-  "text": "ആപ്പിൾ എഐ; ഇരുപത്തിയേഴിലെ നിർണായക ഡെഡ്‌ലൈൻ!"
+  "verbal": "ഒടിപി നൽകാതെ തന്നെ ബാങ്ക് ഇടപാടുകൾ വിജയിപ്പിക്കാൻ കഴിയുന്ന ഒരു രഹസ്യ വിദ്യയിലൂടെയാണ് ഈ തൊണ്ണൂറ്റിരണ്ട് കോടി തട്ടിയെടുത്തത്.",
+  "text": "ഒടിപി നൽകാതെ 92 കോടി തട്ടിയ രഹസ്യം!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "ആപ്പിൾ വരുത്തുന്ന ഈ വലിയ എഐ അബദ്ധം തിരിച്ചടിയാകും!"
+   "text": "ബാങ്ക് ഓഫ് മഹാരാഷ്ട്രയുടെ സിസ്റ്റത്തിൽ വന്ന ഒരു ചെറിയ പിഴവ് നഷ്ടപ്പെടുത്തിയത് തൊണ്ണൂറ്റിരണ്ട് കോടിയാണ്."
   },
   {
    "type": "number",
-   "text": "ഇരുപത്തിയേഴോടെ ആപ്പിളിന് മുന്നിലുള്ളത് കടുത്ത എഐ വെല്ലുവിളി!"
+   "text": "തൊണ്ണൂറ്റിരണ്ട് കോടി രൂപ ബാങ്ക് അക്കൗണ്ടിൽ നിന്നും അപ്രത്യക്ഷമായത് വെറും ഒരു ഒടിപി ഹാക്കിംഗിലൂടെയാണ്."
   },
   {
    "type": "result",
-   "text": "എഐ രംഗത്ത് പിന്തള്ളപ്പെട്ടാൽ ആപ്പിളിന് വൻ തകർച്ചയുണ്ടാകും!"
+   "text": "പുണെയിലെ ആ ദമ്പതികൾ ബാങ്ക് ഓഫ് മഹാരാഷ്ട്രയിൽ നിന്നും തട്ടിയെടുത്തത് തൊണ്ണൂറ്റിരണ്ട് കോടി രൂപയാണ്."
   },
   {
    "type": "hidden_item",
-   "text": "ആപ്പിൾ രഹസ്യമായി പണിയുന്ന ആ നിർണായക എഐ ഫീച്ചർ!"
+   "text": "ബാങ്ക് ഓഫ് മഹാരാഷ്ട്രയുടെ ഗേറ്റ്‌വേയിൽ ഒളിഞ്ഞിരുന്ന ആ സാങ്കേതിക പിഴവ് ദമ്പതികൾക്ക് നൽകിയത് തൊണ്ണൂറ്റിരണ്ട് കോടിയാണ്."
   },
   {
    "type": "secret",
-   "text": "ടെക് ലോകം ആപ്പിളിന് നൽകിയ ആ അവസാനത്തെ ഡെഡ്‌ലൈൻ!"
+   "text": "ഒടിപി നൽകാതെ തന്നെ ബാങ്ക് ഇടപാടുകൾ വിജയിപ്പിക്കാൻ കഴിയുന്ന ഒരു രഹസ്യ വിദ്യയിലൂടെയാണ് ഈ തുക തട്ടിയെടുത്തത്."
   }
  ],
  "style": "slides",
@@ -312,5 +312,141 @@
    "topic": "എൺപത് വർഷത്തെ ചരിത്രം തിരുത്തി ജപ്പാൻ; വൻ പ്രതിരോധ ബജറ്റും ആളില്ലാ യുദ്ധമുറകളും!",
    "context": "സമാധാന ഭരണഘടനയുള്ള ജപ്പാൻ, ചരിത്രത്തിലാദ്യമായി 82.8 ബില്യൺ ഡോളറിന്റെ വമ്പൻ പ്രതിരോധ ബജറ്റ് പ്രഖ്യാപിച്ചത് ആഗോള സുരക്ഷാ മേഖലയിൽ വലിയ ചർച്ചയാകുന്നു."
   }
- ]
+ ],
+ "scenes": [
+  {
+   "narration": "ഒടിപി നൽകാതെ തന്നെ ബാങ്ക് ഇടപാടുകൾ വിജയിപ്പിക്കാൻ കഴിയുന്ന ഒരു രഹസ്യ വിദ്യയിലൂടെയാണ് ഈ തൊണ്ണൂറ്റിരണ്ട് കോടി തട്ടിയെടുത്തത്.",
+   "keywords": "cyber crime digital",
+   "image_prompt": "Cinematic shot of a dark room with multiple computer screens showing lines of code and a glowing digital bank vault door being bypassed by a ghost-like digital key.",
+   "wiki_title": "Cybercrime",
+   "search_queries": [
+    "cyber crime digital hacking concept",
+    "digital bank vault security breach"
+   ],
+   "title": "വൻ തട്ടിപ്പ്",
+   "badge": "BREAKING",
+   "location": "പുണെ",
+   "points": [
+    "92 കോടി രൂപ തട്ടിയെടുത്തു",
+    "ഒടിപി സിസ്റ്റം ഹാക്ക് ചെയ്തു",
+    "ദമ്പതികൾ പിടിയിലായി"
+   ]
+  },
+  {
+   "narration": "ബാങ്ക് ഓഫ് മഹാരാഷ്ട്രയുടെ പേയ്‌മെന്റ് ഗേറ്റ്‌വേയിൽ കൃത്രിമം കാട്ടി കോടികൾ തട്ടിയെടുത്ത കേസിൽ പുണെയിൽ ഒരു ദമ്പതികൾ ഇപ്പോൾ അറസ്റ്റിലായിരിക്കുകയാണ്.",
+   "keywords": "police arrest couple",
+   "image_prompt": "A stylized illustration of a professional couple being escorted by police officers in civilian clothes near a modern office building in Pune.",
+   "wiki_title": "Bank of Maharashtra",
+   "search_queries": [
+    "Pune police cyber cell arrest",
+    "Bank of Maharashtra corporate building"
+   ],
+   "title": "പ്രതികൾ പിടിയിൽ",
+   "badge": "UPDATE",
+   "location": "മഹാരാഷ്ട്ര",
+   "points": [
+    "ബാങ്ക് ഓഫ് മഹാരാഷ്ട്രയിൽ തട്ടിപ്പ്",
+    "പുണെ സൈബർ സെൽ അറസ്റ്റ് ചെയ്തു",
+    "പ്രതികൾ ഭാര്യാഭർത്താക്കന്മാർ"
+   ]
+  },
+  {
+   "narration": "പേയ്‌മെന്റ് ഗേറ്റ്‌വേയും ബാങ്ക് സിസ്റ്റവും തമ്മിലുള്ള ആശയവിനിമയത്തിൽ ഇവർ ഒരു വലിയ സാങ്കേതിക പഴുത് കണ്ടെത്തുകയായിരുന്നു.",
+   "keywords": "payment gateway technology",
+   "image_prompt": "A technical diagram showing a bridge between a smartphone and a bank server with a red 'X' on a security lock and a hacker silhouette manipulating the connection.",
+   "wiki_title": "Payment gateway",
+   "search_queries": [
+    "payment gateway security architecture",
+    "digital transaction flow diagram"
+   ],
+   "title": "എങ്ങനെ സാധിച്ചു?",
+   "badge": "TECHNICAL",
+   "location": "",
+   "points": [
+    "ഗേറ്റ്‌വേയിലെ സാങ്കേതിക പിഴവ്",
+    "സിസ്റ്റത്തെ കബളിപ്പിച്ചു",
+    "ആസൂത്രിതമായ നീക്കം"
+   ]
+  },
+  {
+   "narration": "പരാജയപ്പെട്ട ഇടപാടുകളെ സക്സസ് എന്ന് മാറ്റുന്ന റെസ്പോൺസ് മാനിപുലേഷൻ എന്ന വിദ്യയിലൂടെയാണ് ഇവർ ബാങ്കിനെ കബളിപ്പിച്ചത്.",
+   "keywords": "hacking code screen",
+   "image_prompt": "A close-up of a computer screen showing a transaction status changing from 'FAILED' in red to 'SUCCESS' in green through a malicious script.",
+   "wiki_title": "Man-in-the-middle attack",
+   "search_queries": [
+    "transaction response manipulation code",
+    "hacker screen success message"
+   ],
+   "title": "തട്ടിപ്പിന്റെ രീതി",
+   "badge": "ALERT",
+   "location": "",
+   "points": [
+    "റെസ്പോൺസ് മാനിപുലേഷൻ രീതി",
+    "ഒടിപി വെരിഫിക്കേഷൻ മറികടന്നു",
+    "ബാങ്കിന് വ്യാജ സന്ദേശം നൽകി"
+   ]
+  },
+  {
+   "narration": "ബാങ്കിലെ ഓഡിറ്റിംഗിൽ പണത്തിന്റെ കുറവ് കണ്ടതോടെ സൈബർ സെൽ നടത്തിയ ഡിജിറ്റൽ അന്വേഷണമാണ് പ്രതികളിലേക്ക് എത്തിയത്.",
+   "keywords": "bank audit investigation",
+   "image_prompt": "A professional investigator looking at complex financial spreadsheets on a large monitor with digital footprints leading to a map location in Pune.",
+   "wiki_title": "Financial audit",
+   "search_queries": [
+    "cyber forensic investigation bank",
+    "financial audit discrepancy analysis"
+   ],
+   "title": "അന്വേഷണം",
+   "badge": "INVESTIGATION",
+   "location": "പുണെ",
+   "points": [
+    "ഓഡിറ്റിംഗിൽ തട്ടിപ്പ് കണ്ടെത്തി",
+    "ഡിജിറ്റൽ തെളിവുകൾ നിർണ്ണായകം",
+    "സൈബർ സെൽ വലവിരിച്ചു"
+   ]
+  },
+  {
+   "narration": "ബാങ്കിംഗ് സുരക്ഷയിൽ എൻഡ് ടു എൻഡ് എൻക്രിപ്ഷൻ കൂടുതൽ ശക്തമാക്കേണ്ടതിന്റെ ആവശ്യകതയിലേക്കാണ് ഈ സംഭവം വിരൽ ചൂണ്ടുന്നത്.",
+   "keywords": "cyber security protection",
+   "image_prompt": "A glowing blue shield protecting a digital bank account icon with complex geometric patterns representing advanced encryption.",
+   "wiki_title": "Encryption",
+   "search_queries": [
+    "advanced banking cybersecurity shield",
+    "digital data encryption concept"
+   ],
+   "title": "സുരക്ഷാ പാഠം",
+   "badge": "EXPLAINER",
+   "location": "",
+   "points": [
+    "സുരക്ഷാ പഴുതുകൾ അടയ്ക്കണം",
+    "എൻക്രിപ്ഷൻ നിർണ്ണായകമാണ്",
+    "ജാഗ്രത പാലിക്കുക"
+   ]
+  },
+  {
+   "narration": "കുട്ടേട്ടൻ ഫോളോ ചെയ്യാൻ മറക്കല്ലേ.",
+   "keywords": "follow button social",
+   "image_prompt": "A clean, minimalist background with a friendly animated character pointing towards a follow button on a social media interface.",
+   "wiki_title": "Social media",
+   "search_queries": [
+    "follow us on social media icon",
+    "minimalist social media background"
+   ],
+   "title": "ഫോളോ ചെയ്യൂ",
+   "badge": "",
+   "location": "",
+   "points": [
+    "കുട്ടേട്ടൻ",
+    "ഫോളോ ചെയ്യാൻ മറക്കല്ലേ"
+   ]
+  }
+ ],
+ "caption": "ഒടിപി സിസ്റ്റം ഹാക്ക് ചെയ്ത് 92 കോടി തട്ടിയ സംഭവം; ദമ്പതിമാർ പിടിയിൽ! 💸\n\nബാങ്ക് ഓഫ് മഹാരാഷ്ട്രയുടെ പേയ്‌മെന്റ് ഗേറ്റ്‌വേയിൽ കൃത്രിമം കാട്ടി തൊണ്ണൂറ്റിരണ്ട് കോടി രൂപ തട്ടിയെടുത്ത കേസിൽ പുണെയിൽ ഒരു ദമ്പതികൾ അറസ്റ്റിലായിരിക്കുകയാണ്. അതീവ സുരക്ഷിതമെന്ന് കരുതുന്ന ബാങ്കിംഗ് സംവിധാനങ്ങളെപ്പോലും വെല്ലുവിളിക്കുന്ന രീതിയിലായിരുന്നു ഇവരുടെ തട്ടിപ്പ്. ബാങ്കിന്റെ പേയ്‌മെന്റ് ഗേറ്റ്‌വേയും കോർ ബാങ്കിംഗ് സിസ്റ്റവും തമ്മിലുള്ള ആശയവിനിമയത്തിലെ ഒരു സാങ്കേതിക പഴുതാണ് ഇവർ ഇതിനായി ഉപയോഗപ്പെടുത്തിയത്.\n\nഎങ്ങനെയാണ് ഇവർ ഇത്രയും വലിയ തുക തട്ടിയെടുത്തതെന്ന് പരിശോധിച്ചാൽ ഏതൊരു സാധാരണക്കാരനും അമ്പരന്നുപോകും. സാധാരണയായി ഒരു ഡിജിറ്റൽ ഇടപാട് നടക്കുമ്പോൾ പേയ്‌മെന്റ് ഗേറ്റ്‌വേയിൽ നിന്നും ബാങ്കിന് ആ ഇടപാട് വിജയിച്ചോ പരാജയപ്പെട്ടോ എന്നൊരു സന്ദേശം ലഭിക്കും. ഇവിടെ പ്രതികൾ ചെയ്തത്, പരാജയപ്പെട്ട ഇടപാടുകളുടെ സന്ദേശം മാറ്റി അത് 'സക്സസ്' ആണെന്ന് ബാങ്കിനെ വിശ്വസിപ്പിക്കുകയായിരുന്നു. 'റെസ്പോൺസ് മാനിപുലേഷൻ' എന്നറിയപ്പെടുന്ന ഈ വിദ്യയിലൂടെ ഒടിപി വെരിഫിക്കേഷൻ പോലും ഇവർക്ക് മറികടക്കാൻ സാധിച്ചു.\n\nബാങ്കിന്റെ ഇന്റേണൽ ഓഡിറ്റിംഗിലാണ് തൊണ്ണൂറ്റിരണ്ട് കോടി രൂപയുടെ വലിയൊരു കുറവ് ശ്രദ്ധയിൽപ്പെട്ടത്. തുടർന്ന് പുണെ സൈബർ സെൽ നടത്തിയ വിശദമായ ഡിജിറ്റൽ ഫോറൻസിക് അന്വേഷണത്തിലാണ് തട്ടിപ്പിന്റെ വ്യാപ്തിയും അത് നടത്തിയ ദമ്പതികളെയും തിരിച്ചറിഞ്ഞത്. ബാങ്കിംഗ് സുരക്ഷാ പ്രോട്ടോക്കോളുകളിൽ ഡിജിറ്റൽ സിഗ്നേച്ചറുകളും എൻഡ് ടു എൻഡ് എൻക്രിപ്ഷനും എത്രത്തോളം പ്രധാനമാണെന്ന് ഈ സംഭവം ഓർമ്മിപ്പിക്കുന്നു.\n\nഈ തട്ടിപ്പ് നേരിട്ട് സാധാരണക്കാരുടെ അക്കൗണ്ടുകളെ ബാധിച്ചില്ലെങ്കിലും, ബാങ്കിന്റെ മൂലധനത്തിന് വലിയൊരു ആഘാതമാണ് സൃഷ്ടിച്ചിരിക്കുന്നത്. ഇത്തരം സാങ്കേതിക പഴുതുകൾ അടയ്ക്കുന്നതിനായി ബാങ്ക് ഓഫ് മഹാരാഷ്ട്ര ഇപ്പോൾ കർശനമായ സുരക്ഷാ ഓഡിറ്റിംഗിന് വിധേയമായിക്കൊണ്ടിരിക്കുകയാണ്. പ്രതികൾക്കെതിരെ ഐടി ആക്ട് പ്രകാരവും വഞ്ചനാക്കുറ്റത്തിനും കേസെടുത്തിട്ടുണ്ട്.\n\nനമ്മുടെ ബാങ്കിംഗ് സംവിധാനങ്ങൾ ഇത്രയും വലിയ തുക നഷ്ടപ്പെടുന്നത് വരെ ഈ പഴുത് തിരിച്ചറിയാതിരുന്നത് സുരക്ഷാ വീഴ്ചയല്ലേ? ഡിജിറ്റൽ ഇടപാടുകളിൽ നിങ്ങൾക്ക് പൂർണ്ണ വിശ്വാസമുണ്ടോ? നിങ്ങളുടെ അഭിപ്രായങ്ങൾ പങ്കുവെക്കൂ.\n\n#BankFraud #CyberCrime #PuneNews #BankOfMaharashtra #CyberSecurity #MalayalamNews #Kuttettan #TechFraud\n\nഉറവിടം: Bank of Maharashtra Official Statements, Pune Cyber Cell Investigation Reports, Regional Malayalam News Outlets",
+ "cover": {
+  "tag": "ബ്രേക്കിംഗ്",
+  "top": "പുണെയിലെ വൻ തട്ടിപ്പ്",
+  "big": "92 കോടി!",
+  "highlight": "ഒടിപി ഹാക്കിംഗ്",
+  "teaser": "ദമ്പതികൾ ബാങ്കിനെ കബളിപ്പിച്ചത് ഇങ്ങനെ..",
+  "art_prompt": "A dramatic cinematic shot of a digital blue vault door with a large glowing red '92 CRORES' text in the center, surrounded by floating binary codes and circuit lines, dark atmosphere."
+ }
 }
