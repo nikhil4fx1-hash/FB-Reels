@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1798382239.8847473,
+ "status": "waiting_media",
+ "created": 1798382473.9164994,
  "offset": 141182815,
  "topic": "പെൻഷൻകാർക്കായി കേന്ദ്രത്തിന്റെ 'വൺ പെൻഷനർ, വൺ പോർട്ടൽ' പദ്ധതി!\n↳ പെൻഷൻ സംബന്ധമായ എല്ലാ സേവനങ്ങളും ഒരൊറ്റ പോർട്ടലിലേക്ക് എത്തിക്കുന്നതിനായി 83 കോടി രൂപയുടെ പുതിയ പദ്ധതി കേന്ദ്ര സർക്കാർ പ്രഖ്യാപിച്ചു",
  "suggested_at": 1798378364.4302726,
@@ -120,30 +120,30 @@
   141182784
  ],
  "hook": {
-  "type": "secret",
-  "verbal": "ഒടിപി നൽകാതെ തന്നെ ബാങ്ക് ഇടപാടുകൾ വിജയിപ്പിക്കാൻ കഴിയുന്ന ഒരു രഹസ്യ വിദ്യയിലൂടെയാണ് ഈ തൊണ്ണൂറ്റിരണ്ട് കോടി തട്ടിയെടുത്തത്.",
-  "text": "ഒടിപി നൽകാതെ 92 കോടി തട്ടിയ രഹസ്യം!"
+  "type": "hidden_item",
+  "verbal": "പെൻഷൻകാർക്കായി കേന്ദ്രം പുതിയതായി എൺപത്തിമൂന്ന് കോടി രൂപ മുടക്കി ഒരുക്കിയ ആ വലിയ സൗകര്യം",
+  "text": "എൺപത്തിമൂന്ന് കോടി രൂപയുടെ പുതിയ പെൻഷൻ പോർട്ടൽ"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "ബാങ്ക് ഓഫ് മഹാരാഷ്ട്രയുടെ സിസ്റ്റത്തിൽ വന്ന ഒരു ചെറിയ പിഴവ് നഷ്ടപ്പെടുത്തിയത് തൊണ്ണൂറ്റിരണ്ട് കോടിയാണ്."
+   "text": "എല്ലാ പെൻഷൻ സേവനങ്ങളും വെവ്വേറെ നോക്കുന്നത് വലിയ മണ്ടത്തരമാണ്"
   },
   {
    "type": "number",
-   "text": "തൊണ്ണൂറ്റിരണ്ട് കോടി രൂപ ബാങ്ക് അക്കൗണ്ടിൽ നിന്നും അപ്രത്യക്ഷമായത് വെറും ഒരു ഒടിപി ഹാക്കിംഗിലൂടെയാണ്."
+   "text": "എൺപത്തിമൂന്ന് കോടി രൂപ മുടക്കി പുതിയ പോർട്ടൽ വരുന്നു"
   },
   {
    "type": "result",
-   "text": "പുണെയിലെ ആ ദമ്പതികൾ ബാങ്ക് ഓഫ് മഹാരാഷ്ട്രയിൽ നിന്നും തട്ടിയെടുത്തത് തൊണ്ണൂറ്റിരണ്ട് കോടി രൂപയാണ്."
+   "text": "ഇനി പെൻഷൻ കാര്യങ്ങൾക്ക് പല ഓഫീസുകൾ കയറിയിറങ്ങേണ്ടി വരില്ല"
   },
   {
    "type": "hidden_item",
-   "text": "ബാങ്ക് ഓഫ് മഹാരാഷ്ട്രയുടെ ഗേറ്റ്‌വേയിൽ ഒളിഞ്ഞിരുന്ന ആ സാങ്കേതിക പിഴവ് ദമ്പതികൾക്ക് നൽകിയത് തൊണ്ണൂറ്റിരണ്ട് കോടിയാണ്."
+   "text": "പെൻഷൻകാർക്കായി കേന്ദ്രം പുതിയതായി ഒരുക്കിയ ആ വലിയ സൗകര്യം"
   },
   {
    "type": "secret",
-   "text": "ഒടിപി നൽകാതെ തന്നെ ബാങ്ക് ഇടപാടുകൾ വിജയിപ്പിക്കാൻ കഴിയുന്ന ഒരു രഹസ്യ വിദ്യയിലൂടെയാണ് ഈ തുക തട്ടിയെടുത്തത്."
+   "text": "പലർക്കും അറിയാത്ത കേന്ദ്ര സർക്കാരിന്റെ പുതിയ പെൻഷൻ പ്ലാൻ"
   }
  ],
  "style": "slides",
@@ -312,5 +312,123 @@
    "topic": "എൺപത് വർഷത്തെ ചരിത്രം തിരുത്തി ജപ്പാൻ; വൻ പ്രതിരോധ ബജറ്റും ആളില്ലാ യുദ്ധമുറകളും!",
    "context": "സമാധാന ഭരണഘടനയുള്ള ജപ്പാൻ, ചരിത്രത്തിലാദ്യമായി 82.8 ബില്യൺ ഡോളറിന്റെ വമ്പൻ പ്രതിരോധ ബജറ്റ് പ്രഖ്യാപിച്ചത് ആഗോള സുരക്ഷാ മേഖലയിൽ വലിയ ചർച്ചയാകുന്നു."
   }
- ]
+ ],
+ "scenes": [
+  {
+   "narration": "പെൻഷൻകാർക്കായി കേന്ദ്രം പുതിയതായി എൺപത്തിമൂന്ന് കോടി രൂപ മുടക്കി ഒരുക്കിയ ആ വലിയ സൗകര്യം എന്താണെന്ന് നോക്കാം.",
+   "keywords": "indian pensioner digital portal government",
+   "image_prompt": "An elderly Indian pensioner using a digital tablet with a secure government portal on screen, cinematic lighting, photorealistic",
+   "wiki_title": "Pensions in India",
+   "search_queries": [
+    "Indian elderly pensioner digital scheme",
+    "central government pension portal India"
+   ],
+   "title": "പുതിയ പദ്ധതി",
+   "badge": "ബ്രേക്കിംഗ്",
+   "location": "ഡൽഹി",
+   "points": [
+    "എൺപത്തിമൂന്ന് കോടി രൂപ",
+    "കേന്ദ്ര സർക്കാരിന്റെ പുതിയ പദ്ധതി",
+    "വൺ പെൻഷനർ വൺ പോർട്ടൽ"
+   ]
+  },
+  {
+   "narration": "വൺ പെൻഷനർ വൺ പോർട്ടൽ എന്നാണ് ഈ പുതിയ പദ്ധതിയുടെ പേര്. പെൻഷൻ സംബന്ധമായ എല്ലാ സേവനങ്ങളും ഇനി ഒരൊറ്റ പോർട്ടലിലേക്ക് എത്തും.",
+   "keywords": "digital india pension service portal",
+   "image_prompt": "A modern computer screen showing a government pension integration portal interface, clean design, professional office background",
+   "wiki_title": "Department of Pension and Pensioners' Welfare",
+   "search_queries": [
+    "digital india pension services",
+    "government pension portal interface"
+   ],
+   "title": "സേവനങ്ങൾ",
+   "badge": "അപ്ഡേറ്റ്",
+   "location": "ഇന്ത്യ",
+   "points": [
+    "എല്ലാ സേവനങ്ങളും ഒരിടത്ത്",
+    "കേന്ദ്ര സർക്കാരിന്റെ പുതിയ പ്രഖ്യാപനം",
+    "പെൻഷൻ വകുപ്പ് മേൽനോട്ടം"
+   ]
+  },
+  {
+   "narration": "പല വെബ്‌സൈറ്റുകളിൽ മാറി മാറി കയറേണ്ടി വരുന്നതും വിവിധ ഓഫീസുകൾ കയറിയിറങ്ങുന്നതുമായ ബുദ്ധിമുട്ടുകൾ ഇതോടെ ഒഴിവാകും.",
+   "keywords": "elderly person confused computer difficult",
+   "image_prompt": "An elderly Indian citizen looking thoughtfully at multiple document files and a computer screen, realistic indoor setting",
+   "wiki_title": "Digital divide in India",
+   "search_queries": [
+    "senior citizens digital challenges India",
+    "pension documentation office India"
+   ],
+   "title": "കാരണം",
+   "badge": "പ്രധാനം",
+   "location": "കേരളം",
+   "points": [
+    "പല വെബ്‌സൈറ്റുകൾ കയറണ്ട",
+    "അലച്ചിലുകൾ പൂർണ്ണമായും ഒഴിവാകും",
+    "മുതിർന്ന പൗരന്മാർക്ക് ആശ്വാസം"
+   ]
+  },
+  {
+   "narration": "പെൻഷൻ സ്ലിപ്പ് ലഭിക്കാനും, ജീവൻ പ്രമാൺ അടക്കമുള്ള മൺ സർട്ടിഫിക്കറ്റുകൾ സമർപ്പിക്കാനും ഇനി ഈ ഒറ്റ പോർട്ടൽ മതിയാകും.",
+   "keywords": "jeevan pramaan digital life certificate pensioner",
+   "image_prompt": "A biometric fingerprint scanner device and pension papers on a wooden desk, soft focus, professional lighting",
+   "wiki_title": "Jeevan Pramaan",
+   "search_queries": [
+    "jeevan pramaan digital life certificate",
+    "pension slip digital download India"
+   ],
+   "title": "സൗകര്യങ്ങൾ",
+   "badge": "വിവരങ്ങൾ",
+   "location": "ഇന്ത്യ",
+   "points": [
+    "ഡിജിറ്റൽ ലൈഫ് സർട്ടിഫിക്കറ്റ്",
+    "പെൻഷൻ സ്ലിപ്പുകൾ ഡൗൺലോഡ്",
+    "ഒരൊറ്റ ലോഗിൻ സംവിധാനം"
+   ]
+  },
+  {
+   "narration": "പരാതികൾ പരിഹരിക്കുന്നതിനുള്ള സംവിധാനവും ഇതിൽ ഉൾപ്പെടുത്തിയിട്ടുണ്ട്. പെൻഷൻകാരുടെ ഡിജിറ്റൽ ബുദ്ധിമുട്ടുകൾ ലഘൂകരിക്കാനാണ് ഈ നീക്കം.",
+   "keywords": "pension grievance redressal system india",
+   "image_prompt": "A digital dashboard showing grievance redressal resolution checkmarks, corporate office style, clear graphics",
+   "wiki_title": "Central Public Grievance Redress and Monitoring System",
+   "search_queries": [
+    "pension grievance redressal portal India",
+    "government digital grievance system"
+   ],
+   "title": "പരാതി പരിഹാരം",
+   "badge": "നേട്ടം",
+   "location": "ഡൽഹി",
+   "points": [
+    "പരാതികൾ എളുപ്പത്തിൽ പരിഹരിക്കാം",
+    "സുതാര്യമായ ഓൺലൈൻ സംവിധാനം",
+    "വേഗത്തിലുള്ള സേവനം ഉറപ്പ്"
+   ]
+  },
+  {
+   "narration": "കുട്ടേട്ടൻ ഫോളോ ചെയ്യാൻ മറക്കല്ലേ",
+   "keywords": "follow button social media minimal",
+   "image_prompt": "A minimalist modern follow notification icon on a clean gradient background, crisp typography",
+   "wiki_title": "",
+   "search_queries": [
+    "social media follow icon design",
+    "minimalist follow reminder graphic"
+   ],
+   "title": "തുടരൂ",
+   "badge": "അവസാനം",
+   "location": "കേരളം",
+   "points": [
+    "കൂടുതൽ വാർത്തകൾക്കായി",
+    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ"
+   ]
+  }
+ ],
+ "caption": "പെൻഷൻകാർക്കായി കേന്ദ്രത്തിന്റെ 'വൺ പെൻഷനർ, വൺ പോർട്ടൽ' പദ്ധതി പ്രഖ്യാപിച്ചു! 🇮🇳\n\nപെൻഷൻ സംബന്ധമായ എല്ലാ സേവനങ്ങളും ഒരൊറ്റ പോർട്ടലിലേക്ക് എത്തിക്കുന്നതിനായി എൺപത്തിമൂന്ന് കോടി രൂപയുടെ പുതിയ പദ്ധതിയാണ് കേന്ദ്ര സർക്കാർ പ്രഖ്യാപിച്ചിരിക്കുന്നത്. പെൻഷൻ വകുപ്പിന്റെ കീഴിലാണ് ഈ പുതിയ ഡിജിറ്റൽ സംരംഭം നടപ്പിലാക്കുന്നത്.\n\nരാജ്യത്തെ പെൻഷൻകാർ നിലവിൽ നേരിടുന്ന പ്രധാന പ്രശ്നം വിവിധ സേവനങ്ങൾക്കായി വെവ്വേറെ വെബ്‌സൈറ്റുകളെ ആശ്രയിക്കേണ്ടി വരുന്നു എന്നതാണ്. പെൻഷൻ സ്ലിപ്പ് ഡൗൺലോഡ് ചെയ്യാനും, ജീവൻ പ്രമാൺ പോലുള്ള ലൈഫ് സർട്ടിഫിക്കറ്റുകൾ സമർപ്പിക്കാനും, പരാതികൾ നൽകാനും പലയിടത്തായി കയറിയിറങ്ങേണ്ടി വരുന്നു. മുതിർന്ന പൗരന്മാർക്ക് ഈ പ്രക്രിയകൾ ഏറെ ബുദ്ധിമുട്ടുണ്ടാക്കുന്നതുകൊണ്ടാണ് സർക്കാർ ഈ ഒറ്റ പോർട്ടൽ സംവിധാനത്തിലേക്ക് മാറുന്നത്.\n\nപുതിയ പദ്ധതിയിലൂടെ എല്ലാ പെൻഷൻ സേവനങ്ങളും ഒരു സിംഗ്ല്‍ വിൻഡോ പ്ലാറ്റ്‌ഫോമിൽ ലഭ്യമാകും. ഒരൊറ്റ ലോഗിൻ വഴി പെൻഷൻ സംബന്ധമായ വിവരങ്ങൾ അറിയാനും, പരാതികൾ സമർപ്പിച്ച് പരിഹാരം തേടാനും ഈ പോർട്ടലിലൂടെ സാധിക്കും. വിവിധ വകുപ്പുകളുടെ ഡാറ്റകൾ സംയോജിപ്പിച്ചാണ് ഈ സംവിധാനം പ്രവർത്തിക്കുന്നത്.\n\nഡിജിറ്റൽ ഇന്ത്യയുടെ ഭാഗമായി പെൻഷൻകാരെ സഹായിക്കുന്നതിനായി ഇതിനുമുമ്പും വിവിധ ഡിജിറ്റൽ സർട്ടിഫിക്കേഷൻ സംവിധാനങ്ങൾ വന്നിട്ടുണ്ടെങ്കിലും, അവയെല്ലാം പലയിടത്തായി ചിതറിക്കിടക്കുകയായിരുന്നു. ഈ പുതിയ എൺപത്തിമൂന്ന് കോടിയുടെ പദ്ധതി ആ പാകപ്പിഴകൾ പരിഹരിച്ചുകൊണ്ട് സേവനങ്ങൾ കൂടുതൽ സുതാര്യവും ലളിതവുമാക്കും.\n\nസർക്കാരിന്റെ ഈ പുതിയ നീക്കം മുതിർന്ന പൗരന്മാരുടെ അലച്ചിൽ ഒഴിവാക്കുമെന്നും ഡിജിറ്റൽ സേവനങ്ങൾ കൂടുതൽ എളുപ്പമാക്കുമെന്നും വിലയിരുത്തപ്പെടുന്നു. അതേസമയം, ഡിജിറ്റൽ സാക്ഷരത കുറഞ്ഞ മുതിർന്ന പൗരന്മാർക്ക് ഈ പോർട്ടൽ ഉപയോഗിക്കുന്നതിൽ എന്തെങ്കിലും പ്രയാസങ്ങൾ ഉണ്ടാകുമോ എന്ന ആശങ്കയും ചിലർ പങ്കുവെക്കുന്നുണ്ട്.\n\nപല ഓഫീസുകൾ കയറിയിറങ്ങുന്ന കാലം കഴിഞ്ഞു; ഇനി എല്ലാം ഫോണിലോ കമ്പ്യൂട്ടറിലോ ഒരൊറ്റ ക്ലിക്കിൽ കിട്ടുമെന്നത് നമ്മുടെ വീട്ടിലെ മുതിർന്നവർക്ക് എത്രത്തോളം ആശ്വാസമാകും?\n\n#OnePensionerOnePortal #Pensioners #CentralGovernment #DigitalIndia #PensionScheme #Kuttettan #MalayalamNews\n\nഉറവിടം: Ministry of Personnel, Public Grievances and Pensions, Department of Pension and Pensioners' Welfare (DoPPW), Malayalam News Reports",
+ "cover": {
+  "tag": "ബ്രേക്കിംഗ്",
+  "top": "കേന്ദ്ര സർക്കാരിന്റെ പുതിയ പദ്ധതി",
+  "big": "വൺ പെൻഷനർ",
+  "highlight": "83 കോടി രൂപ",
+  "teaser": "പെൻഷൻ സേവനങ്ങൾ ഇനി ഒറ്റ പോർട്ടലിൽ...",
+  "art_prompt": "A modern minimalist digital security seal graphic on a sleek blue background with financial and digital interface elements, no text, photorealistic 3D render"
+ }
 }
