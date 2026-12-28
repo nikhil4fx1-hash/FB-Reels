@@ -1,8 +1,8 @@
 {
- "status": "waiting_media",
- "created": 1798426610.8414063,
- "offset": 141182818,
- "topic": "ആക്സിസ് ബാങ്കിൽ സൈബർ സുരക്ഷാ ലംഘനം; ആശങ്കയിൽ ഉപഭോക്താക്കൾ!",
+ "status": "planning",
+ "created": 1798435794.0810657,
+ "offset": 141182819,
+ "topic": "സംസ്ഥാനത്ത് ഓട്ടോ മിനിമം ചാർജ് 40 രൂപയാക്കാൻ ശുപാർശ\n↳ മുൻ ഡിജിപി പത്മകുമാർ സമിതി ഓട്ടോ-ടാക്സി നിരക്കുകൾ വർദ്ധിപ്പിക്കാൻ സർക്കാരിന് റിപ്പോർട്ട് നൽകി",
  "suggested_at": 1798432436.9786487,
  "seen_topics": [
   "സച്ചിന്റെ റെക്കോർഡിന് തൊട്ടടുത്ത് ജോ റൂട്ട്; പിന്നിലാക്കാൻ കഠിനശ്രമം!",
@@ -66,7 +66,7 @@
   "കർണാടക സർക്കാരിന്റെ സുരക്ഷ നിരസിച്ച് വിരാട് കോലി; മൈസൂരിലെ സന്ദർശനം ചർച്ചയാകുന്നു",
   "ഡൽഹിയിലെ മഞ്ഞുവീഴ്ച; കേരള എക്സ്പ്രസ് 12 മണിക്കൂർ വൈകിയോടുന്നു!"
  ],
- "context": "ആക്സിസ് ബാങ്കിൽ സൈബർ സുരക്ഷാ വീഴ്ച കണ്ടെത്തിയെന്നും എന്നാൽ ഇത് സാധാരണ ബാങ്കിങ് പ്രവർത്തനങ്ങളെ ബാധിച്ചിട്ടില്ലെന്നും അധികൃതർ അറിയിച്ചു.",
+ "context": "",
  "handled": [
   141182539,
   141182543,
@@ -312,123 +312,5 @@
    "topic": "ഡൽഹിയിലെ മഞ്ഞുവീഴ്ച; കേരള എക്സ്പ്രസ് 12 മണിക്കൂർ വൈകിയോടുന്നു!",
    "context": "വടക്കേ ഇന്ത്യയിലെ കടുത്ത മൂടൽമഞ്ഞ് കാരണം ഡൽഹിയിൽ നിന്നുള്ള കേരള എക്സ്പ്രസ് 12 മണിക്കൂറിലധികം വൈകി ഓടുന്നത് ക്രിസ്മസ്-പുതുവർഷ അവധിക്ക് നാട്ടിലേക്ക് പോകുന്ന മലയാളികളെ വലയ്ക്കുന്നു."
   }
- ],
- "scenes": [
-  {
-   "narration": "രണ്ടാഴ്ചയ്ക്കുള്ളിൽ ഇന്ത്യയിലെ ഒൻപത് ബാങ്കുകളിൽ വൻ സൈബർ സുരക്ഷാ വീഴ്ച സംഭവിച്ചിരിക്കുന്നു. അവസാനമായി ഇതിൽ ഇരയായത് അൻപത്തിനാല് ദശലക്ഷം ഉപഭോക്താക്കളുള്ള ആക്സിസ് ബാങ്കാണ്.",
-   "keywords": "cybersecurity banking hacking",
-   "image_prompt": "An artistic neon-lit visualization of a modern high-security bank building in Mumbai with digital lines overlaid representing cybersecurity",
-   "wiki_title": "Axis Bank",
-   "search_queries": [
-    "Axis Bank headquarters Mumbai",
-    "cyber security breach data"
-   ],
-   "title": "സുരക്ഷാ വീഴ്ച",
-   "points": [
-    "ഒൻപത് ബാങ്കുകൾ",
-    "സുരക്ഷാ വീഴ്ച",
-    "ആക്സിസ് ബാങ്ക്"
-   ],
-   "badge": "",
-   "location": ""
-  },
-  {
-   "narration": "രണ്ടായിരത്തി ഇരുപത്തിയാറ് ഡിസംബർ ഇരുപത്തിയേഴ് ഞായറാഴ്ച രാത്രി വൈകിയാണ് സുരക്ഷാ ലംഘനത്തെക്കുറിച്ചുള്ള വിവരം ബാങ്ക് ഔദ്യോഗികമായി പുറത്തുവിട്ടത്.",
-   "keywords": "regulatory filing document",
-   "image_prompt": "A close-up shot of an official regulatory document signed by the bank's company secretary under warm desk lighting",
-   "wiki_title": "Securities and Exchange Board of India",
-   "search_queries": [
-    "SEBI Mumbai office",
-    "financial regulatory document close-up"
-   ],
-   "title": "സ്ഥിരീകരണം",
-   "points": [
-    "ഡിസംബർ 27 രാത്രി",
-    "ഔദ്യോഗിക അറിയിപ്പ്",
-    "ആശങ്കയിൽ ഉപഭോക്താക്കൾ"
-   ],
-   "badge": "",
-   "location": ""
-  },
-  {
-   "narration": "ആർട്ടിഫിഷ്യൽ ഇന്റലിജൻസ് അഥവാ എഐ ഉപയോഗിച്ചുള്ള അത്യന്തം സങ്കീർണ്ണമായ സൈബർ ആക്രമണങ്ങളാണ് ഇന്ത്യയിലെ വലിയ ബാങ്കുകളെ ഇപ്പോൾ ലക്ഷ്യം വെയ്ക്കുന്നത്.",
-   "keywords": "artificial intelligence cybercrime",
-   "image_prompt": "An abstract, detailed digital render representing AI-driven cyber attacks on modern servers and networks with deep blue and red tones",
-   "wiki_title": "Reserve Bank of India",
-   "search_queries": [
-    "cyber security AI network attack",
-    "Reserve Bank of India building"
-   ],
-   "title": "കാരണം",
-   "points": [
-    "എഐ ഹാക്കിങ്",
-    "പഴുതുകൾ കണ്ടെത്തി",
-    "മുൻകൂർ മുന്നറിയിപ്പ്"
-   ],
-   "badge": "",
-   "location": ""
-  },
-  {
-   "narration": "ബാങ്ക് ഓഫ് മഹാരാഷ്ട്രയിൽ നിന്ന് തൊണ്ണൂറ്റിരണ്ട് കോടിയും ജിയോ പേയ്‌മെന്റ്സ് ബാങ്കിൽ നിന്ന് മൂന്ന് കോടിയിലധികവും പണം മുൻപ് നഷ്ടപ്പെട്ടിരുന്നു.",
-   "keywords": "financial heist servers",
-   "image_prompt": "A stylized artistic visualization showing data streams of millions of rupees flying across abstract digital servers",
-   "wiki_title": "Bank of Maharashtra",
-   "search_queries": [
-    "digital banking servers data transfer",
-    "bank branch in India"
-   ],
-   "title": "പശ്ചാത്തലം",
-   "points": [
-    "92 കോടി നഷ്ടം",
-    "തട്ടിപ്പ് തുടരുന്നു",
-    "ബാങ്കുകൾ ആശങ്കയിൽ"
-   ],
-   "badge": "",
-   "location": ""
-  },
-  {
-   "narration": "സാധാരണക്കാർ സുരക്ഷിതരായിരിക്കാൻ രണ്ട് വ്യത്യസ്ത ബാങ്കുകളിൽ അക്കൗണ്ട് സൂക്ഷിക്കുന്നതും സംശയാസ്പദമായ യുപിഐ സന്ദേശങ്ങൾ ഒഴിവാക്കുന്നതും നല്ലതാണ്.",
-   "keywords": "mobile banking safe",
-   "image_prompt": "A young Indian adult using a smartphone secure digital banking application in a natural daily life setting",
-   "wiki_title": "Unified Payments Interface",
-   "search_queries": [
-    "UPI mobile application transaction India",
-    "using phone for secure bank account"
-   ],
-   "title": "പരിഹാരം",
-   "points": [
-    "രണ്ട് അക്കൗണ്ടുകൾ",
-    "യുപിഐ ജാഗ്രത",
-    "ഹെൽപ്പ് ലൈൻ 1930"
-   ],
-   "badge": "",
-   "location": ""
-  },
-  {
-   "narration": "കൂടുതൽ വിവരങ്ങൾക്കായി കുട്ടേട്ടൻ ഫോളോ ചെയ്യാൻ മറക്കല്ലേ.",
-   "keywords": "follow button social",
-   "image_prompt": "An artistic, warm vector illustration representing a helper or mentor figure on social media with a follow prompt",
-   "wiki_title": "",
-   "search_queries": [
-    "social media follow reminder icon",
-    "Kerala community helper concept"
-   ],
-   "title": "ഫോളോ ചെയ്യൂ",
-   "points": [
-    "കുട്ടേട്ടൻ",
-    "ഫോളോ ചെയ്യാൻ മറക്കല്ലേ"
-   ],
-   "badge": "",
-   "location": ""
-  }
- ],
- "caption": "🚨 ആക്സിസ് ബാങ്കിൽ സുരക്ഷാ വീഴ്ച: 9 ബാങ്കുകളിൽ ആക്രമണം!\n\nരണ്ടായിരത്തി ഇരുപത്തിയാറ് ഡിസംബർ ഇരുപത്തിയേഴ് ഞായറാഴ്ച രാത്രി വൈകി രാജ്യത്തെ മൂന്നാമത്തെ വലിയ സ്വകാര്യ ബാങ്കായ ആക്സിസ് ബാങ്കിൽ സൈബർ സുരക്ഷാ ലംഘനം ഉണ്ടായതായി ഔദ്യോഗികമായി സ്ഥിരീകരിച്ചു. അൻപത്തിനാല് ദശലക്ഷത്തിലധികം ഉപഭോക്താക്കളുള്ള ഈ ബാങ്ക്, സെക്യൂരിറ്റീസ് ആൻഡ് എക്സ്ചേഞ്ച് ബോർഡ് ഓഫ് ഇന്ത്യയുടെ ലിസ്റ്റിംഗ് ചട്ടങ്ങളിലെ റെഗുലേഷൻ മുപ്പത് പ്രകാരം ദേശീയ സ്റ്റോക്ക് എക്സ്ചേഞ്ചിലും ബോംബെ സ്റ്റോക്ക് എക്സ്ചേഞ്ചിലും ഇതുസംബന്ധിച്ച ഫയലിംഗ് സമർപ്പിച്ചു. കമ്പനി സെക്രട്ടറി സന്ദീപ് പൊദ്ദാർ ഒപ്പിട്ടതാണ് ഈ അടിയന്തര റിപ്പോർട്ട്.\n\nബാങ്കിന്റെ ആഭ്യന്തര സെക്യൂരിറ്റി ഓപ്പറേഷൻസ് സെന്ററാണ് ഈ സൈബർ സുരക്ഷാ വീഴ്ച കണ്ടെത്തിയത്. ബാങ്ക് ഉടൻ തന്നെ അടിയന്തര പ്രതിരോധ നടപടികൾ സ്വീകരിക്കുകയും ഭീഷണി നിയന്ത്രണവിധേയമാക്കുകയും ചെയ്തു. നിലവിലെ പരിശോധനകൾ പ്രകാരം സാധാരണ ബാങ്കിങ് പ്രവർത്തനങ്ങളെയോ യുപിഐ ഉൾപ്പെടെയുള്ള ഡിജിറ്റൽ പണമിടപാടുകളെയോ ഈ സുരക്ഷാ വീഴ്ച ഒട്ടും ബാധിച്ചിട്ടില്ല. സുരക്ഷാ മുൻകരുതലുകളുടെ ഭാഗമായി മറ്റ് പല ബാങ്കുകളും അവരുടെ ഡിജിറ്റൽ സംവിധാനങ്ങൾ താത്കാലികമായി നിർത്തിവെച്ചപ്പോൾ ആക്സിസ് ബാങ്ക് തടസ്സമില്ലാത്ത സേവനങ്ങൾ ഉറപ്പാക്കുകയാണ് ചെയ്തത്.\n\nഎന്നിരുന്നാലും ബാങ്കുകളുടെ സുരക്ഷാസംവിധാനങ്ങളെപ്പോലും വളരെ വേഗത്തിൽ തകർക്കാൻ ശേഷിയുള്ള ആർട്ടിഫിഷ്യൽ ഇന്റലിജൻസ് അധിഷ്ഠിതമായ ഹാക്കിങ് സംവിധാനങ്ങളാണ് ഇതിന് ഉപയോഗിച്ചിരിക്കുന്നത്. ഇതിനെക്കുറിച്ച് റിസർവ് ബാങ്ക് നേരത്തെ ബാങ്കുകൾക്ക് സുരക്ഷാ മുൻകരുതലുകൾ എടുക്കാൻ രഹസ്യ നിർദ്ദേശം നൽകിയിരുന്നു. ഡിസംബറിൽ മാത്രം ഇന്ത്യയിൽ സൈബർ സുരക്ഷാ ഭീഷണി നേരിട്ട ഒൻപതാമത്തെ വലിയ ബാങ്കാണ് ആക്സിസ് ബാങ്ക്. ബാങ്ക് ഓഫ് മഹാരാഷ്ട്രയിൽ നിന്ന് 92.54 കോടി രൂപയും ജിയോ പേയ്‌മെന്റ്സ് ബാങ്കിൽ നിന്ന് 3.63 കോടി രൂപയും ഇത്തരത്തിൽ സുരക്ഷാ പഴുതുകൾ ചൂഷണം ചെയ്ത് ഹാക്കർമാർ തട്ടിയെടുത്തിരുന്നു.\n\nനിങ്ങളുടെ അക്കൗണ്ടിൽ നിന്ന് അനുമതിയില്ലാതെ ഏതെങ്കിലും രീതിയിൽ പണം നഷ്ടപ്പെട്ടതായി ശ്രദ്ധയിൽപ്പെട്ടാൽ ഒട്ടും വൈകാതെ തന്നെ ദേശീയ സൈബർ ക്രൈം ഹെൽപ്പ് ലൈൻ നമ്പറായ 1930ലേക്ക് വിളിച്ച് പരാതി രജിസ്റ്റർ ചെയ്യാൻ മടിക്കരുത്.\n\nഡിജിറ്റൽ ബാങ്കിങ് സേവനങ്ങളെ പൂർണ്ണമായും ആശ്രയിക്കുന്ന ഈ കാലഘട്ടത്തിൽ നമ്മുടെ വലിയ നിക്ഷേപങ്ങൾ യഥാർത്ഥത്തിൽ സുരക്ഷിതമാണെന്ന് വിശ്വസിക്കാൻ കഴിയുമോ? ബാങ്കുകൾക്ക് പോലും വെല്ലുവിളിയാകുന്ന ഇത്തരം എഐ ഹാക്കിങ് സാങ്കേതികവിദ്യകളെക്കുറിച്ച് നിങ്ങൾ എന്ത് കരുതുന്നു?\n\n#AxisBank #CyberAttack #BankingSecurity #ReserveBankOfIndia #Kuttettan #MalayalamNews #DigitalPaymentSafety #CybercrimeKerala",
- "cover": {
-  "tag": "ബ്രേക്കിംഗ്",
-  "top": "ആക്സിസ് ബാങ്കിൽ",
-  "big": "സൈബർ",
-  "highlight": "സുരക്ഷാവീഴ്ച!",
-  "teaser": "ഡിസംബറിൽ ഒൻപതാമത്തെ ബാങ്ക്...",
-  "art_prompt": "Cinematic visual showing a digital lock half broken, glowing neon red and blue codes floating on a screen with the outline of a modern banking vault door, highly detailed, textless"
- }
+ ]
 }
