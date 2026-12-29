@@ -1,8 +1,8 @@
 {
- "status": "waiting_media",
- "created": 1798554826.6062052,
- "offset": 141182822,
- "topic": "ഒസിഐ കാർഡ് ഉടമകൾക്ക് പുതിയ മുന്നറിയിപ്പുമായി കേന്ദ്രം\n↳ പ്രതിഷേധങ്ങളിൽ പങ്കെടുക്കാൻ പാടില്ലെന്നതുൾപ്പെടെ ഒസിഐ കാർഡ് ഉടമകൾക്ക് കർശനമായ പുതിയ നിയന്ത്രണങ്ങളുമായി കേന്ദ്ര ആഭ്യന്തര മന്ത്രാലയം.",
+ "status": "planning",
+ "created": 1798555107.1947482,
+ "offset": 141182823,
+ "topic": "ആലുവയിൽ 'ഫാന്റസി വേൾഡ്' കപ്പിൾ സ്വാപ്പിങ് സംഘം പിടിയിൽ\n↳ ആലുവയിലെ ആഡംബര വില്ലയിൽ വാട്സാപ്പ് ഗ്രൂപ്പ് വഴി സംഘടിപ്പിച്ച പങ്കാളികളെ കൈമാറുന്ന പാർട്ടിയിൽ ദമ്പതികൾ ഉൾപ്പെടെ 52 പേർ പിടിയിലായി.",
  "suggested_at": 1798554962.2480068,
  "seen_topics": [
   "താപ്‌സി പന്നുവും സാക്ഷി തൻവാറും ഒന്നിക്കുന്ന 'ബാവരി' ട്രെയിലർ പുറത്ത്",
@@ -312,124 +312,5 @@
    "topic": "കെ. ജയകുമാറിനെതിരെ സോഷ്യൽ മീഡിയ അധിക്ഷേപം; എട്ട് പേരെ പൊലീസ് അറസ്റ്റ് ചെയ്തു",
    "context": "അന്തരിച്ച മുൻ ചീഫ് സെക്രട്ടറി കെ. ജയകുമാറിനെതിരെ സാമൂഹ്യമാധ്യമങ്ങളിൽ അപകീർത്തികരമായ കമന്റുകളിട്ട എട്ട് പേരെ സൈബർ പൊലീസ് അറസ്റ്റ് ചെയ്തു."
   }
- ],
- "scenes": [
-  {
-   "narration": "ഒസിഐ കാർഡുള്ളവർക്ക് ഇന്ത്യയിൽ ഈ പ്രത്യേക അവകാശം ഇനി ഉണ്ടാകില്ല.",
-   "keywords": "indian passport travel",
-   "image_prompt": "Close-up of an Overseas Citizen of India OCI card or booklet resting on a wooden table, professional corporate style.",
-   "wiki_title": "Overseas Citizenship of India",
-   "search_queries": [
-    "Overseas Citizen of India card",
-    "OCI booklet travel"
-   ],
-   "title": "പുതിയ നിയമം",
-   "points": [
-    "ഒസിഐ കാർഡുകാർക്ക്",
-    "പ്രത്യേക അവകാശം",
-    "ഇനി ഉണ്ടാകില്ല"
-   ],
-   "badge": "",
-   "location": ""
-  },
-  {
-   "narration": "രണ്ടായിരത്തി ഇരുപത്താറ് ഡിസംബർ ഇരുപത്തിയൊന്നിന് കേന്ദ്ര ആഭ്യന്തര മന്ത്രാലയം ഒസിഐ കാർഡുകാർക്കും വിദേശ പൗരന്മാർക്കും സമരങ്ങളിൽ പങ്കെടുക്കാൻ പാടില്ലെന്ന് വിലക്ക് ഏർപ്പെടുത്തി.",
-   "keywords": "indian parliament security",
-   "image_prompt": "The Ministry of Home Affairs building in New Delhi, India, with the Indian national flag flying, professional high-quality photo.",
-   "wiki_title": "Ministry of Home Affairs (India)",
-   "search_queries": [
-    "Ministry of Home Affairs New Delhi",
-    "Central Secretariat Delhi"
-   ],
-   "title": "കേന്ദ്ര വിജ്ഞാപനം",
-   "points": [
-    "ഡിസംബർ 21-ലെ നിയമം",
-    "സമരങ്ങളിൽ വിലക്ക്",
-    "ആഭ്യന്തര മന്ത്രാലയ ഉത്തരവ്"
-   ],
-   "badge": "",
-   "location": ""
-  },
-  {
-   "narration": "നടൻ ആമിർ ഖാന്റെ ബന്ധു ഇമ്രാൻ ഖാൻ പാൽ മുംബൈയിൽ രാഷ്ട്രീയ പ്രതിഷേധത്തിൽ പങ്കെടുത്തതും അദ്ദേഹത്തെ നാടുകടത്താൻ നോക്കിയതുമാണ് പുതിയ നിയമത്തിന് വഴിവച്ചത്.",
-   "keywords": "actor mumbai court",
-   "image_prompt": "An artistic representation of an actor in his 40s sitting in front of a court of law, serious mood, high contrast, cinematic.",
-   "wiki_title": "Imran Khan (Bollywood actor)",
-   "search_queries": [
-    "Imran Khan actor nephew Aamir Khan",
-    "Bombay High Court exterior"
-   ],
-   "title": "തുടക്കം ഇവിടെ",
-   "points": [
-    "നടൻ ഇമ്രാൻ ഖാൻ",
-    "പ്രതിഷേധത്തിൽ പങ്കെടുത്തു",
-    "നാടുകടത്താൻ നോട്ടീസ്"
-   ],
-   "badge": "",
-   "location": ""
-  },
-  {
-   "narration": "ഒസിഐ കാർഡുകാർക്ക് ഇനി സർക്കാർ പദ്ധതികൾക്ക് എതിരെയുള്ള സമരങ്ങളിലോ പ്രസംഗങ്ങളിലോ പങ്കെടുക്കാൻ ആകില്ലെന്ന് നിയമം വ്യക്തമാക്കുന്നു.",
-   "keywords": "protest bar barricade",
-   "image_prompt": "A silhouette of a crowd with a cross sign over it, representing restriction or a ban, modern clean design.",
-   "wiki_title": "Bharatiya Nyaya Sanhita",
-   "search_queries": [
-    "Protest demonstration banned sign",
-    "Police barricade in India"
-   ],
-   "title": "എന്തൊക്കെ പാടില്ല?",
-   "points": [
-    "സമരങ്ങളിൽ പങ്കെടുക്കരുത്",
-    "പ്രസംഗിക്കാൻ കഴിയില്ല",
-    "വികസനത്തെ എതിർക്കരുത്"
-   ],
-   "badge": "",
-   "location": ""
-  },
-  {
-   "narration": "അനധികൃത വിദേശികളെ താമസിപ്പിക്കുന്നവർക്ക് അൻപതിനായിരം രൂപ പിഴ ചുമത്താനും ഒപ്പം ഒസിഐ കാർഡ് റദ്ദാക്കാനും പുതിയ ഉത്തരവിൽ നിർദ്ദേശമുണ്ട്.",
-   "keywords": "rupee cash fine",
-   "image_prompt": "A stack of Indian 500 rupee banknotes next to a wooden gavel on a table, symbolizing high legal fines.",
-   "wiki_title": "Immigration",
-   "search_queries": [
-    "Indian Rupee banknotes cash",
-    "Immigration officer stamp passport"
-   ],
-   "title": "കനത്ത ശിക്ഷ",
-   "points": [
-    "50,000 രൂപ പിഴ",
-    "വിദേശികളെ താമസിപ്പിച്ചാൽ",
-    "കാർഡ് റദ്ദാക്കും"
-   ],
-   "badge": "",
-   "location": ""
-  },
-  {
-   "narration": "കുട്ടേട്ടൻ ഫോളോ ചെയ്യാൻ മറക്കല്ലേ.",
-   "keywords": "follow social media",
-   "image_prompt": "A clean and modern social media follow prompt on a solid gradient background, simple minimalist graphic.",
-   "wiki_title": "",
-   "search_queries": [
-    "Follow icon social media",
-    "Minimalist modern tech background"
-   ],
-   "title": "കുട്ടേട്ടൻ",
-   "points": [
-    "കുട്ടേട്ടൻ",
-    "ഫോളോ ചെയ്യാൻ",
-    "മറക്കല്ലേ"
-   ],
-   "badge": "",
-   "location": ""
-  }
- ],
- "caption": "ഒസിഐ കാർഡ് ഉടമകൾക്ക് പുതിയ മുന്നറിയിപ്പുമായി കേന്ദ്രം! 🚨\n\nരണ്ടായിരത്തി ഇരുപത്താറ് ഡിസംബർ ഇരുപത്തിയൊന്നിന് കേന്ദ്ര ആഭ്യന്തര മന്ത്രാലയം 'ഇമിഗ്രേഷൻ ആന്റ് ഫോറിനേഴ്സ് (രണ്ടാം ഭേദഗതി) ഓർഡർ 2026' വിജ്ഞാപനം ചെയ്തു. ഇന്ത്യയിൽ താമസിക്കുന്ന വിദേശ പൗരന്മാർക്കും ഒസിഐ (ഓവർസീസ് സിറ്റിസൺ ഓഫ് ഇന്ത്യ) കാർഡ് ഉടമകൾക്കും രാജ്യത്ത് ഒരു തരത്തിലുള്ള സമരങ്ങളിലോ പ്രക്ഷോഭങ്ങളിലോ മാർച്ചുകളിലോ പങ്കെടുക്കാൻ അനുവാദമില്ലെന്ന് ഈ പുതിയ നിയമം വ്യക്തമാക്കുന്നു. നിയമ ലംഘനം നടത്തുന്ന ഒസിഐ കാർഡുകൾ റദ്ദാക്കാനും നാടുകടത്താനും പുതിയ ഭേദഗതിയിൽ വ്യവസ്ഥയുണ്ട്.\n\nനടൻ ആമിർ ഖാന്റെ ബന്ധുവായ ഇമ്രാൻ ഖാൻ പാലുമായി ബന്ധപ്പെട്ട കേസിനെത്തുടർന്നാണ് ഈ പുതിയ നിയമഭേദഗതി വന്നിരിക്കുന്നത്. അമേരിക്കൻ പൗരത്വവും ഒസിഐ കാർഡുമുള്ള ഇമ്രാൻ ഖാൻ രണ്ടായിരത്തി ഇരുപത്താറ് ഒക്ടോബർ പത്തിന് മുംബൈയിലെ രാഷ്ട്രീയ സമരത്തിൽ പങ്കെടുത്തതിനെ തുടർന്ന് ഫ്രണ്ടിയർ റീജിയണൽ രജിസ്ട്രേഷൻ ഓഫീസ് നാടുകടത്തൽ നോട്ടീസ് നൽകിയിരുന്നു. ഇത് അദ്ദേഹം ബോംബെ ഹൈക്കോടതിയിൽ ചോദ്യം ചെയ്യുകയും കോടതി താല്ക്കാലിക സ്റ്റേ അനുവദിക്കുകയും ചെയ്തു. ഇത്തരത്തിലുള്ള നിയമപരമായ അവ്യക്തതകൾ ഒഴിവാക്കാനാണ് കേന്ദ്ര സർക്കാർ പുതിയ ഓർഡർ വഴി വ്യവസ്ഥകൾ കൂടുതൽ കർശനമാക്കിയത്.\n\nപുതിയ ഭേദഗതി പ്രകാരം ഒസിഐ കാർഡുകാർക്ക് സാമ്പത്തിക, വിദ്യാഭ്യാസ ആവശ്യങ്ങൾക്കല്ലാതെ ഇന്ത്യയിൽ രാഷ്ട്രീയ അവകാശങ്ങൾ ഉണ്ടായിരിക്കുന്നതല്ല. രാജ്യത്തിന്റെ താല്പര്യങ്ങൾക്ക് വിരുദ്ധമായ പ്രസംഗങ്ങൾ നടത്തുന്നതിനും ബിഎൻഎസ് പ്രകാരമുള്ള നിയമവിരുദ്ധ ഒത്തുചേരലുകൾക്കും പൂർണ്ണ നിരോധനമുണ്ട്. കൂടാതെ നിയമവിരുദ്ധ കുടിയേറ്റക്കാരെ താമസിപ്പിക്കുകയോ ജോലി നൽകുകയോ ചെയ്യുന്ന ഭൂവുടമകൾക്കും സ്ഥാപനങ്ങൾക്കും പ്രതിദിനം അൻപതിനായിരം രൂപ വരെ വലിയ പിഴയാണ് പുതിയ നിയമത്തിൽ നിർദ്ദേശിച്ചിരിക്കുന്നത്.\n\nഇന്ത്യൻ പൗരത്വമുള്ളവർക്ക് മാത്രം ലഭ്യമാകുന്ന ഭരണഘടനാപരമായ അവകാശങ്ങൾ വിദേശ പൗരന്മാർ ദുരുപയോഗം ചെയ്യുന്നത് തടയാൻ പുതിയ നിയമം സഹായകരമാകുമെന്നാണ് അനുകൂലിക്കുന്നവരുടെ വാദം. എന്നാൽ ഒസിഐ കാർഡുള്ളവർക്ക് സ്വന്തം മാതൃരാജ്യത്തെ രാഷ്ട്രീയ സാമൂഹിക മാറ്റങ്ങളിൽ സ്വതന്ത്രമായി അഭിപ്രായം പറയാനുള്ള അവകാശങ്ങൾ ഇതോടെ ഇല്ലാതാവുകയാണെന്ന് എതിർക്കുന്നവർ ആരോപിക്കുന്നു. ഇതേക്കുറിച്ചുള്ള നിങ്ങളുടെ നിലപാട് എന്താണ്? കമന്റ് ചെയ്യൂ!\n\n#OCICard #IndiaImmigration #MHAOrder #IndianPolitics #KeralaNews #ImranKhanPal #Kuttettan\n\nഉറവിടം: The Hindu, India Today, Bar and Bench",
- "cover": {
-  "tag": "അപ്ഡേറ്റ്",
-  "top": "ഒസിഐ കാർഡുകാർക്ക്",
-  "big": "വിലക്ക്!",
-  "highlight": "കേന്ദ്ര പുതിയ നിയമം",
-  "teaser": "സമരങ്ങളിൽ പങ്കെടുത്താൽ ഇനി നാടുകടത്തും..",
-  "art_prompt": "A modern symbolic abstract background with Indian tri-color accents and a bold silhouette of legal scales of justice against a dark corporate gradient background. No text."
- }
+ ]
 }
