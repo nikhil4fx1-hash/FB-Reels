@@ -1,8 +1,8 @@
 {
- "status": "waiting_media",
- "created": 1798477350.7532141,
- "offset": 141182820,
- "topic": "മോട്ടോർ വാഹന ഭേദഗതി ബിൽ 2026 പാർലമെന്റിൽ; വലിയ മാറ്റങ്ങൾ വരുന്നു!\n↳ ഡ്രൈവിംഗ് ലൈസൻസിനുള്ള മെഡിക്കൽ സർട്ടിഫിക്കറ്റ് പ്രായപരിധി ഉയർത്തുന്നതടക്കമുള്ള മോട്ടോർ വാഹന ഭേദഗതി ബിൽ ലോക്സഭയിൽ അവതരിപ്പിച്ചു.",
+ "status": "planning",
+ "created": 1798552743.3251643,
+ "offset": 141182821,
+ "topic": "ഒസിഐ കാർഡ് ഉടമകൾക്ക് പുതിയ മുന്നറിയിപ്പുമായി കേന്ദ്രം",
  "suggested_at": 1798551203.4026217,
  "seen_topics": [
   "ഇൻസ്റ്റഗ്രാമിൽ അമേരിക്കക്കാരെ വിറപ്പിച്ച് മലയാളികളുടെ 'അബ്‌സല്യൂട്ട് എഴുത്തച്ഛൻ'!",
@@ -66,7 +66,7 @@
   "കെട്ടിവെച്ച പണം പോലും കിട്ടില്ല; കോൺഗ്രസിനെതിരെ സമാജ്‌വാദി പാർട്ടി",
   "പുതുവത്സരത്തിന് മുന്നോടിയായി കുതിച്ചുയർന്ന് സ്വർണവില"
  ],
- "context": "",
+ "context": "പ്രതിഷേധങ്ങളിൽ പങ്കെടുക്കാൻ പാടില്ലെന്നതുൾപ്പെടെ ഒസിഐ കാർഡ് ഉടമകൾക്ക് കർശനമായ പുതിയ നിയന്ത്രണങ്ങളുമായി കേന്ദ്ര ആഭ്യന്തര മന്ത്രാലയം.",
  "handled": [
   141182539,
   141182543,
@@ -312,141 +312,5 @@
    "topic": "പുതുവത്സരത്തിന് മുന്നോടിയായി കുതിച്ചുയർന്ന് സ്വർണവില",
    "context": "പുതുവത്സരാഘോഷങ്ങൾക്ക് തൊട്ടുമുമ്പായി രാജ്യത്തുടനീളം സ്വർണവിലയിൽ വൻ വർദ്ധനവ് രേഖപ്പെടുത്തി."
   }
- ],
- "scenes": [
-  {
-   "narration": "നാൽപ്പത് കഴിഞ്ഞവർക്ക് ഡ്രൈവിംഗ് ലൈസൻസ് പുതുക്കാൻ ഇനി മെഡിക്കൽ സർട്ടിഫിക്കറ്റ് വേണ്ടിവരില്ല.",
-   "keywords": "indian driving license",
-   "image_prompt": "Close-up of a hand holding an Indian driving licence with the national emblem visible, soft background",
-   "wiki_title": "Driving licence in India",
-   "search_queries": [
-    "Indian driving licence card",
-    "holding driving licence in hand"
-   ],
-   "title": "വലിയ ഇളവ്",
-   "badge": "UPDATE",
-   "location": "ന്യൂഡൽഹി",
-   "points": [
-    "പ്രായം 40 കഴിഞ്ഞവർക്ക്",
-    "മെഡിക്കൽ സർട്ടിഫിക്കറ്റ് വേണ്ട",
-    "പരിധി 60 ആക്കി ഉയർത്തി"
-   ]
-  },
-  {
-   "narration": "രണ്ടായിരത്തി ഇരുപത്തിയാറ് ഡിസംബർ ഇരുപത്തിയെട്ടിന് കേന്ദ്രമന്ത്രി നിതിൻ ഗഡ്കരിയാണ് മോട്ടോർ വാഹന ഭേദഗതി ബിൽ ലോകസഭയിൽ അവതരിപ്പിച്ചത്.",
-   "keywords": "parliament road minister",
-   "image_prompt": "Union Minister Nitin Gadkari addressing a formal session in the Lok Sabha parliament, wide cinematic angle",
-   "wiki_title": "Nitin Gadkari",
-   "search_queries": [
-    "Nitin Gadkari Lok Sabha",
-    "Nitin Gadkari speaking"
-   ],
-   "title": "ഭേദഗതി ബിൽ",
-   "badge": "LATEST",
-   "location": "ലോകസഭ",
-   "points": [
-    "മന്ത്രി നിതിൻ ഗഡ്കരി",
-    "ബിൽ പാർലമെന്റിൽ",
-    "ലോകസഭയിൽ അവതരിപ്പിച്ചു"
-   ]
-  },
-  {
-   "narration": "പുതിയ നിയമപ്രകാരം പതിനാറ് വയസ്സുള്ള കുട്ടികൾക്കും എഴുതിത്തയ്യാറാക്കിയ രക്ഷിതാക്കളുടെ അനുമതിയോടെ ചെറിയ ഇലക്ട്രിക് സ്കൂട്ടറുകൾ ഓടിക്കാൻ പെർമിറ്റ് ലഭിക്കും.",
-   "keywords": "teenager electric scooter",
-   "image_prompt": "A young teenager wearing a helmet riding a modern electric scooter on a clean Indian street, bright daylight",
-   "wiki_title": "Electric vehicle",
-   "search_queries": [
-    "teenager riding electric scooter",
-    "electric scooter rider helmet"
-   ],
-   "title": "പതിനാറുകാർക്ക് വണ്ടി",
-   "badge": "NEW RULE",
-   "location": "കേരളം",
-   "points": [
-    "16 വയസ്സുകാർക്ക് പെർമിറ്റ്",
-    "മാക്സിമം 1500 വാട്ട് പവർ",
-    "മാക്സിമം സ്പീഡ് 40 കിമി"
-   ]
-  },
-  {
-   "narration": "നിയമലംഘനങ്ങൾ നടത്തുന്നവർക്ക് ഡിജിറ്റൽ സംവിധാനത്തിലൂടെ പെനാൽറ്റി പോയിന്റുകൾ നൽകുകയും പരിധി കഴിഞ്ഞാൽ ലൈസൻസ് റദ്ദാക്കുകയും ചെയ്യും.",
-   "keywords": "traffic police check",
-   "image_prompt": "An Indian traffic policeman holding a digital e-challan device on the side of a busy highway, modern vehicles passing by",
-   "wiki_title": "Traffic ticket",
-   "search_queries": [
-    "Indian traffic police e challan",
-    "traffic police digital device"
-   ],
-   "title": "പെനാൽറ്റി പോയിന്റ്",
-   "badge": "ALERT",
-   "location": "കൊച്ചി",
-   "points": [
-    "ഡിജിറ്റൽ പെനാൽറ്റി പോയിന്റ്",
-    "നിയമലംഘകർക്ക് പണി വരും",
-    "ലൈസൻസ് റദ്ദാക്കാൻ വ്യവസ്ഥ"
-   ]
-  },
-  {
-   "narration": "മറ്റ് സംസ്ഥാനങ്ങളിൽ വാഹനം ഉപയോഗിക്കുന്നവർക്ക് റീ രജിസ്ട്രേഷൻ ചെയ്യാനുള്ള കാലാവധി ഒരു വർഷത്തിൽ നിന്നും അഞ്ച് വർഷമാക്കി ഉയർത്തിയിട്ടുമുണ്ട്.",
-   "keywords": "highway car driving",
-   "image_prompt": "A modern car driving smoothly on an Indian interstate highway under a cloudy sky, scenic background",
-   "wiki_title": "Indian highways",
-   "search_queries": [
-    "car driving on Indian highway",
-    "interstate drive India"
-   ],
-   "title": "മറ്റ് സംസ്ഥാനങ്ങൾ",
-   "badge": "EASE OF LIVING",
-   "location": "തിരുവനന്തപുരം",
-   "points": [
-    "അഞ്ച് വർഷം വരെ സമയം",
-    "റീ രജിസ്ട്രേഷൻ ഇളവ്",
-    "മറ്റ് സംസ്ഥാനങ്ങളിൽ ഓടിക്കാം"
-   ]
-  },
-  {
-   "narration": "പ്രതിപക്ഷത്തിന്റെ എതിർപ്പുകളെ തുടർന്ന് വിശദമായ പരിശോധനയ്ക്കായി ഈ പുതിയ ബിൽ ഇപ്പോൾ പാർലമെന്ററി സ്റ്റാൻഡിംഗ് കമ്മിറ്റിക്ക് വിട്ടിരിക്കുകയാണ്.",
-   "keywords": "parliament committee room",
-   "image_prompt": "An elegant empty wooden conference hall of a government standing committee with chairs and documents laid out",
-   "wiki_title": "Parliament of India",
-   "search_queries": [
-    "Parliament committee room India",
-    "Parliamentary standing committee meeting"
-   ],
-   "title": "അടുത്ത നീക്കം",
-   "badge": "UPDATE",
-   "location": "ന്യൂഡൽഹി",
-   "points": [
-    "കമ്മിറ്റിയുടെ പരിശോധനയ്ക്ക്",
-    "നിയമമായിട്ടില്ല",
-    "വലിയ മാറ്റങ്ങൾ ഉടൻ"
-   ]
-  },
-  {
-   "narration": "കുട്ടേട്ടൻ ഫോളോ ചെയ്യാൻ മറക്കല്ലേ!",
-   "keywords": "follow social media",
-   "image_prompt": "A stylized flat minimalist graphic icon of a dynamic follow button with a notification bell next to it",
-   "wiki_title": "",
-   "search_queries": [
-    "social media follow icon",
-    "notification bell vector"
-   ],
-   "title": "കൂടുതൽ വിവരങ്ങൾക്ക്",
-   "badge": "FOLLOW US",
-   "location": "കേരളം",
-   "points": [
-    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ",
-    "പുതിയ വാർത്തകൾ അറിയൂ"
-   ]
-  }
- ],
- "caption": "🚗 ലൈസൻസ് പുതുക്കാൻ പുതിയ നിയമം! പ്രായപരിധിയിൽ വലിയ മാറ്റങ്ങൾ!\n\nകേന്ദ്ര ഗതാഗത മന്ത്രാലയം തയ്യാറാക്കിയ മോട്ടോർ വാഹന ഭേദഗതി ബിൽ 2026 ഡിസംബർ 28 തിങ്കളാഴ്ച കേന്ദ്ര ഉപരിതല ഗതാഗത മന്ത്രി നിതിൻ ഗഡ്കരി ലോകസഭയിൽ അവതരിപ്പിച്ചു. ഡിസംബർ 25-ന് ചേർന്ന കേന്ദ്ര മന്ത്രിസഭാ യോഗമാണ് ഈ സുപ്രധാന ഭേദഗതികൾക്ക് അനുമതി നൽകിയത്. നിലവിൽ പ്രതിപക്ഷ എംപിമാരുടെ എതിർപ്പുകളെ തുടർന്ന് ബിൽ വിശദമായ പരിശോധനയ്ക്കായി പാർലമെന്ററി സ്റ്റാൻഡിംഗ് കമ്മിറ്റിക്ക് വിട്ടിരിക്കുകയാണ്.\n\nസാധാരണക്കാരായ വാഹന ഉടമകൾക്ക് വലിയ ആശ്വാസമാണ് ഭേദഗതിയിലുള്ളത്. നേരത്തെ സ്വകാര്യ വാഹനങ്ങളുടെ ലൈസൻസ് പുതുക്കാൻ നാൽപ്പത് വയസ്സ് മുതൽ മെഡിക്കൽ സർട്ടിഫിക്കറ്റ് വേണമായിരുന്നെങ്കിൽ, പുതിയ ബില്ലിൽ ഇത് അറുപത് വയസ്സായി ഉയർത്തി. എന്നാൽ എഴുപത്തിയഞ്ച് വയസ്സിന് മുകളിലുള്ളവർ ലൈസൻസ് പുതുക്കാൻ വീണ്ടും കംപീറ്റൻസി ടെസ്റ്റ് വിജയിക്കേണ്ടതുണ്ട്. ഒപ്പം പരുക്കൻ നിയമലംഘന ചരിത്രമുള്ളവരും ടെസ്റ്റ് നേരിടണം.\n\nപതിനാറ് വയസ്സുള്ള കുട്ടികൾക്ക് നിശ്ചിത ഇലക്ട്രിക് വാഹനങ്ങൾ ഓടിക്കാൻ ഇതിൽ അനുമതി നൽകുന്നു. പരമാവധി ആയിരത്തി അഞ്ഞൂറ് വാട്ട് വരെ പവറും മണിക്കൂറിൽ നാൽപ്പത് കിലോമീറ്റർ വേഗതയുമുള്ള സ്കൂട്ടറുകൾ രക്ഷിതാക്കളുടെ അനുമതിയോടെ ഇവർക്ക് ഓടിക്കാം. മറ്റൊരു പ്രധാന മാറ്റം ഡിജിറ്റൽ പെനാൽറ്റി പോയിന്റ് സിസ്റ്റം ആണ്. നിയമലംഘനം തുടരുന്നവരുടെ ലൈസൻസ് റദ്ദാക്കാൻ ഇത് വഴി സാധിക്കും. കൂടാതെ മറ്റ് സംസ്ഥാനങ്ങളിൽ റീ രജിസ്ട്രേഷൻ ഇല്ലാതെ വാഹനം ഓടിക്കാനുള്ള കാലാവധി ഒരു വർഷത്തിൽ നിന്ന് അഞ്ച് വർഷമായി ഉയർത്തിയിട്ടുമുണ്ട്.\n\nവാഹനങ്ങളുടെ ആർസി കാലാവധി ഇനി ഇഷ്യൂ ചെയ്ത തീയതിക്ക് പകരം വാഹനം വാങ്ങിയ തീയതി മുതലായിരിക്കും ആരംഭിക്കുക. കോൺഗ്രസ് എംപി മനീഷ് തിവാരിയടക്കമുള്ള പ്രതിപക്ഷ അംഗങ്ങൾ ബില്ലിനെ എതിർത്തു. ഉദ്യോഗസ്ഥർക്ക് അമിത അധികാരം നൽകുന്നത് ദുരുപയോഗം ചെയ്യപ്പെടാമെന്നും ഡ്രൈവർമാരുടെ ഉപജീവനത്തെ ബാധിക്കുമെന്നും പ്രതിപക്ഷം വാദിക്കുന്നു.\n\nലൈസൻസ് പുതുക്കാനുള്ള പ്രായപരിധി അറുപത് വയസ്സാക്കി മാറ്റിയത് സാധാരണക്കാർക്ക് എത്രത്തോളം ഉപകാരപ്പെടുമെന്നാണ് നിങ്ങൾ കരുതുന്നത്? നിങ്ങളുടെ അഭിപ്രായങ്ങൾ താഴെ പങ്കുവെക്കൂ!\n\n#MotorVehiclesBill2026 #DrivingLicense #TrafficRules #Keralanews #NitinGadkari #MVD #Kuttettan #MalayalamNews\n\nഉറവിടം: Times of India Auto, DriveSpark, The Hindu, Madhyamam",
- "cover": {
-  "tag": "ബ്രേക്കിംഗ്",
-  "top": "ഡ്രൈവിംഗ് ലൈസൻസ് പുതുക്കാൻ",
-  "big": "പുതിയ നിയമം",
-  "highlight": "വലിയ ഇളവുകൾ!",
-  "teaser": "പാർലമെന്റിൽ അവതരിപ്പിച്ച പുതിയ ബില്ലിലെ ",
-  "art_prompt": "A modern silver car key with an Indian driving license resting on a polished wooden table, softly lit by light from a window, detailed and realistic"
- }
+ ]
 }
