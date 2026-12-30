@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1798627310.6008759,
+ "status": "waiting_media",
+ "created": 1798627427.4489949,
  "offset": 141182825,
  "topic": "വിമാനയാത്രക്കാർ ശ്രദ്ധിക്കുക; ജനുവരി 1 മുതൽ പവർ ബാങ്കുകൾക്ക് പുതിയ നിയന്ത്രണം!",
  "suggested_at": 1798626839.5846512,
@@ -120,30 +120,30 @@
   141182784
  ],
  "hook": {
-  "type": "number",
-  "verbal": "അഞ്ച് ദിവസം കഴിഞ്ഞാൽ ഓരോ ദിവസവും നൂറ് രൂപ വീതം നിങ്ങളുടെ അക്കൗണ്ടിലെത്തും.",
-  "text": "ദിവസേന 100 രൂപ നഷ്ടപരിഹാരം!"
+  "type": "hidden_item",
+  "verbal": "ജനുവരി ഒന്ന് മുതൽ വിമാനത്തിൽ ഈ സാധനം കൊണ്ടുപോകുന്നതിന് പുതിയ നിയന്ത്രണം വരുന്നു",
+  "text": "പവർ ബാങ്കുകൾക്ക് പുതിയ വിലക്ക്"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "പണം പോയാൽ ബാങ്കിന് പരാതി കൊടുത്ത് വെറുതെ ഇരിക്കരുത്."
+   "text": "വിമാനയാത്രക്കാർ പവർ ബാങ്ക് ലഗേജിൽ വെച്ചാൽ ജനുവരി ഒന്ന് മുതൽ പിടിച്ചെടുക്കും"
   },
   {
    "type": "number",
-   "text": "അഞ്ച് ദിവസം കഴിഞ്ഞാൽ ഓരോ ദിവസവും നൂറ് രൂപ വീതം നിങ്ങളുടെ അക്കൗണ്ടിലെത്തും."
+   "text": "ജനുവരി ഒന്ന് മുതൽ വിമാനത്തിലെ പവർ ബാങ്കുകൾക്ക് മൂന്ന് പുതിയ നിയമങ്ങൾ"
   },
   {
    "type": "result",
-   "text": "പരാജയപ്പെട്ട ഓരോ പണമിടപാടിനും ബാങ്ക് നിങ്ങൾക്ക് പിഴ നൽകാൻ പോകുന്നു."
+   "text": "ഈ വലിയ പവർ ബാങ്കുകൾ ജനുവരി ഒന്ന് മുതൽ വിമാനങ്ങളിൽ പൂർണ്ണമായി നിരോധിക്കുന്നു"
   },
   {
    "type": "hidden_item",
-   "text": "ബാങ്കുകൾ നിങ്ങളിൽ നിന്ന് മറച്ചു വെക്കുന്ന ഒരു ആർബിഐ നിയമമുണ്ട്."
+   "text": "ജനുവരി ഒന്ന് മുതൽ വിമാനത്തിൽ ഈ സാധനം കൊണ്ടുപോകുന്നതിന് പുതിയ നിയന്ത്രണം"
   },
   {
    "type": "secret",
-   "text": "നിങ്ങളുടെ പണം തിരികെ കിട്ടാൻ വൈകിയാൽ ബാങ്ക് പലിശയല്ല പകരം പിഴയാണ് നൽകേണ്ടത്."
+   "text": "പലരും അറിയാതെ വിമാനത്തിൽ കൊണ്ടുപോകുന്ന ഈ സാധനത്തിന് പുതിയ വിലക്ക് വരുന്നു"
   }
  ],
  "style": "slides",
@@ -312,5 +312,124 @@
    "topic": "വിഷാലിനൊപ്പം 'പുരുഷനും' പിന്നാലെ 'അരൺമനൈ 5'-ഉം; സർപ്രൈസ് പ്രഖ്യാപനവുമായി സുന്ദർ സി!",
    "context": "പുതുവർഷത്തിൽ തന്റെ ഹിറ്റ് ഹൊറർ ഫ്രാഞ്ചൈസിയുടെ അഞ്ചാം ഭാഗത്തിന്റെ ഷൂട്ടിംഗ് തുടങ്ങുമെന്ന് സംവിധായകൻ അറിയിച്ചു."
   }
- ]
+ ],
+ "scenes": [
+  {
+   "narration": "ജനുവരി ഒന്ന് മുതൽ വിമാനത്തിൽ പവർ ബാങ്കുകളും സ്പെയർ ബാറ്ററികളും കൊണ്ടുപോകുന്നതിന് അന്താരാഷ്ട്രതലത്തിൽ പുതിയ നിയന്ത്രണം വരുന്നു.",
+   "keywords": "airport luggage security",
+   "image_prompt": "A close-up of airport security officer checking hand luggage on a conveyor belt, focusing on electronic accessories like power banks and batteries, bright airport lighting, high definition, real photo style",
+   "wiki_title": "International Air Transport Association",
+   "search_queries": [
+    "airport security luggage scan",
+    "airport check-in counter"
+   ],
+   "title": "പുതിയ മാറ്റം",
+   "points": [
+    "ജനുവരി 1 മുതൽ",
+    "പുതിയ നിയന്ത്രണം",
+    "വിമാനയാത്രക്കാർക്ക്"
+   ],
+   "badge": "",
+   "location": ""
+  },
+  {
+   "narration": "നൂറ് വാട്ട് അവറിൽ കൂടുതൽ ശേഷിയുള്ള വലിയ പവർ ബാങ്കുകൾ വിമാനത്തിൽ കൊണ്ടുപോകുന്നത് പൂർണ്ണമായി നിരോധിച്ചിരിക്കുകയാണ്.",
+   "keywords": "power bank forbidden",
+   "image_prompt": "A hand holding a large high-capacity power bank, with a red cross or forbidden sign over it, placed against a background of an airplane cabin, real photo style",
+   "wiki_title": "Power bank",
+   "search_queries": [
+    "large power bank battery",
+    "airport security confiscating items"
+   ],
+   "title": "എന്താണ് വിലക്ക്?",
+   "points": [
+    "100 Wh മുകളിൽ",
+    "പവർ ബാങ്കുകൾക്ക്",
+    "പൂർണ്ണ നിരോധനം"
+   ],
+   "badge": "",
+   "location": ""
+  },
+  {
+   "narration": "മുപ്പതിനായിരം എംഎഎച്ചിന് മുകളിലുള്ളവ പൂർണ്ണമായി ഒഴിവാക്കണം. പരമാവധി രണ്ട് പവർ ബാങ്കുകൾ മാത്രമേ ഹാൻഡ് ബാഗേജിൽ അനുവദിക്കൂ.",
+   "keywords": "hand luggage electronic",
+   "image_prompt": "An open backpack sitting on an airport seat showing two small power banks and a camera battery inside, airplane visible through the window, high definition",
+   "wiki_title": "Lithium-ion battery",
+   "search_queries": [
+    "electronic devices in hand luggage",
+    "travel camera batteries"
+   ],
+   "title": "കണക്കുകൾ ഇങ്ങനെ",
+   "points": [
+    "പരമാവധി 2 എണ്ണം",
+    "ഉയർന്ന കപ്പാസിറ്റിക്ക് വിലക്ക്",
+    "ഹാൻഡ് ബാഗേജിൽ മാത്രം"
+   ],
+   "badge": "",
+   "location": ""
+  },
+  {
+   "narration": "തീപിടുത്തം ഒഴിവാക്കാനാണിത്. പവർ ബാങ്ക് ലഗേജിൽ വെക്കരുത്. വിമാനത്തിനുള്ളിൽ വെച്ച് പവർ ബാങ്ക് റീചാർജ് ചെയ്യാനും അനുവാദമില്ല.",
+   "keywords": "airplane cabin battery",
+   "image_prompt": "A passenger sitting in an airplane cabin seat, power bank in the seat pocket next to them, safe storage, clear and bright environment",
+   "wiki_title": "Aviation safety",
+   "search_queries": [
+    "airplane seat pocket power bank",
+    "aircraft cabin interior passenger seat"
+   ],
+   "title": "എന്തുകൊണ്ട്?",
+   "points": [
+    "തീപിടുത്തം തടയാൻ",
+    "ലഗേജിൽ വെക്കരുത്",
+    "ചാർജിങ് നിരോധനം"
+   ],
+   "badge": "",
+   "location": ""
+  },
+  {
+   "narration": "നിങ്ങളുടെ പവർ ബാങ്കിൽ ശേഷി വ്യക്തമാക്കുന്ന ലേബൽ മാഞ്ഞുപോയിട്ടുണ്ടെങ്കിൽ സുരക്ഷാ ജീവനക്കാർ അത് കണ്ടുകെട്ടാൻ സാധ്യതയുണ്ട്.",
+   "keywords": "inspecting battery label",
+   "image_prompt": "A close-up of a person's thumb pointing to the faded or clear text on the back of a black power bank, showing numbers like mAh and Wh",
+   "wiki_title": "",
+   "search_queries": [
+    "power bank back label specifications",
+    "airport security officer inspecting battery"
+   ],
+   "title": "ശ്രദ്ധിക്കുക",
+   "points": [
+    "ലേബൽ വ്യക്തമല്ലെങ്കിൽ",
+    "ഉടൻ കണ്ടുകെട്ടും",
+    "യാത്രയ്ക്ക് മുൻപ് നോക്കണം"
+   ],
+   "badge": "",
+   "location": ""
+  },
+  {
+   "narration": "വിമാനയാത്ര ചെയ്യുന്ന നിങ്ങളുടെ സുഹൃത്തുക്കൾക്കായി ഈ വിവരം ഷെയർ ചെയ്യൂ. കുട്ടേട്ടൻ ഫോളോ ചെയ്യാൻ മറക്കല്ലേ.",
+   "keywords": "people looking at phone",
+   "image_prompt": "Two young South Asian adults looking at a smartphone together, smiling and showing the screen to each other, natural outdoor lighting, real photo style",
+   "wiki_title": "",
+   "search_queries": [
+    "two friends sharing smartphone screen",
+    "group of friends looking at mobile phone"
+   ],
+   "title": "ഫോളോ ചെയ്യൂ",
+   "points": [
+    "കൂട്ടുകാർക്ക് അയക്കൂ",
+    "കുട്ടേട്ടൻ",
+    "ഫോളോ ചെയ്യാൻ മറക്കല്ലേ"
+   ],
+   "badge": "",
+   "location": ""
+  }
+ ],
+ "caption": "വിമാനയാത്രക്കാർ ശ്രദ്ധിക്കുക; ജനുവരി 1 മുതൽ പവർ ബാങ്കുകൾക്ക് പുതിയ നിയന്ത്രണം! ✈️\n\nരണ്ടായിരത്തി ഇരുപത്തിയേഴ് ജനുവരി ഒന്ന് മുതൽ ലോകമെമ്പാടുമുള്ള വിമാനയാത്രക്കാർക്ക് കടുത്ത പുതിയ നിയന്ത്രണങ്ങൾ വരികയാണ്. ഇന്റർനാഷണൽ എയർ ട്രാൻസ്‌പോർട്ട് അസോസിയേഷൻ (IATA) പുറത്തിറക്കിയ 68-ാമത് ഡേഞ്ചറസ് ഗുഡ്സ് റെഗുലേഷൻസ് (DGR) പ്രകാരം, പവർ ബാങ്കുകളും സ്പെയർ ബാറ്ററികളും വിമാനത്തിൽ കൊണ്ടുപോകുന്നതിൽ വലിയ മാറ്റങ്ങളാണ് വരുത്തിയിരിക്കുന്നത്. ഇതുവരെ എയർലൈനുകളുടെ പ്രത്യേക അനുമതിയോടെ വലിയ പവർ ബാങ്കുകൾ കൊണ്ടുപോകാമായിരുന്ന ഇളവുകളാണ് ഇപ്പോൾ പൂർണ്ണമായി നിർത്തലാക്കുന്നത്. പുതിയ നിയമപ്രകാരം 100 വാട്ട് അവർ (Wh) ശേഷിക്ക് മുകളിലുള്ള എല്ലാ പവർ ബാങ്കുകളും പൂർണ്ണമായി നിരോധിച്ചിരിക്കുന്നു.\n\nസാധാരണക്കാർ ഉപയോഗിക്കുന്ന ഡിവൈസുകളുടെ അടിസ്ഥാനത്തിൽ ഇതിനെ ലളിതമായി മനസ്സിലാക്കാം. 10,000 mAh, 20,000 mAh, 27,000 mAh വരെയുള്ള പവർ ബാങ്കുകൾ വിമാനത്തിൽ അനുവദിക്കും. എന്നാൽ 30,000 mAh അല്ലെങ്കിൽ അതിനു മുകളിലുള്ള ഉയർന്ന കപ്പാസിറ്റിയുള്ള എല്ലാ പവർ ബാങ്കുകളും ഇനിമുതൽ യാത്രക്കാർക്ക് കൊണ്ടുപോകാനാകില്ല. കൂടാതെ, ഒരാൾക്ക് പരമാവധി രണ്ട് പവർ ബാങ്കുകൾ മാത്രമേ കൈവശം വെക്കാൻ അനുവാദമുള്ളൂ. ക്യാമറകൾക്കോ ലാപ്ടോപ്പുകൾക്കോ ഉപയോഗിക്കുന്ന സ്പെയർ ബാറ്ററികളുടെ എണ്ണം 20-ൽ നിന്ന് 18 ആയി കുറച്ചിട്ടുണ്ട്.\n\nഎന്തുകൊണ്ടാണ് ഈ കർശന നിയന്ത്രണം? ലിഥിയം-അയൺ ബാറ്ററികൾക്ക് ഉണ്ടാകുന്ന നിർമ്മാണ വൈകല്യങ്ങളോ കേടുപാടുകളോ കാരണം പെട്ടെന്ന് അമിതമായി ചൂടാവുകയും വിഷവാതകം പുറന്തള്ളുകയും ചെയ്യുന്ന പ്രതിഭാസം തടയാനാണിത്. വിമാനത്തിനുള്ളിൽ വെച്ച് പവർ ബാങ്കുകൾ റീചാർജ് ചെയ്യുന്നത് പൂർണ്ണമായും നിരോധിച്ചിരിക്കുന്നു. പവർ ബാങ്കുകൾ ഒരിക്കലും ചെക്ക്-ഇൻ ബാഗേജിൽ വെക്കാൻ പാടില്ല; അവ ഹാൻഡ് ബാഗേജിൽ മാത്രമേ സൂക്ഷിക്കാവൂ. വിമാനത്തിൽ വെച്ച് അപകടമുണ്ടായാൽ എളുപ്പം കണ്ടെത്താൻ എയർ ഇന്ത്യ, ലുഫ്താൻസ തുടങ്ങിയ വിമാനക്കമ്പനികൾ പവർ ബാങ്കുകൾ സീറ്റ് പോക്കറ്റുകളിൽ സൂക്ഷിക്കണമെന്ന് നിർദ്ദേശിക്കുന്നു.\n\nമറ്റൊരു പ്രധാന കാര്യം, നിങ്ങളുടെ പവർ ബാങ്കിലെ കപ്പാസിറ്റി വിവരങ്ങൾ വ്യക്തമായി എഴുതിയ ഭാഗം മാഞ്ഞുപോയിട്ടുണ്ടെങ്കിൽ, വിമാനത്താവളത്തിലെ സുരക്ഷാ ഉദ്യോഗസ്ഥർക്ക് അത് ഉടൻ തന്നെ കണ്ടുകെട്ടാൻ പൂർണ്ണ അധികാരമുണ്ട്. അതുകൊണ്ട് യാത്ര പുറപ്പെടുന്നതിന് മുൻപ് നിങ്ങളുടെ പവർ ബാങ്കിലെ ലേബൽ വ്യക്തമാണെന്ന് ഉറപ്പുവരുത്തുക. വിമാനയാത്രയിൽ പവർ ബാങ്ക് കൊണ്ടുപോകാറുള്ളവർ ഈ പുതിയ നിയമങ്ങൾ മുൻകൂട്ടി അറിഞ്ഞിരിക്കുന്നത് വലിയ ബുദ്ധിമുട്ടുകൾ ഒഴിവാക്കാൻ സഹായിക്കും. പുതിയ നിയമപ്രകാരം നിങ്ങൾ സാധാരണ കൊണ്ടുപോകുന്ന പവർ ബാങ്ക് വിമാനത്തിൽ അനുവദിക്കുമോ എന്ന് ഈ നിയമങ്ങൾ വെച്ച് കണക്കുകൂട്ടിയിട്ടുണ്ടോ?\n\n#AirportRules #PowerBankBan #FlightSafety #MalayalamNews #TravelAlert #KeralaGulf #KuttettanNews #TechNews",
+ "cover": {
+  "tag": "അറിയിപ്പ്",
+  "top": "ജനുവരി 1 മുതൽ",
+  "big": "പവർ ബാങ്കുകൾക്ക്",
+  "highlight": "കടുത്ത വിലക്ക്!",
+  "teaser": "നിങ്ങളുടെ പവർ ബാങ്ക് വിമാനത്തിൽ കയറ്റില്",
+  "art_prompt": "A high-capacity power bank sitting on an airport security tray, with a bold red warning label on it, soft cinematic lighting, detailed and text-free"
+ }
 }
