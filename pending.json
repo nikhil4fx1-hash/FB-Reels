@@ -1,8 +1,8 @@
 {
- "status": "waiting_media",
- "created": 1798561663.9004555,
- "offset": 141182824,
- "topic": "പെയ്‌മെന്റ് ഫെയിലിയർ; വൈകിയാൽ ദിവസേന 100 രൂപ നഷ്ടപരിഹാരം!\n↳ ഓൺലൈൻ പണമിടപാടുകൾ പരാജയപ്പെട്ട് പണം തിരികെ ലഭിക്കാൻ വൈകിയാൽ ബാങ്കുകൾ ദിവസവും 100 രൂപ വീതം പിഴ നൽകാൻ ആർബിഐ ഉത്തരവ്.",
+ "status": "planning",
+ "created": 1798627310.6008759,
+ "offset": 141182825,
+ "topic": "വിമാനയാത്രക്കാർ ശ്രദ്ധിക്കുക; ജനുവരി 1 മുതൽ പവർ ബാങ്കുകൾക്ക് പുതിയ നിയന്ത്രണം!",
  "suggested_at": 1798626839.5846512,
  "seen_topics": [
   "മാലദ്വീപ് പ്രസിഡന്റിന്റെ അടുത്ത സഹായിക്ക് ഇന്ത്യയിൽ പ്രവേശനം നിഷേധിച്ചു!",
@@ -312,123 +312,5 @@
    "topic": "വിഷാലിനൊപ്പം 'പുരുഷനും' പിന്നാലെ 'അരൺമനൈ 5'-ഉം; സർപ്രൈസ് പ്രഖ്യാപനവുമായി സുന്ദർ സി!",
    "context": "പുതുവർഷത്തിൽ തന്റെ ഹിറ്റ് ഹൊറർ ഫ്രാഞ്ചൈസിയുടെ അഞ്ചാം ഭാഗത്തിന്റെ ഷൂട്ടിംഗ് തുടങ്ങുമെന്ന് സംവിധായകൻ അറിയിച്ചു."
   }
- ],
- "scenes": [
-  {
-   "narration": "അഞ്ച് ദിവസം കഴിഞ്ഞാൽ ഓരോ ദിവസവും നൂറ് രൂപ വീതം നിങ്ങളുടെ അക്കൗണ്ടിലെത്തും. പരാജയപ്പെട്ട ഓൺലൈൻ പണമിടപാടുകൾക്ക് ബാങ്കുകൾ നഷ്ടപരിഹാരം നൽകണമെന്ന് റിസർവ് ബാങ്ക് ഉത്തരവിട്ടു കഴിഞ്ഞു.",
-   "keywords": "banking money compensation",
-   "image_prompt": "A close-up shot of a smartphone screen showing a failed transaction notification with a background of blurred Indian currency notes.",
-   "wiki_title": "Reserve Bank of India",
-   "search_queries": [
-    "RBI logo building Mumbai",
-    "failed online transaction mobile screen"
-   ],
-   "title": "പുതിയ നിയമം",
-   "badge": "ALERT",
-   "location": "കേരളം",
-   "points": [
-    "ആർബിഐ ഉത്തരവ്",
-    "ദിവസേന 100 രൂപ പിഴ",
-    "ബാങ്കുകൾ നൽകണം"
-   ]
-  },
-  {
-   "narration": "എടിഎം വഴിയോ കാർഡ് വഴിയോ ഉള്ള ഇടപാടുകൾ പരാജയപ്പെട്ടാൽ അഞ്ച് പ്രവൃത്തി ദിവസത്തിനുള്ളിൽ പണം തിരികെ ലഭിക്കണം. ഇതിനെ ടി പ്ലസ് ഫൈവ് നിയമം എന്നാണ് വിളിക്കുന്നത്.",
-   "keywords": "ATM transaction failure",
-   "image_prompt": "A person looking confused at an ATM machine screen that says transaction failed.",
-   "wiki_title": "Automated teller machine",
-   "search_queries": [
-    "ATM machine failed transaction screen",
-    "Indian person using ATM"
-   ],
-   "title": "സമയപരിധി",
-   "badge": "",
-   "location": "",
-   "points": [
-    "T+5 നിയമം",
-    "5 ദിവസത്തിനുള്ളിൽ പണം",
-    "എടിഎം ഇടപാടുകൾക്ക്"
-   ]
-  },
-  {
-   "narration": "അഞ്ചാം ദിവസം കഴിഞ്ഞും പണം അക്കൗണ്ടിൽ എത്തിയില്ലെങ്കിൽ ആറാം ദിവസം മുതൽ ഓരോ ദിവസവും നൂറ് രൂപ വീതം ബാങ്ക് നിങ്ങൾക്ക് നൽകണം. ഇതിനായി നിങ്ങൾ പ്രത്യേക പരാതി നൽകേണ്ടതില്ല.",
-   "keywords": "bank account credit",
-   "image_prompt": "Digital illustration of a bank account balance increasing with 100 rupee notes flying in.",
-   "wiki_title": "Bank account",
-   "search_queries": [
-    "Indian 100 rupee notes bundle",
-    "mobile banking app credit notification"
-   ],
-   "title": "നഷ്ടപരിഹാരം",
-   "badge": "UPDATE",
-   "location": "",
-   "points": [
-    "ഓരോ ദിവസവും 100 രൂപ",
-    "ഓട്ടോമാറ്റിക് ക്രെഡിറ്റ്",
-    "പരാതി നൽകേണ്ടതില്ല"
-   ]
-  },
-  {
-   "narration": "ബാങ്കുകളുടെ സാങ്കേതിക പിഴവുകൾ മൂലം ഉപഭോക്താക്കൾക്കുണ്ടാകുന്ന ബുദ്ധിമുട്ടുകൾ ഒഴിവാക്കാനാണ് ആർബിഐ ഈ കർശന നടപടി സ്വീകരിച്ചത്. ഡിജിറ്റൽ ഇടപാടുകളിൽ സുതാര്യത ഉറപ്പാക്കുകയാണ് ഇതിന്റെ ലക്ഷ്യം.",
-   "keywords": "digital payment security",
-   "image_prompt": "A professional conceptual image showing digital security locks and Indian currency symbols representing safe banking.",
-   "wiki_title": "Digital payments in India",
-   "search_queries": [
-    "Digital India payments concept",
-    "RBI governor Shaktikanta Das"
-   ],
-   "title": "എന്തുകൊണ്ട്?",
-   "badge": "",
-   "location": "",
-   "points": [
-    "ഉപഭോക്തൃ സംരക്ഷണം",
-    "ബാങ്കുകളുടെ ഉത്തരവാദിത്തം",
-    "സുതാര്യത ഉറപ്പാക്കും"
-   ]
-  },
-  {
-   "narration": "ഇനി നിങ്ങളുടെ പണം ഓൺലൈൻ ഇടപാടിൽ കുടുങ്ങിയാൽ അഞ്ച് ദിവസം കാത്തിരിക്കുക. അതിനുശേഷവും വന്നില്ലെങ്കിൽ ബാങ്കിൽ നിന്ന് ഈ നഷ്ടപരിഹാരം ചോദിച്ചു വാങ്ങാൻ മറക്കരുത്.",
-   "keywords": "customer rights banking",
-   "image_prompt": "A person confidently showing their phone screen with a bank balance, representing awareness of rights.",
-   "wiki_title": "Consumer protection",
-   "search_queries": [
-    "Indian man using smartphone banking",
-    "bank customer service desk India"
-   ],
-   "title": "ശ്രദ്ധിക്കുക",
-   "badge": "IMPORTANT",
-   "location": "",
-   "points": [
-    "അവകാശം ചോദിച്ചു വാങ്ങാം",
-    "ബാങ്ക് സ്റ്റേറ്റ്മെന്റ് നോക്കുക",
-    "അറിഞ്ഞിരിക്കേണ്ട നിയമം"
-   ]
-  },
-  {
-   "narration": "ഇതുപോലെയുള്ള ഉപകാരപ്രദമായ വിവരങ്ങൾക്കായി കുട്ടേട്ടൻ ഫോളോ ചെയ്യാൻ മറക്കല്ലേ.",
-   "keywords": "follow social media",
-   "image_prompt": "A simple and clean graphic with a follow button and a friendly character icon.",
-   "wiki_title": "",
-   "search_queries": [
-    "follow button icon social media",
-    "Kerala social media influencer concept"
-   ],
-   "title": "ഫോളോ ചെയ്യൂ",
-   "badge": "",
-   "location": "",
-   "points": [
-    "കുട്ടേട്ടൻ",
-    "ഫോളോ ചെയ്യാൻ മറക്കല്ലേ"
-   ]
-  }
- ],
- "caption": "പെയ്‌മെന്റ് ഫെയിലിയർ; വൈകിയാൽ ദിവസേന 100 രൂപ നഷ്ടപരിഹാരം! 💸\n\nഓൺലൈൻ പണമിടപാടുകൾ പരാജയപ്പെട്ട് പണം തിരികെ ലഭിക്കാൻ വൈകിയാൽ ബാങ്കുകൾ ഉപഭോക്താക്കൾക്ക് ദിവസവും 100 രൂപ വീതം പിഴ നൽകണമെന്ന് റിസർവ് ബാങ്ക് ഓഫ് ഇന്ത്യ ഉത്തരവിട്ടു. ഡിജിറ്റൽ ഇടപാടുകൾക്കിടയിൽ പണം നഷ്ടപ്പെടുന്ന സാധാരണക്കാരുടെ ആശങ്കകൾ പരിഹരിക്കാനാണ് ആർബിഐ ഈ കർശന നിയമം നടപ്പിലാക്കുന്നത്.\n\nഎന്താണ് ഈ നിയമം? എങ്ങനെയാണ് ഇത് പ്രവർത്തിക്കുന്നത്? പ്രധാനമായും എടിഎം, ഡെബിറ്റ് കാർഡ് ഇടപാടുകൾക്കാണ് ഈ ആനുകൂല്യം ലഭിക്കുക. ഒരു ഇടപാട് പരാജയപ്പെടുകയും നിങ്ങളുടെ അക്കൗണ്ടിൽ നിന്ന് പണം ഡെബിറ്റ് ചെയ്യപ്പെടുകയും ചെയ്താൽ, അത് തിരികെ അക്കൗണ്ടിലെത്താൻ നിശ്ചിത സമയമുണ്ട്. ഇതിനെ ടേൺ എറൗണ്ട് ടൈം (TAT) എന്ന് വിളിക്കുന്നു. എടിഎം ഇടപാടുകൾക്ക് ഇത് അഞ്ച് പ്രവൃത്തി ദിവസമാണ് (T+5).\n\nഅതായത്, ഇടപാട് നടന്ന ദിവസം കഴിഞ്ഞ് അഞ്ച് ദിവസത്തിനുള്ളിൽ പണം തിരികെ വന്നില്ലെങ്കിൽ, ആറാം ദിവസം മുതൽ ബാങ്ക് നിങ്ങൾക്ക് നഷ്ടപരിഹാരം നൽകി തുടങ്ങണം. ഓരോ ദിവസത്തെ വൈകലിനും 100 രൂപ വീതമാണ് നിങ്ങളുടെ അക്കൗണ്ടിലേക്ക് ബാങ്ക് ക്രെഡിറ്റ് ചെയ്യേണ്ടത്. ഇതിനായി ഉപഭോക്താവ് പ്രത്യേകം പരാതി നൽകേണ്ടതില്ലെന്നും ബാങ്ക് സ്വമേധയാ ഇത് ചെയ്യണമെന്നുമാണ് ആർബിഐ നിർദ്ദേശം.\n\nബാങ്കുകളുടെ ഭാഗത്തുനിന്നുണ്ടാകുന്ന സാങ്കേതിക തകരാറുകൾ മൂലം ഉപഭോക്താക്കൾക്ക് അവരുടെ പണം കൃത്യസമയത്ത് ഉപയോഗിക്കാൻ കഴിയാതെ വരുന്നത് വലിയ സാമ്പത്തിക ബുദ്ധിമുട്ടുകൾ ഉണ്ടാക്കാറുണ്ട്. ഇത് പരിഹരിക്കാനും ബാങ്കുകളെ കൂടുതൽ ഉത്തരവാദിത്തമുള്ളവരാക്കാനും ഈ നിയമം സഹായിക്കും. യുപിഐ ഇടപാടുകൾക്കും സമാനമായ കർശന നിർദ്ദേശങ്ങൾ ആർബിഐ നൽകിയിട്ടുണ്ട്.\n\nപലപ്പോഴും ബാങ്കുകൾ ഇത്തരം നിയമങ്ങളെക്കുറിച്ച് ഉപഭോക്താക്കളെ ബോധവാന്മാരാക്കാറില്ല. അതുകൊണ്ട് തന്നെ നിങ്ങളുടെ അക്കൗണ്ട് സ്റ്റേറ്റ്മെന്റുകൾ കൃത്യമായി പരിശോധിക്കുകയും അർഹമായ നഷ്ടപരിഹാരം ലഭിക്കുന്നുണ്ടെന്ന് ഉറപ്പുവരുത്തുകയും ചെയ്യുക. പണം തിരികെ ലഭിക്കാൻ അഞ്ചിൽ കൂടുതൽ ദിവസമെടുത്താൽ ബാങ്കുമായി ബന്ധപ്പെട്ട് ഈ തുക ചോദിച്ചു വാങ്ങാവുന്നതാണ്.\n\nനിങ്ങളുടെ പണം ഇതുപോലെ ഓൺലൈൻ ഇടപാടുകളിൽ കുടുങ്ങിയിട്ടുണ്ടോ? എത്ര ദിവസം കഴിഞ്ഞാണ് അത് തിരികെ ലഭിച്ചത്? ബാങ്കിൽ നിന്ന് ഇത്തരം നഷ്ടപരിഹാരം ആർക്കെങ്കിലും ലഭിച്ചിട്ടുണ്ടെങ്കിൽ അത് താഴെ കമന്റിൽ പങ്കുവെക്കുമല്ലോ.\n\n#RBIGuidelines #BankingNews #OnlineTransaction #FailedPayment #KeralaNews #MoneyTips #Kuttettan #MalayalamNews #ConsumerRights\n\nഉറവിടം: Reserve Bank of India Official Website, Manorama Online Finance News, NPCI Transaction Guidelines",
- "cover": {
-  "tag": "അറിഞ്ഞിരിക്കുക",
-  "top": "ആർബിഐ ഉത്തരവ്",
-  "big": "100 രൂപ",
-  "highlight": "ദിവസേന പിഴ!",
-  "teaser": "പണം തിരികെ കിട്ടാൻ വൈകിയാൽ...",
-  "art_prompt": "A dramatic 3D illustration of a large golden RBI seal in the center, surrounded by floating digital currency symbols and glowing blue data lines on a dark professional background."
- }
+ ]
 }
