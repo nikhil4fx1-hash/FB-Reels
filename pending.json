@@ -1,8 +1,8 @@
 {
- "status": "waiting_media",
- "created": 1798643693.8638828,
- "offset": 141182829,
- "topic": "കേരളത്തിലൂടെ ഓടുന്ന 35 ട്രെയിനുകളുടെ നമ്പറുകൾ ജനുവരി 1 മുതൽ മാറുന്നു",
+ "status": "planning",
+ "created": 1798644898.298674,
+ "offset": 141182830,
+ "topic": "വിദേശ വരുമാനത്തിന് ടാക്സ് ഇളവ്; ഡിസംബർ 31 അവസാന തിയതി!",
  "suggested_at": 1798644778.7987993,
  "seen_topics": [
   "മഞ്ഞിൽ കുടുങ്ങി നാല് ദിവസം; അത്ഭുതകരമായ രക്ഷപെടൽ!",
@@ -66,7 +66,7 @@
   "ഇന്ത്യ-ചൈന ബന്ധം വഷളാകുന്നു; പാകിസ്ഥാന്റെ പങ്ക് വലുതാകുന്നുണ്ടോ?",
   "പുരാണ കഥകളും പുതിയ തലമുറയും; ആത്മീയ വിനോദങ്ങളുടെ പുതിയ തരംഗം!"
  ],
- "context": "",
+ "context": "FAST-DS ഡിക്ലറേഷൻ സമർപ്പിക്കേണ്ട അവസാന ദിവസം നാളെയാണ്.",
  "handled": [
   141182539,
   141182543,
@@ -312,124 +312,5 @@
    "topic": "പുരാണ കഥകളും പുതിയ തലമുറയും; ആത്മീയ വിനോദങ്ങളുടെ പുതിയ തരംഗം!",
    "context": "രാമായണം പോലുള്ള പുരാണ കഥകൾ ജെൻ-സി തലമുറയെ ആകർഷിക്കുന്നു."
   }
- ],
- "scenes": [
-  {
-   "narration": "കേരളത്തിലൂടെ ഓടുന്ന മുപ്പത്തിയഞ്ച് ട്രെയിനുകളുടെ നമ്പറുകൾ ജനുവരി ഒന്ന് മുതൽ മാറുന്നു.",
-   "keywords": "indian train kerala",
-   "image_prompt": "A modern Indian passenger train speeding through the lush green landscape of Kerala with coconut trees under a clear blue sky, cinematic lighting, photograph.",
-   "wiki_title": "Southern Railway zone",
-   "search_queries": [
-    "Indian railways train Kerala",
-    "Vande Bharat train Kerala"
-   ],
-   "title": "പ്രധാന മാറ്റം",
-   "points": [
-    "35 ട്രെയിനുകൾ",
-    "നമ്പറുകൾ മാറുന്നു",
-    "ജനുവരി 1 മുതൽ"
-   ],
-   "badge": "",
-   "location": ""
-  },
-  {
-   "narration": "മംഗളൂരു മേഖല പാലക്കാട് ഡിവിഷനിൽ നിന്നും മൈസൂരു ഡിവിഷനിലേക്ക് മാറ്റിയതാണ് പ്രധാന കാരണം.",
-   "keywords": "railway division transfer",
-   "image_prompt": "An administrative railway map showing divisions, styled professionally on a wooden desk, warm ambient lighting.",
-   "wiki_title": "Palakkad railway division",
-   "search_queries": [
-    "Palakkad railway station Division",
-    "Mysuru railway station office"
-   ],
-   "title": "കാരണം ഒന്ന്",
-   "points": [
-    "മംഗളൂരു മേഖല",
-    "മൈസൂരുവിലേക്ക്",
-    "പാലക്കാട് ഡിവിഷൻ മാറ്റി"
-   ],
-   "badge": "",
-   "location": ""
-  },
-  {
-   "narration": "വേഗത കുറഞ്ഞ രണ്ട് ജൻ ശതാബ്ദികളുടെ സൂപ്പർഫാസ്റ്റ് പദവി ഒഴിവാക്കിയതിനാൽ ചാർജ് കുറയും.",
-   "keywords": "passenger ticket counter",
-   "image_prompt": "A close-up shot of Indian railway tickets on a wooden table, with warm lighting.",
-   "wiki_title": "Jan Shatabdi Express",
-   "search_queries": [
-    "Jan Shatabdi Express Kerala",
-    "Indian railways ticket counter"
-   ],
-   "title": "കാരണം രണ്ട്",
-   "points": [
-    "ജൻ ശതാബ്ദി",
-    "പദവി ഒഴിവാക്കി",
-    "ടിക്കറ്റ് ചാർജ് കുറയും"
-   ],
-   "badge": "",
-   "location": ""
-  },
-  {
-   "narration": "മലബാർ, മാവേലി, പരശുരാം, ഏറനാട് എക്സ്പ്രസ്സുകളുടേയും വന്ദേഭാരതിന്റേയും നമ്പറുകൾ മാറും.",
-   "keywords": "indian express train",
-   "image_prompt": "A sleek blue and white Indian Vande Bharat Express train on the tracks in Kerala, cinematic look.",
-   "wiki_title": "Vande Bharat Express",
-   "search_queries": [
-    "Vande Bharat Express Kerala",
-    "Malabar Express train"
-   ],
-   "title": "ഏതൊക്കെ ട്രെയിനുകൾ?",
-   "points": [
-    "മലബാർ, മാവേലി",
-    "പരശുരാം, ഏറനാട്",
-    "വന്ദേഭാരത് മാറ്റങ്ങൾ"
-   ],
-   "badge": "",
-   "location": ""
-  },
-  {
-   "narration": "നേരത്തെ ടിക്കറ്റ് എടുത്തവർ ഐ ആർ സി ടി സി ആപ്പിലൂടെ പി എൻ ആർ സ്റ്റാറ്റസ് പരിശോധിച്ച് ഉറപ്പുവരുത്തുക.",
-   "keywords": "mobile phone app",
-   "image_prompt": "A person's hands holding a smartphone displaying a train ticket app, with a train station platform in the blurred background.",
-   "wiki_title": "Indian Railway Catering and Tourism Corporation",
-   "search_queries": [
-    "IRCTC app on smartphone",
-    "passenger checking phone train station"
-   ],
-   "title": "ശ്രദ്ധിക്കുക",
-   "points": [
-    "PNR സ്റ്റാറ്റസ്",
-    "ആപ്പിൽ പരിശോധിക്കുക",
-    "139 എന്ന നമ്പറിൽ വിളിക്കാം"
-   ],
-   "badge": "",
-   "location": ""
-  },
-  {
-   "narration": "ഇതുപോലുള്ള പ്രധാന വാർത്തകൾക്കായി കുട്ടേട്ടൻ ഫോളോ ചെയ്യാൻ മറക്കല്ലേ.",
-   "keywords": "follow social media",
-   "image_prompt": "A beautiful view of the Kerala backwaters shot from a moving train window, warm evening glow.",
-   "wiki_title": "",
-   "search_queries": [
-    "Kerala train window view",
-    "Indian railways passenger side profile"
-   ],
-   "title": "തുടരും...",
-   "points": [
-    "കുട്ടേട്ടൻ",
-    "ഫോളോ ചെയ്യാൻ",
-    "മറക്കല്ലേ!"
-   ],
-   "badge": "",
-   "location": ""
-  }
- ],
- "caption": "ട്രെയിൻ യാത്രക്കാർ ശ്രദ്ധിക്കുക; ജനുവരി 1 മുതൽ 35 ട്രെയിനുകളുടെ നമ്പറുകൾ മാറുന്നു! 🚄\n\nകേരളത്തിലൂടെയും ദക്ഷിണ റെയിൽവേ പരിധിയിലൂടെയും ഓടുന്ന പ്രധാനപ്പെട്ട 35 ട്രെയിനുകളുടെ നമ്പറുകൾ 2027 ജനുവരി 1 മുതൽ ഔദ്യോഗികമായി മാറുകയാണ്. ദക്ഷിണ റെയിൽവേയിലാകെ 66 സർവീസുകളെ ബാധിക്കുന്നതാണ് ഈ ക്രമീകരണം. ട്രെയിനുകളുടെ പേര്, റൂട്ട്, സമയക്രമം എന്നിവ പഴയപടി തുടരുമെങ്കിലും നമ്പറുകൾ മാറും. ടിക്കറ്റ് നേരത്തെ ബുക്ക് ചെയ്തവർക്ക് ആശയക്കുഴപ്പം ഉണ്ടാകാതിരിക്കാൻ ഇത് പ്രത്യേകം ശ്രദ്ധിക്കേണ്ടതുണ്ട്.\n\nഎന്തുകൊണ്ടാണ് ഈ മാറ്റം എന്ന് നോക്കാം. പ്രധാനമായും മൂന്ന് കാരണങ്ങളാണുള്ളത്. ആദ്യത്തേത്, മംഗളൂരു മേഖല പാലക്കാട് ഡിവിഷനിൽ നിന്നും കർണാടകയിലെ മൈസൂരു ഡിവിഷനിലേക്ക് മാറ്റി എന്നതാണ്. 2026 ഒക്ടോബർ 1-നാണ് ഈ മാറ്റം നിലവിൽ വന്നത്. അതിനാൽ ആ റൂട്ടിലെ ട്രെയിനുകൾ പുതിയ ഡിവിഷന് കീഴിൽ പുനഃക്രമീകരിക്കപ്പെടുകയാണ്. രണ്ടാമതായി, ലൈൻ തിരക്ക് കാരണം വേഗത കുറഞ്ഞ കോഴിക്കോട്-തിരുവനന്തപുരം, കണ്ണൂർ-തിരുവനന്തപുരം ജൻ ശതാബ്ദി ട്രെയിനുകളുടെ 'സൂപ്പർ ഫാസ്റ്റ്' പദവി ഒഴിവാക്കി. മൂന്നാമതായി, കഴിഞ്ഞ വർഷത്തെ ട്രാക്ക് നവീകരണവും ഇരട്ടിപ്പിക്കലും കാരണം 74 ട്രെയിനുകളുടെ വേഗത കൂട്ടി പുതിയ ടൈംടേബിൾ പുറത്തിറക്കിയതുമാണ്.\n\nപ്രധാന മാറ്റങ്ങൾ താഴെ പറയുന്നവയാണ്:\n- മലബാർ എക്സ്പ്രസ്സ്: 16629/16630 എന്നത് മാറി 16230/16229 ആകും.\n- മാവേലി എക്സ്പ്രസ്സ്: 16604/16603 എന്നത് മാറി 16234/16233 ആകും.\n- പരശുരാം എക്സ്പ്രസ്സ്: 16649/16650 എന്നത് മാറി 16249/16250 ആകും.\n- വന്ദേ ഭാരത് എക്സ്പ്രസ്സ് (മംഗളൂരു - തിരുവനന്തപുരം): 20631/20632 എന്നത് മാറി 26659/26660 ആകും.\n- ജനശതാബ്ദി എക്സ്പ്രസ്സുകൾ 12-ൽ നിന്ന് തുടങ്ങി 16-ലേക്ക് മാറുന്നു.\n\nസൂപ്പർഫാസ്റ്റ് പദവി മാറിയതോടെ ജൻ ശതാബ്ദി ടിക്കറ്റ് നിരക്കുകൾ കുറയും. സെക്കൻഡ് ക്ലാസ് സീറ്റിംഗിൽ 15 രൂപയും എസി ചെയർ കാറിൽ 45 രൂപയും കുറയും. എന്നാൽ മംഗളൂരു മേഖല കൈവിട്ടുപോയത് പാലക്കാട് ഡിവിഷന്റെ വരുമാനത്തെ ബാധിക്കുമെന്ന ആശങ്കയും ഉയരുന്നുണ്ട്. 74 ട്രെയിനുകൾക്ക് 5 മുതൽ 95 മിനിറ്റ് വരെ യാത്രാസമയം ലാഭിക്കാം. പാലരുവിക്ക് 30 മിനിറ്റും ശബരിക്ക് 20 മിനിറ്റും ലാഭിക്കാം. ജനുവരി 1 മുതൽ യാത്ര ചെയ്യുന്നവർ PNR സ്റ്റാറ്റസോ IRCTC ആപ്പോ പരിശോധിക്കുകയോ 139 ഹെൽപ്‌ലൈനിൽ ബന്ധപ്പെടുകയോ ചെയ്യുക.\n\nഈ പ്രധാന മാറ്റം നിങ്ങളുടെ വരാനിരിക്കുന്ന യാത്രകളെ എങ്ങനെ ബാധിക്കും? മംഗളൂരു മേഖല വിഭജിച്ചതിനെക്കുറിച്ച് നിങ്ങളുടെ നിലപാട് എന്താണ്?\n\n#KeralaRailway #IndianRailways #KuttettanNews #TrainNumberChange #VandeBharat #KeralaCommuters #SouthernRailway #KeralaTravelers",
- "cover": {
-  "tag": "അലേർട്ട്",
-  "top": "കേരളത്തിലെ ട്രെയിനുകളിൽ",
-  "big": "വലിയ മാറ്റം",
-  "highlight": "35 ട്രെയിനുകൾ!",
-  "teaser": "ജനുവരി 1 മുതൽ നമ്പർ മാറുന്നു...",
-  "art_prompt": "A modern Indian passenger train rushing along coastal Kerala tracks flanked by coconut trees, long exposure, cinematic motion blur, warm sun rays breaking through clouds, no text."
- }
+ ]
 }
