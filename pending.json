@@ -1,8 +1,8 @@
 {
- "status": "waiting_media",
- "created": 1798628195.149456,
- "offset": 141182826,
- "topic": "ഇൻഷുറൻസ് വിപണിയിലേക്ക് ജിയോയുടെ വൻ കുതിപ്പ്!",
+ "status": "planning",
+ "created": 1798632762.4805913,
+ "offset": 141182827,
+ "topic": "എകെജി സെന്ററിന് 1.80 കോടിയുടെ നികുതി കുടിശ്ശിക; ഇന്ന് ഭൂമി അളക്കും!",
  "suggested_at": 1798630340.6133497,
  "seen_topics": [
   "ഷാരൂഖ് ഖാന്റെ 'കിംഗ്' തരംഗം; വിവാദ രംഗങ്ങൾ വെട്ടിമാറ്റാൻ തീരുമാനം!",
@@ -66,7 +66,7 @@
   "ഇന്ത്യ-ചൈന ബന്ധം ഉലയാൻ കാരണം പാകിസ്ഥാനുള്ള പിന്തുണയെന്ന് യുഎസ് റിപ്പോർട്ട്!",
   "പാകിസ്ഥാൻ ക്രിക്കറ്റ് ടീമിന്റെ ഫീൽഡിങ് കോച്ചായി അലക്സ് റോസ്!"
  ],
- "context": "ജിയോ ഫിനാൻഷ്യൽ സർവീസസിന്റെ പുതിയ ജനറൽ ഇൻഷുറൻസ് സംരംഭത്തിന് ഐആർഡിഎഐ പ്രവർത്തന അനുമതി നൽകി.",
+ "context": "",
  "handled": [
   141182539,
   141182543,
@@ -312,123 +312,5 @@
    "topic": "പാകിസ്ഥാൻ ക്രിക്കറ്റ് ടീമിന്റെ ഫീൽഡിങ് കോച്ചായി അലക്സ് റോസ്!",
    "context": "പാകിസ്ഥാൻ നാഷണൽ ക്രിക്കറ്റ് ടീമിന്റെ പുതിയ ഫീൽഡിങ് കോച്ചായി ഓസ്‌ട്രേലിയയുടെ മുൻ ഫസ്റ്റ് ക്ലാസ് താരം അലക്സ് റോസിനെ നിയമിക്കാൻ ഒരുങ്ങി പിസിബി."
   }
- ],
- "scenes": [
-  {
-   "narration": "ബജാജുമായുള്ള ഇരുപത്തിനാല് വർഷത്തെ കൂട്ടുകെട്ട് അവസാനിപ്പിച്ച് ആഗോള ഭീമൻ ജിയോയുമായി പുതിയ സഖ്യമുണ്ടാക്കി. ജിയോ അലയൻസ് ജനറൽ ഇൻഷുറൻസ് ലിമിറ്റഡിന് ഇൻഷുറൻസ് റെഗുലേറ്ററി അതോറിറ്റിയായ ഐആർഡിഎഐ പ്രവർത്തന അനുമതി നൽകിക്കഴിഞ്ഞു.",
-   "keywords": "corporate business handshake",
-   "image_prompt": "A wide angle high quality cinematic shot of a modern corporate business handshake between two executives, sleek futuristic glass office building background, no text.",
-   "wiki_title": "Jio Financial Services",
-   "search_queries": [
-    "Jio Financial Services Reliance",
-    "corporate business office Mumbai"
-   ],
-   "title": "ബ്രേക്കിംഗ് ന്യൂസ്",
-   "badge": "ALERT",
-   "location": "മുംബൈ",
-   "points": [
-    "ബജാജ് സഖ്യം വിട്ടു",
-    "ജിയോ അലയൻസ് സഖ്യം",
-    "ഐആർഡിഎഐ അനുമതി"
-   ]
-  },
-  {
-   "narration": "ബജാജുമായുള്ള സഖ്യത്തിൽ ഇരുപത്തിയാറ് ശതമാനം ഓഹരി മാത്രമാണ് അലയൻസിന് ഉണ്ടായിരുന്നത്. തുല്യ പങ്കാളിത്തം ആഗ്രഹിച്ച ജർമ്മൻ കമ്പനി ബജാജിലെ ഓഹരികൾ ഇരുപത്തൊന്നായിരത്തി മുന്നൂറ്റി തൊണ്ണൂറ് കോടി രൂപയ്ക്ക് കൈമാറിയാണ് ജിയോയുമായി അമ്പത് അമ്പത് പങ്കാളിത്തത്തിൽ ചേർന്നത്.",
-   "keywords": "german corporate skyscraper",
-   "image_prompt": "Exterior shot of a grand German modern corporate skyscraper reflecting a cloudy sky, professional cinematic corporate style.",
-   "wiki_title": "Allianz",
-   "search_queries": [
-    "Allianz corporate building",
-    "Allianz Munich headquarters"
-   ],
-   "title": "കാരണം",
-   "badge": "UPDATE",
-   "location": "ജർമ്മനി",
-   "points": [
-    "ബജാജ് ഓഹരികൾ വിറ്റു",
-    "21,390 കോടിയുടെ ഡീൽ",
-    "50:50 തുല്യ ഓഹരി"
-   ]
-  },
-  {
-   "narration": "രണ്ടായിരത്തി ഇരുപത്തിയാറ് സെപ്റ്റംബറിൽ അറുനൂറ്റി നാൽപ്പത് കോടി രൂപയുടെ മൂലധനമാണ് ഇരു കമ്പനികളും ചേർന്ന് ഈ പുതിയ ഇൻഷുറൻസ് സംരംഭത്തിലേക്ക് നൽകിയത്. ഇതോടെ ഇന്ത്യയിലെ മുപ്പതാമത് ജനറൽ ഇൻഷുറൻസ് കമ്പനിയായി ഇത് മാറി.",
-   "keywords": "finance graph growing",
-   "image_prompt": "Cinematic and detailed view of stylized golden coins stacking up, corporate growth and financial investments concept illustration.",
-   "wiki_title": "Insurance Regulatory and Development Authority",
-   "search_queries": [
-    "IRDAI authority India",
-    "corporate investment capital finance"
-   ],
-   "title": "വലിയ നിക്ഷേപം",
-   "badge": "INFO",
-   "location": "ന്യൂഡൽഹി",
-   "points": [
-    "640.1 കോടി നിക്ഷേപം",
-    "30-ാമത് ഇൻഷുറൻസ്",
-    "വമ്പൻ സാമ്പത്തിക സഖ്യം"
-   ]
-  },
-  {
-   "narration": "വെറുമൊരു ഇൻഷുറൻസ് ബ്രോക്കർ എന്ന നിലയിൽ നിന്നും നേരിട്ട് ഇൻഷുറൻസ് പോളിസികൾ നൽകാൻ സാധിക്കുന്ന നേരിട്ടുള്ള ഒരു കമ്പനിയായി ഇതോടെ ജിയോ ഫിനാൻഷ്യൽ മാറും. ചെലവ് കുറഞ്ഞ സേവനങ്ങൾ സാധാരണക്കാരിലേക്ക് എത്തും.",
-   "keywords": "mobile app insurance",
-   "image_prompt": "A modern Indian family looking at a clean digital mobile screen showing financial insurance app icons, cozy warm home setting.",
-   "wiki_title": "Reliance Jio",
-   "search_queries": [
-    "Jio digital app phone",
-    "Indian family holding phone"
-   ],
-   "title": "നേട്ടം",
-   "badge": "SPECIAL",
-   "location": "കൊച്ചി",
-   "points": [
-    "നേരിട്ടുള്ള അണ്ടർറൈറ്റിംഗ്",
-    "ചെലവ് കുറഞ്ഞ പോളിസികൾ",
-    "ബ്രോക്കറിൽ നിന്ന് നേരിട്ട്"
-   ]
-  },
-  {
-   "narration": "രണ്ടായിരത്തി നാൽപ്പത്തിയേഴോടെ എല്ലാവർക്കും ഇൻഷുറൻസ് എന്ന ദേശീയ ലക്ഷ്യത്തോടെയാണ് പുതിയ ഉൽപ്പന്നങ്ങൾ ഡിജിറ്റലായി ജിയോ എത്തിക്കുന്നത്. വളരെ പെട്ടെന്ന് തന്നെ കടുത്ത മത്സരമുള്ള ഈ ഇൻഷുറൻസ് വിപണിയിൽ ജിയോയുടെ സർവീസുകൾ ലഭ്യമാകും.",
-   "keywords": "digital network connection",
-   "image_prompt": "An abstract technological net of digital connections spreading across a simplified 3D map of India, representing connectivity and accessibility.",
-   "wiki_title": "Isha Ambani",
-   "search_queries": [
-    "Isha Ambani business executive",
-    "India digital economy technology"
-   ],
-   "title": "ഭാവി വികസനം",
-   "badge": "VISION",
-   "location": "മുംബൈ",
-   "points": [
-    "ലക്ഷ്യം 2047",
-    "ഡിജിറ്റൽ സേവനങ്ങൾ",
-    "കനത്ത വിപണി മത്സരം"
-   ]
-  },
-  {
-   "narration": "കൂടുതൽ വാർത്തകൾക്കായി കുട്ടേട്ടൻ ഇപ്പോൾത്തന്നെ ഫോളോ ചെയ്യൂ.",
-   "keywords": "follow button social",
-   "image_prompt": "A subtle, creative and clean illustration of a round red follow button on a dark technology background.",
-   "wiki_title": "",
-   "search_queries": [
-    "social media interface button",
-    "creative corporate background blue"
-   ],
-   "title": "കുട്ടേട്ടൻ",
-   "badge": "",
-   "location": "",
-   "points": [
-    "കുട്ടേട്ടൻ",
-    "ഫോളോ ചെയ്യാൻ മറക്കല്ലേ"
-   ]
-  }
- ],
- "caption": "ഇൻഷുറൻസ് വിപണിയിലേക്ക് ജിയോയുടെ വൻ കുതിപ്പ്! 🚀\n\nഇന്ത്യൻ ഇൻഷുറൻസ് രംഗത്ത് വലിയ മാറ്റങ്ങൾക്ക് വഴിതുറന്ന് ജിയോ അലയൻസ് ജനറൽ ഇൻഷുറൻസ് ലിമിറ്റഡിന് (JAGIL) ഇൻഷുറൻസ് റെഗുലേറ്ററി അതോറിറ്റിയായ ഐആർഡിഎഐ (IRDAI) പ്രവർത്തന അനുമതി നൽകിയിരിക്കുന്നു. റിലയൻസ് ഇൻഡസ്ട്രീസിന്റെ സാമ്പത്തിക വിഭാഗമായ ജിയോ ഫിനാൻഷ്യൽ സർവീസസും ജർമ്മൻ മൾട്ടിനാഷണൽ ഇൻഷുറൻസ് കമ്പനിയായ അലയൻസ് ഗ്രൂപ്പിന്റെ അനുബന്ധ സ്ഥാപനമായ അലയൻസ് യൂറോപ്പും തമ്മിലുള്ള 50:50 തുല്യ പങ്കാളിത്തത്തോടെയുള്ള സംയുക്ത സംരംഭമാണിത്. 2026 ഡിസംബർ 29-നാണ് ഐആർഡിഎഐ ഇതിനുള്ള അന്തിമ രജിസ്ട്രേഷൻ സർട്ടിഫിക്കറ്റ് നൽകിയത്. ഇതോടെ ഇന്ത്യയിലെ മുപ്പതാമത് ജനറൽ ഇൻഷുറൻസ് കമ്പനിയായി ഈ സംയുക്ത സംരംഭം മാറി.\n\nബജാജ് ഫിൻസെർവുമായുള്ള 24 വർഷം നീണ്ട ഇൻഷുറൻസ് ബന്ധം അവസാനിപ്പിച്ചാണ് അലയൻസ് ഗ്രൂപ്പ് ജിയോയ്ക്കൊപ്പം കൈകോർത്തത്. ബജാജിൽ വെറും 26% മൈനോറിറ്റി ഓഹരി മാത്രമുണ്ടായിരുന്ന അലയൻസിന് തുല്യ പങ്കാളിത്തം ആഗ്രഹിച്ചെങ്കിലും അത് സാധിച്ചിരുന്നില്ല. തുടർന്ന് 2026 ജനുവരി 8-ന് ബജാജ് അലയൻസ് ജനറൽ, ലൈഫ് ഇൻഷുറൻസ് കമ്പനികളിലെ തങ്ങളുടെ 23% ഓഹരി ബജാജ് ഗ്രൂപ്പിന് 21,390 കോടി രൂപയ്ക്ക് വിറ്റ് അലയൻസ് ഈ ബന്ധം പൂർണ്ണമായി അവസാനിപ്പിച്ചു. പിന്നീട് 2026 സെപ്റ്റംബറിൽ പുതിയ സംയുക്ത കമ്പനിയായ ജിയോ അലയൻസ് ജനറൽ ഇൻഷുറൻസിലേക്ക് ഇരു കമ്പനികളും ചേർന്ന് 640.1 കോടി രൂപ (320.05 കോടി രൂപ വീതം) ഇൻവെസ്റ്റ് ചെയ്തു.\n\nഈ പുതിയ കൂട്ടുകെട്ട് വെറുമൊരു ഇൻഷുറൻസ് ബ്രോക്കറായിരുന്ന ജിയോയെ നേരിട്ട് ജനറൽ, ഹെൽത്ത് ഇൻഷുറൻസ് പോളിസികൾ നൽകാൻ സാധിക്കുന്ന ഒരു ഡയറക്ട് അണ്ടർറൈറ്റർ ആയി മാറ്റുന്നു. ഇന്ത്യയിലെ സാധാരണക്കാർക്ക് കൂടുതൽ താങ്ങാനാവുന്നതും ലളിതവുമായ ഡിജിറ്റൽ ഇൻഷുറൻസ് സേവനങ്ങൾ ജിയോയുടെ വിപുലമായ ഡിജിറ്റൽ പ്ലാറ്റ്‌ഫോമുകളിലൂടെ നേരിട്ട് നൽകാൻ ഇതുവഴി സാധിക്കും. 2047-ഓടെ എല്ലാവർക്കും ഇൻഷുറൻസ് എന്ന ദേശീയ ലക്ഷ്യത്തിന്റെ ഭാഗമായി ഡിജിറ്റൽ പ്ലാറ്റ്‌ഫോം വഴി ഇത് ജനങ്ങളിലേക്ക് എത്തിക്കുമെന്ന് ഇഷ അംബാനി വ്യക്തമാക്കിയിട്ടുണ്ട്. ഈ പുതിയ ഇൻഷുറൻസ് സേവനങ്ങൾ സാധാരണക്കാർക്ക് എത്രത്തോളം ഉപകാരപ്പെടുമെന്നാണ് നിങ്ങൾ കരുതുന്നത്? നിങ്ങളുടെ അഭിപ്രായങ്ങൾ പങ്കുവെക്കൂ.\n\n#JioFinancial #Allianz #InsuranceNews #JioAllianz #KeralaBusiness #MalayalamNews #StartupIndia #FinancialNews\n\nഉറവിടം: Livemint, Business Standard, Allianz official newsroom",
- "cover": {
-  "tag": "അനുമതി",
-  "top": "ജിയോയുടെ വൻ കുതിപ്പ്",
-  "big": "ഇൻഷുറൻസ് വിപ്ലവം",
-  "highlight": "640 കോടിയുടെ സഖ്യം!",
-  "teaser": "ബജാജിനെ വിട്ട് ജർമ്മൻ ഭീമൻ ജിയോയ്ക്കൊപ്പ",
-  "art_prompt": "A modern futuristic skyscraper representing a financial hub in India, cinematic digital art style, glowing blue and corporate orange accents, dramatic clouds, clean of any text, logos, or human characters."
- }
+ ]
 }
