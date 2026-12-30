@@ -1,8 +1,8 @@
 {
- "status": "waiting_media",
- "created": 1798638729.6702194,
- "offset": 141182828,
- "topic": "2027 ജനുവരി മുതൽ ടാക്സ് നിയമങ്ങളിൽ വരുന്ന വൻ മാറ്റങ്ങൾ!",
+ "status": "planning",
+ "created": 1798643478.54769,
+ "offset": 141182829,
+ "topic": "കേരളത്തിലൂടെ ഓടുന്ന 35 ട്രെയിനുകളുടെ നമ്പറുകൾ ജനുവരി 1 മുതൽ മാറുന്നു",
  "suggested_at": 1798641201.6036503,
  "seen_topics": [
   "ഇൻഷുറൻസ് വിപണിയിലേക്ക് ജിയോയുടെ വൻ കുതിപ്പ്!",
@@ -312,123 +312,5 @@
    "topic": "ദുബായിൽ പ്രവാസികൾക്ക് വൻ ആശ്വാസം; സ്പോൺസറോ സ്ഥാപനമോ ഇല്ലാതെ പുതിയ വിസ സേവനം!",
    "context": "റിയൽ എസ്റ്റേറ്റ് നിക്ഷേപകർക്ക് എളുപ്പത്തിൽ വിസ നേടാനുള്ള പുതിയ സ്പോൺസർ രഹിത സേവനം ദുബായ് ആവിഷ്കരിച്ചു."
   }
- ],
- "scenes": [
-  {
-   "narration": "അഞ്ഞൂറ് രൂപയ്ക്ക് താഴെയുള്ള ബാങ്ക് ഇടപാടുകൾക്ക് ഇനി നിങ്ങളുടെ ഫോണിലേക്ക് എസ്എംഎസ് അലർട്ടുകൾ വരില്ല.",
-   "keywords": "phone bank payment",
-   "image_prompt": "A close-up of a person's hand holding a modern smartphone displaying a blank messaging app screen, setup against a soft-focus clean room background.",
-   "wiki_title": "Unified Payments Interface",
-   "search_queries": [
-    "smartphone screen digital payment notification",
-    "UPI transaction on mobile phone India"
-   ],
-   "title": "പ്രധാന മാറ്റം",
-   "points": [
-    "ബാങ്ക് അലർട്ടുകൾ",
-    "₹500-ൽ താഴെ",
-    "എസ്എംഎസ് ഇല്ല"
-   ],
-   "badge": "",
-   "location": ""
-  },
-  {
-   "narration": "രണ്ടായിരത്തി ഇരുപത്തിയേഴ് ജനുവരി ഒന്നുമുതൽ ഈ മാറ്റങ്ങൾ പ്രാബല്യത്തിൽ വരും. അഞ്ചുലക്ഷം രൂപയ്ക്ക് മുകളിൽ വരുമാനമുള്ളവർ റിട്ടേൺ പുതുക്കുമ്പോൾ അയ്യായിരം രൂപ പിഴ നൽകണം.",
-   "keywords": "tax penalty payment",
-   "image_prompt": "A high-angle shot of a desk with crisp Indian rupee notes next to neat tax assessment forms and a modern sleek calculator.",
-   "wiki_title": "Income tax in India",
-   "search_queries": [
-    "Indian Rupee bills on desk",
-    "tax document calculation India"
-   ],
-   "title": "പുതിയ പിഴകൾ",
-   "points": [
-    "റിട്ടേൺ പുതുക്കുമ്പോൾ",
-    "₹5000 വരെ പിഴ",
-    "ജനുവരി 1 മുതൽ"
-   ],
-   "badge": "",
-   "location": ""
-  },
-  {
-   "narration": "ഇനി മുതൽ അസസ്സ്മെന്റ് ഇയർ എന്നതിന് പകരം ടാക്സ് ഇയർ എന്ന് മാത്രമേ ഉണ്ടാകൂ. വൈകി ഫയൽ ചെയ്യുന്നവർക്ക് അധിക നികുതിയോടെയുള്ള അപ്ഡേറ്റഡ് റിട്ടേൺ മാത്രമേ സാധിക്കൂ.",
-   "keywords": "calendar planning tax",
-   "image_prompt": "A clean calendar page for the year 2027 with the month of January neatly marked, placed on a modern wooden table.",
-   "wiki_title": "Income tax in India",
-   "search_queries": [
-    "calendar year 2027 paper on desk",
-    "tax planning paperwork business"
-   ],
-   "title": "ടാക്സ് മാറ്റം",
-   "points": [
-    "ടാക്സ് ഇയർ വരുന്നു",
-    "വൈകിയാൽ വൻ തുക",
-    "റീഫണ്ട് ലഭിക്കില്ല"
-   ],
-   "badge": "",
-   "location": ""
-  },
-  {
-   "narration": "ബിസിനസുകാർക്ക് ആശ്വാസമായി പതിനായിരം രൂപയ്ക്ക് താഴെയുള്ള തുകയ്ക്ക് ജിഎസ്ടി ഡിമാൻഡ് നോട്ടീസ് അയക്കില്ല. ജിഎസ്ടി ഉദ്യോഗസ്ഥരുടെ അറസ്റ്റ് അധികാരങ്ങൾ ഒഴിവാക്കിയിട്ടുണ്ട്.",
-   "keywords": "business legal paper",
-   "image_prompt": "A professional leather folder resting on an executive desk, showing a document with a formal stamp under warm office lighting.",
-   "wiki_title": "Goods and Services Tax (India)",
-   "search_queries": [
-    "official paper folder desk",
-    "corporate legal office documents"
-   ],
-   "title": "ജിഎസ്ടി ഇളവുകൾ",
-   "points": [
-    "₹10000-ൽ താഴെ",
-    "നോട്ടീസ് അയക്കില്ല",
-    "അറസ്റ്റ് ഒഴിവാക്കി"
-   ],
-   "badge": "",
-   "location": ""
-  },
-  {
-   "narration": "ഗൾഫ് മലയാളികൾ ശ്രദ്ധിക്കുക. യുഎഇയിൽ ജനുവരി മുതൽ ഒരു ലക്ഷം ദിർഹത്തിന് മുകളിലുള്ള ക്യാഷ് ഇടപാടുകൾക്ക് വാറ്റ് തിരികെ ലഭിക്കില്ല.",
-   "keywords": "dubai currency transaction",
-   "image_prompt": "A neat stack of UAE Dirham banknotes sitting beside a modern office receipt under crisp daylight.",
-   "wiki_title": "Value-added tax",
-   "search_queries": [
-    "UAE Dirham bills on counter",
-    "Dubai business invoice paper"
-   ],
-   "title": "ഗൾഫിലെ മാറ്റം",
-   "points": [
-    "യുഎഇ മലയാളിക്ക്",
-    "വലിയ ക്യാഷ് ഇടപാട്",
-    "വാറ്റ് തിരിച്ചു കിട്ടില്ല"
-   ],
-   "badge": "",
-   "location": ""
-  },
-  {
-   "narration": "സാമ്പത്തിക സുരക്ഷിതത്വത്തിനായി ഇത്തരം അറിവുകൾ നേടാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യാൻ മറക്കല്ലേ.",
-   "keywords": "follow social media",
-   "image_prompt": "An artistic graphic representing a digital network connection icon displayed on a dark glass surface.",
-   "wiki_title": "",
-   "search_queries": [
-    "social media interface symbol",
-    "mobile application icon close up"
-   ],
-   "title": "ഇനി എന്ത്?",
-   "points": [
-    "കുട്ടേട്ടൻ",
-    "ഫോളോ ചെയ്യാൻ മറക്കല്ലേ"
-   ],
-   "badge": "",
-   "location": ""
-  }
- ],
- "caption": "📊 2027 ജനുവരി മുതൽ സാമ്പത്തിക രംഗത്ത് വൻ മാറ്റങ്ങൾ!\n\nഇന്ത്യൻ സാമ്പത്തിക-നികുതി മേഖലകളിൽ 2027 ജനുവരി ഒന്നുമുതൽ നിർണായകമായ പുതിയ പരിഷ്കാരങ്ങൾ പ്രാബല്യത്തിൽ വരികയാണ്. 1961-ലെ പഴയ വരുമാനനികുതി നിയമത്തിന് പകരം 2026 ഏപ്രിൽ ഒന്നിന് നിലവിൽ വന്ന ഇൻകം ടാക്സ് ആക്റ്റ് 2025 അനുസരിച്ചുള്ള നടപടികളാണ് ഇപ്പോൾ പൂർണ്ണമാകുന്നത്. 2026 ഡിസംബറിൽ പാർലമെന്റ് പാസാക്കിയ സിജിഎസ്ടി ഭേദഗതികൾ അടക്കം വലിയ മാറ്റങ്ങളാണ് വരുത്തിയിരിക്കുന്നത്. പ്രധാനമായും അഞ്ചുലക്ഷം രൂപയ്ക്ക് താഴെ വരുമാനമുള്ളവർ റിട്ടേൺ പുതുക്കുമ്പോൾ 1,000 രൂപയും, അതിന് മുകളിലുള്ളവർ 5,000 രൂപയും സെക്ഷൻ 234-I പ്രകാരം ഫീസ് നൽകേണ്ടി വരും. ഡിസംബർ 31-നകം ബെലേറ്റഡ് റിട്ടേണുകൾ നൽകിയില്ലെങ്കിൽ പിന്നീട് സെക്ഷൻ 139(8A) പ്രകാരം അപ്ഡേറ്റഡ് റിട്ടേൺ മാത്രമേ ഫയൽ ചെയ്യാനാകൂ.\n\nഇടപാടുകൾ കൂടുതൽ ലളിതമാക്കാനും ബാങ്കിംഗ് ചെലവുകൾ കുറയ്ക്കാനുമാണ് ഈ മാറ്റങ്ങൾ നടപ്പിലാക്കുന്നത്. ഇതിന്റെ ഭാഗമായി ബാങ്കുകൾക്ക് 500 രൂപയോ അതിൽ താഴെയോ ഉള്ള ഇലക്ട്രോണിക് ട്രാൻസ്ഫറുകൾക്ക് എസ്എംഎസ് അലർട്ടുകൾ നിർബന്ധമല്ലാതാക്കി മാറ്റിയിട്ടുണ്ട്. ഇത് ഉയർന്ന വോളിയമുള്ള യുപിഐ ഇടപാടുകളിൽ ബാങ്കുകളുടെ ടെലികോം ബാധ്യതകൾ കുറയ്ക്കും. അതേസമയം ജിഎസ്ടി പിരിവിൽ ബിസിനസുകാർക്ക് ഉണ്ടാവുന്ന പീഡനങ്ങൾ ഒഴിവാക്കാൻ, ഡിമാൻഡ് നോട്ടീസുകൾ അയക്കുന്നതിനുള്ള പരിധി 10,000 രൂപയായി നിശ്ചയിച്ചു. ജിഎസ്ടി നിയമത്തിലെ സെക്ഷൻ 69 പ്രകാരമുള്ള അറസ്റ്റ് അധികാരങ്ങൾ ഒഴിവാക്കുകയും ക്രിമിനൽ നടപടികൾ തുടങ്ങാനുള്ള പരിധി ഒരു കോടിയിൽ നിന്ന് അഞ്ച് കോടിയായി ഉയർത്തുകയും ചെയ്തു.\n\nഗൾഫ് മലയാളികൾക്കും പുതിയ വർഷം സുപ്രധാനമാണ്. യുഎഇയിൽ ജനുവരി ഒന്നുമുതൽ ഒരു ലക്ഷം ദിർഹത്തിന് മുകളിലുള്ള ക്യാഷ് പെയ്‌മെന്റുകൾക്ക് ഇൻപുട്ട് വാറ്റ് റീഫണ്ട് ലഭിക്കില്ല. കൂടാതെ വാർഷിക വരുമാനം അഞ്ച് കോടി ദിർഹത്തിന് മുകളിലുള്ള ബിസിനസുകൾക്ക് ഇ-ഇൻവോയിസിംഗ് നിർബന്ധമാകും. കേന്ദ്ര ധനമന്ത്രി നിർമ്മല സീതാരാമൻ ഈ മാറ്റങ്ങൾ നിയമനടപടികൾ കുറയ്ക്കുമെന്നും വ്യവസായ രംഗത്തെ ലളിതമാക്കുമെന്നും വ്യക്തമാക്കുമ്പോൾ, 500 രൂപയ്ക്ക് താഴെയുള്ള യുപിഐ മെസ്സേജുകൾ ഒഴിവാക്കുന്നത് ചെറുകിട വ്യാപാരികളെയും പ്രായമായവരെയും ബാധിക്കുമെന്ന് സാമ്പത്തിക വിദഗ്ദ്ധർ ചൂണ്ടിക്കാണിക്കുന്നു.\n\nഈ പുതിയ മാറ്റങ്ങളിൽ നിങ്ങളുടെ അഭിപ്രായം എന്താണ്? അഞ്ഞൂറ് രൂപയ്ക്ക് താഴെയുള്ള മെസ്സേജുകൾ ഒഴിവാക്കുന്നത് സാധാരണക്കാർക്ക് ബുദ്ധിമുട്ടാകുമോ?\n\n#TaxRules2027 #GSTReforms #KuttettanNews #FinancialChanges #KeralaBusiness #NRIUAE #IncomeTaxIndia #GulfMalayali\n\nഉറവിടം: Mathrubhumi, Dhanam Online, The Economic Times Malayalam, Verified Tax UAE",
- "cover": {
-  "tag": "അലേർട്ട്",
-  "top": "ടാക്സ് നിയമങ്ങളിൽ",
-  "big": "വൻ മാറ്റം!",
-  "highlight": "ബാങ്ക് SMS ഇനി ഇല്ല",
-  "teaser": "നിങ്ങളുടെ അക്കൗണ്ടിൽ വരുന്ന പ്രധാന മാറ്റ",
-  "art_prompt": "A modern digital dashboard showing rising financial graphs, abstract golden coins, and documents styled like tax papers on a dark glossy background, textless, 3d vector style."
- }
+ ]
 }
