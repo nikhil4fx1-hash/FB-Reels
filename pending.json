@@ -1,8 +1,8 @@
 {
- "status": "waiting_media",
- "created": 1798721056.866188,
- "offset": 141182832,
- "topic": "ആകാശത്ത് വിസ്മയം; ക്വാഡ്രന്റിഡ് ഉൽക്കവർഷം ഇന്ന് കാണാം!\n↳ മണിക്കൂറിൽ നൂറോളം ഉൽക്കകൾ കാണാൻ സാധിക്കുന്ന ക്വാഡ്രന്റിഡ് ഉൽക്കവർഷം അതിന്റെ ഉച്ചസ്ഥായിയിൽ.",
+ "status": "planning",
+ "created": 1798722044.129339,
+ "offset": 141182833,
+ "topic": "ഫേസ്ബുക്കിൽ ലൈക്കും കമന്റും ഇനി ഔദ്യോഗികമായി നിരോധനം?\n↳ സർക്കാർ ഉദ്യോഗസ്ഥരുടെ സോഷ്യൽ മീഡിയ ഉപയോഗത്തിന് പുതിയ കർശന നിയന്ത്രണങ്ങൾ വരുന്നു",
  "suggested_at": 1798720337.799634,
  "seen_topics": [
   "2026-ൽ ഏറ്റവും കൂടുതൽ തിരഞ്ഞത് IPL; 2027-ലേക്ക് ആരാധകർ കാത്തിരിക്കുന്നു!",
@@ -312,118 +312,5 @@
    "topic": "പുതുവർഷാഘോഷങ്ങൾക്ക് മൈക്ക് ഉപയോഗിക്കാം; സർക്കാർ ഇളവ്",
    "context": "പുതുവർഷാഘോഷങ്ങൾക്കായി ഇന്ന് രാത്രി 12 മണി വരെ മൈക്ക് ഉപയോഗിക്കാൻ അനുമതി നൽകി."
   }
- ],
- "scenes": [
-  {
-   "narration": "മണിക്കൂറിൽ നൂറിലധികം ഉൽക്കകൾ പെയ്യുന്ന ആകാശവിസ്മയം ഇന്ന് കാണാം എന്ന് ശാസ്ത്രലോകം",
-   "keywords": "meteor shower night sky",
-   "image_prompt": "A stunning realistic astrophotography shot of a meteor shower across the night sky, vibrant shooting stars, dark sky, cinematic lighting, no text.",
-   "wiki_title": "Quadrantids",
-   "search_queries": [
-    "Quadrantid meteor shower night sky",
-    "astrophotography shooting stars night"
-   ],
-   "title": "ആകാശവിസ്മയം",
-   "badge": "BREAKING",
-   "location": "ആകാശം",
-   "points": [
-    "മണിക്കൂറിൽ നൂറ് ഉൽക്കകൾ",
-    "ക്വാഡ്രന്റിഡ് ഉൽക്കവർഷം"
-   ]
-  },
-  {
-   "narration": "ക്വാഡ്രൻസ് മുറാലിസ് എന്ന നക്ഷത്രസമൂഹത്തിന്റെ ഭാഗത്തുനിന്നാണ് ഈ ഉൽക്കകൾ വരുന്നതായി കാണപ്പെടുന്നത്",
-   "keywords": "constellation space night",
-   "image_prompt": "An astronomical chart showing the constellation Quadrans Muralis in a starry night sky, digital art, highly detailed, no text.",
-   "wiki_title": "Quadrans Muralis",
-   "search_queries": [
-    "Quadrans Muralis constellation night sky",
-    "astronomy star map"
-   ],
-   "title": "നക്ഷത്രസമൂഹം",
-   "badge": "",
-   "location": "",
-   "points": [
-    "ക്വാഡ്രൻസ് മുറാലിസ്",
-    "നക്ഷത്രസമൂഹം"
-   ]
-  },
-  {
-   "narration": "രണ്ട് ആയിരത്തി മൂന്ന് ഇ എച്ച് ഒന്ന് എന്ന ആസ്ട്രോയിഡാണ് ഈ ഉൽക്കകളുടെ ഉറവിടം",
-   "keywords": "asteroid space space rock",
-   "image_prompt": "A dramatic 3D render of an asteroid traveling through deep space with a trail of cosmic dust, no text.",
-   "wiki_title": "2003 EH1",
-   "search_queries": [
-    "asteroid 2003 EH1 space rock",
-    "space debris trail asteroid"
-   ],
-   "title": "ഉറവിടം",
-   "badge": "",
-   "location": "",
-   "points": [
-    "ആസ്ട്രോയിഡ് ഉറവിടം",
-    "രണ്ട് ആയിരത്തി മൂന്ന് ഇ എച്ച് ഒന്ന്"
-   ]
-  },
-  {
-   "narration": "ഭൂമിയുടെ അന്തരീക്ഷത്തിലേക്ക് ഇവ അതിവേഗം കടന്നുവന്ന് കത്തുമ്പോഴാണ് ഈ പ്രകാശപഥങ്ങൾ ഉണ്ടാകുന്നത്",
-   "keywords": "atmosphere friction shooting star",
-   "image_prompt": "A meteor burning brightly as it enters Earth's atmosphere, scientific visualization, glowing plasma, no text.",
-   "wiki_title": "Meteoroid",
-   "search_queries": [
-    "meteor entering Earth atmosphere friction",
-    "shooting star glowing plasma"
-   ],
-   "title": "കാരണം",
-   "badge": "",
-   "location": "",
-   "points": [
-    "അന്തരീക്ഷ ഘർഷണം",
-    "പ്രകാശപഥങ്ങൾ"
-   ]
-  },
-  {
-   "narration": "പ്രകാശമലിനീകരണം കുറഞ്ഞ സ്ഥലങ്ങളിൽ നിന്ന് രാത്രിയുടെ അവസാന യാമങ്ങളിൽ ഇത് ഏറ്റവും വ്യക്തമായി കാണാം",
-   "keywords": "stargazing night dark sky",
-   "image_prompt": "Silhouettes of stargazers looking up at a magnificent meteor shower in a dark rural sky, wide shot, no text.",
-   "wiki_title": "Amateur astronomy",
-   "search_queries": [
-    "stargazing dark sky night",
-    "astronomy observation night sky"
-   ],
-   "title": "കാഴ്ച",
-   "badge": "",
-   "location": "",
-   "points": [
-    "പ്രകാശമലിനീകരണം കുറഞ്ഞ സ്ഥലം",
-    "വ്യക്തമായ കാഴ്ച"
-   ]
-  },
-  {
-   "narration": "കുട്ടേട്ടൻ ഫോളോ ചെയ്യാൻ മറക്കല്ലേ",
-   "keywords": "news update follow page",
-   "image_prompt": "A minimalist graphic with a glowing star symbol and a dark blue background, professional news layout, no text.",
-   "wiki_title": "",
-   "search_queries": [
-    "minimalist star graphic dark blue",
-    "news update background graphic"
-   ],
-   "title": "തുടരൂ",
-   "badge": "",
-   "location": "",
-   "points": [
-    "കുട്ടേട്ടൻ",
-    "ഫോളോ ചെയ്യാൻ മറക്കല്ലേ"
-   ]
-  }
- ],
- "caption": "ആകാശത്ത് വിസ്മയം; ക്വാഡ്രന്റിഡ് ഉൽക്കവർഷം ഇന്ന് കാണാം! 🌠\n\nആകാശസ്നേഹികളെ ആവേശത്തിലാക്കി ക്വാഡ്രന്റിഡ് ഉൽക്കവർഷം അതിന്റെ ഉച്ചസ്ഥായിയിൽ എത്തിയിരിക്കുന്നു. മണിക്കൂറിൽ നൂറോളം ഉൽക്കകൾ വരെ നഗ്നനേത്രങ്ങൾകൊണ്ട് കാണാൻ സാധിക്കുന്ന ഈ അപൂർവ്വ പ്രതിഭാസം ജനുവരി ആദ്യവാരത്തിലാണ് ഏറ്റവും സജീവമാകുന്നത്. ഭൂമിയുടെ ഭ്രമണപഥം ഈ ഉൽക്കകളുടെ പാതയിലൂടെ കടന്നുപോകുമ്പോഴാണ് ഈ വിസ്മയം ദൃശ്യമാകുന്നത്.\n\nസാധാരണയായി വലിയ ഉൽക്കവർഷങ്ങൾ വാലനക്ഷത്രങ്ങളുടെ അതായത് കോമെറ്റുകളുടെ അവശിഷ്ടങ്ങളിൽ നിന്നാണ് ഉണ്ടാകാറുള്ളത്. എന്നാൽ ക്വാഡ്രന്റിഡ് ഉൽക്കവർഷത്തിന്റെ ഉറവിടം രണ്ട് ആയിരത്തി മൂന്ന് ഇ എച്ച് ഒന്ന് എന്ന ആസ്ട്രോയിഡ് ആണെന്നതാണ് ഇതിന്റെ ഏറ്റവും വലിയ പ്രത്യേകത. ഈ ആസ്ട്രോയിഡ് ഉപേക്ഷിച്ച പൊടിപടലങ്ങളും ചെറിയ ശകലങ്ങളുമാണ് ഭൂമിയുടെ അന്തരീക്ഷത്തിൽ വെച്ച് കത്തുന്നത്.\n\nസൂര്യനെ വലംവെക്കുന്ന ഈ വസ്തുക്കളുടെ പാത ഭൂമിയുടെ ഭ്രമണപഥവുമായി നേർത്ത കോണിൽ വെട്ടിമുറിക്കുന്നതുകൊണ്ടാണ് ഈ ഉൽക്കവർഷത്തിന്റെ പീക്ക് സമയം വളരെ ചെറുതായി പോകുന്നത്. ഏതാനും മണിക്കൂറുകൾ മാത്രമാണ് ഈ പ്രതിഭാസം അതിന്റെ പൂർണ്ണ തീവ്രതയിൽ ഉണ്ടാകുക.\n\nക്വാഡ്രൻസ് മുറാലിസ് എന്ന പഴയകാല നക്ഷത്രസമൂഹത്തിന്റെ ഭാഗത്തുനിന്നാണ് ഇവ വരുന്നതായി ആകാശത്ത് അനുഭവപ്പെടുന്നത്. ആധുനിക ജ്യോതിശാസ്ത്രത്തിൽ ഈ നക്ഷത്രസമൂഹം നിലവിലില്ലെങ്കിലും ഈ ഉൽക്കവർഷത്തിന് ആ പേര് നിലനിർത്തുകയായിരുന്നു.\n\nനഗരങ്ങളിലെ പ്രകാശമലിനീകരണത്തിൽ നിന്ന് മാറി ഇരുണ്ട പ്രദേശങ്ങളിൽ പോയാൽ മാത്രമേ ഈ കാഴ്ച പൂർണ്ണമായി ആസ്വദിക്കാൻ സാധിക്കൂ. പ്രത്യേക ഉപകരണങ്ങളുടെ സഹായമില്ലാതെ തന്നെ നഗ്നനേത്രങ്ങൾ കൊണ്ട് ഇത് കാണാൻ കഴിയും എന്നതാണ് സാധാരണക്കാർക്ക് ലഭിക്കുന്ന ഏറ്റവും വലിയ കൗതുകം.\n\nഇത്തരം ആകാശവിസ്മയങ്ങൾ കാണാൻ രാത്രിയിൽ പുറത്തിറങ്ങാറുണ്ടോ? നിങ്ങളുടെ പ്രിയപ്പെട്ട സ്റ്റാർഗേസിങ് സ്ഥലം ഏതാണ്?\n\n#Quadrantids #MeteorShower #SpaceNews #Astronomy #NightSky #Kuttettan #MalayalamNews #ScienceUpdates\n\nഉറവിടം: NASA, Space.com, EarthSky, Sky & Telescope",
- "cover": {
-  "tag": "ബ്രേക്കിംഗ്",
-  "top": "ആകാശത്ത് വിസ്മയം",
-  "big": "ഉൽക്കവർഷം",
-  "highlight": "മണിക്കൂറിൽ 100",
-  "teaser": "ക്വാഡ്രന്റിഡ് ഉൽക്കവർഷം ഇന്ന് കാണാം...",
-  "art_prompt": "A stunning cinematic view of a meteor shower lighting up the night sky over a dark landscape, vibrant shooting stars, no text, no people."
- }
+ ]
 }
