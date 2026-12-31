@@ -1,8 +1,8 @@
 {
- "status": "waiting_media",
- "created": 1798707141.2860467,
- "offset": 141182831,
- "topic": "ട്രാഫിക് ഇ-ചെല്ലാൻ ഫൈനുകൾക്ക് ജനുവരി 31 വരെ 50 ശതമാനം കിഴിവ്!\n↳ കെട്ടിക്കിടക്കുന്ന ട്രാഫിക് ഫൈനുകൾ ഉടൻ അടച്ചു തീർക്കാൻ കേരള പോലീസും മഹാരാഷ്ട്ര പോലീസും 50% വരെ വൻ ഇളവുകൾ പ്രഖ്യാപിച്ചു.",
+ "status": "planning",
+ "created": 1798720582.103251,
+ "offset": 141182832,
+ "topic": "ആകാശത്ത് വിസ്മയം; ക്വാഡ്രന്റിഡ് ഉൽക്കവർഷം ഇന്ന് കാണാം!\n↳ മണിക്കൂറിൽ നൂറോളം ഉൽക്കകൾ കാണാൻ സാധിക്കുന്ന ക്വാഡ്രന്റിഡ് ഉൽക്കവർഷം അതിന്റെ ഉച്ചസ്ഥായിയിൽ.",
  "suggested_at": 1798720337.799634,
  "seen_topics": [
   "2026-ൽ ഏറ്റവും കൂടുതൽ തിരഞ്ഞത് IPL; 2027-ലേക്ക് ആരാധകർ കാത്തിരിക്കുന്നു!",
@@ -312,122 +312,5 @@
    "topic": "പുതുവർഷാഘോഷങ്ങൾക്ക് മൈക്ക് ഉപയോഗിക്കാം; സർക്കാർ ഇളവ്",
    "context": "പുതുവർഷാഘോഷങ്ങൾക്കായി ഇന്ന് രാത്രി 12 മണി വരെ മൈക്ക് ഉപയോഗിക്കാൻ അനുമതി നൽകി."
   }
- ],
- "scenes": [
-  {
-   "narration": "ലക്ഷക്കണക്കിന് വാഹനങ്ങളുടെ പകുതി ട്രാഫിക് ഫൈനും ജനുവരി മുപ്പത്തിയൊന്ന് വരെ സർക്കാർ വേണ്ടെന്ന് വെച്ചു. കേരളത്തിലെ കെട്ടിക്കിടക്കുന്ന ഇ ചെല്ലാൻ പിഴകൾക്കാണ് ഈ ആംനസ്റ്റി പദ്ധതി.",
-   "keywords": "traffic police road",
-   "image_prompt": "A busy Indian city road with traffic surveillance cameras mounted on poles, vehicles moving smoothly, high quality cinematic lighting, depth of field.",
-   "wiki_title": "Kerala Police",
-   "search_queries": [
-    "Kerala traffic police camera",
-    "e challan surveillance Kerala road"
-   ],
-   "title": "വൻ ഇളവ്",
-   "badge": "BIG RELIEF",
-   "location": "കേരളം",
-   "points": [
-    "ട്രാഫിക് ഫൈനുകൾക്ക് ഇളവ്",
-    "ജനുവരി 31 വരെ അവസരം",
-    "50% വരെ കിഴിവ്"
-   ]
-  },
-  {
-   "narration": "രണ്ടായിരത്തി ഇരുപത്തിയാറ് മാർച്ച് മുപ്പത്തിയൊന്ന് വരെ വന്ന കുടിശ്ശികകൾ പകുതി തുക അടച്ച് ഒഴിവാക്കാം. സംസ്ഥാനത്ത് ഒരുകോടിയിലധികം ചെല്ലാനുകളിലായി തൊള്ളായിരത്തി ഏഴ് കോടി രൂപയാണ് പിരിയാനുള്ളത്.",
-   "keywords": "traffic fine receipt",
-   "image_prompt": "A modern digital screen displaying traffic violation records and challan documents, glowing red and green UI elements, cinematic office setting.",
-   "wiki_title": "Motor Vehicles Department (Kerala)",
-   "search_queries": [
-    "Kerala MVD office enforcement",
-    "traffic e challan payment desk"
-   ],
-   "title": "കേരളത്തിലെ കണക്കുകൾ",
-   "badge": "DETAILS",
-   "location": "തിരുവനന്തപുരം",
-   "points": [
-    "മാർച്ച് 31 വരെയുള്ള പിഴകൾക്ക്",
-    "1 കോടിയിലധികം പെൻഡിങ് ചെല്ലാനുകൾ",
-    "₹907 കോടിയുടെ കുടിശ്ശിക"
-   ]
-  },
-  {
-   "narration": "മഹാരാഷ്ട്രയിലും ഇളവ് പ്രഖ്യാപിച്ചിട്ടുണ്ടെങ്കിലും അവിടെ ഇരുപത് ശതമാനം മാത്രമാണ് ഇളവ് നൽകുന്നത്. അവിടെ ഏഴുകോടിയിലധികം ചെല്ലാനുകളിലായി അയ്യായിരത്തി എഴുന്നൂറ്റി ഇരുപത്തിനാല് കോടി രൂപ പിഴ കുടിശ്ശികയുണ്ട്.",
-   "keywords": "mumbai traffic police",
-   "image_prompt": "Mumbai traffic intersection with vehicles waiting at signal, modern city road, overcast weather, photorealistic.",
-   "wiki_title": "Mumbai Traffic Police",
-   "search_queries": [
-    "Mumbai Traffic Police junction",
-    "Maharashtra traffic police e challan"
-   ],
-   "title": "മഹാരാഷ്ട്രയിൽ",
-   "badge": "UPDATE",
-   "location": "മുംബൈ",
-   "points": [
-    "മഹാരാഷ്ട്രയിൽ 20% ഇളവ്",
-    "7.2 കോടി പെൻഡിങ് കേസുകൾ",
-    "₹5724 കോടി കുടിശ്ശിക"
-   ]
-  },
-  {
-   "narration": "കോടതിയിലേക്ക് വിട്ട കേസുകൾക്കും നേരിട്ട് കോമ്പൗണ്ട് ചെയ്യാൻ പറ്റാത്ത ഗുരുതര കുറ്റങ്ങൾക്കും ഈ ഇളവ് കിട്ടില്ല. തുകയടക്കാൻ എംവിഡി വെബ്സൈറ്റോ ദേശീയ ഇ ചെല്ലാൻ പോർട്ടലോ മാത്രമേ ഉപയോഗിക്കാവൂ.",
-   "keywords": "court gavel portal",
-   "image_prompt": "Official government website payment interface on a smartphone screen, vehicle inspection documents beside it, professional cinematic desk setup.",
-   "wiki_title": "E-Challan",
-   "search_queries": [
-    "official parivahan portal e challan",
-    "Kerala MVD digital payment"
-   ],
-   "title": "ശ്രദ്ധിക്കേണ്ട കാര്യങ്ങൾ",
-   "badge": "IMPORTANT",
-   "location": "",
-   "points": [
-    "കോടതി കേസുകൾക്ക് ഇളവില്ല",
-    "ഗുരുതര കുറ്റങ്ങൾ ഒഴിവാക്കി",
-    "ഔദ്യോഗിക പോർട്ടൽ മാത്രം"
-   ]
-  },
-  {
-   "narration": "വ്യാജ വാട്സാപ്പ് ലിങ്കുകൾ വഴി പണം തട്ടാൻ സാധ്യതയുള്ളതിനാൽ ജാഗ്രത പാലിക്കണമെന്ന് പോലീസ് മുന്നറിയിപ്പ് നൽകുന്നുണ്ട്. ജനുവരി മുപ്പത്തിയൊന്നിന് ശേഷം കർശന റിക്കവറി നടപടികൾ ആരംഭിക്കും.",
-   "keywords": "cyber security warning",
-   "image_prompt": "A smartphone showing a scam alert notification beside an Indian police vehicle with flashing red and blue beacon lights, dramatic lighting.",
-   "wiki_title": "Cybercrime",
-   "search_queries": [
-    "Kerala police warning alert",
-    "cyber police advisory announcement"
-   ],
-   "title": "മുന്നറിയിപ്പ്",
-   "badge": "WARNING",
-   "location": "",
-   "points": [
-    "വ്യാജ ലിങ്കുകൾ സൂക്ഷിക്കുക",
-    "ജനുവരി 31 ന് ശേഷം",
-    "കർശന റിക്കവറി നടപടികൾ"
-   ]
-  },
-  {
-   "narration": "കുട്ടേട്ടൻ ഫോളോ ചെയ്യാൻ മറക്കല്ലേ.",
-   "keywords": "social media follow",
-   "image_prompt": "Clean graphic composition with minimalist digital news elements, dark blue backdrop, sleek modern studio lighting.",
-   "wiki_title": "",
-   "search_queries": [
-    "modern digital media newsroom graphics"
-   ],
-   "title": "കുട്ടേട്ടൻ",
-   "badge": "",
-   "location": "",
-   "points": [
-    "കുട്ടേട്ടൻ",
-    "ഫോളോ ചെയ്യാൻ മറക്കല്ലേ"
-   ]
-  }
- ],
- "caption": "🚨 ട്രാഫിക് ഇ-ചെല്ലാൻ ഫൈനുകൾക്ക് ജനുവരി 31 വരെ 50% ഇളവ്!\n\nസംസ്ഥാനത്തെ ലക്ഷക്കണക്കിന് വാഹന ഉടമകൾക്ക് ആശ്വാസമായി കെട്ടിക്കിടക്കുന്ന ട്രാഫിക് ഇ-ചെല്ലാൻ പിഴകളിൽ 50 ശതമാനം വരെ ഇളവ് പ്രഖ്യാപിച്ച് സർക്കാരുകൾ. കേരളത്തിലും മഹാരാഷ്ട്രയിലുമാണ് ദീർഘകാലമായി തീർപ്പാക്കാതെ കിടക്കുന്ന പിഴകൾ അടച്ചുതീർക്കാൻ ആംനസ്റ്റി സ്കീമുകൾ നിലവിൽ വന്നിരിക്കുന്നത്. 2027 ജനുവരി 31 വരെയാണ് പിഴത്തുക ഇളവോടെ അടച്ച് ബാധ്യതകൾ തീർക്കാനുള്ള അവസാന തീയതിയായി നിശ്ചയിച്ചിരിക്കുന്നത്.\n\nഇത്തരമൊരു വൻ ഇളവിലേക്ക് സർക്കാരുകളെ നയിച്ചത് ഭീമമായ പിഴ കുടിശ്ശികയാണ്. കേരളത്തിൽ മാത്രം 2026 മാർച്ച് 31 വരെയുള്ള കണക്കനുസരിച്ച് ഒരു കോടിയിലധികം പെൻഡിങ് ചെല്ലാനുകളിലായി ഏകദേശം 907.74 കോടി രൂപയാണ് പിഴയിനത്തിൽ സർക്കാരിലേക്ക് ലഭിക്കാനുള്ളത്. മഹാരാഷ്ട്രയിലാകട്ടെ 7.2 കോടി ചെല്ലാനുകളിലായി 5,724 കോടിയോളം രൂപ കുടിശ്ശികയുണ്ട്. ഒരേ വാഹനത്തിന് തന്നെ നിരന്തരം ഉയർന്ന പിഴകൾ വരികയും നിയമനടപടികൾ സങ്കീർണ്ണമാവുകയും ചെയ്തതോടെ പലരും തുകയടക്കാൻ മടിച്ചു. ഇതോടെയാണ് ആംനസ്റ്റി വഴി വലിയൊരു തുക ഖജനാവിലെത്തിക്കാൻ അധികൃതർ തീരുമാനിച്ചത്.\n\nകേരളത്തിൽ 2026 മാർച്ച് 31 വരെ രേഖപ്പെടുത്തിയ ട്രാഫിക് നിയമലംഘനങ്ങൾക്കാണ് 50 ശതമാനം ഇളവ് ലഭിക്കുന്നത്. എന്നാൽ മഹാരാഷ്ട്രയിലെ ആംനസ്റ്റി പദ്ധതിയിൽ 20 ശതമാനം കിഴിവ് മാത്രമാണ് അനുവദിച്ചിട്ടുള്ളത്. 2026 ജനുവരി 21 മുതൽ നവംബർ 30 വരെയുള്ള ചെല്ലാനുകൾക്കാണ് അവിടെ 20 ശതമാനം ഇളവ്. ഡിസംബർ 1 മുതലുള്ള പുതിയ ചെല്ലാനുകൾ 45 ദിവസത്തിനകം അടച്ചാലും ഈ 20 ശതമാനം കിഴിവ് ലഭിക്കും.\n\nഎല്ലാ ട്രാഫിക് കേസുകൾക്കും ഈ ആനുകൂല്യം ലഭിക്കില്ല എന്ന കാര്യം പ്രത്യേകം ഓർക്കുക. ഇതിനകം കോടതിയിലേക്ക് കൈമാറിയ കേസുകൾക്കും കോടതിയിൽ ചോദ്യം ചെയ്യപ്പെട്ടവയ്ക്കും ഇളവ് ബാധകമല്ല. കൂടാതെ കോമ്പൗണ്ട് ചെയ്യാൻ സാധിക്കാത്ത ഗുരുതരമായ നിയമലംഘനങ്ങൾക്കും പൂർണ്ണ പിഴ നൽകേണ്ടി വരും. കേരളത്തിൽ MVD പോർട്ടൽ വഴിയോ ദേശീയ ഇ-ചെല്ലാൻ പോർട്ടൽ വഴിയോ മാത്രമേ പണം അടയ്ക്കാവൂ. വാട്സാപ്പിലും എസ്എംഎസിലും വരുന്ന വ്യാജ ലിങ്കുകളിൽ ക്ലിക്ക് ചെയ്ത് തട്ടിപ്പിനിരയാകരുതെന്ന് പോലീസ് മുന്നറിയിപ്പ് നൽകുന്നുണ്ട്.\n\nസാധാരണക്കാരായ വാഹന ഉടമകൾ ഈ തീരുമാനത്തെ സ്വാഗതം ചെയ്യുമ്പോൾ മഹാരാഷ്ട്രയിലെ ട്രാൻസ്പോർട്ട് അസോസിയേഷനുകൾ അതൃപ്തിയിലാണ്. 20 ശതമാനം ഇളവ് പോരെന്നും കേരള മാതൃകയിൽ 50 ശതമാനം ഇളവ് വേണമെന്നും ആവശ്യപ്പെട്ട് അവർ സമരത്തിനൊരുങ്ങുകയാണ്. ജനുവരി 31-ന് ശേഷം ബാക്കിയുള്ള കുടിശ്ശികകൾ പിരിച്ചെടുക്കാൻ ശക്തമായ റിക്കവറി നടപടികൾ ആരംഭിക്കാനാണ് തീരുമാനം.\n\nഭീമമായ കുടിശ്ശിക പിരിച്ചെടുക്കാൻ ഇത്തരം വൻ ഇളവുകൾ നൽകുന്നത് നിയമം കൃത്യമായി പാലിച്ച് അപ്പപ്പോൾ ഫൈൻ അടച്ചവരോടുള്ള അനീതിയല്ലേ എന്ന് ചിന്തിക്കുന്നവരുമുണ്ട്. നിയമലംഘനം വരുത്തി കാത്തിരുന്നവർക്ക് ഇളവ് നൽകുന്ന ഈ സർക്കാർ നടപടിയെ നിങ്ങൾ എങ്ങനെയാണ് കാണുന്നത്?\n\n#TrafficFine #KeralaPolice #MVD #KeralaNews #EChallan #TrafficRules #Kuttettan",
- "cover": {
-  "tag": "ആശ്വാസവാർത്ത",
-  "top": "ട്രാഫിക് ഫൈനുകൾക്ക്",
-  "big": "50% കിഴിവ്!",
-  "highlight": "ജനുവരി 31 വരെ",
-  "teaser": "പഴയ ഫൈനുകൾ പകുതിയാക്കി സർക്കാർ...",
-  "art_prompt": "A cinematic glowing red and amber traffic signal glowing brightly in dark moody fog, modern asphalt highway stretching into darkness, subtle digital glowing HUD overlays displaying violation signs, dramatic cinematic lighting, photorealistic, 8k, no text, no people."
- }
+ ]
 }
