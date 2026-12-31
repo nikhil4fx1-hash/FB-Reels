@@ -1,8 +1,8 @@
 {
- "status": "waiting_media",
- "created": 1798722437.0048976,
- "offset": 141182833,
- "topic": "ഫേസ്ബുക്കിൽ ലൈക്കും കമന്റും ഇനി ഔദ്യോഗികമായി നിരോധനം?\n↳ സർക്കാർ ഉദ്യോഗസ്ഥരുടെ സോഷ്യൽ മീഡിയ ഉപയോഗത്തിന് പുതിയ കർശന നിയന്ത്രണങ്ങൾ വരുന്നു",
+ "status": "planning",
+ "created": 1798733091.784691,
+ "offset": 141182834,
+ "topic": "എടിഎമ്മിൽ പണം കിട്ടിയില്ലേ? നഷ്ടപരിഹാരം നൽകണമെന്ന് കോടതി",
  "suggested_at": 1798731127.4887855,
  "seen_topics": [
   "എകെജി സ്റ്റഡി സെന്റർ ഭൂമിയിൽ ഹൈക്കോടതി നിർദേശപ്രകാരം സർവേ പൂർത്തിയായി",
@@ -66,7 +66,7 @@
   "പുതുവർഷ പാട്ടുകൾക്ക് പിന്നിലെ രഹസ്യങ്ങൾ",
   "റഷ്യ-യുക്രെയ്ൻ യുദ്ധത്തിന് താൽക്കാലിക വിരാമം"
  ],
- "context": "",
+ "context": "എടിഎമ്മിൽ നിന്ന് പണം കിട്ടാതെ പോയ വ്യക്തിക്ക് ബാങ്ക് നഷ്ടപരിഹാരം നൽകണമെന്ന് ഉത്തരവ്",
  "handled": [
   141182539,
   141182543,
@@ -312,141 +312,5 @@
    "topic": "റഷ്യ-യുക്രെയ്ൻ യുദ്ധത്തിന് താൽക്കാലിക വിരാമം",
    "context": "പുതുവർഷത്തോടനുബന്ധിച്ച് ഇരുരാജ്യങ്ങളും വെടിനിർത്തൽ പ്രഖ്യാപിച്ചു"
   }
- ],
- "scenes": [
-  {
-   "narration": "ഫേസ്ബുക്കിൽ വെറുമൊരു ലൈക്കടിച്ചാൽ സർക്കാർ ജീവനക്കാരുടെ ജോലി തെറിക്കുന്ന പുതിയ നിയമം വരുന്നു.",
-   "keywords": "social media warning",
-   "image_prompt": "A modern office setup with a dramatic focus on a smartphone screen showing a Facebook like button with a caution warning sign next to it, warm cinematic lighting, photorealistic.",
-   "wiki_title": "Government of Kerala",
-   "search_queries": [
-    "Kerala Secretariat office building",
-    "smartphone showing social media notifications"
-   ],
-   "title": "മുന്നറിയിപ്പ്!",
-   "badge": "BREAKING",
-   "location": "തിരുവനന്തപുരം",
-   "points": [
-    "ജോലി തെറിക്കും!",
-    "ലൈക്കടിച്ചാൽ പണി കിട്ടും",
-    "പുതിയ നിയമം വരുന്നു"
-   ]
-  },
-  {
-   "narration": "ആയിരത്തിത്തൊള്ളായിരത്തി അറുപതിലെ പെരുമാറ്റച്ചട്ടങ്ങൾ ഭേദഗതി ചെയ്ത് സർക്കാർ നയങ്ങളെ വിമർശിക്കുന്ന പോസ്റ്റുകളിൽ ലൈക്ക്, ഷെയർ, കമന്റ് എന്നിവ ചെയ്യുന്നത് നിരോധിക്കാൻ ശുപാർശയുണ്ട്.",
-   "keywords": "government rules document",
-   "image_prompt": "An official government document file with a rubber stamp that reads 'CONFIDENTIAL' on a wooden desk, background soft-focused with Kerala state emblem.",
-   "wiki_title": "Government of Kerala",
-   "search_queries": [
-    "Kerala government secretariat files",
-    "government official stamp on paper"
-   ],
-   "title": "ഭേദഗതി",
-   "badge": "UPDATE",
-   "location": "തിരുവനന്തപുരം",
-   "points": [
-    "പെരുമാറ്റച്ചട്ടം മാറും",
-    "ലൈക്കും ഷെയറും വിലക്കും",
-    "വിമർശിച്ചാൽ കടുത്ത നടപടി"
-   ]
-  },
-  {
-   "narration": "ചീഫ് സെക്രട്ടറി വി പി ജോയ് രണ്ടായിരത്തി ഇരുപത്തിമൂന്ന് ജൂണിൽ സമർപ്പിച്ച നിർദേശങ്ങൾ പ്രകാരം നിയമം ലംഘിച്ചാൽ ജീവനക്കാരെ പിരിച്ചുവിടുകയോ സസ്പെൻഡ് ചെയ്യുകയോ ചെയ്യാം.",
-   "keywords": "office suspended action",
-   "image_prompt": "A silhouette of an office worker sitting in a dark, empty office with dynamic shadows, depicting a suspension event, dramatic cinematic look.",
-   "wiki_title": "Pinarayi Vijayan",
-   "search_queries": [
-    "Kerala Chief Secretary office",
-    "Kerala government administrative order"
-   ],
-   "title": "കർശന ശിക്ഷ",
-   "badge": "ALERT",
-   "location": "കേരളം",
-   "points": [
-    "വി പി ജോയിയുടെ ശുപാർശ",
-    "പിരിച്ചുവിടാൻ അധികാരം",
-    "സസ്പെൻഷൻ വരെ ലഭിക്കാം"
-   ]
-  },
-  {
-   "narration": "രണ്ടായിരത്തി ഇരുപത്തിനാല് മാർച്ചിൽ ഡോക്ടർമാർ ഉൾപ്പെടെയുള്ളവർ യൂട്യൂബ് ചാനൽ തുടങ്ങുന്നതിന് വിലക്കേർപ്പെടുത്തിയെങ്കിലും കടുത്ത പ്രതിഷേധത്തെത്തുടർന്ന് ഇത് പിൻവലിച്ചിരുന്നു.",
-   "keywords": "doctors protesting",
-   "image_prompt": "A clean stethoscope lying on a wooden table next to a smartphone with a YouTube studio screen open, bright indoor medical clinic lighting.",
-   "wiki_title": "Indian Medical Association",
-   "search_queries": [
-    "Kerala government doctors meeting",
-    "Indian Medical Association protest Kerala"
-   ],
-   "title": "യൂട്യൂബ് വിവാദം",
-   "badge": "",
-   "location": "കേരളം",
-   "points": [
-    "മാർച്ചിലെ വിലക്ക്",
-    "യൂട്യൂബ് ചാനലുകൾക്ക് തടസ്സം",
-    "പ്രതിഷേധത്തോടെ പിൻവലിച്ചു"
-   ]
-  },
-  {
-   "narration": "ഇതിനുപിന്നാലെ രണ്ടായിരത്തി ഇരുപത്തിനാല് ഡിസംബറിൽ ഹൈക്കോടതി ജീവനക്കാർ ജോലിസമയത്ത് സോഷ്യൽ മീഡിയയും റീൽസും കാണുന്നത് പൂർണ്ണമായും നിരോധിച്ചിട്ടുണ്ട്.",
-   "keywords": "court gavel phone",
-   "image_prompt": "A wooden gavel resting next to a modern smartphone with a black screen on a leather desk pad in a high court setting.",
-   "wiki_title": "High Court of Kerala",
-   "search_queries": [
-    "Kerala High Court building Ernakulam",
-    "wooden gavel court room"
-   ],
-   "title": "റീൽസിന് വിലക്ക്",
-   "badge": "ALERT",
-   "location": "കൊച്ചി",
-   "points": [
-    "ഡിസംബറിലെ വിലക്ക്",
-    "ഹൈക്കോടതി ജീവനക്കാർക്ക് ബാധകം",
-    "റീൽസ് കാണാൻ പാടില്ല"
-   ]
-  },
-  {
-   "narration": "നിയമപരമായ ലൂപ്ഹോളുകൾ അടയ്ക്കാനാണ് ഈ ഭേദഗതിയെങ്കിലും ഉദ്യോഗസ്ഥർ ഇപ്പോൾ സോഷ്യൽ മീഡിയയിൽ വലിയ രീതിയിലുള്ള ജാഗ്രത പാലിക്കാൻ തുടങ്ങിയിട്ടുണ്ട്.",
-   "keywords": "thinking worker smartphone",
-   "image_prompt": "A close-up of a corporate worker in business casuals looking thoughtfully at a smartphone screen, subtle background glow.",
-   "wiki_title": "",
-   "search_queries": [
-    "office worker scrolling smartphone",
-    "worried employee looking at mobile phone"
-   ],
-   "title": "ഇനി എന്ത്?",
-   "badge": "",
-   "location": "",
-   "points": [
-    "ലൂപ്ഹോളുകൾ അടയ്ക്കും",
-    "ഉദ്യോഗസ്ഥർ ജാഗ്രതയിൽ",
-    "പ്രതികരണങ്ങൾ കുറയുന്നു"
-   ]
-  },
-  {
-   "narration": "കുട്ടേട്ടൻ ഫോളോ ചെയ്യാൻ മറക്കല്ലേ.",
-   "keywords": "follow button graphic",
-   "image_prompt": "A beautiful blue sky over Kerala backwaters with a simple minimalist and artistic follow button graphic floating in the center.",
-   "wiki_title": "",
-   "search_queries": [
-    "Kerala backwaters sunset landscape",
-    "Kerala nature beauty view"
-   ],
-   "title": "ഫോളോ ചെയ്യൂ",
-   "badge": "",
-   "location": "",
-   "points": [
-    "കുട്ടേട്ടൻ",
-    "ഫോളോ ചെയ്യാൻ മറക്കല്ലേ"
-   ]
-  }
- ],
- "caption": "ഫേസ്ബുക്കിൽ ലൈക്കടിച്ചാൽ ജോലി തെറിക്കും! സർക്കാർ ജീവനക്കാരുടെ സോഷ്യൽ മീഡിയ ഉപയോഗത്തിന് കർശന നിയന്ത്രണങ്ങൾ വരുന്നു 🛑\n\nകേരളത്തിലെ സർക്കാർ ജീവനക്കാരുടെ സോഷ്യൽ മീഡിയ ഉപയോഗത്തിന് കടുത്ത നിയന്ത്രണങ്ങൾ ഏർപ്പെടുത്താൻ ഒരുങ്ങുകയാണ് സംസ്ഥാന സർക്കാർ. കാലപ്പഴക്കം ചെന്ന പെരുമാറ്റച്ചട്ടങ്ങൾ പരിഷ്കരിച്ച് നവമാധ്യമങ്ങളിലെ ഇടപെടലുകൾ കൃത്യമായി നിരീക്ഷിക്കാനാണ് നീക്കം. സർക്കാർ നയങ്ങളെ വിമർശിക്കുകയോ, അത്തരം പോസ്റ്റുകൾ ലൈക്ക് ചെയ്യുകയോ, ഷെയർ ചെയ്യുകയോ, കമന്റ് ചെയ്യുകയോ ചെയ്യുന്നത് ഗുരുതരമായ ചട്ടലംഘനമായി കണക്കാക്കും. ഇത് തെളിയിക്കപ്പെട്ടാൽ ഉദ്യോഗസ്ഥർക്ക് സസ്പെൻഷൻ മുതൽ ജോലിയിൽ നിന്നും പിരിച്ചുവിടൽ വരെയുള്ള ശിക്ഷകൾ ലഭിച്ചേക്കാം.\n\nആയിരത്തിത്തൊള്ളായിരത്തി അറുപതിലെ കേരള സർക്കാർ സർവന്റ്സ് കോൺഡക്റ്റ് റൂളിൽ ഡിജിറ്റൽ ലോകത്തെക്കുറിച്ച് വ്യക്തമായ പരാമർശങ്ങൾ ഇല്ലായിരുന്നു. മുൻകാലങ്ങളിൽ സോഷ്യൽ മീഡിയ വഴി സർക്കാരിനെ വിമർശിച്ച ജീവനക്കാർക്കെതിരെ വകുപ്പുതല നടപടികൾ വരുമ്പോൾ, അവർ നിയമത്തിലെ ഈ ലൂപ്ഹോളുകൾ ഉപയോഗിച്ചാണ് രക്ഷപ്പെട്ടിരുന്നത്. ഇത് പരിഹരിക്കാൻ കൂടിയാണ് ഭേദഗതികൾ കൊണ്ടുവരുന്നത്. ചീഫ് സെക്രട്ടറി വി പി ജോയ് രണ്ടായിരത്തി ഇരുപത്തിമൂന്ന് ജൂണിൽ ഇതിനുള്ള വിശദമായ നിർദേശങ്ങൾ മുഖ്യമന്ത്രി പിണറായി വിജയന് സമർപ്പിച്ചിരുന്നു.\n\nനേരത്തെ രണ്ടായിരത്തി ഇരുപത്തിനാല് മാർച്ചിൽ ഡോക്ടർമാരും ആരോഗ്യപ്രവർത്തകരും യൂട്യൂബ് ചാനലുകൾ തുടങ്ങുന്നതും വീഡിയോ ചെയ്യുന്നതും ഡയറക്ടറേറ്റ് ഓഫ് ഹെൽത്ത് സർവീസസ് വിലക്കിയിരുന്നു. എന്നാൽ ശക്തമായ പ്രതിഷേധങ്ങളെ തുടർന്ന് പിന്നീട് ഈ ഉത്തരവ് പിൻവലിക്കുകയാണുണ്ടായത്. തുടർന്ന് രണ്ടായിരത്തി ഇരുപത്തിനാല് ഡിസംബറിൽ ഹൈക്കോടതിയിലെ ജീവനക്കാർക്ക് ഡ്യൂട്ടി സമയത്ത് സോഷ്യൽ മീഡിയ ഉപയോഗിക്കുന്നതിനും റീൽസ് കാണുന്നതിനും പൂർണ്ണമായ വിലക്ക് ഏർപ്പെടുത്തി രജിസ്ട്രാർ ജനറലിന്റെ ഉത്തരവും പുറത്തുവന്നിരുന്നു.\n\nസർക്കാരിന്റെ ഈ പുതിയ കർശന നീക്കത്തോട് നിങ്ങൾക്ക് യോജിക്കാൻ കഴിയുന്നുണ്ടോ? ഒരു ജനാധിപത്യ രാജ്യത്ത് സർക്കാർ ജീവനക്കാരുടെ വ്യക്തിപരമായ അഭിപ്രായ പ്രകടനങ്ങൾക്കും നവമാധ്യമ ഇടപെടലുകൾക്കും ഇത്തരം വിലക്കുകൾ ഏർപ്പെടുത്തുന്നത് ശരിയാണോ?\n\n#KeralaNews #SocialMediaBan #KeralaGovtEmployees #KeralaGovernment #CyberLaws #KeralaHigh Court #KeralaKaumudi #KuttettanNews\n\nഉറവിടം: Mathrubhumi, The Indian Express, Kerala Kaumudi, Onmanorama",
- "cover": {
-  "tag": "അലേർട്ട്",
-  "top": "കേരളത്തിൽ പുതിയ ഭേദഗതി",
-  "big": "ജോലി തെറിക്കും!",
-  "highlight": "ലൈക്കടിച്ചാൽ ശിക്ഷ!",
-  "teaser": "സർക്കാർ ജീവനക്കാർക്ക് പുതിയ നിരോധനം വരുന",
-  "art_prompt": "A modern computer keyboard on an office desk with a classic wooden gavel placing a shadow over it, high-contrast professional lighting, minimalist digital-era government discipline concept."
- }
+ ]
 }
