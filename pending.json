@@ -1,8 +1,8 @@
 {
- "status": "waiting_media",
- "created": 1798789142.1372228,
- "offset": 141182836,
- "topic": "റിപ്പോർട്ടർ ടിവി ലൈസൻസ് റദ്ദാക്കൽ; ജനാധിപത്യത്തിന് തിരിച്ചടിയെന്ന് വിമർശനം!",
+ "status": "planning",
+ "created": 1798803302.8652503,
+ "offset": 141182837,
+ "topic": "100 രൂപ നോട്ടിന് പുതിയ മാറ്റങ്ങൾ; ആർബിഐയുടെ പുതിയ സുരക്ഷാ ഫീച്ചറുകൾ!",
  "suggested_at": 1798803164.802745,
  "seen_topics": [
   "സിനിമയും രാഷ്ട്രീയവും; വിവാദമായ ആ വീഡിയോ!",
@@ -66,7 +66,7 @@
   "ജർമ്മനിയിൽ നഗ്നനായി പൂജ; വിചിത്രമായ ആചാരങ്ങളുമായി വിദേശികൾ അറസ്റ്റിൽ!",
   "പ്രതിരോധ ചെലവിൽ വൻ വർദ്ധനവ്; ലക്ഷം കോടിയിലേക്ക് ഇന്ത്യ!"
  ],
- "context": "റിപ്പോർട്ടർ ടിവിയുടെ സംപ്രേഷണാനുമതി റദ്ദാക്കിയതിനെതിരെ രാഷ്ട്രീയ പ്രതിഷേധങ്ങൾ ശക്തമാകുന്നു.",
+ "context": "",
  "handled": [
   141182539,
   141182543,
@@ -312,141 +312,5 @@
    "topic": "പ്രതിരോധ ചെലവിൽ വൻ വർദ്ധനവ്; ലക്ഷം കോടിയിലേക്ക് ഇന്ത്യ!",
    "context": "2026-ൽ ഇന്ത്യയുടെ പ്രതിരോധ ചെലവ് 1.78 ലക്ഷം കോടി രൂപയിലെത്തി."
   }
- ],
- "scenes": [
-  {
-   "narration": "ഒരു പരാതിയിലാണ് റിപ്പോർട്ടർ ടിവിക്ക് ഒടുവിൽ പൂട്ട് വീണത്! പ്രമുഖ മലയാളം വാർത്താ ചാനലായ റിപ്പോർട്ടർ ടിവിയുടെ സംപ്രേഷണാനുമതി കേന്ദ്ര വാർത്താവിനിമയ മന്ത്രാലയം അടിയന്തരമായി റദ്ദാക്കിയിരിക്കുകയാണ്.",
-   "keywords": "news studio broadcast",
-   "image_prompt": "A dimly lit television news studio with empty chairs and blank screens showing static, dramatic cinematic lighting",
-   "wiki_title": "Reporter TV",
-   "search_queries": [
-    "Reporter TV Malayalam news studio",
-    "television news broadcast studio empty"
-   ],
-   "title": "ബ്രേക്കിംഗ് ന്യൂസ്",
-   "points": [
-    "റിപ്പോർട്ടർ ടിവിക്ക് പൂട്ട്",
-    "ലൈസൻസ് റദ്ദാക്കി",
-    "സംപ്രേഷണം നിർത്തി"
-   ],
-   "badge": "",
-   "location": ""
-  },
-  {
-   "narration": "ട്വന്റി ട്വന്റി പാർട്ടി നേതാവ് സാബു എം ജേക്കബ് രണ്ടായിരത്തി ഇരുപത്തിയാറിൽ ഫയൽ ചെയ്ത പരാതിയാണ് ഇതിലേക്ക് നയിച്ചത്. അനുമതിയില്ലാതെ ചാനലിന്റെ ഉടമസ്ഥത മാറ്റിയെന്നായിരുന്നു പ്രധാന ആരോപണം.",
-   "keywords": "court legal complaint",
-   "image_prompt": "A business leader speaking at a press conference, professional setting with microphones, modern corporate office background",
-   "wiki_title": "Twenty20 Kizhakkambalam",
-   "search_queries": [
-    "Sabu M Jacob Kitex Twenty20 Leader",
-    "press conference microphones India"
-   ],
-   "title": "പരാതിക്ക് പിന്നിൽ",
-   "points": [
-    "സാബു ജേക്കബിന്റെ പരാതി",
-    "അനധികൃത ഉടമസ്ഥാവകാശ മാറ്റം",
-    "ചട്ടവിരുദ്ധ പ്രവർത്തനം"
-   ],
-   "badge": "",
-   "location": ""
-  },
-  {
-   "narration": "രണ്ടായിരത്തി പതിനൊന്നിൽ ഇൻഡോ ഏഷ്യൻ ചാനൽ കമ്പനിക്ക് അനുവദിച്ച ലൈസൻസ് സർക്കാർ അനുമതിയില്ലാതെ മറ്റൊരു കമ്പനിക്ക് കൈമാറിയെന്ന് കണ്ടെത്തി. കൂടാതെ പുതിയ ഡയറക്ടർമാർക്ക് ആഭ്യന്തര മന്ത്രാലയം സുരക്ഷാ അനുമതിയും നിഷേധിച്ചു.",
-   "keywords": "government document security",
-   "image_prompt": "A close-up of a government document with an official red stamp that reads 'REJECTED' or 'REVOKED', under a warm table lamp",
-   "wiki_title": "Ministry of Information and Broadcasting (India)",
-   "search_queries": [
-    "official government document rejected stamp",
-    "Ministry of Information and Broadcasting India logo"
-   ],
-   "title": "നിയമലംഘനം",
-   "points": [
-    "ലൈസൻസ് മാറ്റം അനുമതിയില്ലാതെ",
-    "ഡയറക്ടർമാർക്ക് സുരക്ഷാ അനുമതിയില്ല",
-    "കേന്ദ്ര ആഭ്യന്തര മന്ത്രാലയം ഇടപെടൽ"
-   ],
-   "badge": "",
-   "location": ""
-  },
-  {
-   "narration": "രേഖകൾ സമർപ്പിക്കാൻ ഡിസംബർ ഇരുപത്തിമൂന്ന് വരെ കോടതി സമയം നൽകിയിട്ടും ചാനൽ അതിന് തയ്യാറായില്ല. തുടർന്നാണ് ഒടുവിൽ കേന്ദ്ര സർക്കാർ ഈ കടുത്ത നടപടി എടുത്തത്.",
-   "keywords": "court gavel clock",
-   "image_prompt": "A wooden gavel resting on a leather-bound law book with a vintage clock in the blurry background, warm academic office lighting",
-   "wiki_title": "High Court of Kerala",
-   "search_queries": [
-    "High Court of Kerala building Kochi",
-    "wooden gavel and law books court"
-   ],
-   "title": "കോടതി ഇടപെടൽ",
-   "points": [
-    "ഡിസംബർ 23 വരെ സമയം",
-    "ആവശ്യപ്പെട്ട രേഖകൾ നൽകിയില്ല",
-    "കേന്ദ്ര സർക്കാർ നടപടി"
-   ],
-   "badge": "",
-   "location": ""
-  },
-  {
-   "narration": "ഈ നടപടിയെ പ്രതിപക്ഷ നേതാവ് പിണറായി വിജയനും എം വി ഗോവിന്ദനും ജനാധിപത്യത്തിന് നേരെയുള്ള ഫാസിസ്റ്റ് ആക്രമണമെന്ന് വിശേഷിപ്പിച്ചു. എന്നാൽ ഇത് ബ്ലാക്ക്‌മെയിലിങ് മാധ്യമപ്രവർത്തനത്തിനെതിരെയുള്ള വിജയമാണെന്ന് സാബു ജേക്കബ് പ്രതികരിച്ചു.",
-   "keywords": "politicians protesting",
-   "image_prompt": "Indian politicians addressing a crowd or assembly with serious expressions, political debate setting",
-   "wiki_title": "Pinarayi Vijayan",
-   "search_queries": [
-    "Pinarayi Vijayan Kerala politician",
-    "M V Govindan CPM Kerala leader"
-   ],
-   "title": "രാഷ്ട്രീയ പോര്",
-   "points": [
-    "ഫാസിസ്റ്റ് നടപടിയെന്ന് പ്രതിപക്ഷം",
-    "മാധ്യമ സ്വാതന്ത്ര്യത്തിന് മേൽ കടന്നുകയറ്റം",
-    "സാബു ജേക്കബിന് ഇത് വിജയം"
-   ],
-   "badge": "",
-   "location": ""
-  },
-  {
-   "narration": "സുപ്രീം കോടതിയെ സമീപിക്കുമെന്ന് ചാനൽ മാനേജ്‌മെന്റ് അറിയിച്ചിട്ടുണ്ട്. സാറ്റലൈറ്റ് വഴി കിട്ടില്ലെങ്കിലും റിപ്പോർട്ടർ ടിവി ഡിജിറ്റൽ പ്ലാറ്റ്‌ഫോമുകളിൽ ഇപ്പോൾ ലൈവ് ആയി ലഭ്യമാണ്.",
-   "keywords": "digital live streaming",
-   "image_prompt": "A hand holding a modern smartphone displaying a high-definition live news broadcast of a Malayalam channel",
-   "wiki_title": "Supreme Court of India",
-   "search_queries": [
-    "Supreme Court of India building Delhi",
-    "smartphone displaying live news streaming"
-   ],
-   "title": "ഇനി എന്ത്?",
-   "points": [
-    "സുപ്രീം കോടതിയിലേക്ക്",
-    "ഡിജിറ്റൽ മാധ്യമങ്ങളിൽ ലൈവ്",
-    "നിയമപോരാട്ടം തുടരും"
-   ],
-   "badge": "",
-   "location": ""
-  },
-  {
-   "narration": "കൂടുതൽ വാർത്തകൾക്കായി കുട്ടേട്ടൻ ഫോളോ ചെയ്യാൻ മറക്കല്ലേ.",
-   "keywords": "social media follow",
-   "image_prompt": "A clean elegant background featuring a modern smartphone displaying a stylized blue follow button, minimalist aesthetic",
-   "wiki_title": "",
-   "search_queries": [
-    "smartphone follow button graphic",
-    "minimalist background follow icon"
-   ],
-   "title": "ഫോളോ ചെയ്യൂ",
-   "points": [
-    "കുട്ടേട്ടൻ",
-    "ഫോളോ ചെയ്യാൻ മറക്കല്ലേ"
-   ],
-   "badge": "",
-   "location": ""
-  }
- ],
- "caption": "റിപ്പോർട്ടർ ടിവിയുടെ സംപ്രേഷണം റദ്ദാക്കി! 📺\n\nപ്രമുഖ മലയാളം വാർത്താ ചാനലായ റിപ്പോർട്ടർ ടിവിയുടെ സാറ്റലൈറ്റ് സംപ്രേഷണ ലൈസൻസ് കേന്ദ്ര വാർത്താവിനിമയ മന്ത്രാലയം (MIB) അടിയന്തരമായി റദ്ദാക്കിയിരിക്കുകയാണ്. 2026 ഡിസംബർ 31-നാണ് ഈ ഉത്തരവ് പുറത്തുവന്നത്. ചാനലിന്റെ ഉടമസ്ഥാവകാശ കൈമാറ്റവുമായി ബന്ധപ്പെട്ട വലിയ തർക്കങ്ങളും നിയമലംഘനങ്ങളുമാണ് ഈ അപ്രതീക്ഷിത നടപടിയിലേക്ക് നയിച്ചത്. ഇതോടെ ചാനലിന്റെ സാറ്റലൈറ്റ് പ്രക്ഷേപണം തടസ്സപ്പെട്ടു.\n\nലഭ്യമായ വിവരങ്ങൾ പ്രകാരം 2011 ഫെബ്രുവരി 25-നാണ് ഇൻഡോ ഏഷ്യൻ ന്യൂസ് ചാനൽ പ്രൈവറ്റ് ലിമിറ്റഡ് എന്ന കമ്പനിക്ക് റിപ്പോർട്ടർ ടിവി പ്രവർത്തിപ്പിക്കാനുള്ള 10 വർഷത്തെ സാറ്റലൈറ്റ് ലൈസൻസ് ലഭിക്കുന്നത്. 2021-ൽ ഈ ലൈസൻസ് കാലാവധി കഴിഞ്ഞു. തുടർന്ന് ചാനൽ പുതുക്കലിനായി അപേക്ഷ നൽകിയെങ്കിലും ചില സാമ്പത്തിക ആവശ്യങ്ങൾ പാലിക്കാൻ കഴിയാത്തതിനാൽ ഇത് വൈകുകയായിരുന്നു. ഇതിനിടയിലാണ് ചാനലിന്റെ ലോഗോയും ട്രേഡ്മാർക്കും മറ്റ് കമ്പനികൾക്ക് കൈമാറുന്നത്. ഇത് കേന്ദ്ര സർക്കാരിന്റെ മുൻകൂർ അനുമതിയില്ലാതെയായതിനാൽ നിയമലംഘനമായി കണക്കാക്കപ്പെട്ടു.\n\nട്വന്റി20 പാർട്ടി നേതാവും കിറ്റെക്സ് എം.ഡിയുമായ സാബു എം. ജേക്കബ് 2026 ഫെബ്രുവരിയിൽ നൽകിയ ഔദ്യോഗിക പരാതിയിലാണ് അന്വേഷണം ശക്തമായത്. ചാനലിന്റെ സുരക്ഷാ അനുമതി നേരത്തെ തന്നെ ആഭ്യന്തര മന്ത്രാലയം റദ്ദാക്കിയിരുന്നു. കൂടാതെ ചീഫ് എഡിറ്ററുടെ നിയമനം, ജീവനക്കാരുടെ ശമ്പള രജിസ്റ്റർ തുടങ്ങിയ രേഖകൾ ഡിസംബർ 23-നകം ഹാജരാക്കാൻ ഹൈക്കോടതി ആവശ്യപ്പെട്ടിട്ടും ചാനൽ അത് സമർപ്പിച്ചില്ല. ഇതോടെയാണ് കേന്ദ്ര മന്ത്രാലയം അന്തിമ നടപടിയിലേക്ക് കടന്നത്.\n\nഈ നടപടിക്കെതിരെ വലിയ പ്രതിഷേധങ്ങളാണ് ഉയരുന്നത്. ഇത് മാധ്യമ സ്വാതന്ത്ര്യത്തിന് നേരെയുള്ള വലിയ കടന്നുകയറ്റമാണെന്ന് മുൻ മുഖ്യമന്ത്രിയും പ്രതിപക്ഷ നേതാവുമായ പിണറായി വിജയനും സിപിഎം സംസ്ഥാന സെക്രട്ടറി എം വി ഗോവിന്ദനും അഭിപ്രായപ്പെട്ടു. എന്നാൽ ഇത് ബ്ലാക്ക്‌മെയിൽ മാധ്യമപ്രവർത്തനത്തിനെതിരെയുള്ള വിജയമാണെന്നാണ് സാബു ജേക്കബ് വ്യക്തമാക്കിയത്. വരും ദിവസങ്ങളിൽ സുപ്രീം കോടതിയെ സമീപിച്ച് നിയമപോരാട്ടം നടത്താനാണ് റിപ്പോർട്ടർ ടിവി മാനേജ്‌മെന്റിന്റെ തീരുമാനം. നിലവിൽ ചാനൽ സോഷ്യൽ മീഡിയയിലും ഡിജിറ്റൽ പ്ലാറ്റ്‌ഫോമുകളിലും വാർത്തകൾ നൽകുന്നത് തുടരുകയാണ്.\n\nമാധ്യമ സ്വാതന്ത്ര്യവും നിയമപരമായ ചട്ടങ്ങളും തമ്മിലുള്ള ഈ തർക്കത്തിൽ ഒരു ചാനലിന്റെ ലൈസൻസ് റദ്ദാക്കിയ നടപടിയെ നിങ്ങൾ എങ്ങനെ കാണുന്നു? നിങ്ങളുടെ അഭിപ്രായം വ്യക്തമാക്കൂ.\n\n#ReporterTV #MalayalamNews #KeralaPolitics #MediaFreedom #SabuMJacob #PinarayiVijayan #Kitex #Kuttettan",
- "cover": {
-  "tag": "അടിയന്തിരം",
-  "top": "റിപ്പോർട്ടർ ടിവിക്ക്",
-  "big": "പൂട്ട്!",
-  "highlight": "ലൈസൻസ് റദ്ദാക്കി",
-  "teaser": "ഒരു പരാതിയിൽ വീണ വാർത്താ ചാനൽ...",
-  "art_prompt": "A modern broadcasting tower on top of a hill, with dark storm clouds swirling in the background, dramatic lighting, cinematic style, no people, no text"
- }
+ ]
 }
