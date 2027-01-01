@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1798825064.1341805,
+ "status": "waiting_media",
+ "created": 1798825411.7724695,
  "offset": 141182839,
  "topic": "റഷ്യയുടെ Su-57 യുദ്ധവിമാനം വാങ്ങാനുള്ള നീക്കത്തിൽ നിന്നും പിന്മാറി ഇന്ത്യ!",
  "suggested_at": 1798824983.3752391,
@@ -120,30 +120,30 @@
   141182784
  ],
  "hook": {
-  "type": "number",
-  "verbal": "ഇരുപത്തിനാല് മണിക്കൂറിലധികം നെറ്റ്‌വർക്ക് കിട്ടിയില്ലെങ്കിൽ ടെലികോം കമ്പനികൾ നഷ്ടപരിഹാരം നൽകണം",
-  "text": "നെറ്റ്‌വർക്ക് പോയാൽ നഷ്ടപരിഹാരം നൽകണം!"
+  "type": "result",
+  "verbal": "റഷ്യയുടെ ആ വലിയ വാഗ്ദാനങ്ങൾ ഇന്ത്യ തള്ളിക്കളഞ്ഞു",
+  "text": "റഷ്യയുടെ വാഗ്ദാനങ്ങൾ ഇന്ത്യ തള്ളിക്കളഞ്ഞു!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "നെറ്റ്‌വർക്ക് പോയാൽ ഇനി വെറുതെ ഇരിക്കേണ്ട കാര്യമില്ല"
+   "text": "റഷ്യയുടെ വിമാനം ഇന്ത്യ വാങ്ങുമെന്ന് കരുതിയവർക്ക് തെറ്റിപ്പോയി"
   },
   {
    "type": "number",
-   "text": "ഇരുപത്തിനാല് മണിക്കൂർ നെറ്റ്‌വർക്ക് കിട്ടിയില്ലെങ്കിൽ കമ്പനികൾ നഷ്ടപരിഹാരം നൽകണം"
+   "text": "റഷ്യയുടെ വിമാനത്തെ ഇന്ത്യ ഒഴിവാക്കാൻ മൂന്ന് കാരണങ്ങൾ"
   },
   {
    "type": "result",
-   "text": "നെറ്റ്‌വർക്ക് തടസ്സപ്പെട്ടാൽ കമ്പനികൾ ഇനി ഉപഭോക്താക്കൾക്ക് പണം തിരികെ നൽകും"
+   "text": "റഷ്യയുടെ ആ വലിയ വാഗ്ദാനങ്ങൾ ഇന്ത്യ തള്ളിക്കളഞ്ഞു"
   },
   {
-   "type": "question",
-   "text": "ഇരുപത്തിനാല് മണിക്കൂറിലേറെ നെറ്റ്‌വർക്ക് കട്ട് ആയാൽ എന്ത് ചെയ്യും"
+   "type": "hidden_item",
+   "text": "ഇന്ത്യയുടെ ആകാശ പ്രതിരോധത്തിൽ വരാനിരിക്കുന്ന വലിയ മാറ്റം"
   },
   {
    "type": "secret",
-   "text": "ട്രായിയുടെ പുതിയ നിയമത്തിൽ ഒളിഞ്ഞിരിക്കുന്ന ഈ കാര്യം ആരും അറിഞ്ഞിട്ടില്ല"
+   "text": "റഷ്യയുടെ അത്യാധുനിക വിമാനത്തെ ഇന്ത്യ ഒഴിവാക്കുന്നത് എന്തുകൊണ്ട്?"
   }
  ],
  "style": "slides",
@@ -312,5 +312,115 @@
    "topic": "മിഥുൻ മാനുവൽ തോമസിന്റെ ക്രൈം സീരീസ് 'അണലി' ജനുവരി 12-ന്!",
    "context": "കൂടത്തായി കൊലപാതക പരമ്പരയെ അടിസ്ഥാനമാക്കി നിർമ്മിച്ച ലീന ലിഷോയ് മുഖ്യവേഷത്തിലെത്തുന്ന ത്രില്ലർ സീരീസിന്റെ തീയതി പ്രഖ്യാപിച്ചു."
   }
- ]
+ ],
+ "scenes": [
+  {
+   "narration": "റഷ്യയുടെ ആ വലിയ വാഗ്ദാനങ്ങൾ ഇന്ത്യ തള്ളിക്കളഞ്ഞു.",
+   "keywords": "Russia fighter jet",
+   "image_prompt": "Cinematic close up of a high-tech fighter jet cockpit with glowing red lights, dramatic atmosphere, 8k resolution",
+   "wiki_title": "Sukhoi Su-57",
+   "search_queries": [
+    "Sukhoi Su-57 fighter jet flying",
+    "Russian military technology"
+   ],
+   "title": "വലിയ മാറ്റം",
+   "badge": "BREAKING",
+   "location": "",
+   "points": [
+    "റഷ്യയുടെ വാഗ്ദാനങ്ങൾ തള്ളി",
+    "Su-57 വിമാനം ഒഴിവാക്കി"
+   ]
+  },
+  {
+   "narration": "അഞ്ചാം തലമുറ യുദ്ധവിമാനമായ എസ് യു അമ്പത്തിയേഴ് വാങ്ങാനുള്ള നീക്കത്തിൽ നിന്നും ഇന്ത്യ ഇപ്പോൾ അകലം പാലിക്കുകയാണ്.",
+   "keywords": "Su-57 stealth jet",
+   "image_prompt": "A Sukhoi Su-57 stealth fighter jet flying through dark clouds, cinematic lighting, hyper-realistic",
+   "wiki_title": "Sukhoi Su-57",
+   "search_queries": [
+    "Sukhoi Su-57 stealth fighter",
+    "Indian Air Force jets"
+   ],
+   "title": "എന്താണ് സംഭവിച്ചത്?",
+   "badge": "",
+   "location": "",
+   "points": [
+    "Su-57 വിമാനത്തെ ഒഴിവാക്കി",
+    "തന്ത്രപരമായ അകലം പാലിക്കുന്നു"
+   ]
+  },
+  {
+   "narration": "സ്വന്തം വിമാനമായ എ എം സി എ വികസിപ്പിക്കുന്നതിനും സാങ്കേതികവിദ്യ കൈമാറാത്തതിനും ഇന്ത്യ മുൻഗണന നൽകുന്നു.",
+   "keywords": "Advanced Medium Combat Aircraft",
+   "image_prompt": "Blueprint of a futuristic stealth fighter jet with digital HUD overlays, high tech engineering style",
+   "wiki_title": "Advanced Medium Combat Aircraft",
+   "search_queries": [
+    "AMCA fighter jet concept",
+    "Indian aerospace engineering"
+   ],
+   "title": "പ്രധാന കാരണങ്ങൾ",
+   "badge": "",
+   "location": "",
+   "points": [
+    "സ്വന്തം വിമാനം AMCA",
+    "സാങ്കേതികവിദ്യയുടെ കുറവ്"
+   ]
+  },
+  {
+   "narration": "റഷ്യയുമായുള്ള ബന്ധവും അമേരിക്കയുടെ കാറ്റ്സ നിയന്ത്രണങ്ങളും ഇന്ത്യ ഇപ്പോൾ ഗൗരവമായി കാണുന്നു.",
+   "keywords": "Geopolitics India Russia USA",
+   "image_prompt": "A symbolic image of a world map with glowing lines connecting India, Russia, and USA, cinematic dark background",
+   "wiki_title": "Countering America's Adversaries Through Sanctions Act",
+   "search_queries": [
+    "India Russia USA relations",
+    "Geopolitical map concept"
+   ],
+   "title": "രാഷ്ട്രീയ സാഹചര്യം",
+   "badge": "UPDATE",
+   "location": "",
+   "points": [
+    "അമേരിക്കയുടെ നിയന്ത്രണങ്ങൾ",
+    "റഷ്യയുമായുള്ള ബന്ധം"
+   ]
+  },
+  {
+   "narration": "റഷ്യയെ മാത്രം ആശ്രയിക്കാതെ ഫ്രാൻസ് അമേരിക്ക തുടങ്ങിയ രാജ്യങ്ങളുമായി ഇന്ത്യ ഇപ്പോൾ സഹകരിക്കുന്നു.",
+   "keywords": "Rafale jet USA jet",
+   "image_prompt": "A formation of diverse fighter jets including Rafale and American jets flying together, sunset lighting, epic scale",
+   "wiki_title": "Dassault Rafale",
+   "search_queries": [
+    "Dassault Rafale fighter jet",
+    "US military aircraft"
+   ],
+   "title": "പുതിയ നീക്കം",
+   "badge": "",
+   "location": "",
+   "points": [
+    "റഷ്യയെ മാത്രം ആശ്രയിക്കില്ല",
+    "ഫ്രാൻസ് അമേരിക്കയുമായുള്ള സഹകരണം"
+   ]
+  },
+  {
+   "narration": "കുട്ടേട്ടൻ ഫോളോ ചെയ്യാൻ മറക്കല്ലേ.",
+   "keywords": "Follow button",
+   "image_prompt": "Minimalist background with a soft glow, clean and professional",
+   "wiki_title": "",
+   "search_queries": [],
+   "title": "",
+   "points": [
+    "കുട്ടേട്ടൻ",
+    "ഫോളോ ചെയ്യാൻ മറക്കല്ലേ"
+   ],
+   "badge": "",
+   "location": ""
+  }
+ ],
+ "caption": "റഷ്യയുടെ Su-57 യുദ്ധവിമാനം വാങ്ങാനുള്ള നീക്കത്തിൽ നിന്നും ഇന്ത്യ പിന്മാറി! ✈️\n\nഅഞ്ചാം തലമുറ യുദ്ധവിമാനമായ റഷ്യയുടെ എസ് യു അമ്പത്തിയേഴ് വാങ്ങാനുള്ള സാധ്യതകൾ ഇന്ത്യ ഇപ്പോൾ താൽക്കാലികമായി ഒഴിവാക്കുകയാണ്. റഷ്യയുടെ വലിയ വാഗ്ദാനങ്ങൾ നിലനിൽക്കുമ്പോഴും ഇന്ത്യ തന്ത്രപരമായ ഒരു അകലം പാലിക്കാൻ തീരുമാനിച്ചിരിക്കുന്നു.\n\nഎന്തുകൊണ്ടാണ് ഇന്ത്യ ഈ തീരുമാനം എടുത്തത്? പ്രധാനമായും മൂന്ന് കാരണങ്ങളാണ് ഇതിനു പിന്നിൽ. ഒന്ന്, ഇന്ത്യ സ്വന്തമായി വികസിപ്പിച്ചുകൊണ്ടിരിക്കുന്ന എ എം സി എ എന്ന അഞ്ചാം തലമുറ യുദ്ധവിമാന പദ്ധതിക്ക് കൂടുതൽ പ്രാധാന്യം നൽകുക എന്നതാണ്. രണ്ട്, റഷ്യ വിമാനത്തിന്റെ പ്രധാന സാങ്കേതികവിദ്യകൾ ഇന്ത്യയുമായി പങ്കുവെക്കുന്നതിൽ കാണിക്കുന്ന മടി. മൂന്ന്, റഷ്യയുമായുള്ള പ്രതിരോധ ഇടപാടുകൾ അമേരിക്കയുടെ കാറ്റ്സ നിയന്ത്രണങ്ങൾക്ക് കാരണമായേക്കാം എന്ന ആശങ്ക.\n\nറഷ്യയെ മാത്രം ആശ്രയിക്കുന്ന പഴയ രീതിയിൽ നിന്നും മാറി, ഫ്രാൻസിന്റെ റഫാൽ വിമാനങ്ങളും അമേരിക്കൻ സാങ്കേതികവിദ്യകളും ഉൾപ്പെടെയുള്ള വൈവിധ്യമാർന്ന വിമാനങ്ങൾ ഉപയോഗിക്കുന്ന രീതിയിലേക്കാണ് ഇന്ത്യൻ വ്യോമസേന മാറുന്നത്. ഇത് ഇന്ത്യയുടെ പ്രതിരോധ മേഖലയെ കൂടുതൽ കരുത്തുറ്റതാക്കും.\n\nറഷ്യയുമായുള്ള ദീർഘകാല പ്രതിരോധ ബന്ധം ഇന്ത്യ നിലനിർത്തുന്നുണ്ടെങ്കിലും, സാങ്കേതികവിദ്യയിലും നിർമ്മാണത്തിലും സ്വയംപര്യാപ്തത നേടുക എന്ന ലക്ഷ്യത്തിലേക്കാണ് ഇന്ത്യ ഇപ്പോൾ നീങ്ങുന്നത്. വരും വർഷങ്ങളിൽ ഇന്ത്യയുടെ സ്വന്തം എ എം സി എ വിമാനങ്ങൾ ആകാശസീമകൾ കാത്തുസൂക്ഷിക്കുമെന്നാണ് പ്രതീക്ഷിക്കുന്നത്.\n\nഇന്ത്യ സ്വന്തമായി അത്യാധുനിക യുദ്ധവിമാനങ്ങൾ നിർമ്മിക്കുന്നത് നമ്മുടെ പ്രതിരോധ മേഖലയ്ക്ക് എത്രത്തോളം ഗുണകരമാകും? നിങ്ങളുടെ അഭിപ്രായം താഴെ പറയൂ.\n\n#India #Russia #Su57 #IndianAirForce #DefenseNews #AMCA #MalayalamNews #Kuttettan #Geopolitics #Aviation\n\nഉറവിടം: Defense News, The Print, Reuters",
+ "cover": {
+  "tag": "ബ്രേക്കിംഗ്",
+  "top": "ഇന്ത്യയുടെ തീരുമാനം",
+  "big": "Su-57 വേണ്ട!",
+  "highlight": "റഷ്യയോട് 'നോ'",
+  "teaser": "ഇന്ത്യയുടെ പുതിയ നീക്കം...",
+  "art_prompt": "A dramatic, cinematic silhouette of a stealth fighter jet against a dark, stormy sky with orange sunset highlights, no text, high contrast"
+ }
 }
