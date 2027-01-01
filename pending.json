@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1798825549.680149,
+ "status": "waiting_media",
+ "created": 1798825971.402576,
  "offset": 141182840,
  "topic": "റെയിൽവേ റിസർവേഷനിൽ വൻ മാറ്റം; ഇനി ഇഷ്ടമുള്ള ബർത്തുകൾ തിരഞ്ഞെടുക്കാം\n↳ മിനിറ്റിൽ 1.5 ലക്ഷം ടിക്കറ്റുകൾ ബുക്ക് ചെയ്യാവുന്ന പുതിയ സംവിധാനം റെയിൽവേ അവതരിപ്പിക്കുന്നു.",
  "suggested_at": 1798824983.3752391,
@@ -120,30 +120,30 @@
   141182784
  ],
  "hook": {
-  "type": "result",
-  "verbal": "റഷ്യയുടെ ആ വലിയ വാഗ്ദാനങ്ങൾ ഇന്ത്യ തള്ളിക്കളഞ്ഞു",
-  "text": "റഷ്യയുടെ വാഗ്ദാനങ്ങൾ ഇന്ത്യ തള്ളിക്കളഞ്ഞു!"
+  "type": "number",
+  "verbal": "മിനിറ്റിൽ ഒന്നര ലക്ഷം ടിക്കറ്റുകൾ ബുക്ക് ചെയ്യാവുന്ന പുതിയ റെയിൽവേ സിസ്റ്റം വരുന്നു!",
+  "text": "മിനിറ്റിൽ 1.5 ലക്ഷം ടിക്കറ്റുകൾ!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "റഷ്യയുടെ വിമാനം ഇന്ത്യ വാങ്ങുമെന്ന് കരുതിയവർക്ക് തെറ്റിപ്പോയി"
+   "text": "പഴയ സിസ്റ്റം കാരണം തത്കാലടിക്കറ്റ് കിട്ടാതെ വലയുന്നത് നിങ്ങളുടെ മാത്രം കുറ്റമല്ല!"
   },
   {
    "type": "number",
-   "text": "റഷ്യയുടെ വിമാനത്തെ ഇന്ത്യ ഒഴിവാക്കാൻ മൂന്ന് കാരണങ്ങൾ"
+   "text": "മിനിറ്റിൽ ഒന്നര ലക്ഷം ടിക്കറ്റുകൾ ബുക്ക് ചെയ്യാവുന്ന പുതിയ റെയിൽവേ സിസ്റ്റം!"
   },
   {
    "type": "result",
-   "text": "റഷ്യയുടെ ആ വലിയ വാഗ്ദാനങ്ങൾ ഇന്ത്യ തള്ളിക്കളഞ്ഞു"
+   "text": "ഇനി മുതൽ റെയിൽവേ റിസർവേഷനിൽ ഇഷ്ടമുള്ള ബർത്തുകൾ നേരിട്ട് തിരഞ്ഞെടുക്കാം!"
   },
   {
-   "type": "hidden_item",
-   "text": "ഇന്ത്യയുടെ ആകാശ പ്രതിരോധത്തിൽ വരാനിരിക്കുന്ന വലിയ മാറ്റം"
+   "type": "question",
+   "text": "തത്കാല സമയത്തെ സെർവർ തടസ്സങ്ങൾക്ക് ഒടുവിൽ റെയിൽവേയുടെ പുതിയ പരിഹാരം എന്താണ്?"
   },
   {
    "type": "secret",
-   "text": "റഷ്യയുടെ അത്യാധുനിക വിമാനത്തെ ഇന്ത്യ ഒഴിവാക്കുന്നത് എന്തുകൊണ്ട്?"
+   "text": "ആളുകൾ അറിയാത്ത, ഇന്ത്യൻ റെയിൽവേയുടെ പുതിയ റിസർവേഷൻ വിപ്ലവത്തിന്റെ വിവരങ്ങൾ!"
   }
  ],
  "style": "slides",
@@ -312,5 +312,118 @@
    "topic": "മിഥുൻ മാനുവൽ തോമസിന്റെ ക്രൈം സീരീസ് 'അണലി' ജനുവരി 12-ന്!",
    "context": "കൂടത്തായി കൊലപാതക പരമ്പരയെ അടിസ്ഥാനമാക്കി നിർമ്മിച്ച ലീന ലിഷോയ് മുഖ്യവേഷത്തിലെത്തുന്ന ത്രില്ലർ സീരീസിന്റെ തീയതി പ്രഖ്യാപിച്ചു."
   }
- ]
+ ],
+ "scenes": [
+  {
+   "narration": "മിനിറ്റിൽ ഒന്നര ലക്ഷം ടിക്കറ്റുകൾ ബുക്ക് ചെയ്യാവുന്ന പുതിയ റെയിൽവേ സിസ്റ്റം വരുന്നു!",
+   "keywords": "indian railways train station",
+   "image_prompt": "modern indian railway station with high speed train, cinematic lighting, photorealistic",
+   "wiki_title": "Indian Railways",
+   "search_queries": [
+    "Indian Railways station",
+    "IRCTC train booking"
+   ],
+   "title": "പുതിയ മാറ്റം",
+   "badge": "BREAKING",
+   "location": "ഡൽഹി",
+   "points": [
+    "മിനിറ്റിൽ ഒന്നര ലക്ഷം ടിക്കറ്റുകൾ",
+    "പുതിയ റിസർവേഷൻ സിസ്റ്റം"
+   ]
+  },
+  {
+   "narration": "റെയിൽവേ റിസർവേഷനിൽ വൻ മാറ്റവുമായി ഇനി യാത്രക്കാർക്ക് ഇഷ്ടമുള്ള ബർത്തുകൾ നേരിട്ട് തിരഞ്ഞെടുക്കാം.",
+   "keywords": "train berth interior sleeper",
+   "image_prompt": "inside an indian railway train AC compartment clean berths, cinematic view",
+   "wiki_title": "Rail transport in India",
+   "search_queries": [
+    "Indian Railways train berth",
+    "train sleeper compartment interior"
+   ],
+   "title": "ബെർത്ത് ചോയ്സ്",
+   "badge": "UPDATE",
+   "location": "ഇന്ത്യ",
+   "points": [
+    "ഇഷ്ടമുള്ള ബർത്തുകൾ തിരഞ്ഞെടുക്കാം",
+    "നേരിട്ടുള്ള ബുക്കിംഗ്"
+   ]
+  },
+  {
+   "narration": "തത്കാല സമയത്തെ കനത്ത തിരക്കും സെർവർ തകരാറുകളും പരിഹരിക്കാനാണ് സി.ആർ.എസ്, ഐ.ആർ.സി.ടി.സി സംവിധാനങ്ങൾ നവീകരിക്കുന്നത്.",
+   "keywords": "computer ticket counter station",
+   "image_prompt": "busy railway ticket counter with computer screens, digital transformation concept",
+   "wiki_title": "IRCTC",
+   "search_queries": [
+    "IRCTC ticket booking counter",
+    "computerized reservation system india"
+   ],
+   "title": "കാരണം",
+   "badge": "",
+   "location": "ഇന്ത്യ",
+   "points": [
+    "തത്കാല തിരക്ക് കുറയ്ക്കും",
+    "സെർവർ തകരാറുകൾ ഒഴിവാകും"
+   ]
+  },
+  {
+   "narration": "ക്ലൗഡ് അധിഷ്ഠിത സാങ്കേതികവിദ്യ ഉപയോഗിച്ച് ഒരേസമയം ലക്ഷക്കണക്കിന് ആളുകൾക്ക് തടസ്സമില്ലാതെ ടിക്കറ്റ് ബുക്ക് ചെയ്യാൻ സാധിക്കും.",
+   "keywords": "digital server technology data center",
+   "image_prompt": "futuristic data center server racks glowing blue, technological upgrade concept",
+   "wiki_title": "Cloud computing",
+   "search_queries": [
+    "data center server room",
+    "cloud computing technology servers"
+   ],
+   "title": "സാങ്കേതികവിദ്യ",
+   "badge": "",
+   "location": "ഇന്ത്യ",
+   "points": [
+    "ക്ലൗഡ് അധിഷ്ഠിത സംവിധാനം",
+    "തടസ്സമില്ലാത്ത ബുക്കിംഗ്"
+   ]
+  },
+  {
+   "narration": "സാധാരണക്കാരായ യാത്രക്കാരുടെ യാത്രാനുഭവം കൂടുതൽ എളുപ്പമാക്കാൻ ലക്ഷ്യമിട്ടാണ് ഈ പദ്ധതി നടപ്പിലാക്കുന്നത്.",
+   "keywords": "happy passengers train journey",
+   "image_prompt": "happy passengers traveling in train looking out the window, warm lighting",
+   "wiki_title": "Passenger rail transport",
+   "search_queries": [
+    "happy passengers in train",
+    "train travel india"
+   ],
+   "title": "നേട്ടം",
+   "badge": "INFO",
+   "location": "ഇന്ത്യ",
+   "points": [
+    "യാത്രാനുഭവം മെച്ചപ്പെടും",
+    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യൂ"
+   ]
+  },
+  {
+   "narration": "റെയിൽവേയുടെ ഈ പുതിയ മാറ്റം നിങ്ങളുടെ യാത്രാദുരിതങ്ങൾക്ക് പരിഹാരമാകുമോ എന്ന് കണ്ടറിയാം.",
+   "keywords": "train moving fast tracks",
+   "image_prompt": "express train moving fast on railway tracks at sunset, cinematic",
+   "wiki_title": "Express train",
+   "search_queries": [
+    "express train on tracks",
+    "indian railways train running"
+   ],
+   "title": "തീരുമാനം",
+   "badge": "ALERT",
+   "location": "ഇന്ത്യ",
+   "points": [
+    "യാത്രാദുരിതത്തിന് പരിഹാരം",
+    "കുട്ടേട്ടൻ ഫോളോ ചെയ്യാൻ മറക്കല്ലേ"
+   ]
+  }
+ ],
+ "caption": "റെയിൽവേ റിസർവേഷനിൽ വൻ മാറ്റം; ഇനി ഇഷ്ടമുള്ള ബർത്തുകൾ തിരഞ്ഞെടുക്കാം 🚂\n\nഇന്ത്യൻ റെയിൽവേ റിസർവേഷൻ സംവിധാനത്തിൽ വലിയ технологиക് മാറ്റങ്ങൾ വരുന്നു. മിനിറ്റിൽ ഒന്നര ലക്ഷം ടിക്കറ്റുകൾ വരെ ബുക്ക് ചെയ്യാവുന്ന പുതിയ സംവിധാനമാണ് റെയിൽവേ അവതരിപ്പിക്കുന്നത്. ഇതിലൂടെ യാത്രക്കാർക്ക് തങ്ങൾക്ക് ഇഷ്ടമുള്ള ബർത്തുകൾ നേരിട്ട് തിരഞ്ഞെടുക്കാനുള്ള അവസരമാണ് ഒരുങ്ങുന്നത്.\n\nപഴയ കമ്പ്യൂട്ടറൈസ്ഡ് റിസർവേഷൻ സിസ്റ്റത്തിലെ (സി.ആർ.എസ്) പരിമിതികളും, പ്രത്യേകിച്ച് തത്കാല ടിക്കറ്റ് ബുക്കിംഗ് സമയത്തുണ്ടാകുന്ന കനത്ത തിരക്കും സെർവർ തകരാറുകളുമാണ് ഈ നവീകരണത്തിലേക്ക് നയിച്ചത്. ലക്ഷക്കണക്കിന് ആളുകൾ ഒരേസമയം വെബ്‌സൈറ്റിലോ ആപ്പിലോ എത്തുമ്പോൾ ഉണ്ടാകുന്ന തടസ്സങ്ങൾ ഒഴിവാക്കാൻ ക്ലൗഡ് അധിഷ്ഠിത ഉയർന്ന ശേഷിയുള്ള സെർവർ സംവിധാനങ്ങളാണ് ഒരുക്കുന്നത്.\n\nപുതിയ സംവിധാനം യാഥാർത്ഥ്യമാകുന്നതോടെ ഐ.ആർ.സി.ടി.സി പ്ലാറ്റ്‌ഫോമിന്റെ വേഗതയും കാര്യക്ഷമതയും വർദ്ധിക്കും. ടിക്കറ്റ് ബുക്കിംഗ് പ്രക്രിയ വേഗത്തിലാകുന്നതിനൊപ്പം യാത്രക്കാർക്ക് സീറ്റ് ചോയ്സുകളിൽ കൂടുതൽ വ്യക്തതയും ലഭിക്കും. വർഷങ്ങളായി നിലനിൽക്കുന്ന തത്കാല ബുക്കിംഗ് പ്രതിസന്ധികൾക്ക് ഇത് വലിയൊരു ആശ്വാസമാകും എന്നാണ് പ്രതീക്ഷിക്കുന്നത്.\n\nഇന്ത്യൻ റെയിൽവേയുടെ ഈ പുതിയ സാങ്കേതികവിദ്യ യാത്രാരംഗത്ത് വലിയ മാറ്റങ്ങൾ സൃഷ്ടിക്കുമെന്നാണ് വിലയിരുത്തപ്പെടുന്നത്. യാത്രക്കാരുടെ തിരക്ക് നിയന്ത്രിക്കുന്നതിനും ഇടപാടുകൾ സുഗമമാക്കുന്നതിനും ഈ ഡിജിറ്റൽ നവീകരണം ഏറെ സഹായകരമാകും.\n\nതത്കാല ടിക്കറ്റ് ബുക്ക് ചെയ്യുമ്പോൾ നിങ്ങൾ അനുഭവിച്ചിട്ടുള്ള ഏറ്റവും വലിയ ബുദ്ധിമുട്ട് എന്താണ്? താഴെ കമന്റ് ബോക്സിൽ പങ്കുവെക്കൂ.\n\n#IndianRailways #IRCTC #RailwayReservation #TatkalTicket #TrainTravel #KeralaNews #Kuttettan\n\nഉറവിടം: Ministry of Railways, IRCTC Official Updates, Indian Railway News Portals",
+ "cover": {
+  "tag": "ബ്രേക്കിംഗ്",
+  "top": "റെയിൽവേ റിസർവേഷൻ",
+  "big": "പുതിയ മാറ്റം",
+  "highlight": "1.5 ലക്ഷം ടിക്കറ്റ്!",
+  "teaser": "ഇഷ്ടമുള്ള ബർത്തുകൾ തിരഞ്ഞെടുക്കാം...",
+  "art_prompt": "Cinematic train tracks with digital holographic elements glowing in blue and orange, modern transportation technology concept, no text, no people"
+ }
 }
