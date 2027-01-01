@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1798807559.65217,
+ "status": "waiting_media",
+ "created": 1798807952.8357298,
  "offset": 141182838,
  "topic": "നെറ്റ്‌വർക്ക് പോയാൽ ഇനി ടെലികോം കമ്പനികൾ ഉപഭോക്താക്കൾക്ക് നഷ്ടപരിഹാരം നൽകണം!",
  "suggested_at": 1798806936.2858975,
@@ -120,30 +120,30 @@
   141182784
  ],
  "hook": {
-  "type": "hidden_item",
-  "verbal": "നമ്മൾ ദിവസവും ഉപയോഗിക്കുന്ന ചില നോട്ടുകളിൽ ആർബിഐ പുതിയ മാറ്റങ്ങൾ വരുത്തുന്നു.",
-  "text": "നോട്ടുകളിൽ പുതിയ മാറ്റങ്ങൾ!"
+  "type": "number",
+  "verbal": "ഇരുപത്തിനാല് മണിക്കൂറിലധികം നെറ്റ്‌വർക്ക് കിട്ടിയില്ലെങ്കിൽ ടെലികോം കമ്പനികൾ നഷ്ടപരിഹാരം നൽകണം",
+  "text": "നെറ്റ്‌വർക്ക് പോയാൽ നഷ്ടപരിഹാരം നൽകണം!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "പഴയ നോട്ടുകൾ ബാങ്കിൽ പോയി മാറണമെന്ന തെറ്റായ വാർത്തകൾ വിശ്വസിക്കരുത്."
+   "text": "നെറ്റ്‌വർക്ക് പോയാൽ ഇനി വെറുതെ ഇരിക്കേണ്ട കാര്യമില്ല"
   },
   {
    "type": "number",
-   "text": "മൂന്ന് സാധാരണ നോട്ടുകളിൽ വലിയ മാറ്റങ്ങളുമായി ആർബിഐ പുതിയ സുരക്ഷ കൊണ്ടുവരുന്നു."
+   "text": "ഇരുപത്തിനാല് മണിക്കൂർ നെറ്റ്‌വർക്ക് കിട്ടിയില്ലെങ്കിൽ കമ്പനികൾ നഷ്ടപരിഹാരം നൽകണം"
   },
   {
    "type": "result",
-   "text": "ഇനിമുതൽ നമ്മുടെ കയ്യിലെ നൂറുരൂപാ നോട്ടുകൾക്ക് കൂടുതൽ തിളക്കവും ആയുസ്സുമുണ്ടാകും."
+   "text": "നെറ്റ്‌വർക്ക് തടസ്സപ്പെട്ടാൽ കമ്പനികൾ ഇനി ഉപഭോക്താക്കൾക്ക് പണം തിരികെ നൽകും"
   },
   {
-   "type": "hidden_item",
-   "text": "നമ്മൾ ദിവസവും ഉപയോഗിക്കുന്ന ചില നോട്ടുകളിൽ ആർബിഐ പുതിയ മാറ്റങ്ങൾ വരുത്തുന്നു."
+   "type": "question",
+   "text": "ഇരുപത്തിനാല് മണിക്കൂറിലേറെ നെറ്റ്‌വർക്ക് കട്ട് ആയാൽ എന്ത് ചെയ്യും"
   },
   {
    "type": "secret",
-   "text": "പത്തുരൂപ നോട്ടിൽ ആർബിഐ വരുത്തിയ വലിയ മാറ്റങ്ങൾ ആരും ശ്രദ്ധിച്ചുകാണില്ല."
+   "text": "ട്രായിയുടെ പുതിയ നിയമത്തിൽ ഒളിഞ്ഞിരിക്കുന്ന ഈ കാര്യം ആരും അറിഞ്ഞിട്ടില്ല"
   }
  ],
  "style": "slides",
@@ -312,5 +312,118 @@
    "topic": "ഐഎസ് തലവനെ പിടിച്ച മലിന്വ നായ്ക്കൾ ഇനി കേരള പൊലീസിലും!",
    "context": "ലാൻഡൻ സ്ക്വാഡിലെ ലാബ്രഡോറുകൾക്ക് പകരം കരുത്തുറ്റ മലിന്വ നായ്ക്കളെ ഡോഗ് സ്ക്വാഡിലേക്ക് എത്തിക്കാനൊരുങ്ങി കേരള പൊലീസ്."
   }
- ]
+ ],
+ "scenes": [
+  {
+   "narration": "ഇരുപത്തിനാല് മണിക്കൂറിലധികം നെറ്റ്‌വർക്ക് കിട്ടിയില്ലെങ്കിൽ ടെലികോം കമ്പനികൾ ഉപഭോക്താക്കൾക്ക് നഷ്ടപരിഹാരം നൽകണം.",
+   "keywords": "telecom network tower mobile signal outage",
+   "image_prompt": "A modern telecom cell tower against a dramatic cloudy sky, cinematic lighting, photorealistic.",
+   "wiki_title": "Telecom Regulatory Authority of India",
+   "search_queries": [
+    "Telecom Regulatory Authority of India office building",
+    "mobile network tower India"
+   ],
+   "title": "പുതിയ നിയമം",
+   "badge": "BREAKING",
+   "location": "ഇന്ത്യ",
+   "points": [
+    "നെറ്റ്‌വർക്ക് തടസ്സപ്പെട്ടാൽ നഷ്ടപരിഹാരം",
+    "ട്രായിയുടെ പുതിയ നിയമം"
+   ]
+  },
+  {
+   "narration": "ടെലികോം റെഗുലേറ്ററി അതോറിറ്റി ഓഫ് ഇന്ത്യ അഥവാ ട്രായിയുടെ പുതിയ ക്വാളിറ്റി ഓഫ് സർവീസ് ചട്ടങ്ങളാണ് നിലവിൽ വന്നത്.",
+   "keywords": "TRAI office Delhi telecom regulation India",
+   "image_prompt": "TRAI office building in New Delhi, professional corporate setup, clear daylight.",
+   "wiki_title": "Telecom Regulatory Authority of India",
+   "search_queries": [
+    "TRAI office New Delhi",
+    "Telecom Regulatory Authority of India logo"
+   ],
+   "title": "ട്രായ് ഉത്തരവ്",
+   "badge": "UPDATE",
+   "location": "ന്യൂഡൽഹി",
+   "points": [
+    "ട്രായിയുടെ പുതിയ ചട്ടങ്ങൾ",
+    "ഗുണനിലവാരം ഉറപ്പാക്കുന്നു"
+   ]
+  },
+  {
+   "narration": "വോയ്സ് ഡാറ്റ അല്ലെങ്കിൽ എസ്എംഎസ് സേവനങ്ങൾ തുടർച്ചയായി ഇരുപത്തിനാല് മണിക്കൂറിലധികം തടസ്സപ്പെടുന്ന സാഹചര്യങ്ങൾക്കാണ് ഇത് ബാധകമാകുന്നത്.",
+   "keywords": "smartphone no network signal lost screen",
+   "image_prompt": "A close-up of a smartphone screen showing no service or network error icon, dim moody lighting.",
+   "wiki_title": "Mobile telephony",
+   "search_queries": [
+    "smartphone no service symbol",
+    "mobile signal lost"
+   ],
+   "title": "പ്രധാന വ്യവസ്ഥ",
+   "badge": "",
+   "location": "",
+   "points": [
+    "ഇരുപത്തിനാല് മണിക്കൂർ തടസ്സം",
+    "സേവനങ്ങൾ പൂർണ്ണമായും മുടങ്ങുമ്പോൾ"
+   ]
+  },
+  {
+   "narration": "സേവനം ലഭിക്കാത്ത ആ ദിവസങ്ങൾക്ക് ബില്ലിൽ റീബേട്ടോ സർവീസ് ക്രെഡിറ്റോ നൽകാനാണ് പുതിയ ചട്ടങ്ങളിൽ വ്യവസ്ഥ ചെയ്യുന്നത്.",
+   "keywords": "mobile bill credit telecom invoice rebate",
+   "image_prompt": "A digital invoice on a tablet screen showing financial credit and refund calculations, clean office desk background.",
+   "wiki_title": "Billing",
+   "search_queries": [
+    "telecom bill invoice India",
+    "service credit refund"
+   ],
+   "title": "നഷ്ടപരിഹാരം",
+   "badge": "",
+   "location": "",
+   "points": [
+    "ബില്ലിൽ റീബേട്ട് ലഭിക്കും",
+    "സർവീസ് ക്രെഡിറ്റുകൾ നൽകും"
+   ]
+  },
+  {
+   "narration": "ഡിജിറ്റൽ സേവനങ്ങൾ സാധാരണക്കാരുടെ ജീവിതത്തിന്റെ ഭാഗമായതോടെ ഉപഭോക്തൃ അവകാശങ്ങൾ സംരക്ഷിക്കാനാണ് ഈ നിർണായക നീക്കം.",
+   "keywords": "digital India consumer rights smartphone users",
+   "image_prompt": "People using smartphones in a busy urban setting in India, representing digital connectivity and consumer life.",
+   "wiki_title": "Digital India",
+   "search_queries": [
+    "smartphone users India digital",
+    "consumer rights India"
+   ],
+   "title": "ഉപഭോക്താക്കൾക്ക്",
+   "badge": "",
+   "location": "കേരളം",
+   "points": [
+    "ഡിജിറ്റൽ സേവനങ്ങൾ ഉറപ്പ്",
+    "ഉപഭോക്തൃ അവകാശങ്ങൾ"
+   ]
+  },
+  {
+   "narration": "കുട്ടേട്ടൻ ഫോളോ ചെയ്യാൻ മറക്കല്ലേ.",
+   "keywords": "follow icon social media growth",
+   "image_prompt": "Minimalist graphic design with a follow button symbol on a clean dark background, vibrant colors.",
+   "wiki_title": "",
+   "search_queries": [
+    "social media follow icon",
+    "subscribe button graphic"
+   ],
+   "title": "തുടർന്നും അറിയാൻ",
+   "badge": "",
+   "location": "",
+   "points": [
+    "കുട്ടേട്ടൻ",
+    "ഫോളോ ചെയ്യാൻ മറക്കല്ലേ"
+   ]
+  }
+ ],
+ "caption": "⚠️ നെറ്റ്‌വർക്ക് പോയാൽ ഇനി ടെലികോം കമ്പനികൾ ഉപഭോക്താക്കൾക്ക് നഷ്ടപരിഹാരം നൽകണം!\n\nഇരുപത്തിനാല് മണിക്കൂറിലധികം നെറ്റ്‌വർക്ക് തടസ്സപ്പെട്ടാൽ ടെലികോം കമ്പനികൾ ഉപഭോക്താക്കൾക്ക് നഷ്ടപരിഹാരം നൽകണമെന്ന് വ്യവസ്ഥ ചെയ്യുന്ന ട്രായിയുടെ പുതിയ നിയമം നിലവിൽ വന്നു. ടെലികോം റെഗുലേറ്ററി അതോറിറ്റി ഓഫ് ഇന്ത്യ അഥവാ ട്രായിയുടെ പുതിയ ക്വാളിറ്റി ഓഫ് സർവീസ് ചട്ടങ്ങളാണ് ഇപ്പോൾ പ്രാബല്യത്തിൽ വന്നിരിക്കുന്നത്.\n\nവോയ്സ് കോളുകൾ, മൊബൈൽ ഡാറ്റ അല്ലെങ്കിൽ എസ്എംഎസ് സേവനങ്ങൾ തുടർച്ചയായി ഇരുപത്തിനാല് മണിക്കൂറിലധികം തടസ്സപ്പെടുന്ന സാഹചര്യങ്ങൾക്കാണ് ഈ നഷ്ടപരിഹാരം ബാധകമാകുന്നത്. സേവനം ലഭിക്കാത്ത ആ ദിവസങ്ങൾക്ക് ബില്ലിൽ റീബേട്ടോ സർവീസ് ക്രെഡിറ്റോ നൽകാനാണ് പുതിയ ചട്ടങ്ങളിൽ വ്യവസ്ഥ ചെയ്യുന്നത്. ഉപഭോക്താക്കൾക്ക് അർഹമായ സേവനം ലഭിക്കുന്നില്ലെങ്കിൽ അതിനുള്ള നഷ്ടം കമ്പനികൾ തന്നെ നികത്തേണ്ടി വരും.\n\nഡിജിറ്റൽ സേവനങ്ങൾ സാധാരണക്കാരുടെ ജീവിതത്തിന്റെ അവിഭാജ്യ ഘട്ടമായി മാറിയ പശ്ചാത്തലത്തിലാണ് ഈ നിർണായക നീക്കം. വർഷങ്ങളായി ഉപഭോക്താക്കൾ നേരിടുന്ന നെറ്റ്‌വർക്ക് പ്രശ്നങ്ങൾക്കും കോൾ ഡ്രോപ്പുകൾക്കും കൃത്യമായ പരിഹാരം കാണുക എന്നതാണ് ഇതിലൂടെ ലക്ഷ്യമിടുന്നത്. കമ്പനികളുടെ ഭാഗത്തുനിന്നും സേവനങ്ങളിൽ വീഴ്ചയുണ്ടായാൽ ഉപഭോക്താക്കൾക്ക് നഷ്ടപരിഹാരം ഉറപ്പാക്കുന്നതോടൊപ്പം സർവീസുകളുടെ ഗുണനിലവാരം ഉയർത്താനും ഇത് സഹായിക്കും.\n\nപ്രകൃതിക്ഷോഭങ്ങൾ പോലുള്ള അടിയന്തര സാഹചര്യങ്ങളെ എങ്ങനെയാണ് ഇതിൽ ഒഴിവാക്കുക എന്നതിനെക്കുറിച്ച് ടെലികോം കമ്പനികൾക്കിടയിൽ ചർച്ചകൾ നടക്കുന്നുണ്ട്. എങ്കിലും ഉപഭോക്തൃ അവകാശങ്ങൾ സംരക്ഷിക്കുന്ന കാര്യത്തിൽ ഇതൊരു വലിയ ചുവടുവെപ്പായാണ് വിലയിരുത്തപ്പെടുന്നത്.\n\nനിങ്ങളുടെ പ്രദേശത്ത് നെറ്റ്‌വർക്ക് തടസ്സപ്പെടാറുണ്ടോ? ഈ പുതിയ നിയമം ടെലികോം കമ്പനികളുടെ സേവനം മെച്ചപ്പെടുത്താൻ സഹായിക്കുമെന്ന് നിങ്ങൾ കരുതുന്നുണ്ടോ?\n\n#TRAI #TelecomNews #NetworkIssue #ConsumerRights #KeralaNews #TechNews #Kuttettan\n\nഉറവിടം: Telecom Regulatory Authority of India (TRAI), Official QoS Regulations, Consumer Rights Reports",
+ "cover": {
+  "tag": "ബ്രേക്കിംഗ്",
+  "top": "നെറ്റ്‌വർക്ക് പോയാൽ",
+  "big": "നഷ്ടപരിഹാരം",
+  "highlight": "24 മണിക്കൂർ",
+  "teaser": "ട്രായിയുടെ പുതിയ നിയമം...",
+  "art_prompt": "A modern smartphone showing a no-network signal icon with a broken digital connection lines in the background, cinematic dramatic lighting, text-free."
+ }
 }
