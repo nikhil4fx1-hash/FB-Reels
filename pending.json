@@ -1,8 +1,8 @@
 {
- "status": "waiting_media",
- "created": 1798739726.6340485,
- "offset": 141182835,
- "topic": "2027ൽ നിങ്ങളുടെ പണം എവിടെ നിക്ഷേപിക്കണം? കൂടുതൽ ലാഭം നൽകുന്നത് ഏത്?\n↳ പുതുവർഷം ആരംഭിക്കുമ്പോൾ PPF, NSC, SCSS തുടങ്ങിയ ജനപ്രിയ നിക്ഷേപങ്ങളിൽ ഏതിലാണ് കൂടുതൽ പലിശ നിരക്കും മികച്ച ലാഭവും ലഭിക്കുക എന്ന കാര്യത്തിലുള്ള അവലോകനം.",
+ "status": "planning",
+ "created": 1798788946.8790607,
+ "offset": 141182836,
+ "topic": "റിപ്പോർട്ടർ ടിവി ലൈസൻസ് റദ്ദാക്കൽ; ജനാധിപത്യത്തിന് തിരിച്ചടിയെന്ന് വിമർശനം!",
  "suggested_at": 1798788727.563541,
  "seen_topics": [
   "ബാസ്കറ്റ്ബോൾ ആവേശം; എൻബിഎ പോരാട്ടങ്ങൾ തുടങ്ങുന്നു",
@@ -66,7 +66,7 @@
   "ഭൂമി നൽകിയത് സിപിഎം ഓഫീസിനല്ല; ആന്റണി സർക്കാരിന്റെ വിശദീകരണം!",
   "എണ്ണവില കുതിച്ചുയരുന്നു! ട്രംപിന്റെ താരിഫുകളും ഇറാൻ സംഘർഷവും കാരണമാകുന്നു."
  ],
- "context": "",
+ "context": "റിപ്പോർട്ടർ ടിവിയുടെ സംപ്രേഷണാനുമതി റദ്ദാക്കിയതിനെതിരെ രാഷ്ട്രീയ പ്രതിഷേധങ്ങൾ ശക്തമാകുന്നു.",
  "handled": [
   141182539,
   141182543,
@@ -312,123 +312,5 @@
    "topic": "എണ്ണവില കുതിച്ചുയരുന്നു! ട്രംപിന്റെ താരിഫുകളും ഇറാൻ സംഘർഷവും കാരണമാകുന്നു.",
    "context": "ലോക വിപണിയിൽ ക്രൂഡ് ഓയിൽ വില വർധിക്കുന്നത് ഇന്ത്യയിലെ ഇന്ധനവിലയെ ബാധിച്ചേക്കാം."
   }
- ],
- "scenes": [
-  {
-   "narration": "ഈ പുതുവർഷത്തിൽ എട്ട് ദശാംശം രണ്ട് ശതമാനം പലിശ തരുന്ന രണ്ട് കേന്ദ്ര പദ്ധതികൾ ഇതാ.",
-   "keywords": "government investment savings",
-   "image_prompt": "A modern Indian savings book with a glowing interest percentage rate on a neat desk, high quality financial visual",
-   "wiki_title": "Sukanya Samriddhi Account",
-   "search_queries": [
-    "Post office savings India passport booklet",
-    "government bond certificate savings"
-   ],
-   "title": "ഉയർന്ന പലിശ",
-   "points": [
-    "8.2% പലിശ നിരക്ക്",
-    "രണ്ട് കേന്ദ്ര പദ്ധതികൾ",
-    "2027-ലെ പുതിയ നിരക്ക്"
-   ],
-   "badge": "",
-   "location": ""
-  },
-  {
-   "narration": "സുകന്യ സമൃദ്ധി യോജനയും മുതിർന്ന പൗരന്മാർക്കുള്ള നിക്ഷേപ പദ്ധതിയുമാണ് രണ്ടായിരത്തി ഇരുപത്തിയേഴിലെ ഈ മികച്ച ലാഭം തരുന്ന സ്കീമുകൾ.",
-   "keywords": "senior citizen savings",
-   "image_prompt": "A cheerful elderly Indian couple reviewing their financial savings document at home, smiling, professional photography",
-   "wiki_title": "Senior Citizens' Savings Scheme",
-   "search_queries": [
-    "Indian senior citizens smiling holding documents",
-    "happy retirement lifestyle India"
-   ],
-   "title": "പദ്ധതികൾ ഇവയാണ്",
-   "points": [
-    "സുകന്യ സമൃദ്ധി യോജന",
-    "സീനിയർ സിറ്റിസൺ സ്കീം",
-    "8.2% വരെ മികച്ച ലാഭം"
-   ],
-   "badge": "",
-   "location": ""
-  },
-  {
-   "narration": "നാഷണൽ സേവിങ്സ് സർട്ടിഫിക്കറ്റിന് ഏഴ് ദശാംശം ഏഴും കിസാൻ വികാസ് പത്രയ്ക്ക് ഏഴ് ദശാംശം അഞ്ചും ശതമാനമാണ് നിലവിലെ പലിശ.",
-   "keywords": "national savings certificate",
-   "image_prompt": "A secure official savings certificate of India with stamps, representing long-term financial stability",
-   "wiki_title": "National Savings Certificates (India)",
-   "search_queries": [
-    "National Savings Certificate India document",
-    "Post office recurring deposit passbook"
-   ],
-   "title": "മറ്റ് നിരക്കുകൾ",
-   "points": [
-    "NSC പലിശ 7.7%",
-    "KVP പലിശ 7.5%",
-    "മാറ്റമില്ലാത്ത നിരക്കുകൾ"
-   ],
-   "badge": "",
-   "location": ""
-  },
-  {
-   "narration": "ഫോർമുല പ്രകാരം പിപിഎഫ് നിരക്ക് കൂടേണ്ടതായിരുന്നു എങ്കിലും സർക്കാർ ഇത്തവണയും അത് ഏഴ് ദശാംശം ഒന്നിൽ നിലനിർത്തിയിരിക്കുകയാണ്.",
-   "keywords": "public provident fund",
-   "image_prompt": "A scale balancing government bonds and Indian currency notes, representing interest rate calculation",
-   "wiki_title": "Public Provident Fund (India)",
-   "search_queries": [
-    "Public Provident Fund passbook India",
-    "Reserve Bank of India building"
-   ],
-   "title": "പിപിഎഫ് നിരക്ക്",
-   "points": [
-    "PPF നിരക്ക് 7.1%",
-    "മാറ്റമില്ലാതെ തുടരുന്നു",
-    "നിക്ഷേപകർക്ക് നിരാശ"
-   ],
-   "badge": "",
-   "location": ""
-  },
-  {
-   "narration": "രണ്ടായിരത്തി ഇരുപത്തിയേഴ് ഏപ്രിൽ ഒന്ന് മുതൽ പോസ്റ്റോഫീസിൽ പുതിയ ഫോമുകൾ വഴി പാനും ആധാറും ലിങ്ക് ചെയ്യൽ നിർബന്ധമാകും.",
-   "keywords": "pan card aadhaar kyc",
-   "image_prompt": "A secure digital KYC verification layout showing a PAN card and Aadhaar card securely on a flat design screen",
-   "wiki_title": "Permanent Account Number",
-   "search_queries": [
-    "Indian PAN card Aadhaar verification",
-    "post office savings form paperwork"
-   ],
-   "title": "പുതിയ നിബന്ധന",
-   "points": [
-    "ഏപ്രിൽ 1 മുതൽ മാറ്റം",
-    "പുതിയ ഫോമുകൾ വരുന്നു",
-    "പാൻ, ആധാർ നിർബന്ധം"
-   ],
-   "badge": "",
-   "location": ""
-  },
-  {
-   "narration": "കുട്ടേട്ടൻ ഫോളോ ചെയ്യാൻ മറക്കല്ലേ.",
-   "keywords": "social media follow",
-   "image_prompt": "A simple thumbs up icon stylized with warm blue and orange shades on a plain abstract background",
-   "wiki_title": "",
-   "search_queries": [
-    "social media follow button graphic",
-    "subscribe button design"
-   ],
-   "title": "ഫോളോ ചെയ്യൂ",
-   "points": [
-    "കുട്ടേട്ടൻ",
-    "ഫോളോ ചെയ്യാൻ മറക്കല്ലേ"
-   ],
-   "badge": "",
-   "location": ""
-  }
- ],
- "caption": "2027-ൽ നിങ്ങളുടെ പണം എവിടെ നിക്ഷേപിക്കണം? ഇതാ പുതിയ പലിശ നിരക്കുകൾ! 💰\n\nപുതുവർഷം ആരംഭിക്കുമ്പോൾ ലക്ഷക്കണക്കിന് നിക്ഷേപകർക്ക് വ്യക്തത നൽകിക്കൊണ്ട് കേന്ദ്ര ധനകാര്യ മന്ത്രാലയത്തിന് കീഴിലുള്ള ഡിപ്പാർട്ട്മെന്റ് ഓഫ് ഇക്കണോമിക് അഫയേഴ്സ് പലിശ നിരക്കുകൾ ഔദ്യോഗികമായി പുറത്തുവിട്ടു. ബാങ്കിംഗ് മേഖലയിലെ പലിശ വ്യതിയാനങ്ങൾക്കിടയിലും 2027 ജനുവരി 1 മുതൽ മാർച്ച് 31 വരെയുള്ള നാലാം പാദത്തിൽ ചെറുകിട സമ്പാദ്യ പദ്ധതികളുടെ പലിശ നിരക്കുകളിൽ മാറ്റമില്ലാതെ തുടരാൻ സർക്കാർ തീരുമാനിച്ചിരിക്കുകയാണ്.\n\nഈ തീരുമാനത്തോടെ സുകന്യ സമൃദ്ധി യോജനയ്ക്കും സീനിയർ സിറ്റിസൺസ് സേവിങ്സ് സ്കീമിനും 8.2 ശതമാനമെന്ന ആകർഷകമായ പലിശ നിരക്ക് തന്നെ തുടർന്നും ലഭിക്കും. നാഷണൽ സേവിങ്സ് സർട്ടിഫിക്കറ്റിന് (NSC) 7.7 ശതമാനവും, കിസാൻ വികാസ് പത്രയ്ക്ക് (KVP) 7.5 ശതമാനവുമാണ് പലിശ. ഇതിൽ കെവിപി നിക്ഷേപങ്ങൾ 115 മാസത്തിനുള്ളിൽ ഇരട്ടിയാകും. പോസ്റ്റ് ഓഫീസ് മന്ത്‌ലി ഇൻകം സ്കീം (MIS) 7.4 ശതമാനവും, പൊതുജനപ്രിയ നിക്ഷേപമായ പബ്ലിക് പ്രൊവിഡന്റ് ഫണ്ട് (PPF) 7.1 ശതമാനം നിരക്കിലും തുടരുന്നു.\n\nഫോർമുല പ്രകാരം പിപിഎഫ് പലിശ നിരക്ക് 7.22 ശതമാനമായി ഉയരുമെന്ന് നിക്ഷേപകരും വിദഗ്ധരും പ്രതീക്ഷിച്ചിരുന്നെങ്കിലും സർക്കാർ നിരക്ക് വർദ്ധിപ്പിക്കാൻ തയ്യാറായില്ല. എന്നാൽ എൻഎസ്‌സി, എസ്‌സിഎസ്എസ് തുടങ്ങിയ നിക്ഷേപങ്ങളിൽ ലഭിക്കുന്ന പലിശ ബാങ്ക് സ്ഥിര നിക്ഷേപങ്ങളേക്കാൾ ഉയർന്നതും ആകർഷകവുമാണ്. കൂടാതെ, ഈ ലോക്ക്-ഇൻ പദ്ധതികളിൽ നിക്ഷേപം നടത്തുന്ന തുകയ്ക്ക് കാലാവധി തീരും വരെ ഈ പലിശ നിരക്ക് ഉറപ്പായും ലഭിക്കും.\n\nമറ്റൊരു പ്രധാന കാര്യം, 2027 ഏപ്രിൽ 1 മുതൽ പോസ്റ്റോഫീസ് നിക്ഷേപകർക്കായി പുതിയ സംയോജിത അപേക്ഷാ ഫോമുകൾ (SBCIF, SBAOF) തപാൽ വകുപ്പ് നടപ്പിലാക്കും എന്നതാണ്. പുതിയതും നിലവിലുള്ളതുമായ അക്കൗണ്ടുകൾക്ക് കെവൈസി മാനദണ്ഡങ്ങൾ അനുസരിച്ച് പാൻ കാർഡും ആധാറും ബന്ധിപ്പിക്കുന്നത് ഇനി നിർബന്ധമായിരിക്കും.\n\nഈ സാമ്പത്തിക വർഷത്തിൽ സുരക്ഷിതമായ പദ്ധതികളിൽ നിക്ഷേപിക്കാൻ നിങ്ങൾ ആഗ്രഹിക്കുന്നുണ്ടെങ്കിൽ ഏത് സ്കീമാണ് തെരഞ്ഞെടുക്കുക? പിപിഎഫ് പലിശ നിരക്കിൽ ഇത്തവണയും മാറ്റമില്ലാതെ തുടരുന്നതിനെക്കുറിച്ച് നിങ്ങളുടെ അഭിപ്രായം എന്താണ്?\n\n#SavingsSchemes #PostOfficeSavings #InterestRates2027 #PPF #SukanyaSamriddhi #SeniorCitizenSavings #MalayalamNews #Kuttettan\n\nഉറവിടം: Financial Express, Livemint, Business Today, Goodreturns Malayalam",
- "cover": {
-  "tag": "അറിയിപ്പ്",
-  "top": "നിക്ഷേപകർ അറിയാൻ",
-  "big": "പുതിയ പലിശ",
-  "highlight": "8.2% നിരക്കുകൾ!",
-  "teaser": "പണം എവിടെ നിക്ഷേപിക്കണം എന്നതിനുള്ള വിവര",
-  "art_prompt": "A modern financial chart showing a steady upward arrow next to gold coins on a professional blue background, digital illustration"
- }
+ ]
 }
