@@ -1,8 +1,8 @@
 {
- "status": "waiting_media",
- "created": 1798803680.8304262,
- "offset": 141182837,
- "topic": "100 രൂപ നോട്ടിന് പുതിയ മാറ്റങ്ങൾ; ആർബിഐയുടെ പുതിയ സുരക്ഷാ ഫീച്ചറുകൾ!",
+ "status": "planning",
+ "created": 1798807559.65217,
+ "offset": 141182838,
+ "topic": "നെറ്റ്‌വർക്ക് പോയാൽ ഇനി ടെലികോം കമ്പനികൾ ഉപഭോക്താക്കൾക്ക് നഷ്ടപരിഹാരം നൽകണം!",
  "suggested_at": 1798806936.2858975,
  "seen_topics": [
   "100 കോടി ക്ലബ്ബിൽ കയറി മമിത ബൈജുവിന്റെ 'ഇരണ്ട് വാനം'!",
@@ -66,7 +66,7 @@
   "ഫോർട്ട് കൊച്ചിയിൽ 70 അടി ഉയരമുള്ള പപ്പഞ്ഞിയെ കത്തിച്ച് പുതുവത്സര വരവേൽപ്പ്!",
   "ഐഎസ് തലവനെ പിടിച്ച മലിന്വ നായ്ക്കൾ ഇനി കേരള പൊലീസിലും!"
  ],
- "context": "10, 20, 100 രൂപ നോട്ടുകളിൽ കൂടുതൽ സുരക്ഷാ സംവിധാനങ്ങളുമായി ആർബിഐ പുതിയ മാറ്റങ്ങൾ വരുത്തുന്നു.",
+ "context": "24 മണിക്കൂറിലധികം നെറ്റ്‌വർക്ക് തടസ്സപ്പെട്ടാൽ നഷ്ടപരിഹാരം നൽകണമെന്ന് വ്യവസ്ഥ ചെയ്യുന്ന ട്രായുടെ പുതിയ നിയമം നിലവിൽ വന്നു.",
  "handled": [
   141182539,
   141182543,
@@ -312,121 +312,5 @@
    "topic": "ഐഎസ് തലവനെ പിടിച്ച മലിന്വ നായ്ക്കൾ ഇനി കേരള പൊലീസിലും!",
    "context": "ലാൻഡൻ സ്ക്വാഡിലെ ലാബ്രഡോറുകൾക്ക് പകരം കരുത്തുറ്റ മലിന്വ നായ്ക്കളെ ഡോഗ് സ്ക്വാഡിലേക്ക് എത്തിക്കാനൊരുങ്ങി കേരള പൊലീസ്."
   }
- ],
- "scenes": [
-  {
-   "narration": "നമ്മൾ ദിവസവും ഉപയോഗിക്കുന്ന ചില നോട്ടുകളിൽ ആർബിഐ പുതിയ മാറ്റങ്ങൾ വരുത്തുന്നു.",
-   "keywords": "indian banknotes rbi",
-   "image_prompt": "A close up photo of Indian rupee banknotes on a wooden table, soft dramatic lighting, showing 10, 20 and 100 rupee notes.",
-   "wiki_title": "Indian rupee",
-   "search_queries": [
-    "Indian rupee banknotes",
-    "Reserve Bank of India currency notes"
-   ],
-   "title": "പുതിയ സുരക്ഷ",
-   "badge": "ALERT",
-   "location": "ന്യൂഡൽഹി",
-   "points": [
-    "ആർബിഐയുടെ പുതിയ തീരുമാനം",
-    "നോട്ടുകളിൽ മാറ്റങ്ങൾ വരുന്നു"
-   ]
-  },
-  {
-   "narration": "പത്ത്, ഇരുപത്, നൂറ് രൂപ നോട്ടുകളുടെ സുരക്ഷയും ആയുസ്സും വർദ്ധിപ്പിക്കാനാണ് റിസർവ് ബാങ്ക് ഓഫ് ഇന്ത്യയുടെ പുതിയ തീരുമാനം.",
-   "keywords": "indian currency notes",
-   "image_prompt": "A visual representation of Indian currency notes of denominations ten, twenty, and one hundred rupees laid out neatly.",
-   "wiki_title": "Reserve Bank of India",
-   "search_queries": [
-    "Reserve Bank of India Mumbai headquarters",
-    "Indian rupee banknotes collection"
-   ],
-   "title": "ഏതൊക്കെ നോട്ടുകൾ?",
-   "badge": "UPDATE",
-   "location": "",
-   "points": [
-    "10, 20, 100 രൂപ നോട്ടുകൾ",
-    "സുരക്ഷയും ആയുസ്സും കൂട്ടും"
-   ]
-  },
-  {
-   "narration": "പത്തിന്റെയും ഇരുപതിന്റെയും നോട്ടുകളിൽ വ്യക്തമായ മഹാത്മാഗാന്ധി വാട്ടർമാർക്കും അൾട്രാവയലറ്റ് വെളിച്ചത്തിൽ തിളങ്ങുന്ന മൂന്ന് നിറങ്ങളുള്ള സുരക്ഷാ നാരുകളും ഉണ്ടാകും.",
-   "keywords": "security watermark fibers",
-   "image_prompt": "A close-up view of a banknote's watermark of Mahatma Gandhi and glowing embedded multi-colored fibers under ultraviolet light.",
-   "wiki_title": "Watermark",
-   "search_queries": [
-    "banknote watermark Mahatma Gandhi",
-    "banknote under ultraviolet light"
-   ],
-   "title": "പുതിയ സുരക്ഷ",
-   "badge": "",
-   "location": "",
-   "points": [
-    "മഹാത്മാഗാന്ധി വാട്ടർമാർക്ക്",
-    "3 നിറങ്ങളുള്ള സെക്യൂരിറ്റി ഫൈബർ",
-    "കട്ടിയുള്ള പേപ്പർ"
-   ]
-  },
-  {
-   "narration": "നൂറുരൂപ നോട്ടുകൾക്ക് കേടുപാടുകൾ വരാതിരിക്കാൻ തിളക്കമുള്ള വാർണിഷ് കോട്ടിംഗ് നൽകി ആയുസ്സ് വർദ്ധിപ്പിക്കും.",
-   "keywords": "varnish banknote coating",
-   "image_prompt": "A person holding a shiny, glossy hundred Indian rupee note showing a protective over-print varnish coat reflecting light.",
-   "wiki_title": "Varnish",
-   "search_queries": [
-    "one hundred Indian rupee note",
-    "shiny newly printed banknote"
-   ],
-   "title": "നൂറിന്റെ നോട്ട്",
-   "badge": "",
-   "location": "",
-   "points": [
-    "തിളങ്ങുന്ന വാർണിഷ് കോട്ടിങ്",
-    "പൊടിയും ഈർപ്പവും തടയും",
-    "നശിച്ചുപോകില്ല"
-   ]
-  },
-  {
-   "narration": "നിങ്ങളുടെ കയ്യിലുള്ള പഴയ നോട്ടുകൾ ഒന്നും മാറ്റേണ്ടതില്ല, അവ നിയമപരമായി നിലനിൽക്കും.",
-   "keywords": "legal tender circulation",
-   "image_prompt": "An Indian market scene where people are exchanging banknotes happily and normally without panic.",
-   "wiki_title": "Legal tender",
-   "search_queries": [
-    "Indian marketplace transactions cash",
-    "people exchanging rupees currency"
-   ],
-   "title": "പഴയ നോട്ടുകൾ?",
-   "badge": "IMPORTANT",
-   "location": "",
-   "points": [
-    "പഴയ നോട്ടുകൾ അസാധുവാകില്ല",
-    "ബാങ്കിൽ പോകേണ്ടതില്ല",
-    "സാധുത തുടരും"
-   ]
-  },
-  {
-   "narration": "കുട്ടേട്ടൻ ഫോളോ ചെയ്യാൻ മറക്കല്ലേ.",
-   "keywords": "follow button social",
-   "image_prompt": "A minimal, modern graphic overlay showing a social media 'Follow' button and a bell icon with a friendly character mascot.",
-   "wiki_title": "",
-   "search_queries": [
-    "social media follow button graphic",
-    "bell icon follow screen"
-   ],
-   "title": "ഫോളോ ചെയ്യൂ",
-   "badge": "",
-   "location": "",
-   "points": [
-    "കുട്ടേട്ടൻ",
-    "ഫോളോ ചെയ്യാൻ മറക്കല്ലേ"
-   ]
-  }
- ],
- "caption": "നോട്ടുകളിൽ പുതിയ മാറ്റങ്ങളുമായി ആർബിഐ! 💸\n\nറിസർവ് ബാങ്ക് ഓഫ് ഇന്ത്യ (ആർബിഐ) നമ്മൾ സാധാരണയായി ഉപയോഗിക്കുന്ന പത്ത്, ഇരുപത്, നൂറ് രൂപ നോട്ടുകളിൽ വലിയ സുരക്ഷാ മാറ്റങ്ങൾ വരുത്താൻ ഒരുങ്ങുകയാണ്. ഇതിനായി രണ്ട് പുതിയ പ്രസ് റിലീസുകൾ ആർബിഐ പുറത്തിറക്കിയിരുന്നു. നിലവിലുള്ള നോട്ടുകളുടെ അടിസ്ഥാന ഡിസൈനുകൾ മാറ്റാതെ തന്നെ അവയുടെ സുരക്ഷയും ഈടും വർദ്ധിപ്പിക്കുന്നതിനുള്ള സാങ്കേതിക മാറ്റങ്ങളാണ് ഇതിലൂടെ വരുത്തുന്നത്. എന്നാൽ ഈ പുതിയ നോട്ടുകൾ എപ്പോൾ മുതൽ വിപണിയിൽ ഇറങ്ങും എന്ന തീയതി ആർബിഐ ഔദ്യോഗികമായി പ്രഖ്യാപിച്ചിട്ടില്ല.\n\nപുതിയ മാറ്റങ്ങൾ എന്തൊക്കെയാണെന്ന് പരിശോധിക്കാം. പത്തിന്റെയും ഇരുപതിന്റെയും രൂപ നോട്ടുകളിൽ കൂടുതൽ വ്യക്തതയുള്ള മഹാത്മാഗാന്ധി വാട്ടർമാർക്ക് ഉണ്ടായിരിക്കും. സാധാരണക്കാർക്ക് നോട്ടുകളുടെ വിശ്വാസ്യത എളുപ്പത്തിൽ മനസ്സിലാക്കാൻ ഇത് സഹായിക്കും. കൂടാതെ മുൻപത്തെപ്പോലെ രണ്ട് നിറങ്ങൾക്ക് പകരം, അൾട്രാവയലറ്റ് വെളിച്ചത്തിൽ തിളങ്ങുന്ന മൂന്ന് നിറങ്ങളിലുള്ള സുരക്ഷാ നാരുകൾ ഈ നോട്ടുകളിൽ ഉൾപ്പെടുത്തും. ഇതിനൊപ്പം കൂടുതൽ കട്ടിയുള്ള പേപ്പർ ഉപയോഗിക്കുന്നതുവഴി നോട്ടുകൾ വേഗത്തിൽ കീറിപ്പോകുന്നത് തടയാനും സാധിക്കും.\n\nനൂറ് രൂപ നോട്ടുകളിലെ പ്രധാന മാറ്റം അതിന്റെ ആയുസ്സ് വർദ്ധിപ്പിക്കാനാണ്. ഈ നോട്ടുകളിൽ സുതാര്യമായ വാർണിഷ് കോട്ടിംഗ് നൽകുന്നതോടെ നോട്ടുകൾക്ക് കൂടുതൽ തിളക്കമുള്ള ഉപരിതലം ലഭിക്കുകയും, പൊടി, അഴുക്ക്, ഈർപ്പം എന്നിവയിൽ നിന്ന് നോട്ടുകൾക്ക് പൂർണ്ണ സംരക്ഷണം ലഭിക്കുകയും ചെയ്യും. ഇടയ്ക്കിടെയുള്ള ഇടപാടുകൾ കാരണം നോട്ടുകൾ വേഗത്തിൽ നശിച്ചുപോകുന്നത് തടയാനും അച്ചടി ചെലവ് ഗണ്യമായി കുറയ്ക്കാനും ഇത് സഹായിക്കും.\n\nഏറ്റവും പ്രധാനപ്പെട്ട കാര്യം എന്തെന്നാൽ, നിലവിലുള്ള എല്ലാ പത്ത്, ഇരുപത്, നൂറ് രൂപ നോട്ടുകളും പൂർണ്ണമായും നിയമസാധുവായി തന്നെ തുടരും. പഴയ നോട്ടുകൾ മാറാൻ ആളുകൾ ബാങ്കുകളിൽ ക്യൂ നിൽക്കേണ്ട ആവശ്യമില്ല. വ്യാജ നോട്ട് നിർമ്മാണം തടയാനായി സാധാരണയായി അഞ്ച് മുതൽ ഏഴ് വർഷം കൂടുമ്പോൾ സുരക്ഷാ സംവിധാനങ്ങൾ പുതുക്കാറുണ്ട്. സുതാര്യമായ വാർണിഷ് കോട്ടിങ് വരുന്നതോടെ നൂറുരൂപ നോട്ടുകളുടെ ആയുസ്സ് 20 ശതമാനം മുതൽ 50 ശതമാനം വരെ വർദ്ധിക്കുമെന്നാണ് വിദഗ്ദ്ധർ പറയുന്നത്. ദിവസേന നിരവധി തവണ ഉപയോഗിക്കുന്ന ഈ നോട്ടുകളിൽ ഇത്തരം മാറ്റങ്ങൾ വരുത്തുന്നത് ഗുണം ചെയ്യുമെന്ന് കരുതുന്നുണ്ടോ? നിങ്ങളുടെ അഭിപ്രായം പങ്കുവെക്കൂ.\n\n#ReserveBankOfIndia #IndianCurrency #SecurityFeatures #RBIUpdates #MalayalamNews #Kuttettan #MalayaliFacebook #FinanceNews\n\nഉറവിടം: Gulf News, The Siasat Daily, Hindustan Times, Oneindia Malayalam",
- "cover": {
-  "tag": "അപ്ഡേറ്റ്",
-  "top": "ആർബിഐയുടെ പുതിയ മാറ്റം",
-  "big": "നോട്ടുകളിൽ",
-  "highlight": "സുരക്ഷാ ഫീച്ചറുകൾ!",
-  "teaser": "10, 20, 100 രൂപ നോട്ടുകൾക്ക്...",
-  "art_prompt": "A stunning close-up of Indian currency notes glowing with high-tech fluorescent elements under a modern ultraviolet scanner light, cinematic, no text, no people."
- }
+ ]
 }
