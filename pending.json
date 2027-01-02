@@ -1,6 +1,6 @@
 {
- "status": "planning",
- "created": 1798889587.6275651,
+ "status": "waiting_media",
+ "created": 1798889873.823588,
  "offset": 141182843,
  "topic": "വാട്‌സ്ആപ്പിന് പകരം ഇന്ത്യൻ ആപ്പുകളോ? 2027-ൽ വരുന്നു!",
  "suggested_at": 1798889535.0783463,
@@ -120,30 +120,30 @@
   141182784
  ],
  "hook": {
-  "type": "result",
-  "verbal": "ഇൻഡിഗോ ഉൾപ്പെടെയുള്ള വിമാനങ്ങൾ മിഡിൽ ഈസ്റ്റിലെ പ്രധാന റൂട്ടുകളിൽ പറക്കുന്നത് പെട്ടെന്ന് നിർത്തിവെച്ചു.",
-  "text": "വിമാനങ്ങൾ റദ്ദാക്കി!"
+  "type": "number",
+  "verbal": "രണ്ടായിരത്തി ഇരുപത്തിയേഴിൽ വാട്സാപ്പിന് പകരമായി രണ്ട് പുതിയ ഇന്ത്യൻ മെസേജിങ് ആപ്പുകൾ വരുന്നു.",
+  "text": "2 പുതിയ ഇന്ത്യൻ ആപ്പുകൾ!"
  },
  "hooks": [
   {
    "type": "mistake",
-   "text": "വിമാനങ്ങൾ റദ്ദാക്കുന്നത് വെറുതെയല്ല, സുരക്ഷാ കാരണങ്ങൾ ഇങ്ങനെയാണ്."
+   "text": "വാട്സാപ്പിൽ നിന്ന് ഇന്ത്യൻ ആപ്പുകളിലേക്ക് നേരിട്ട് മെസേജ് അയക്കാൻ സാധിക്കില്ലെന്നത് തെറ്റാണ്."
   },
   {
    "type": "number",
-   "text": "നാല് രാജ്യങ്ങളുടെ ആകാശപാതകൾ അടച്ചു, ആയിരക്കണക്കിന് യാത്രക്കാർ ദുരിതത്തിൽ."
+   "text": "രണ്ടായിരത്തി ഇരുപത്തിയേഴിൽ വാട്സാപ്പിന് പകരമായി രണ്ട് പുതിയ ഇന്ത്യൻ ആപ്പുകൾ വരുന്നു."
   },
   {
    "type": "result",
-   "text": "ഇൻഡിഗോ ഉൾപ്പെടെയുള്ള വിമാനങ്ങൾ മിഡിൽ ഈസ്റ്റിലെ പ്രധാന റൂട്ടുകളിൽ പറക്കുന്നത് നിർത്തിവെച്ചു."
+   "text": "ഇനി മുതൽ വിദേശ ആപ്പുകളില്ലാതെ ഇന്ത്യക്കാർക്ക് സുരക്ഷിതമായി സന്ദേശങ്ങൾ അയക്കാം."
   },
   {
    "type": "hidden_item",
-   "text": "മിഡിൽ ഈസ്റ്റിലെ ഈ ആകാശപാതകൾ ഇപ്പോൾ പൂർണ്ണമായും അടഞ്ഞു കിടക്കുകയാണ്."
+   "text": "ഈ രണ്ട് പുതിയ ഇന്ത്യൻ ആപ്പുകൾ വാട്സാപ്പിന്റെ കുത്തക അവസാനിപ്പിക്കാൻ പോകുന്നു."
   },
   {
    "type": "secret",
-   "text": "യുദ്ധം മാത്രമല്ല, ഇൻഷുറൻസ് തുക കൂടിയതും വിമാനങ്ങൾ റദ്ദാക്കാൻ കാരണമായി."
+   "text": "ഒന്നര വർഷത്തെ രഹസ്യ ഒരുക്കത്തിന് ശേഷമാണ് ഈ വലിയ മാറ്റം വരുന്നത്."
   }
  ],
  "style": "slides",
@@ -312,5 +312,123 @@
    "topic": "വിക്രം മിസ്രി പുതിയ അഡീഷണൽ NSA; രണ്ട് വർഷത്തെ കാലാവധി!",
    "context": "വിക്രം മിസ്രിക്ക് അഡീഷണൽ നാഷണൽ സെക്യൂരിറ്റി അഡ്വൈസറുടെ ചുമതല നൽകി."
   }
- ]
+ ],
+ "scenes": [
+  {
+   "narration": "രണ്ടായിരത്തി ഇരുപത്തിയേഴിൽ വാട്സാപ്പിന് പകരമായി രണ്ട് പുതിയ ഇന്ത്യൻ മെസേജിങ് ആപ്പുകൾ വരുന്നു.",
+   "keywords": "indian mobile technology",
+   "image_prompt": "A sleek modern smartphone on a desk showing a secure holographic chat bubble icon, stylized in Indian national colors, cinematic lighting.",
+   "wiki_title": "Ashwini Vaishnaw",
+   "search_queries": [
+    "Ashwini Vaishnaw IT Minister India",
+    "smartphone messaging app icon"
+   ],
+   "title": "പുതിയ ആപ്പുകൾ",
+   "points": [
+    "2027-ൽ ഇന്ത്യൻ ആപ്പുകൾ",
+    "രണ്ട് പുതിയ മെസഞ്ചർ",
+    "വാട്‌സ്ആപ്പിന് ബദൽ"
+   ],
+   "badge": "",
+   "location": ""
+  },
+  {
+   "narration": "കേന്ദ്ര ഐടി മന്ത്രി അശ്വിനി വൈഷ്ണവാണ് ഈ പ്രഖ്യാപനം നടത്തിയത്. സോഹോ പോലുള്ള ഇന്ത്യൻ കമ്പനികളുടെ സഹകരണത്തോടെയാണ് പുതിയ ആപ്പുകൾ വരുന്നത്.",
+   "keywords": "zoho office chennai",
+   "image_prompt": "An office building with the Zoho logo in Chennai, with tech professionals working inside, warm daytime lighting.",
+   "wiki_title": "Zoho Corporation",
+   "search_queries": [
+    "Zoho office Chennai",
+    "Ashwini Vaishnaw speaking"
+   ],
+   "title": "പ്രഖ്യാപനം",
+   "points": [
+    "ഐടി മന്ത്രി പ്രഖ്യാപിച്ചു",
+    "സോഹോ ആപ്പുകൾ സഹകരിക്കും",
+    "ദേശീയ സുരക്ഷ ലക്ഷ്യം"
+   ],
+   "badge": "",
+   "location": ""
+  },
+  {
+   "narration": "യുപിഐ പോലെ മറ്റൊരു ആപ്പിലേക്ക് മെസേജ് അയക്കാൻ കഴിയും. അതായത് വാട്സാപ്പിൽ നിന്ന് സോഹോ അരട്ടായിലേക്ക് നേരിട്ട് മെസേജ് അയക്കാൻ സാധിക്കും.",
+   "keywords": "messaging app interface",
+   "image_prompt": "Split screen of two different messaging app interfaces on a phone screen showing a chat bubble being transferred, minimalist design.",
+   "wiki_title": "Unified Payments Interface",
+   "search_queries": [
+    "UPI transaction on phone screen",
+    "WhatsApp chat interface screen"
+   ],
+   "title": "ഇന്റർഓപ്പറബിലിറ്റി",
+   "points": [
+    "ആപ്പുകൾ തമ്മിൽ ബന്ധിപ്പിക്കും",
+    "വാട്സാപ്പിൽ നിന്ന് മെസേജ്",
+    "ഇന്ത്യൻ ആപ്പിലേക്ക് അയക്കാം"
+   ],
+   "badge": "",
+   "location": ""
+  },
+  {
+   "narration": "വിദേശ കമ്പനികളുടെ വിവര ചോർച്ച തടയാനും ഇന്ത്യയുടെ സ്വന്തം ഡാറ്റ ഇവിടെത്തന്നെ സൂക്ഷിക്കാനും വേണ്ടിയാണ് കേന്ദ്ര സർക്കാർ ഈ പദ്ധതി നടപ്പാക്കുന്നത്.",
+   "keywords": "data protection server",
+   "image_prompt": "A stylized server room with secure shield icons and padlock, representing data protection in India, blue high tech theme.",
+   "wiki_title": "Ministry of Electronics and Information Technology",
+   "search_queries": [
+    "server room security database",
+    "MeitY office New Delhi"
+   ],
+   "title": "എന്തിനാണ്?",
+   "points": [
+    "വിവര ചോർച്ച തടയാൻ",
+    "ഇന്ത്യൻ ഡാറ്റ ഇവിടെ സൂക്ഷിക്കും",
+    "കുത്തകകൾ അവസാനിപ്പിക്കാൻ"
+   ],
+   "badge": "",
+   "location": ""
+  },
+  {
+   "narration": "ജനുവരി ഒന്ന് മുതൽ സിം ബൈൻഡിങ് നിയമം പ്രാബല്യത്തിൽ വന്നു. ജനുവരി മുപ്പത്തിയൊന്ന് വരെ ഉപഭോക്താക്കൾക്ക് ഈ വിഷയത്തിൽ അഭിപ്രായങ്ങൾ അറിയിക്കാൻ കഴിയും.",
+   "keywords": "sim card insertion",
+   "image_prompt": "A SIM card being inserted into a smartphone on a clean surface, close-up shot with soft focus.",
+   "wiki_title": "Subscriber identity module",
+   "search_queries": [
+    "SIM card being inserted in phone",
+    "IT Ministry consultation paper"
+   ],
+   "title": "ഇനി എന്ത്?",
+   "points": [
+    "സിം ബൈൻഡിങ് ചട്ടം",
+    "ജനുവരി 31 വരെ അഭിപ്രായം",
+    "വ്യാജ അക്കൗണ്ടുകൾ തടയും"
+   ],
+   "badge": "",
+   "location": ""
+  },
+  {
+   "narration": "കുട്ടേട്ടൻ ഫോളോ ചെയ്യാൻ മറക്കല്ലേ.",
+   "keywords": "social media follow",
+   "image_prompt": "A simple hands holding smartphone showing follow button, cozy background.",
+   "wiki_title": "",
+   "search_queries": [
+    "holding smartphone social media follow",
+    "follow icon button green"
+   ],
+   "title": "ഫോളോ ചെയ്യൂ",
+   "points": [
+    "കുട്ടേട്ടൻ",
+    "ഫോളോ ചെയ്യാൻ മറക്കല്ലേ"
+   ],
+   "badge": "",
+   "location": ""
+  }
+ ],
+ "caption": "വാട്‌സ്ആപ്പിന് പകരം ഇന്ത്യൻ ആപ്പുകളോ? 2027-ൽ വരുന്നു! 📱\n\nകേന്ദ്ര ഇലക്ട്രോണിക്സ് ആൻഡ് ഇൻഫർമേഷൻ ടെക്നോളജി മന്ത്രാലയത്തിന്റെ കീഴിൽ ഇന്ത്യ സ്വന്തമായി രണ്ട് പുതിയ മെസേജിങ് ആപ്പുകൾ പുറത്തിറക്കാൻ ഒരുങ്ങുകയാണ്. 2027 ജനുവരി 2-നാണ് കേന്ദ്ര ഐടി മന്ത്രി അശ്വിനി വൈഷ്ണവ് ഈ വമ്പൻ പ്രഖ്യാപനം നടത്തിയത്. വിദേശ കമ്പനികളായ വാട്സാപ്പ്, ടെലിഗ്രാം എന്നിവയോട് മത്സരിക്കാൻ ലക്ഷ്യമിട്ടുള്ളതാണ് ഈ പദ്ധതി. കഴിഞ്ഞ ഒന്നര വർഷമായി ഇതിനായുള്ള ഒരുക്കങ്ങൾ ഇന്ത്യൻ ഡെവലപ്പർമാരും സർക്കാരും ചേര്‍ന്ന് നടത്തിവരികയാണ്. ഇതിനായി കമ്പനികൾക്ക് ആവശ്യമായ സാമ്പത്തികവും സാങ്കേതികവുമായ പിന്തുണയും സർക്കാർ നൽകും.\n\nഎന്തുകൊണ്ടാണ് ഇന്ത്യ സ്വന്തമായി ആപ്പുകൾ നിർമ്മിക്കുന്നത്? വിദേശ ടെക് ഭീമന്മാരെ ആശ്രയിക്കുന്നത് അവസാനിപ്പിക്കാനും ദേശീയ സുരക്ഷ ഉറപ്പാക്കാനുമാണ് ഇത്. കൂടാതെ വിവര ചോർച്ചകളും വിദേശ ഡാറ്റാ ശേഖരണവും തടയാൻ തദ്ദേശീയമായി ഡാറ്റ സൂക്ഷിക്കുന്നത് നിർബന്ധമാക്കും. ഇന്ത്യയിലെ അറുപത് ലക്ഷത്തോളം വരുന്ന ഐടി വിദഗ്ധരുടെ തൊഴിൽശേഷി ഉപയോഗപ്പെടുത്തി ഇന്ത്യയെ ഒരു പ്രൊഡക്റ്റ് നേഷൻ ആക്കി മാറ്റുക എന്നതും ഇതിന്റെ പ്രധാന ലക്ഷ്യങ്ങളിലൊന്നാണ്.\n\nപുതിയ ആപ്പുകൾ എങ്ങനെയാണ് ജനങ്ങളിലേക്ക് എത്തുക? വാട്സാപ്പിന്റെ കുത്തകയും നെറ്റ്വർക്ക് ഇഫക്റ്റും മറികടക്കാൻ സർക്കാർ ഇന്റർഓപ്പറബിലിറ്റി സംവിധാനം നിർബന്ധമാക്കും. യുപിഐ വഴി ഒരു ആപ്പിൽ നിന്ന് മറ്റൊന്നിലേക്ക് പണം അയക്കുന്നത് പോലെ, വാട്സാപ്പ് ഉപയോക്താക്കൾക്ക് ഇന്ത്യൻ ആപ്പായ സോഹോ അരട്ടായിലേക്ക് നേരിട്ട് സന്ദേശങ്ങൾ അയക്കാൻ സാധിക്കും. ഇൻസ്റ്റാൾ ചെയ്യാതെ തന്നെ ആശയവിനിമയം നടത്താം. കൂടാതെ പുതിയ സിം ബൈൻഡിങ് ചട്ടം 2027 ജനുവരി 1 മുതൽ പ്രാബല്യത്തിൽ വന്നിട്ടുണ്ട്.\n\nമുൻപ് ഹൈക്ക് മെസഞ്ചർ പോലുള്ള ഇന്ത്യൻ ആപ്പുകൾ വന്നിരുന്നെങ്കിലും അവ പരാജയപ്പെട്ടിരുന്നു. എന്നാൽ നിലവിൽ സർക്കാർ ഉദ്യോഗസ്ഥർക്കായി സന്ദേശ് എന്ന സുരക്ഷിത ആപ്പും, ഇമെയിലിനായി സോഹോയുടെ പ്ലാറ്റ്‌ഫോമും ഉപയോഗിക്കുന്നുണ്ട്. പുതിയ തീരുമാനത്തോട് ചില വിദഗ്ധർ ആശങ്ക പ്രകടിപ്പിക്കുന്നുണ്ട്. എൻഡ്-ടു-എൻഡ് എൻക്രിപ്ഷൻ സുരക്ഷ എങ്ങനെ വിവിധ ആപ്പുകൾക്കിടയിൽ നിലനിർത്തും എന്ന ചോദ്യം ഉയരുന്നു. മെറ്റിയുടെ ഓൺലൈൻ സുരക്ഷ സംബന്ധിച്ച കൺസൾട്ടേഷൻ പേപ്പറിൽ ജനുവരി 31 വരെ ജനങ്ങൾക്ക് അഭിപ്രായം അറിയിക്കാം.\n\nഇന്ത്യൻ ആപ്പുകൾ വരുന്നതോടെ വിദേശ ആപ്പുകളുടെ കുത്തക ഇന്ത്യയിൽ അവസാനിക്കുമെന്ന് നിങ്ങൾ കരുതുന്നുണ്ടോ?\n\n#WhatsAppAlternative #IndianApps #TechNewsMalayalam #ZohoArattai #KuttettanNews #AshwiniVaishnaw #DigitalIndia #MadeInIndia\n\nഉറവിടം: The Economic Times, ANI News, India Today, The Hans India",
+ "cover": {
+  "tag": "ബ്രേക്കിംഗ്",
+  "top": "ഇന്ത്യൻ ആപ്പ്",
+  "big": "വരുന്നു!",
+  "highlight": "2027-ൽ വരും",
+  "teaser": "വാട്സാപ്പിന് പകരം ഇന്ത്യയുടെ സ്വന്തം ആപ്",
+  "art_prompt": "An abstract high-tech digital shield in the colors of the Indian flag, floating over a circuit board with glowing light lines, representing secure national communication, cinematic and high resolution."
+ }
 }
