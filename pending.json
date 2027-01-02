@@ -1,8 +1,8 @@
 {
- "status": "waiting_media",
- "created": 1798868615.1502316,
- "offset": 141182841,
- "topic": "സംസ്ഥാന കലണ്ടറിൽ അയോധ്യ പുനഃപ്രതിഷ്ഠാ ദിനം; ചർച്ചയായി തീരുമാനം\n↳ കേരള സർക്കാർ കലണ്ടറിൽ അയോധ്യ പുനഃപ്രതിഷ്ഠാ ദിനം ഉൾപ്പെടുത്തിയത് വലിയ ചർച്ചയായി മാറുന്നു",
+ "status": "planning",
+ "created": 1798884762.8553019,
+ "offset": 141182842,
+ "topic": "മിഡിൽ ഈസ്റ്റ് സംഘർഷം: വിമാന സർവീസുകൾക്ക് തടസ്സം!\n↳ ഇസ്രായേൽ-ഇറാൻ യുദ്ധം ശക്തമാകുന്നതിനെ തുടർന്ന് ഇൻഡിഗോ ഉൾപ്പെടെയുള്ള പല വിമാന സർവീസുകളും റദ്ദാക്കി.",
  "suggested_at": 1798882374.9952302,
  "seen_topics": [
   "വിരാട് കോലി പുതിയ നാഴികക്കല്ലിലേക്ക്; ലക്ഷ്യം 29,000 റൺസ്",
@@ -312,122 +312,5 @@
    "topic": "കലോത്സവ വേദികൾക്ക് പുതിയ പേരുകൾ; 'നൂപുരം' പ്രധാന വേദി!",
    "context": "കൊച്ചിയിൽ നടക്കുന്ന സംസ്ഥാന സ്കൂൾ കലോത്സവത്തിന്റെ വേദികൾക്ക് വിവാദങ്ങളെ തുടർന്ന് മാറ്റം വരുത്തി സംഗീതാത്മകമായ പുതിയ പേരുകൾ നൽകി."
   }
- ],
- "scenes": [
-  {
-   "narration": "ഔദ്യോഗിക സർക്കാർ കലണ്ടറിൽ ആരും പ്രതീക്ഷിക്കാത്ത ഒരു പുതിയ വിശേഷദിവസം ഇടംപിടിച്ചു.",
-   "keywords": "calendar office desk",
-   "image_prompt": "Cinematic shot of a wall calendar hanging in a government office in Kerala, dramatic lighting, official documents on wooden desk, photorealistic",
-   "wiki_title": "Government of Kerala",
-   "search_queries": [
-    "Kerala government official calendar",
-    "Kerala secretariat office Trivandrum"
-   ],
-   "title": "വിവാദം",
-   "badge": "BREAKING",
-   "location": "തിരുവനന്തപുരം",
-   "points": [
-    "സർക്കാർ കലണ്ടർ",
-    "പുതിയ വിശേഷദിവസം"
-   ]
-  },
-  {
-   "narration": "ജനുവരി ഇരുപത്തിരണ്ടിന് അയോധ്യ പുനഃപ്രതിഷ്ഠാ ദിനം എന്നാണ് സംസ്ഥാന സർക്കാർ കലണ്ടറിൽ രേഖപ്പെടുത്തിയിരിക്കുന്നത്.",
-   "keywords": "date calendar stamp",
-   "image_prompt": "Close-up macro shot of a paper calendar showing the date January 22 with elegant subtle design, soft depth of field",
-   "wiki_title": "Ayodhya Ram Mandir",
-   "search_queries": [
-    "Ayodhya temple consecration date",
-    "Kerala government calendar 2024"
-   ],
-   "title": "വിവരം",
-   "badge": "",
-   "location": "കേരളം",
-   "points": [
-    "ജനുവരി 22",
-    "അയോധ്യ പ്രതിഷ്ഠാ ദിനം",
-    "ഔദ്യോഗിക രേഖയിൽ"
-   ]
-  },
-  {
-   "narration": "ഇടതുപക്ഷ സർക്കാരിന്റെ പ്രഖ്യാപിത മതനിരപേക്ഷ നിലപാടിന് വിരുദ്ധമാണിതെന്ന് ചൂണ്ടിക്കാട്ടി വലിയ വിമർശനങ്ങൾ ഉയരുന്നു.",
-   "keywords": "discussion debate politics",
-   "image_prompt": "Silhouette of people in a serious political discussion in an administrative setting, moody lighting, journalistic atmosphere",
-   "wiki_title": "Left Democratic Front",
-   "search_queries": [
-    "Kerala legislative assembly debate",
-    "Kerala political press meet"
-   ],
-   "title": "വിമർശനം",
-   "badge": "ചർച്ച",
-   "location": "",
-   "points": [
-    "മതനിരപേക്ഷ നിലപാട്",
-    "രാഷ്ട്രീയ വിമർശനം",
-    "വൻ വിവാദം"
-   ]
-  },
-  {
-   "narration": "കലണ്ടർ തയ്യാറാക്കിയ വകുപ്പിന് സംഭവിച്ച ക്ലറിക്കൽ പിഴവാണോ അതോ ഔദ്യോഗിക തീരുമാനമാണോ എന്നതിൽ സ്ഥിരീകരണമില്ല.",
-   "keywords": "printing documents files",
-   "image_prompt": "Vintage printing press or piles of government files and proofs on a desk, dramatic editorial lighting",
-   "wiki_title": "Information & Public Relations Department (Kerala)",
-   "search_queries": [
-    "Kerala government press files",
-    "secretariat files Kerala"
-   ],
-   "title": "സംശയം",
-   "badge": "",
-   "location": "",
-   "points": [
-    "ക്ലറിക്കൽ പിഴവ്?",
-    "കാബിനറ്റ് തീരുമാനം?",
-    "വ്യക്തതയില്ല"
-   ]
-  },
-  {
-   "narration": "തെരഞ്ഞെടുപ്പ് ലക്ഷ്യമിട്ടുള്ള ഇടതുപക്ഷത്തിന്റെ രാഷ്ട്രീയ ഇരട്ടത്താപ്പാണിതെന്ന് ബിജെപി നേതൃത്വം ആരോപിക്കുന്നു.",
-   "keywords": "press microphone statement",
-   "image_prompt": "Microphones of various news media channels placed on a podium ready for a press briefing, blurred background",
-   "wiki_title": "Bharatiya Janata Party, Kerala",
-   "search_queries": [
-    "Kerala BJP press conference",
-    "Kerala political controversy news"
-   ],
-   "title": "ആരോപണം",
-   "badge": "പോര്",
-   "location": "",
-   "points": [
-    "ബിജെപി ആരോപണം",
-    "രാഷ്ട്രീയ ഇരട്ടത്താപ്പ്",
-    "ചർച്ച കൊഴുക്കുന്നു"
-   ]
-  },
-  {
-   "narration": "വാർത്തകൾ കൃത്യമായി അറിയാൻ കുട്ടേട്ടൻ ഫോളോ ചെയ്യാൻ മറക്കല്ലേ.",
-   "keywords": "social phone update",
-   "image_prompt": "A modern smartphone displaying a clean news application interface with soft Kerala-themed ambient light",
-   "wiki_title": "",
-   "search_queries": [
-    "person reading news on smartphone",
-    "Kerala media studio digital screen"
-   ],
-   "title": "കുട്ടേട്ടൻ",
-   "badge": "",
-   "location": "",
-   "points": [
-    "കുട്ടേട്ടൻ",
-    "ഫോളോ ചെയ്യാൻ മറക്കല്ലേ"
-   ]
-  }
- ],
- "caption": "🗓️ സംസ്ഥാന സർക്കാർ കലണ്ടറിൽ അയോധ്യ പുനഃപ്രതിഷ്ഠാ ദിനം; രാഷ്ട്രീയ ചർച്ചയായി പുതിയ തീരുമാനം!\n\nകേരള സർക്കാരിന്റെ ഔദ്യോഗിക കലണ്ടറിൽ ജനുവരി ഇരുപത്തിരണ്ട് 'അയോധ്യ പുനഃപ്രതിഷ്ഠാ ദിനം' ആയി രേഖപ്പെടുത്തിയത് സംസ്ഥാനത്ത് വലിയ രാഷ്ട്രീയ വിവാദങ്ങൾക്ക് വഴിവെച്ചിരിക്കുകയാണ്. രണ്ടായിരത്തി ഇരുപത്തിനാലിലെ ഔദ്യോഗിക കലണ്ടർ വിതരണത്തിന് എത്തിയതോടെയാണ് ഈ വിവരം പൊതുസമൂഹത്തിന് മുന്നിലേക്ക് എത്തുന്നത്. സംസ്ഥാനത്തെ വിവിധ സർക്കാർ ഓഫീസുകളിലും വകുപ്പുകളിലും ഉപയോഗിക്കുന്ന ഔദ്യോഗിക രേഖയിലാണ് ഇത്തരമൊരു ദിനം ഉൾപ്പെടുത്തിയിരിക്കുന്നത്.\n\nഇടതുപക്ഷ ജനാധിപത്യ മുന്നണി ഭരിക്കുന്ന കേരളത്തിൽ ഇത്തരമൊരു തീരുമാനം വന്നതാണ് പ്രധാനമായും ചോദ്യം ചെയ്യപ്പെടുന്നത്. കലണ്ടർ അച്ചടിക്കുന്ന ഇൻഫർമേഷൻ ആൻഡ് പബ്ലിക് റിലേഷൻസ് വകുപ്പ് അല്ലെങ്കിൽ ബന്ധപ്പെട്ട ഭരണവിഭാഗത്തിന് സംഭവിച്ച ക്ലറിക്കൽ അബദ്ധമാണോ അതോ ബോധപൂർവ്വമായ നയപരമായ തീരുമാനമാണോ ഇതെന്ന് വ്യക്തമായിട്ടില്ല. എന്നാൽ തെരഞ്ഞെടുപ്പ് മുന്നിൽക്കണ്ട് വോട്ടർമാരെ സ്വാധീനിക്കാനുള്ള രാഷ്ട്രീയ നീക്കമാണിതെന്നാണ് പ്രധാനമായും ഉയരുന്ന ആരോപണം.\n\nദേശീയതലത്തിൽ വലിയ പ്രാധാന്യത്തോടെ നടന്ന ഒരു ചടങ്ങിനെ കേവലം ഒരു വിവരമായി കലണ്ടറിൽ നൽകിയതാണോ എന്ന ചർച്ചയും നടക്കുന്നുണ്ട്. സാധാരണയായി സർക്കാർ കലണ്ടറുകളിൽ പൊതു അവധികളും ഔദ്യോഗികമായി അംഗീകരിച്ച പ്രത്യേക ദിനങ്ങളുമാണ് ഉൾപ്പെടുത്താറുള്ളത്. എന്നാൽ കാബിനറ്റ് തലത്തിൽ ചർച്ച ചെയ്യാതെ വകുപ്പുതലത്തിൽ മാത്രം വന്ന പരാമർശമാണോ ഇതെന്ന ചോദ്യവും ഭരണരംഗത്ത് ശക്തമാണ്.\n\nവർഷങ്ങളായി അയോധ്യ വിഷയത്തിൽ ബിജെപിയുടെ രാഷ്ട്രീയ അജണ്ടകളെ അതിശക്തമായി എതിർത്ത ചരിത്രമാണ് സിപിഎമ്മിനും ഇടതുപക്ഷത്തിനുമുള്ളത്. അങ്ങനെയുള്ള ഒരു സർക്കാർ തങ്ങളുടെ ഔദ്യോഗിക കലണ്ടറിൽ അയോധ്യ പ്രതിഷ്ഠാ ദിനത്തെ അടയാളപ്പെടുത്തിയത് വലിയ ആശയക്കുഴപ്പമാണ് പാർട്ടി അണികളിലും പൊതുസമൂഹത്തിലും ഉണ്ടാക്കിയിരിക്കുന്നത്.\n\nസംഭവത്തിൽ സർക്കാരിനെതിരെ രൂക്ഷമായ വിമർശനവുമായി ബിജെപിയും ഹിന്ദു സംഘടനകളും രംഗത്തെത്തിക്കഴിഞ്ഞു. ഇടതുപക്ഷത്തിന്റെ രാഷ്ട്രീയ ഇരട്ടത്താപ്പും കപട മതേതരത്വവുമാണ് ഇതിലൂടെ തുറന്നുകാട്ടപ്പെട്ടതെന്നാണ് അവരുടെ വാദം. അതേസമയം ഭരണതലത്തിൽ നിന്ന് ഇതുവരെ ഔദ്യോഗിക വിശദീകരണമൊന്നും വന്നിട്ടില്ലെങ്കിലും ഇതൊരു വകുപ്പുതല പിഴവാണെന്ന രീതിയിലാണ് കാര്യങ്ങൾ വിലയിരുത്തപ്പെടുന്നത്.\n\nഔദ്യോഗിക രേഖകളിൽ ഇത്തരം വിശേഷണങ്ങൾ ഉൾപ്പെടുത്തുന്നത് ഭരണഘടനാപരമായ മതേതരത്വത്തെ ബാധിക്കുമോ അതോ ഇത് കേവലം അച്ചടി പിഴവായി കണ്ട് തള്ളിക്കളയേണ്ട ഒന്നാണോ?\n\n#KeralaGovernment #Ayodhya #KeralaPolitics #LDF #BJP #KeralaNews #TrendingKerala #Kuttettan",
- "cover": {
-  "tag": "വിവാദം",
-  "top": "കേരള സർക്കാർ കലണ്ടറിൽ",
-  "big": "അയോധ്യ ദിനം!",
-  "highlight": "ജനുവരി 22",
-  "teaser": "പുതിയ വിവാദത്തിന് കാരണം...",
-  "art_prompt": "Cinematic dramatic close-up of a wall calendar hanging in a dimly lit office with date January 22 subtly glowing, no text, no human faces, realistic atmosphere"
- }
+ ]
 }
