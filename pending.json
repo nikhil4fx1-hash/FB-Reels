@@ -1,8 +1,8 @@
 {
- "status": "waiting_media",
- "created": 1798885126.545534,
- "offset": 141182842,
- "topic": "മിഡിൽ ഈസ്റ്റ് സംഘർഷം: വിമാന സർവീസുകൾക്ക് തടസ്സം!\n↳ ഇസ്രായേൽ-ഇറാൻ യുദ്ധം ശക്തമാകുന്നതിനെ തുടർന്ന് ഇൻഡിഗോ ഉൾപ്പെടെയുള്ള പല വിമാന സർവീസുകളും റദ്ദാക്കി.",
+ "status": "planning",
+ "created": 1798889587.6275651,
+ "offset": 141182843,
+ "topic": "വാട്‌സ്ആപ്പിന് പകരം ഇന്ത്യൻ ആപ്പുകളോ? 2027-ൽ വരുന്നു!",
  "suggested_at": 1798889535.0783463,
  "seen_topics": [
   "മഞ്ജു വാര്യർക്ക് പകരം മീന; മുകേഷിന്റെ വെളിപ്പെടുത്തലുകൾ ചർച്ചയാകുന്നു",
@@ -66,7 +66,7 @@
   "എ.കെ.ജി സെന്റർ ഭൂമി വിവാദം; കേരള സർവകലാശാലയിൽ നിന്ന് ഇഷ്ടദാനമോ?",
   "വിക്രം മിസ്രി പുതിയ അഡീഷണൽ NSA; രണ്ട് വർഷത്തെ കാലാവധി!"
  ],
- "context": "",
+ "context": "വാട്‌സ്ആപ്പിന് ബദലായി രണ്ട് പുതിയ ഇന്ത്യൻ മെസേജിങ് ആപ്പുകൾ ഉടൻ പുറത്തിറങ്ങുമെന്ന് റിപ്പോർട്ടുകൾ.",
  "handled": [
   141182539,
   141182543,
@@ -312,123 +312,5 @@
    "topic": "വിക്രം മിസ്രി പുതിയ അഡീഷണൽ NSA; രണ്ട് വർഷത്തെ കാലാവധി!",
    "context": "വിക്രം മിസ്രിക്ക് അഡീഷണൽ നാഷണൽ സെക്യൂരിറ്റി അഡ്വൈസറുടെ ചുമതല നൽകി."
   }
- ],
- "scenes": [
-  {
-   "narration": "ഇൻഡിഗോ ഉൾപ്പെടെയുള്ള വിമാനങ്ങൾ മിഡിൽ ഈസ്റ്റിലെ പ്രധാന റൂട്ടുകളിൽ പറക്കുന്നത് പെട്ടെന്ന് നിർത്തിവെച്ചു.",
-   "keywords": "Indigo flight cancellation",
-   "image_prompt": "A cinematic shot of an IndiGo airplane grounded at an airport with a dramatic sunset in the background, symbolizing disruption.",
-   "wiki_title": "IndiGo",
-   "search_queries": [
-    "IndiGo aircraft grounded airport",
-    "Middle East airport flight board cancelled"
-   ],
-   "title": "ബ്രേക്കിംഗ്",
-   "points": [
-    "വിമാനങ്ങൾ റദ്ദാക്കി",
-    "ഇൻഡിഗോയും ഉൾപ്പെടുന്നു",
-    "യാത്രക്കാർ കുടുങ്ങി"
-   ],
-   "badge": "",
-   "location": ""
-  },
-  {
-   "narration": "ഇസ്രായേലും ഇറാനും തമ്മിലുള്ള നേരിട്ടുള്ള മിസൈൽ ആക്രമണങ്ങൾ ശക്തമായതാണ് ഈ അടിയന്തര തീരുമാനത്തിന് പിന്നിലെ പ്രധാന കാരണം.",
-   "keywords": "Israel Iran conflict",
-   "image_prompt": "A digital map showing the Middle East region with glowing lines representing missile paths between Israel and Iran.",
-   "wiki_title": "Iran–Israel conflict",
-   "search_queries": [
-    "Israel Iran conflict map animation",
-    "Middle East geopolitical tension"
-   ],
-   "title": "കാരണം",
-   "points": [
-    "ഇസ്രായേൽ-ഇറാൻ യുദ്ധം",
-    "മിസൈൽ ആക്രമണ ഭീഷണി",
-    "സുരക്ഷാ മുൻഗണന"
-   ],
-   "badge": "",
-   "location": ""
-  },
-  {
-   "narration": "ഇറാൻ ഇറാഖ് ജോർദാൻ എന്നീ രാജ്യങ്ങൾ തങ്ങളുടെ ആകാശപാതകൾ അടച്ചതോടെ വിമാനങ്ങൾക്ക് കിലോമീറ്ററുകളോളം ചുറ്റിക്കറങ്ങി പറക്കേണ്ടി വരുന്നു.",
-   "keywords": "Airspace closure Middle East",
-   "image_prompt": "A flight tracking map showing airplanes taking long curved paths to avoid a specific red-highlighted zone over the Middle East.",
-   "wiki_title": "Airspace",
-   "search_queries": [
-    "Flightradar24 Middle East airspace closure",
-    "airplane rerouting map"
-   ],
-   "title": "ആകാശപാതകൾ",
-   "points": [
-    "നാല് രാജ്യങ്ങൾ പാത അടച്ചു",
-    "ദൂരം വർദ്ധിക്കുന്നു",
-    "ഇന്ധനച്ചെലവ് കൂടി"
-   ],
-   "badge": "",
-   "location": ""
-  },
-  {
-   "narration": "ഗൾഫ് രാജ്യങ്ങളിലേക്ക് പോകേണ്ട ആയിരക്കണക്കിന് മലയാളി യാത്രക്കാരാണ് ഇപ്പോൾ വിവിധ വിമാനത്താവളങ്ങളിൽ കുടുങ്ങിക്കിടക്കുന്നത്.",
-   "keywords": "Malayali passengers airport",
-   "image_prompt": "A crowded airport terminal with many passengers waiting with luggage, looking stressed and checking mobile phones.",
-   "wiki_title": "Cochin International Airport",
-   "search_queries": [
-    "passengers waiting at Kerala airport",
-    "crowded airport terminal Middle East"
-   ],
-   "title": "ദുരിതം",
-   "points": [
-    "മലയാളി യാത്രക്കാർ ദുരിതത്തിൽ",
-    "കണക്ഷൻ ഫ്ലൈറ്റുകൾ മുടങ്ങി",
-    "ടിക്കറ്റ് നിരക്ക് ഉയരുന്നു"
-   ],
-   "badge": "",
-   "location": ""
-  },
-  {
-   "narration": "യാത്രയ്ക്ക് മുൻപ് വിമാനക്കമ്പനികളുടെ വെബ്സൈറ്റുകൾ വഴി ഫ്ലൈറ്റ് സ്റ്റാറ്റസ് പരിശോധിക്കുന്നത് ഇപ്പോൾ ഒഴിവാക്കാൻ കഴിയില്ല.",
-   "keywords": "Flight status check",
-   "image_prompt": "A close-up of a hand holding a smartphone showing a flight status app with a 'Cancelled' notification in red.",
-   "wiki_title": "Airline ticket",
-   "search_queries": [
-    "checking flight status on smartphone",
-    "airline website notification"
-   ],
-   "title": "ശ്രദ്ധിക്കുക",
-   "points": [
-    "സ്റ്റാറ്റസ് പരിശോധിക്കുക",
-    "റീഫണ്ട് സൗകര്യം",
-    "അപ്ഡേറ്റുകൾ ശ്രദ്ധിക്കൂ"
-   ],
-   "badge": "",
-   "location": ""
-  },
-  {
-   "narration": "കുട്ടേട്ടൻ ഫോളോ ചെയ്യാൻ മറക്കല്ലേ.",
-   "keywords": "Follow button",
-   "image_prompt": "A simple and clean graphic with the text 'Kuttettan' and a follow icon on a soft blue background.",
-   "wiki_title": "",
-   "search_queries": [
-    "social media follow icon",
-    "blue background graphic"
-   ],
-   "title": "കുട്ടേട്ടൻ",
-   "points": [
-    "കുട്ടേട്ടൻ",
-    "ഫോളോ ചെയ്യാൻ മറക്കല്ലേ"
-   ],
-   "badge": "",
-   "location": ""
-  }
- ],
- "caption": "മിഡിൽ ഈസ്റ്റ് സംഘർഷം: വിമാന സർവീസുകൾ മുടങ്ങി! ✈️\n\nഇസ്രായേലും ഇറാനും തമ്മിലുള്ള സൈനിക ഏറ്റുമുട്ടൽ രൂക്ഷമായതോടെ മിഡിൽ ഈസ്റ്റിലേക്കുള്ള വിമാന സർവീസുകളിൽ വലിയ തടസ്സമാണ് ഉണ്ടായിരിക്കുന്നത്. ഇൻഡിഗോ ഉൾപ്പെടെയുള്ള പ്രമുഖ വിമാനക്കമ്പനികൾ തങ്ങളുടെ പല സർവീസുകളും റദ്ദാക്കുകയോ റൂട്ട് മാറ്റുകയോ ചെയ്തിട്ടുണ്ട്. \n\nഇറാൻ, ഇറാഖ്, ജോർദാൻ, ലെബനൻ എന്നീ രാജ്യങ്ങൾ തങ്ങളുടെ ആകാശപാതകൾ സുരക്ഷാ കാരണങ്ങളാൽ അടച്ചതാണ് ഈ പ്രതിസന്ധിക്ക് പ്രധാന കാരണം. മിസൈൽ ആക്രമണങ്ങൾ നടക്കുന്ന മേഖലയിലൂടെ വിമാനങ്ങൾ പറക്കുന്നത് വലിയ അപകടസാധ്യതയുണ്ടാക്കുമെന്ന് സിവിൽ ഏവിയേഷൻ അതോറിറ്റികൾ മുന്നറിയിപ്പ് നൽകിയിട്ടുണ്ട്. \n\nആകാശപാതകൾ അടച്ചതോടെ വിമാനങ്ങൾക്ക് മറ്റ് രാജ്യങ്ങൾക്ക് മുകളിലൂടെ ചുറ്റിക്കറങ്ങി പറക്കേണ്ടി വരുന്നു. ഇത് യാത്രാസമയം വർദ്ധിപ്പിക്കുക മാത്രമല്ല, വിമാനക്കമ്പനികൾക്ക് വലിയ തോതിലുള്ള ഇന്ധനച്ചെലവിനും കാരണമാകുന്നുണ്ട്. കൂടാതെ യുദ്ധസാഹചര്യത്തിൽ വിമാനങ്ങളുടെ ഇൻഷുറൻസ് തുക വർദ്ധിച്ചതും സർവീസുകൾ വെട്ടിക്കുറയ്ക്കാൻ കാരണമായതായി റിപ്പോർട്ടുകൾ സൂചിപ്പിക്കുന്നു. \n\nഗൾഫ് രാജ്യങ്ങളിലേക്ക് പോകേണ്ട ആയിരക്കണക്കിന് മലയാളി യാത്രക്കാരാണ് ഇപ്പോൾ വിമാനത്താവളങ്ങളിൽ കുടുങ്ങിക്കിടക്കുന്നത്. പലർക്കും തങ്ങളുടെ ജോലിസ്ഥലത്തേക്ക് കൃത്യസമയത്ത് എത്താൻ കഴിയാത്ത സാഹചര്യമാണുള്ളത്. എയർ ഇന്ത്യയും ഇൻഡിഗോയും യാത്രക്കാരുടെ സുരക്ഷയ്ക്കാണ് മുൻഗണനയെന്നും സാഹചര്യം നിരീക്ഷിച്ചു വരികയാണെന്നും അറിയിച്ചിട്ടുണ്ട്. \n\nയാത്രക്കാർ വിമാനത്താവളത്തിലേക്ക് പുറപ്പെടുന്നതിന് മുൻപ് അതത് വിമാനക്കമ്പനികളുടെ വെബ്സൈറ്റോ ആപ്പോ വഴി ഫ്ലൈറ്റ് സ്റ്റാറ്റസ് പരിശോധിക്കേണ്ടതാണ്. വരും ദിവസങ്ങളിലും സംഘർഷം തുടരുകയാണെങ്കിൽ ടിക്കറ്റ് നിരക്കുകൾ ഇനിയും ഉയരാൻ സാധ്യതയുണ്ട്. \n\nഈ സാഹചര്യത്തിൽ വിമാനക്കമ്പനികൾ ടിക്കറ്റ് നിരക്ക് വർദ്ധിപ്പിക്കുന്നത് ന്യായമാണോ? അതോ പ്രവാസികൾക്ക് പ്രത്യേക പരിഗണന നൽകേണ്ടതുണ്ടോ? നിങ്ങളുടെ അഭിപ്രായങ്ങൾ പങ്കുവെക്കൂ. \n\n#MiddleEastConflict #FlightCancelled #IndiGo #IsraelIranWar #TravelAlert #MalayalamNews #Kuttettan #AviationNews\n\nഉറവിടം: Reuters, Aviation News, IndiGo Official Press Release",
- "cover": {
-  "tag": "ബ്രേക്കിംഗ്",
-  "top": "ഇസ്രായേൽ - ഇറാൻ യുദ്ധം",
-  "big": "വിമാനങ്ങൾ റദ്ദാക്കി!",
-  "highlight": "ഇൻഡിഗോയും കുടുങ്ങി",
-  "teaser": "മിഡിൽ ഈസ്റ്റിൽ യാത്രക്കാർ ദുരിതത്തിൽ...",
-  "art_prompt": "A cinematic wide shot of a commercial airplane flying away from a dark, stormy horizon with glowing orange lights representing distant conflict, high contrast, no text, photorealistic."
- }
+ ]
 }
